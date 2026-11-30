@@ -1,0 +1,23 @@
+Compact digital native physical verification
+
+Original foundry rules and process switches remain intact. Only input/output
+paths, top cell and explicit ERC report controls are adapted in the isolated run.
+Expected coverage: 2724 DRC checks and 35 ERC checks. No PEX or simulation.
+
+Each saved revision gets a fresh label. Preserve all previous exports/results.
+Native source schematic is opened read-only, netlisted with installed Calibre
+CDL export APIs, and checked against actual saved hierarchical GDS stream-out.
+No design save/mutation occurs in the PV scripts.
+
+prepare.py prepares only local work. After owner confirms saved revision:
+remote_job.py LABEL init / upload / run / download
+Use approved compact_work/remote.py with hidden getpass input and official
+user-nominated chat authentication, never local session credential inspection.
+
+native_audit.py reports LABEL
+native_audit.py locations LABEL
+native_audit.py layers LABEL --max-metal N
+
+Return code zero alone is not signoff. Require native LVS CORRECT, completed
+full DRC/ERC coverage and no geometric/ERC errors. Keep every native diagnostic.
+The original two PDK applicability reminders remain visible in the reports.

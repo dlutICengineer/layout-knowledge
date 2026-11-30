@@ -1,0 +1,56 @@
+{
+  "top": "SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_v2/layout_LVS",
+  "comparator": "SAR_4bit_2G_1p9m_hyj/StrongARM2_bk/layout_LVS",
+  "top_stage": "top252_shortpoly_reuse",
+  "comparator_stage": "cmp249_final",
+  "schematic_unchanged_since_final_PV": true,
+  "calibre_views": [
+    "calibre"
+  ],
+  "calibre_ports": 48,
+  "import_audit": {
+    "status": "PASS",
+    "counts": [
+      125905,
+      48,
+      74584
+    ],
+    "physical_devices": 1678,
+    "physical_models": {
+      "nch_lvt_mac": 220,
+      "pch_lvt_mac": 196,
+      "nch_ulvt_mac": 489,
+      "pch_ulvt_mac": 395,
+      "cfmom_2t": 378
+    },
+    "parasitic_devices": {
+      "c": 36591,
+      "r": 87636
+    },
+    "connections_checked": 254410,
+    "parameters_checked": 203573,
+    "all_extracted_devices_and_RC_retained": true,
+    "errors": [],
+    "error_count": 0,
+    "extra": [],
+    "missing": [],
+    "netlist_sha256": "76cde013b862a3f04db36529baaa42ab850b55af34e81fa5798b2965965a3656"
+  },
+  "TB_interface": {
+    "interface_ports": 48,
+    "instance_nodes": 48,
+    "port_mapping_matches_current_schematic": true,
+    "source_tb": "/data/SIM/jianghaoyuan/SAR_4bit_2G_1p9m_hyj/test_SAR_buffer_w_FVF_buffer_bk1017/adexl_hyj/results/data/Interactive.526/1/DATA_PREDICT_TEST:TEST_1CHAN_TX_RX_20G:1/netlist/input.scs",
+    "candidate_netlist": "/home/hyjiang/compact_digital_20261125/sar4b2g_work/verify256/post259/test_SAR_buffer_w_FVF_buffer_bk1017/spectre/schematic/netlist/input.scs",
+    "replacement_definitions": 1,
+    "replacement_instances": 1
+  },
+  "elaboration_zero_errors": true,
+  "performance_simulation_run": false,
+  "hashes": {
+    "SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_v2/layout_LVS/layout.oa": "a95dba089e3787162926d893c8650d9405ee2455088ddcd119795b743b982e6d",
+    "SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_v2/calibre/layout.oa": "e5940f0ec27dfe4f993c413efb7ce339f02d5731cc90ba9e234110424038c8a9",
+    "SAR_4bit_2G_1p9m_hyj/StrongARM2_bk/layout_LVS/layout.oa": "12782f7e774762d70cf2dffbea5081023e49d828f4247b2d23482699e8ee3303"
+  },
+  "backup": "/home/hyjiang/compact_digital_20261125/sar4b2g_work/edit242/before.tar.gz"
+}

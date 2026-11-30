@@ -1,0 +1,274 @@
+# 模块、版本与历史结果
+
+时间边界：2026-11-27 初次导入，并于同日约 20:53（Asia/Shanghai）捕获 P21/S40 的自动增量快照。下表是来源聊天及所链接报告中的交付记录，不是本次重新跑工具的结果；活跃工程可能继续变化。正式修改前从服务器/当前文件核对 cell、view、原理图、哈希及真实报告。
+
+## 工程环境
+
+- 主要库：`USB_TX_HW`；SAR 工作库：`SAR_4bit_2G_1p9m_hyj`。
+- 历史工程根：`/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U`。
+- 参考库/单元：`PAM3_TAPE` 的 NN_DRV_lvt、TSPC_svt_X4_DQ/Layout_LVS_V2；`PAM3_TAPE_LAYOUT` 的 DFE；`CHIPLET_HD/TX_ALL_TOP` 和 DATA_RX_TOP。用户口头 DATA_TX_TOP 经确认实际为 TX_ALL_TOP。
+- MPP 参考实际为 `USB_TX_HW/INVX4_lvt/layout_LVS`。
+- 所有服务器写入限 `/home/hyjiang/`，复用已安装工具及原 PDK。日志中出现的版本、license 路径仅为历史环境，当前需只读确认，不改系统。
+
+## 版图名称汇总入口
+
+P23 用户要求“名字即可”，来源助手按库列出 **68 个名称**：`USB_TX_HW` 32 个、`SAR_4bit_2G_1p9m_hyj` 36 个，同一 cell 的多次改版合并列名并包含初稿。[完整按库名单](archive/pad-ota-digital.md#p23--01a22000-32e7-7c20-aec3-28819e713828)。名单是来源助手依据知识库整理的检索入口，不是本次核对服务器后生成的现存 cell 清单，也不证明所有版图已经交付或通过 DRC/LVS；各对象仍以其版本记录为准。该轮没有批准 P22 的 5 个实例替换，也没有报告 m=9 解锁或 5b 剩余 DRC 清零。
+
+## SST / PRE / FFE
+
+| 对象 | 历史交付/状态 | 来源 |
+|---|---|---|
+| SST_GROUP/SST_GROUPB | 早期 layout_sym_pnr、layout_compact_r270 是布局阶段；后续合法器件方向取代旋转方案 | S02–S04 |
+| SST_DIFF_GROUPS | 后期使用 `layout_LVS7` / `calibre_LVS7`；P+/P− 右侧局部 M9；默认内部信号≤M5、电源M6横/M7竖 | S20–S24 |
+| PRE_DRV | `layout_OPT_DRV` / `calibre_OPT_DRV`，保持横排，左入右出；0.15 µm 长条 guard 微调已在 S26 交付 | S16–S17、S26 |
+| 4_tap_FFE_FIR | `layout_POWER` / `calibre_POWER`；M6/M7 网格，S22 新增94组M1→M6连接；长条guard间距S26已更新 | S21–S26 |
+| SST_DRV_POST_SIM | `schematic/symbol/layout/calibre`；64有效slicer、4边缘dummy；poly合成449.914 Ω，原版约601.217 Ω；两条W=0.475、L=0.630 µm，每条约899.828 Ω | S30 |
+
+SST_POST 保持整体排布和 MOS，电阻中心每侧外移0.075 µm、外围每侧外移0.15 µm，总宽增加0.30 µm，不能说总面积缩小。LVS CORRECT、几何DRC 0且保留两项提示；GDS 5248处连接无单孔；78,454 R、41,196 C与PEX一致。网表生成已验证，波形后仿未运行。
+
+历史 R/C 数字必须带版本和测量口径：
+
+- INVX256_lvt：等电位漏极边界下输出互连约P侧1.3266 Ω/N侧1.2283 Ω；C0=0.505726 fF，CC=13.788522 fF。手工近似1.3 Ω、Y对地7.85 fF、A–Y耦合6.45 fF；21 fF只适用等幅反向切换粗估。[S05–S06]
+- LVS3 的VDDQ 3.021→0.289 Ω、90.4%改善依赖M9主引脚及所述激励，不能代表完整后仿；后续M5/M6/M7约束版本取代该高层方案。[S14–S15]
+- LVS5 对内P+/P− R差<0.1%，但跨编号P支路133.42–146.29 Ω、N支路132.93–150.99 Ω；MIDDLE C2.521–3.142 fF。LVS6改善离散，仍不等于所有路径完全一致。[S18–S19]
+- LVS7在25组、编号0–24等流下每侧附加R约8.82–8.96 Ω、完整差分约17.8 Ω；32组约7.75–7.87 Ω。单slicer约132.69–135.37 Ω，不含MOS/功能poly。[S27]
+- “每条poly减445 Ω”已撤回。600−25×8.9≈378 Ω仅为条件算式；实际采用用户指定的约450 Ω。[S28–S30]
+- PRE四对输出C仍有残差，FFE四路R相近也不能推出整体tap延迟完全相等；外部PRE→DRV/整TX互连另需验证。[S16–S24]
+
+## OTA / 数字模块 / SAR
+
+| 对象 | 版本与历史状态 | 来源 |
+|---|---|---|
+| OTA_NOISE_CC | 从SYM3、MILLER3、POWER2/3到新原理图REV1，再到保留版 `layout_OPT_RVIA`；整体MPP已做。P12那次0.15µm覆盖因活跃GUI锁未完成，不要当已完成 | P01–P12 |
+| OTA Calibre | cell专用 `OTA_NOISE_CC_pex.runset`，修复59条_noxref；0导入warning/error不等于无工艺提示 | P05 |
+| TSPC_lvt_X4_DQ/X8_DQ | `layout_LVS`，参考SVT结构，M1–M3；参数按实际LVT原理图，不复制参考器件型号 | P06–P11 |
+| div5_TSPC / CLK_2G_BUF / QEC | 保留`layout_LVS_RVIA`；div5紧凑实例8.135×3.345µm、CLK9.825×3.345µm；边界2 dummy、连续guard、双孔 | P07–P11 |
+| NOR | `layout_LVS_TSPC`；原生MPP与双孔核对 | P08–P11 |
+| 4_16decoder | `layout`，历史LVS/几何DRC/ERC通过 | P12 |
+| four_bits_comparator | `layout_LVS`；作为ADC数字子模块，168晶体管版本在该轮检查 | P12 |
+| ADC1_CODE_DIGITAL | `layout_LVS`；面积671.72→559.07µm²，减少16.77%，28条MPP；记录见P13过程更新，不能因该轮最后暂停SAR而漏掉数字完成状态 | P12–P13 |
+| SAR_ADC4b_ch1_5b_400M | P22 再压缩 m12 为 34.20×23.945 µm、约小 8.8%；LVS/ERC 通过，DRC 余 9 个时钟口问题，DFCND4BWP30P140 副本替换尚未获确认/执行 | P13–P14、P22 |
+| SAR_ADC_5B_POST_SIM | SAR工作库中的独立schematic/CDAC/layout；C8 m由12改9，dummy补齐，890.87µm²、缩20.58%；LVS/几何DRC/ERC通过，未后仿 | P14 |
+| SAR_ADC4b_ch1_v2 | P28 从 work247 恢复正式 layout_LVS，比较器 6.33×4.22 µm，子块与 TOP LVS/几何 DRC/ERC 通过；PEX285/48 端口 calibre 已更新，输出 C 较 PEX255 增 6.437%/4.539%；独立加载通过但 TB 默认仍 schematic，未性能后仿 | P22、P24–P28 |
+| usb_tx_comparator_4bit/5bit | 普通SVT、schematic/symbol/layout_LVS；500ps周期、200ps高脉宽、5fF输出、nominal RC。尺寸8.235×7.8与9.045×8.7µm；SS setup 150.1/171.6ps。历史TT/SS/FF/SDF通过，未包括完整耦合及下游系统 | S08 |
+
+OTA早期SYM3以x=37.115µm为中轴、35个下部实例右移4.915µm，是特定版本操作。MILLER3固定75个非MOM实例、6个MOM镜像。POWER3增强金属后M9源端回流R下降17.55%，net032 C增1.42fF/11.79%；这些取舍不构成性能改善声明，后续原理图已更新。
+
+- P22 用户要求修复 5b SAR 子单元未跟随顶层更新的问题，4b 2G 同样回写各自 cell 的 `layout_LVS`；来源确认此前顶层展开/局部修补留下部分旧子版图。工作库备份已报告完成，不能把逐批回写进度当所有子单元已完成。
+- P22 来源核对：4b 实际比较器为 `StrongARM2_bk`，输入对管和尾管均 6.4 µm；CDAC 固定电容倍数 125，按当前原理图保留，已标忽略的理想比较器/测试器件不绘入物理电路。比较器到 CDAC、再生输出到判决逻辑优先安排短路径，器件/连线环境成对核对。125 与 5b C8 的 m=9 属不同版本/对象。
+- P22 当前局部结果：5b `StrongARM2_review/layout_LVS` 和 4b `StrongARM2_bk/layout_LVS` 均已由来源报告按各自当前原理图 LVS 通过、DRC/ERC 无违规；4b 首轮尾管时钟/公共源极短接及 via 凹口问题已修复后复验。另有 10 个采样开关、位逻辑、异步时钟及共用门电路子单元报告回写 `layout_LVS`、分别 DRC/LVS 通过。这里记录来源声明，未由同步重新运行 EDA。
+- P22 本次 CDAC 进度：5b m=12/m=9 分别回写 `SDAC_SW5b/layout_LVS`、`SDAC_SW5b_POST_SIM/layout_LVS` 并报告 DRC/LVS 通过；两版 CDAC 父单元已建 `layout_LVS` 直接调用子单元，成对连接先通过 LVS、两处对称金属间距后续修好，已报告两版 CDAC 拼接 DRC/LVS 通过。
+- P22 的 4b CDAC 采用共质心、外围一圈和内部补位共 **55 个接地 dummy**，功能电容数量不变；Calibre 已识别 **187 个电容**，同网端板紧凑拼接未报电容规则错。电源落点碰地线立柱、开关区间距/连接、局部台阶和 PMET 边界经修整后，来源报告 **4b CDAC 完整 DRC/LVS 通过**。TSPC 三级换层单孔已补双孔，伴随阱缝修复后也报告新的 DRC/LVS 通过；另三个小单元独立通过，未提供可据此推断全部子单元完成的清单。
+- P22 当前局部/5b 结果：4b 采样开关已按原图尺寸、相邻两条共享 dummy 完成，DRC/LVS 通过；异步时钟保持原图较强驱动，采用 `asclk_dylogic3_CI1st_2G` 的方案，阱间距/台阶/电源孔规则修整后也报告 DRC/LVS 通过。原 NAND 版图宽度与当前 schematic 不符，已修正并 DRC/LVS 通过。**5b 两版顶层及已更新子单元重新通过 DRC/LVS**；此前仅有 label、缺原生端口的小单元已进入补齐/核对流程，不能把“已更新子单元”夸大为所有层级均已无遗漏。
+- P22 前阶段：4b 顶层已写入 **`SAR_ADC4b_ch1_v2/layout_LVS`**，但仍在布线：左右 CDAC 镜像、比较器嵌中间、采样开关贴近阵列，比较器侧缓冲就近，`valid→CLKC` 反馈尽量短。三条 CDAC 参考跨接上 M5 后报告该局部 DRC/LVS 通过，为比较器保留更直接低层通道。比较器输入/采样节点成对采用同层次/线宽/过孔数量，最新仍是镜像连线规划和电源集成状态。[顶层阶段图](attachments/165_top70_floorplan.png)
+- P22 引用归库进展：4b/5b 等价 schematic 引用已归回 hyj 并核对连接/器件参数，4b 时钟明确使用 `asclk_dylogic3_CI1st_2G`。归回后 5b 的 m=12/m=9 两版顶层再次 DRC/LVS 通过；这不代表 P21 back monitor 父级采样拓扑或未布线问题已解决。
+- P22 前阶段：**4b 顶层完整 LVS 已通过**，先前两处对称采样输出断点修复后，器件数量/参数/端口均对应。几何 DRC 在补齐互连后曾从 420→46→**17 处**，最后两组双孔仍有包围与邻线间距冲突，正在调整孔阵方向；此前未完成互连时的 DRC 0 属过时阶段，不能作最终结论。当前候选主要外框约 **35.74×39.48 µm**，来源报告修复中未扩大，尚无最终面积/交付验收。[最新局部过程图](attachments/168_detail98.png)
+- P22 关键路径数据：比较器输出到完成检测逻辑两支路规划长度约 **3.65/3.625 µm**、换层次数一致，需以写入后的真实几何及提取核对，不能称完全等长或已证明延时。M6 横/M7 纵电源继续避开采样开关内部 M6 电容；拼接处阱区/M6 间距亦曾修整。[阱区过程图](attachments/167_vt86.png)
+- P22 窄 NAND 控制端口靠 guard 的问题采用局部留足 0.15 µm 接入余量；可调延时子单元局部 guard 外移 **0.05 µm**，保持整体 multi-path，已独立 DRC/LVS 通过，顶层 LVS 保持通过。该阶段尚有几何 DRC；下述前一版清零结果随后取代它。关键路径 PEX/提取延时及性能验证仍未报告完成。
+- P22 **再压缩前的 4b 版本已完整通过 DRC/LVS，ERC 为 0**，来源报告外框保持约 **35.74×39.48 µm**；5b 两版及相关子单元验证记录齐全。33 个有效子单元均有各自 cell 下的 `layout_LVS`，备份核实、原有文件无缺失。VPP/VPN、比较器 on2/op2 的顶层金属及过孔逐层镜像一致，**988 组顶层过孔至少双孔**；这是顶层审计范围。[该阶段版图](attachments/170_final107_layout.png)及[比较器路径](attachments/171_final107_comparator_path.png)
+- P22 前阶段静态 RC 尚未完成：独立提取流程的模板层次过滤设置需要修正。该配置问题不影响对应版本 DRC/LVS，但该阶段未给出 R/C；下述再压缩版已有静态 RC 对比，仍无性能后仿结论。
+- P22 用户后续要求 **5b/4b 参考 CP counter 再压缩、MOS 交接两条实际 dummy**。新 4b 电容列距和采样器 guard 收紧后，相关子单元及 CDAC 层级已报告 DRC/LVS 通过，连续 multi-path/局部电源与完整 dummy 环保留；这更新此前新 CDAC 尚有局部 DRC 的状态，不等于新顶层已通过。[counter 参考](attachments/172_compact110_counter_layout.png)
+- P22 两版 5b CDAC 开关已由侧边竖排改成紧密横排，保留两条共享 dummy 与整圈电容 dummy。小台阶、过孔包围不足、电源横线间距以及电源端口标注先后修正后，**两版压缩 CDAC 子单元均报告 DRC/LVS 通过**。新 5b 顶层把时钟驱动放到底部逻辑两端，输出触发器排一行，仍在同步子单元和布线验证，旧顶层报告不覆盖新排布。[m=12 顶层阶段图](attachments/175_top5b131_m12_floorplan.png)
+- P22 4b 曾拟把时钟驱动旋转放入两侧采样器之间，并估算再缩面积约 15%；**整体验证发现旋转违反栅极方向规则，来源已决定恢复原朝向，15% 估算需修正**。仍利用采样器中间空位、压紧底部逻辑，关键连线重新配镜像；新顶层电源/信号和整体验证未完成。[该次候选规划图，非最终合法版](attachments/174_top124_floorplan.png)
+- P22 前次报告的写入限制（尚无解除回报）：`SAR_4bit_2G_1p9m_hyj/SAR_ADC_5B_POST_SIM/layout`（m=9）被现有 Virtuoso 窗口以编辑方式锁定。来源已请用户保存关闭后回复，同时继续 4b/另一版 5b；**截至本快照未收到解锁答复**，询问中的“先保留当前版”选项不是用户已选择。不能删锁/杀进程绕过，也不能把计划中的 m=9 紧凑顶层写回当已完成；本同步未介入 GUI 或发送催问。
+- **P22 4b 再压缩版当前结果**：来源已报告 LVS 通过、几何 DRC/ERC 均为 0，尺寸 **33.76×37.30 µm**（相乘约 1259.25 µm²），较前一版约缩小 **10.7%**。压缩后的浮阱/采样互连、窄 M1 线端宽度、落点与局部间距已逐项修复；比较器相关两组顶层差分金属/via 镜像一致，新增顶层过孔至少双孔。先前旋转违规的约 15% 估算不可沿用；前一版 988 组 via 数也不能自动作为新版计数。
+- **P22 当前静态 RC 比较**：来源报告 4b 比较器输出和主时钟电容略降，关键路径 R 基本持平；压紧 CDAC 后 **VPP/VPN 提取电容增加约 2.4%–3.0%**。这是面积与寄生的已报告取舍，未提供可据此承诺性能的波形/延时结果，**没有运行后仿真**。同步只归档来源数据，未独立执行提取或验证。
+- P22 5b 新进度：两版 CDAC 总成已经 DRC/LVS 通过；旧顶层做过的 dummy 裁减/guard 拼接未完整回到子单元，这轮继续回填。采样器多余 dummy 裁减后及两个边界调整子单元均重新 DRC/LVS 通过；保持 MOS 接口两条实际 dummy，不能由局部裁减推导全局删除许可。
+- P22 来源曾尝试只在 `SAR_ADC4b_ch1_5b_400M/layout` 展开 **27 个逻辑实例**并整理复制端口，自动审批因改动范围及连通风险拒绝，随后向用户询问但未见同意。**后续保留层级的方案消除了 guard 接触孔冲突，来源明确“不再需要展开那 27 个实例”**；该提议已经被替代，不作为待同步执行或待用户批准的必要步骤。审批事件仅记录当次范围，不建立全局禁止展开规则。[拼接冲突过程图](attachments/176_top166_conflict.png)
+- **P22 5b m12 当前结果**：保留原层级，逻辑行共用重合 guard、寄存器行两端补衬底接触；电源、比较器对称连线和控制互连已接入。`SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_5b_400M/layout` 当前 **34.20×23.945 µm**（相乘约 818.919 µm²），较前版约小 **8.8%**，来源报告 **LVS 通过、ERC 为 0**，比较器关键差分线镜像一致；**几何 DRC 尚余 9 个时钟口问题**，没有宣称最终通过，未报告本版完整静态 RC/后仿结果。当前版本已备份。[当前 m12 版图过程图](attachments/177_progress210_m12_layout.png)
+- P22 本阶段修正：密集电容控制端口先用 M3 横向引出再换层；局部缩窄引出线、将双孔移到开阔处，未撑大整体外框。DRC 标记从约 590→70→35→9，剩余为标准单元内部金属限制下的时钟口双孔接入；此前“新 5b 未报面积/未通过 LVS”被上述结果取代，不能把过程下降趋势写成清零。
+- **P22 新的单元副本请求尚未执行**：来源拟在 **`SAR_4bit_2G_1p9m_hyj/DFCND4BWP30P140/layout_LVS`** 创建标准单元副本，仅调整一处内部金属接入，并仅替换 **`SAR_ADC4b_ch1_5b_400M/layout` 中 5 个对应实例**；原 PDK 单元和原理图不改，之后需子单元/顶层 DRC/LVS。来源自动审批以可能影响其他设计为由拒绝，随后请求明确确认，**截至本快照没有用户答复，未获许可且替换未执行**。这与此前已被替代的“展开 27 个逻辑实例”是两个不同提议，不能混淆或沿用授权。[来源询问 `call_2cfb39e563bd4d41bd9c1a85f27efe58` 与 P22 最终答复]
+- P22 最终答复再次确认 4b **33.76×37.30 µm、约小 10.7%、DRC/LVS 通过**；m=9 `SAR_ADC_5B_POST_SIM/layout` 仍需来源用户保存关闭以解除编辑锁。**轮次状态为 completed、来源聊天 idle，仅表示该次答复已结束；5b m12 DRC 与副本授权、m=9 写入仍未解决**。同步仅归档，不代为确认、改版图或操作 GUI。
+
+
+### P24：4b Calibre 接口修复与后续复用
+
+**版本边界**：以下 81/81 和 PEX 数量是 P24 当时原图的修复记录；P25 用户删 pin 后目标已更新为 48，不能作为 P27 新版接口或新 PEX 的结论，见后续记录。
+
+- 用户报告后仿端口报错及 Calibre 导入问题；实际对象 `SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_v2/calibre`，TB 为同库 `test_SAR_buffer_w_FVF_buffer_bk1017/config`。[SFE-46 截图](attachments/178_codex-clipboard-f3b88493-5f92-4e3d-af3c-54a62be39ce9.png)、[TB 窗口标题](attachments/179_codex-clipboard-55c9b0c9-e43d-4f76-9b52-21e301e4bc82.png)。旧调用 **75 对 48** 的错误包括额外 DOUTA/DOUTB/Din 测试总线，当前原图/symbol 实为 **81** 个展开端口，物理 PEX 仍为 **48**。
+- 来源最初对 Calibre view 写入被自动审批拒绝，随后用户明确选择 **“允许修复并验证”**（`01a22081-2d1a-7ef2-8cc7-fcca765271b0`），仅对应该 4b cell 的 Calibre view 和专用导入配置：先备份、临时视图核验，保留 schematic/symbol/物理版图。此项已获许可并在来源执行，不能保留为未答复，也不能将其用于 P22 的 DFCND4BWP30P140 副本/5 个实例替换。
+- 来源已更新正式 **calibre**：48 个物理接口加 33 个原图已有、未连接有效电路的兼容端口，最终 **81 个定义端口对应 81 个实例连接**，逐端口映射与当前原图一致。CalibreView 导入 **128 warnings / 0 errors → 0 warnings / 0 errors**；未新增物理器件、走线或人为寄生。
+- [交付说明快照](source-docs/180_交付说明.md)记录保留 **1,678 个提取器件、50,586 个寄生 R、22,548 个寄生 C**；**152,224 项连接、152,480 项参数**核对通过。实际 TB 全量网表 0 errors / 0 warnings；原 TB 模型/参数下 Spectre 展开和静态信息检查 0 errors，保留 **11 条模型、Verilog-A 和选项提示**。这不是性能后仿，未运行瞬态/DC/AC；本同步没有独立执行任何 EDA。
+- 原理图、symbol、物理版图保持，未删除文件。来源备份路径为 `/home/hyjiang/compact_digital_20261125/sar4b2g_work/port222/before.tar.gz`。导入配置已持久化，保留既有 5b 配置及无关单元的原生行为；**已打开的 Virtuoso 仍需用户按来源说明加载一次 `sar_calibreview_auto.il`，然后 TB 使用 config → Netlist → Recreate**，正常后续启动自动加载。没有来源回报说明该手动步骤已完成；同步不执行该历史命令。
+- 用户新增后续复用优先级：已有子版图能调用就优先按层级调用；`INV_CLK_6X` 等时钟基础单元用 hyj 库，`INVX64_lvt` 优先 `USB_TX_HW`，先核对器件参数和端口。来源已写入项目 AGENTS.md，**本轮没有批量修改已有版图实例**。P22 m12 剩余 9 个时钟 DRC、其副本请求与 m=9 编辑锁没有在本轮解决。
+
+### P25–P27：短 poly、比较器压缩及 48 端口更新
+
+- P25 用户要求从 **4b SAR 比较器**开始：poly 尽量短，只有 poly→M1 可单孔，压紧上下间距、提高对称性，按既有库复用并更新其删掉的 pin，最终只保留一个正式 calibre。[比较器整体局部截图](attachments/181_codex-clipboard-867a89a8-e898-4f4e-9103-a8c19feb07ee.png)、[用户标注的 poly/接触区域](attachments/182_codex-clipboard-1819974a-c5d7-431f-959a-83beceb843c7.png)。本轮要求不授权擅改器件参数或放宽金属双孔准则。
+- 来源核对最新 schematic/symbol **均为 48 个展开端口**，与物理版图一致；P24 补入的 **33 个兼容端口现在应移除**。`INV_CLK_6X` 已调用 hyj 的 `layout_LVS`，并继续核对 USB 库 `INVX64_lvt` 的等效性。
+- P25 上方两排器件合计下移 **0.35 µm**，保留尺寸及横向排布，poly 接触靠近栅端并改为允许的单孔，金属层间双孔。P25 轮次 interrupted，P26 是无新增用户指令的 completed 状态答复：当时仅临时比较器候选，DRC/LVS 未确认、正式 `layout_LVS` 未覆盖、临时 Calibre 未删；不能把 P26 completed 误认为设计完成。
+- P27 用户明确继续到 SAR ADC TOP；后续来源报告 **比较器 LVS、几何 DRC、ERC 通过**，高度 **4.75→4.40 µm**，**比较器面积约减 7.4%**，器件参数不变。这不是整个 ADC 面积下降 7.4%，尚无本阶段新顶层尺寸或静态 RC/性能结果。
+- P27 已核对 **`USB_TX_HW/INVX64_lvt/layout_LVS`** 的器件、金属、过孔与当前版本一致，可切换引用；来源随后进行顶层集成，但截至本快照没有单独宣称正式引用已回写。用户另以[位逻辑截图](attachments/183_codex-clipboard-5e2c7878-43db-4148-ac03-6134cecf794f.png)强调完整模块直接用，来源确认顶层 **`I1<1:3>`、`I82<4>` 已调用 hyj `SAR_DYN_BITLOGIC_V3/layout_LVS`**，保留层级复用。
+- **P27 上次捕获阶段（后续已交付，见下）**：来源报告集成顶层 **LVS、几何 DRC、ERC 均通过**，全层级未发现单孔金属跨层连接；比较器 poly 接触按例外单孔。接下来才回写正式 `layout_LVS`、重新提取 **48 端口 calibre**、验证 TB 并清理获准临时视图。**截至本快照这些正式回写/重提取/新 TB 核验与删除均未报告完成，P27 仍 inProgress**；P24 旧 81/81 TB 验证、旧 PEX 计数和 P22 旧静态 RC 不覆盖本次新版。
+- **清理授权已明确但执行有前提**：来源询问 `call_43c8eab3034a4cc5ae6e67b1d0915337` 指定只删除 **`SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_v2/calibre_portfix222`**，条件是本次重提取并验证通过、备份保留；用户 `01a220c3-79f7-7980-97ef-0771b75eaf10` 已答复允许。该对象当时不再待确认，后续 P27 已报告仅删除它并留备份；不扩展到其他 cell 的 Calibre，也不变成同步进程的删除任务。P22 5b DRC/副本询问/m=9 锁仍未解决。
+
+### P27 最终交付与 P28 再优化
+
+- **P27 已交付**，取代前述未回写/未重提取/未清理的阶段状态：[交付报告及 8 份关联证据](source-docs/186_delivery263.md)。正式 TOP `SAR_ADC4b_ch1_v2/layout_LVS` 为 `top252_shortpoly_reuse`，比较器 `StrongARM2_bk/layout_LVS` 为 `cmp249_final`；44 个 TOP 实例均为子模块，没有顶层重画 MOS，`I257` 已引用 `USB_TX_HW/INVX64_lvt/layout_LVS`。参考库未改。[比较器](attachments/184_cmp252.png)、[TOP](attachments/185_top252.png)
+- 比较器 **6.33×4.75→6.33×4.40 µm，30.0675→27.852 µm²，减少 7.37%**。报告和 audit255 的 TOP 物理外框为 33.76×37.30 µm；hierarchy262 的原生 bbox 为 x=±17.035、y=−9.87…27.43（宽 34.07 µm），两种边界口径未由本同步核定，保留原证据，不混算面积。此轮仅比较器缩小，报告明确 TOP 外框未缩小。
+- Poly 接入几何：输入管 OD 边到接触中心 0.185→0.145 µm，再生 NMOS 0.185→0.115、PMOS 0.285→0.105 µm；这是具体版本距离，不是 R/延时下降比例或通用设计值。只有 poly→M1 单孔，全层级无单 cut 金属转层/缺失 master。比较器/TOP LVS CORRECT、几何 DRC/ERC 为 0，各保留两条全局工艺 warning；未修改 deck。
+- **P27 PEX255 对 PEX167 静态取舍**：on2/op2 的 C0+CC 分别 **+2.68%/+3.75%**，最坏提取 R **+0.052%/+0.027%**；COMP_OUTP/N C **+0.053%/−0.014%**、各自最坏 R 基本不变，CLKC C **−1.13%**，VPP/VPN C **−0.032%/−0.011%**。C0+CC 求和不是工作点有效电容，R 来自显式电阻网络、不含晶体管沟道。两个外侧输出的绝对最坏 R 仍明显不同（约 2145.53/959.00 Ω），不能由各自变化约零推导两支路匹配，更不能宣称速度提升。[RC 明细](source-docs/191_rc255_comparison.json)
+- **P27 正式 calibre 已为 48 端口**，CalibreView 导入 0 warning/0 error，1,678 物理器件、87,636 R、36,591 C 完整保留，254,410 端点/203,573 参数核对无差异；xRC 自身仍有工艺映射、兼容性、密度、ground 配置提示，不能称整个 PEX 零告警。独立 TB 检查按 Interactive.526 模型/参数及当前连接，48/48 映射、全部提取 RC 进入网表；只加载/展开，**0 errors、13 warnings**，未性能后仿。
+- **P27 TB 使用限制**：报告明确当前 config 默认仍生成 schematic DUT，独立验证才把 calibre 置于 schematic 前；用户后仿须绑定正式 calibre 并 Recreate。旧 `I108.I2:7` 在平坦提取视图无效，模型/Verilog-A/scalefactor/checklimitdest 提示保留，未暗改 ADE 测量设置。已按精确授权**只删除 calibre_portfix222，备份保留，4b cell 仅留一个正式 calibre**；其他候选 view/电路未删除。
+- **P28 用户再次纠正走线对称性并要求缩间距**。来源发现正式 TOP layout_LVS 已不在、当前 layout 为原始参考，不能拿旧版自动覆盖；用户 `01a220e2-7767-7c43-a6f1-cab08a831bb8` 明确选择 **“按照那个work247优化，恢复layout_LVS”**，以 `layout_work247` 继续。此为当次基线选择，不是恢复其他丢失 view 的全局许可。
+- P28 诊断外侧 **COMP_OUTP/N 扇出左右绕行/转层不同**，比较器内部再生交叉线也需配平。当前比较器 **6.33×4.22 µm**，高度从 4.40 降到 4.22、局部面积再减约 **4.1%**，TOP 外框暂不变。外侧扇出对应金属逐层镜像、再生交叉段配平，[布线过程图](attachments/187_routes280.png)。这些新改版结果不由 P27 的局部镜像面积指标替代。
+- **P28 先前阶段（后续已解决，见下）**：正式 layout_LVS 恢复且 TOP LVS/几何 DRC/ERC 通过时，比较器独立仍有 4 处 M6 标记，被 TOP 电源金属覆盖；当时新提取/端口验证未完成。该阶段说明子单元必须独立检查，不能以旧 P27 报告覆盖新版本。
+
+### P28 最终交付：限定区域走线对称与 PEX285
+
+- **本轮已完成**：[交付报告及 10 份关联核验](source-docs/199_delivery291.md)。正式 TOP 为 `top284_symmetric_routes`，比较器为 `cmp284_symmetric_smooth`，分别写入原 cell 的 `layout_LVS`；用户指定的 `layout_work247`、原始 `layout`、schematic、symbol 哈希未变，本轮没有删除。44 个现有子模块继续层级调用，无缺失 master、无单 cut 金属转层，poly→M1 单接触例外及短 poly 保留。[最终走线](attachments/197_routes287.png)、[比较器](attachments/198_cmp284.png)
+- 比较器尾管上移 **0.10 µm**、再生器件组下移 **0.08 µm**，**6.33×4.40→6.33×4.22 µm，面积减少 4.09%**；TOP 物理外框仍 **33.76×37.30 µm**。这些是本版局部几何结果，不是全 ADC 缩小比例。
+- **镜像检查范围**：COMP_OUTP/N 外侧分支 **|x|>1.5 µm、−10<y<0 µm** 的 M1–M5 金属/过孔镜像差为零；比较器 on2/op2 再生段为 M3 接入及 M4 横线中心对称。中央驱动/异步逻辑入口受现有端点约束，不能扩大为整个 TOP 所有网络镜像、全部内部 C 匹配或动态延时相等。[几何核验](source-docs/200_audit287.json)、[交叉段](source-docs/202_audit287c.json)
+- **子块独立 M6 问题已解决**：凹口在比较器子单元内补平，比较器和 TOP 最终均 LVS CORRECT、几何 DRC 0、ERC 0；两份 DRC 各保留 `IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1`、`DIODMY_L:WARNING` 两项原工艺全局 warning，未关闭规则。[PV 结果](source-docs/205_pv291.json)
+- **本版 PEX285（typical RCC）与正式 calibre**：CalibreView 导入 0 warning/0 error，xRC formatter 0 error/**16 warnings**；保留 **1,678 物理器件、87,744 R、36,629 C**，**254,702 端点、203,719 参数**全部对应。正式 **48 端口**与当前 schematic 和 TB `I108` 逐项匹配，未加回 P24 的 33 个旧兼容端口。[导入结果](source-docs/206_final291.json)、[完整性](source-docs/207_audit286.json)、[接口](source-docs/208_interface289.json)
+- **PEX285 对 PEX255，同一配置的静态取舍**：on2/op2 的 C0+CC **−1.921%/+0.331%**，最坏测量路径 R **+0.019%/+0.030%**；COMP_OUTP/N 的 C **+6.437%/+4.539%**，R **+0.005%/+0.813%**；CLKC C **+1.341%**，VPP/VPN C **+0.003%/−0.001%**（后三项 R 未计算）。输出绝对最坏 R 约 **2145.643/966.796 Ω**，各自变化小不等于两支路相等。C0+CC 不是工作点有效负载，R 为选定接入至接收栅的显式静态电阻网络、不含沟道；未宣称速度改善。[本版 RC 明细](source-docs/204_rc285_comparison.json)
+- **只完成加载/展开，未性能后仿**：Spectre **0 errors、13 warnings、7 notices**，无 SFE-46，仍含无效旧保存项 `I108.I2:7`。当前 TB config 默认仍生成 schematic DUT，独立验证才显式选择 calibre 并核对全部提取 RC；用户后仿需绑定正式 calibre、Recreate 网表及重选平坦内部节点，ADE 测量设置未改。[加载日志](source-docs/209_elaboration289.log)
+- 来源修改前及 Calibre 导入前备份分别位于 `sar4b2g_work/edit264/before.tar.gz`、`sar4b2g_work/verify286/before_calibre286.tar.gz`（完整服务器路径见报告）。这是来源历史交付，本同步未执行 EDA 或服务器操作；P22 的 5b DRC/副本请求/m=9 锁状态保持。
+
+## VGA / CP / Back monitor
+
+- `VGA_FOR_ALL_PVT_5b_MATCH`：64统一增益电阻共心+40dummy；理想R/C换`rupolym_m`和`cfmom_2t`。后续压缩9000.34→4492.88µm²（50.08%），反馈互连12档降R、4档增约5–24Ω。[S31–S32]
+- 原800k支路可拆30串联单元成6组×5填空，总约800.021kΩ；电容16单元共16.24496pF。保持R、C分别不变时没有验证再缩30–40%的方案。[S33]
+- `VGA_FOR_ALL_PVT_5b_MINAREA`是获准实验：C8.122pF、偏置R1.60MΩ、面积3768.58µm²，较4492.88缩16.1%；关键反馈匹配保留，未性能后仿。[S34]
+- `CP_idea_5b_counter_COMPACT`：42.39×28.40µm，1203.88µm²；`testwindow_switch_COMPACT`：12.15×8.80µm，106.92µm²；当时配套版本的 LVS/几何 DRC 通过，原接线疑点未修。[S35] **S39/P20 后续核查纠正**：CP 用过综合比较器，window 将原 NAND/INV、NOR/INV 组合换成标准门，不能宣称与原 cell 的原始 schematic 器件实现完全相同，也不能直接迁回而沿用旧 LVS 结论。
+- CP 587.992µm²候选用了标准DFF/QEC，时序/再生未验证。S39用户已选“保持现有电路，接受实际压缩极限”，所以不能默认正式采用此候选。[S36–S39]
+- Back monitor初版`BM5_USB_TX_HW/.../layout_DRAFT` 196×48µm；后续`USB_TX_HW/back_monitor_5bit_adc_lvt_replica_line/layout_DRAFT50` 48×67µm=3216µm²，缩65.8%，尚未顶层布线/DRC/LVS且存在旧引用缺失。[S37–S38]
+- `USB_TX_HW/replica_line2/layout_LVS`：16.2×15.1µm=244.62µm²，历史已布线、LVS/几何DRC通过。[S38]
+- S39 已完成交付：`USB_TX_HW/CP_idea_5b_counter/layout` 关联原 schematic，保持原始 DFF/QEC/逻辑电路；最终约 30.105×25 µm，面积 **752.6 µm²**，较 COMPACT 的 1203.876 µm² 缩小约 **37.5%**。来源最终答复报告 LVS CORRECT、几何 DRC 0、保留两条工艺提示，保存版与验证版几何一致。早期 723 µm²、30.01×25 µm 和 37.7% 是被最终结果取代的过程估算；曾提前宣称 DRC 清零，随后发现 VIA2 包围错误并更正，最终复核后才交付。[S39]
+- **S40 已完成交付**：来源最终报告覆盖 `USB_TX_HW/CP_idea_5b_counter/layout`，面积 **752.625→597.578 µm²，减少 20.60%**，外框过程实测 26.325×22.7 µm。164 处 MOS 拼接实际共用两列 dummy，采用 **10 条共享 MPP guard**；新增布线过孔至少两颗独立方孔并直接保存。**LVS 通过、几何 DRC 0，保留两条全局工艺提示**；旧版已备份，schematic/symbol 未改，回库几何与验证版一致。这取代 S40 各阶段“仍待完整验证/未覆盖”的状态，未报告性能后仿。[最终预览快照](attachments/163_layout_review.png)
+- S40 过程面积约 570 µm²、597 µm²，以及 3174→3235 个新增落点均属阶段计数，不能取代最终版本面积/实际审计范围。此前双孔候选 77 类、37 类有效栅核对、自绘 25 个引脚由 23 个局部通过到最后两个通过，属于接入收敛过程。底部增加一行为合法双孔留空间，51 个仍需 M1 出线单元局部留通道；DFF 2.60→2.08 µm 节距不可推广成通用值。
+- S40 窄双孔采用用户指定 NAND 参考，实际 cell `USB_TX_HW/NANDX8_lvt`：`M2_M1` **2 行×1 列，孔宽 0.05 µm、孔间距 0.08 µm，横向包围 0、纵向 0.03 µm，整体宽度 0.05 µm**。这是对应原生实例参数，使用时需核对上下层几何/工艺语义。条形孔提议未获用户批准；M1 拐角、M2/M3 最小面积、端部/邻网间距须通过真实连接复验。[接入过程图](attachments/162_access_regions.png)
+- S40 连接教训：共享电源条移位留下 17 NAND+1 NOR 的 70 段源极漏接，后补齐；DFF 左 Q 碰右内部节点通过局部 M4 跨接处理。阵列 514 个端口/器件数对应时电源还未由顶层联合，后续共享 VDD/VSS 均连通。顶层 4 处短接、落点移动产生的小台阶最终修复并复验后才交付，局部 DRC/计数不能冒充完整 LVS。[DFF 过程图](attachments/161_dff_edge.png)
+- S40 的用户间距限制仍应单列：新增共享 guard–异网 M1 最小 **0.155 µm**；过程明确原有 passive delay 内 **两处 0.11 µm** 未改，最终答复未报告该项更正或用户豁免。几何 DRC/LVS 通过不等于满足全层次 0.15 µm 用户准则，也不能用 P20 对其他版本的修复覆盖此记录。来源曾遭完整提取 SPICE 下载自动审批拒绝，后用已有本地几何/LVS 报告排查；这是历史操作范围记录，不是本知识库新增权限或下载动作。
+- S39 辅助库清理的最新记录：`USB_CW_CP_PHYS` 与 `USB_CW_COMPACT_PHYS` 在用户明确更正后已由来源助手报告整体删除并移除注册；使用处的 VIA 内嵌，标准单元改引用 PDK，原 counter/window 版图留在 `USB_TX_HW`，图形/端口/下级引用核对通过。该记录不等于本次独立复验或任何新的删除许可。
+- P20 已完成交付：`USB_TX_HW/backmonitor_clk_sample/layout_LVS`（实际 OA 名 `back` 后无下划线），11.475×10.88 µm、**124.848 µm²**；`USB_TX_HW/testwindow_switch/layout_LVS`，12.96×16.4 µm、**212.544 µm²**。两者正式保存版已复验 LVS CORRECT、几何 DRC 0、ERC 0，各保留两条工艺提示；原 schematic/symbol 保留，未性能后仿。报告分别记录 102/220 个 PCell、27/26 条 MPP、guard–M1 最小间距 0.15 µm，单孔/条形孔/孤立 cut 均为 0。**面积缩减 50% 未达到**；原 cell 没有版图基线，旧 COMPACT 电路实现不同，不能做等价比较。详见[交付与清理报告快照](source-docs/138_delivery70.json)。
+- P20 的 M6 审查纠正：window 保留 22 个原有浮置 M6 电容 dummy 图形及原 MOM PCell 内部 M6；经核查不是器件间信号短连，实际器件间 M6/M7 路由仅电源。不能继承中途“M6 信号违规”的误判，也不能把保留原生电容结构扩展成 M6 信号许可。
+- P20 经用户精确批准后已报告删除 6 个私有中间库：`CODEX_WC_20261127`、`CODEX_WC_IMPORT11/21/28/31/43`，备份保留。旧 `testwindow_switch_COMPACT` 有并发改动，BM50 仍被其他父版图引用，两者保留；该次授权和清理仅作为历史记录，不由同步重做。
+- P21 迁移/清理已结束：**18 个 CW + 117 个 BM50，共 135 个 cell** 已按精确清单删除；删除前反向引用为 0、497 个目标文件与归档逐项一致，删除前后 1382 个保留 OA 文件哈希相同。真实电路版图归回原 cell，旧 COMPACT、RPL2 与 backend recovery 保留。两个 delay 的 VT 内连/双 cut、counter 原理图对应宽度与 dummy 0.01 µm 接缝、COMPACT 两处局部地轨均已修复。此前标准单元 CDL 输入缺失及迁移过程问题属于历史阶段，不再作为该轮未完成项。详见[交付及 15 份关联证据快照](source-docs/144_delivery35.md)。
+- P21 的 SAR 选择已定：用户针对明确候选 `SAR_4bit_2G_1p9m_hyj/SAR_ADC_5B_POST_SIM`（m=9）回答**“只替换版图实例，原理图我随后调整”**；来源已报告父版图改用该 `layout`，父原理图保持。候选内置两路采样开关，旧父图原用 Ab/Bb 外置开关，故父版图仍是待接线、待核对的草稿，**不能称顶层 LVS 通过**。这覆盖此前 wo_bs 提名及具体 cell 待定状态。
+- P21 最终面积：`USB_TX_HW/back_monitor_5bit_adc_lvt_replica_line/layout_DRAFT50` 的真实物理外包络 **44.86×60.595 µm=2718.2917 µm²**，本轮由 3178.56 µm² 缩小 **14.48%**，未达到 50%。145 个实例、76 个端口，模块/端口最小边界间隔 0.15 µm；ADC 与两路采样相邻。现有子模块外框和 2598.6182 µm² 占 95.60%，额外 438 组保持采样相邻的排布未找到更小结果；这是固定子块外框下的搜索结果，不是器件级绝对面积极限，也不能与早期 3216 µm² 边界口径混算。
+- P21 验证范围：报告列出的 CP 原 cell/layout、CP_COMPACT/layout_LVS、testwindow_COMPACT/layout_LVS、`delay_passive_100p_gjy/layout_LVS`、`delay_passive_ulvt_pvt/layout_LVS`、clock/window 两个正式 layout_LVS 均有 LVS 正确、几何 DRC/ERC 0 的对应报告，两条提示保留；clock/window 正式版本轮未改，沿用此前结果。**父版图未顶层布线/顶层 LVS，采样原理图待用户调整，未电气后仿**。报告只确认已审计拼接未发现四条 dummy 边界，复杂原生门内部有一条，不能扩大成“每一对 MOS 都恰好两条”的完成声明。
+- **S41 clock/window 压缩已交付**：用户点名 `testwindow_switch` 与 `backmonitor_clk_sample` 学习 S40 counter，目标各减少至少 50%，提出内部交接可只留一条 poly。当前正式基线分别约 **212.54、124.85 µm²**，不是旧 COMPACT 不同电路的面积。来源保持原 schematic，QEC 按实际六个反相器展开，尝试共享 guard/连续紧凑行；没有改电路来保证减半的授权。[用户附图](attachments/164_codex-clipboard-656e8db1-c665-464e-a8d0-e60b5418bb11.png)
+- S41 工艺过程：内部一条 dummy/外缘两条的试片经不同门和尺寸/阈值边界检查，两块逻辑阵列及 delay 子模块在加入接入后已报告几何 DRC 0；新长条 guard–异网 M1 最小 0.165 µm。271 个信号/控制引脚均找到双独立方孔接入，窄反相器以延长上层金属满足最小面积，避免横向挤邻网。这些阵列/接入阶段数据不代表两块顶层均已交付。
+- **S41 clock 已回写复验**：`USB_TX_HW/backmonitor_clk_sample/layout_LVS` 面积约 **124.85→49.41 µm²，缩小约 60.4%**，来源报告完整 LVS、几何 DRC 0，写回后重新 DRC/LVS 通过，schematic/symbol 未改。两只原有 INV 的参考版图总宽 N/P=400/560 nm 与原图 420/540 nm 不符，按原图修正版图及随之变化的接触/邻线；用户再次明确“更换版图”。[正式回写阶段预览](attachments/166_layout.png)
+- S41 window 收尾过程：约 10.5×10.0 µm 是先前候选尺寸。输入端口移入逻辑阵列高度范围，M5 水平接入减少穿越上方电容区；M6 直接对齐共用 guard，选净空足够处下接，避免占据信号通道。清除信号短路后又补齐两条 VSS 条带和一处电容辅助电源端的双孔连接，才报告完整 LVS/几何 DRC 通过。该过程不扩大为其他旧宏均满足用户间距要求。
+- **S41 最终来源交付**：两者均已写回 `USB_TX_HW` 原 cell 的 **`layout_LVS`**：`testwindow_switch` **105.30 µm²、缩小 50.46%**；`backmonitor_clk_sample` **49.41 µm²、缩小 60.42%**。两者 **LVS 通过、几何 DRC 0**，各保留两条规则提示；本次模块内不符 schematic 的 INV 已修正版图，schematic 未改。共用条形 guard、可合并处共享一列 dummy、新增过孔至少双孔；旧版备份保留、没有删除文件。此结果取代 S41 早期未交付/估算面积状态，未报告性能后仿。[window 最终预览快照](attachments/169_layout.png)
+- P20/P21/S41 的 clock/window、CW/BM50 迁移及 S39/S40 counter 是各自来源任务；记录中的在途修复、备份/删除和工具会话不作为知识库同步的待执行任务。
+
+## S42：通用 Calibre 配置与三个主会话恢复
+
+- 用户要求恢复最初提取状态，不希望以后手动改设置；来源对象为 `USB_TX_HW/testwindow_switch/calibre_LVS7`。[用户视图截图](attachments/188_codex-clipboard-370be684-779c-41f8-90cd-e7be3b3b9f3b.png)只显示视图列表，warning 诊断来自日志。**91,940 条 warning** 主要为 **LE-104223 / ELI-00103** 的版图许可状态重复告警，不是九万项几何违规。
+- 来源比对备份确认 Arrayed、callbacks、m=1 等主要选项原先一致；实际配置残留是通用 runset 使用了 OTA 专用 **keep_dummy.rcx**，默认名变成 **calibre_LVS7**。恢复原 1P9M **calibre.rcx**、默认 **calibre**、器件/寄生 Arrayed，保留专用配置文件、备份及现有 schematic/layout/calibre_LVS7，不修改许可文件或 PDK。
+- 同一份 PEX 经**原生导入 0 warning、0 error**；**37 个端口、22,548 个总元件及端点连接、寄生 R/C 参数一致**。这里 22,548 是该 testwindow 导入总元件数，不是 P24 SAR 的电容计数；零导入 warning 不替代 EDA 其他阶段验证。
+- 最初因用户正在操作 VNC，来源询问暂停；用户改为明确要求**后台加载到当时三个 Virtuoso**。来源验证现有 Cadence 通信服务，发现普通入口会误连仿真子进程，先隔离确认主会话再加载。最终已报告**三个主会话后台加载且逐一独立回读成功**，原生导入后端和 Arrayed 生效，启动配置保存，无需该次用户再重启/手改。该状态取代中途待暂停/待加载，不作为同步进程的新 GUI 或后台操作指令。
+
+## S43：counter 新原图局部更新与 clock guard 再压缩（已交付）
+
+前四条保留先前过程；当前完成状态与限制见其后的最终交付记录。
+
+- 用户要求 **`CP_idea_5b_counter` 按修改后的 schematic 局部重画并提参，不改大布局**。[用户圈定的两段延时链](attachments/210_codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png)。来源核对为一条延时链删 **4 级 INVX2**、`pair_pulse` 路径增 **10 级 INVX2**，净增 **6 级**；净增量不等于某一条链只新增 6 级。来源拟利用原阵列右侧空位并只重连改动涉及的延时链，其余器件位置和布线保留核对。截至捕获，尚无本版完整 DRC/LVS/PEX 或正式交付结果。
+- 用户同时要求 **`backmonitor_clk_sample` 上下 guard 收紧到 0.15–0.20 µm 并提参**。[标注的 guard 空隙](attachments/211_codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png)。来源测得最外侧上下 guard 到邻近信号 M1 约 **0.305 µm**；最初拟各内收 0.15 µm 得到 0.155 µm，但与注入层边界冲突，随后改为**内收 0.12 µm、目标约 0.185 µm**，同步修整接入端。内部共用环已有 **0.16–0.17 µm** 的位置保持；0.185 是该阶段目标，未作为最终独立尺寸审计值。
+- 最新可见消息报告 **clock 候选 LVS 通过、几何 DRC 0，保留两项工艺全局提示，正在提取 RC**。尚未报告新 PEX/Calibre 导入完成、最终面积、正式回写或性能后仿。两块计划沿用 S42 恢复的通用 Calibre 设置；不能据此前 S40 counter 597.578 µm²、S41 clock 49.41 µm² 的交付把本轮也标为完成。
+- **上次捕获阶段**对话仍 inProgress；当时只记录候选和提取进度。后续最终交付取代上述“尚无完成”状态，本知识同步不执行版图修改或提参。
+
+- **S43 最终已回写 `USB_TX_HW`**：[详细检查记录](source-docs/212_RESULT.txt)。counter 正式视图为 **`CP_idea_5b_counter/layout` 与 `calibre`**；clock 为 **`backmonitor_clk_sample/layout_LVS` 与 `calibre`**。正式版图均绑定当前 schematic，schematic/symbol OA 哈希保持本次读取时的版本，未由来源助手改电路。
+- **Counter 局部修改完成**：复用原四只反相器的位置、净新增六只 INVX2，**278 个原有物理组件的位置及原有端口位置不变**；外框 **26.325×22.700 µm、面积 597.5775 µm²**，未扩大。原生 **10 条 MPP** 通过 rodCheckMPPs。自动布线曾残留两处单孔和一处条形孔，已改双独立 cut，再补齐同网窄缝为矩形并复查；最终新增 cut 均有同阵列配对 cut，再次提取以对应交付版本。这是新增连接的审计，不等于全层次任意原生接触都必须双孔。
+- **Clock guard 最终结果**：上下两条最外侧 guard 各内收 **0.12 µm**，最近异网 M1 间距实报 **0.185 µm**，内部共用 guard 保持 **0.16–0.17 µm**；**4 条原生 MPP** 通过 rodCheckMPPs。外部端口及外框保持，本次只收紧 guard，不把内部空白减少当整体面积减少。
+- 两块 **LVS CORRECT、几何 DRC 0**，每块保留 `IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1`、`DIODMY_L:WARNING` 两项工艺提示。已完成 **Calibre RCC（R、对地 C、耦合 C）**；clock 导入 **0 warning/0 error**，counter 导入仍有 **20 条 FDI3034 标准单元内部层级查找提示/0 error**，没有关闭工艺规则或隐藏提示。
+- **导入参数曾出错，已修正**：原生导入把 **XI241 下 12 个 40/60 nm MOS 的长度默认成 30 nm**。来源按原始提取网表修正最终 calibre 的这些长度，原图与已验证版图无需改变。最终 counter **150,072 个实例**、clock **8,974 个实例**，无缺失/额外实例；检查的器件数值参数及全部寄生 R/C 值无差异。这些是各自导入总实例数，不是物理 MOS 数，也不能把“检查的参数”扩大成未列明参数的全面证明。
+- 正式 calibre 与私有验证视图的**实例属性及端点连接完全一致**；正式版图重新导出与 DRC/LVS 验证版**逐层几何 XOR 差异为零**。源报告明确**未运行瞬态后仿**。服务器历史记录位于 `/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/cp_clk_update_20261128`，改前备份 `baseline/before_targets.tar.gz` 保留，本轮未删除文件/cell/view；不是本同步的新服务器操作授权。
+
+## S44：Back monitor 的 SFE-45 接口检查（已答复，用户重建结果未记录）
+
+前述排查假设保留为过程记录，以下最终接口核对更新当前结论。
+
+- 用户只提供截图并询问如何修改：[原始报错附件](attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png)。截图显示 Spectre 在 **hierarchy flattening** 阶段报告 **SFE-45**，`input.scs` 第 **5460** 行的 **`I79`** 调用 `back_monitor_5bit_adc_lvt_replica_line` 只有 **76 个端子**，定义需要**至少 77 个**；该运行最终 **1 error、46 warnings、0 notices**，因致命错误提前终止。这里不是 P24 的 4b SAR SFE-46 或 S43 counter 导入警告。
+- **早期排查阶段**只确认端口数不一致，计划对照当前相关视图和网表定位少了哪个端口。历史 P21 父版图记录 76 个端口；**当前原图是否新增 pin、symbol/父级实例是否过时、config 是否绑定不同 view 均未确定**。不能把来源提出的排查假设升级为根因，也不能据数量差自行决定删定义端口或添加悬空端子。
+- **上次捕获时**对话 inProgress，尚无缺失端口名、修复动作、网表重建或重新仿真通过的结果。S43 counter/clock 的正式版图与提参交付是不同对象，不能代替父 back monitor 接口验证；P21 父版图布线/LVS及采样原图调整的既有未完成记录保持。同步仅归档新问题和截图，不连接服务器或执行修复。
+
+- **S44 后续接口核对完成**：来源读取当前 `back_monitor_5bit_adc_lvt_replica_line` 的 schematic、symbol 和 Spectre termOrder，三者均 **77 个端口**；相较旧版新增的是 **`COUTER_RESET`**，名称确实如此，不能擅自更名为 COUNTER_RESET。在 **`ADC_BASED_CP_WO_MSB_EARLY_16DECODER/schematic`** 中，I79 的该端口**已接 RESET**。因此缺 symbol pin/父级未连 reset 的早期假设没有成立，不需要重画当前 symbol 或手改一致的 CDF 顺序。
+- 来源最终建议对父级和仿真顶层 Check and Save，再 ADE Netlist → Recreate；若旧调用仍存在，保存后重开会话刷新 symbol/CDF 缓存。旧网表/会话缓存是优先处理方向，**没有来源证据证明用户已执行或重新得到 77/77 网表**。本轮完成的是读取与指导；S45 随后的 OSSHNL-109 属另一故障，不应将两种错误混为同一原因。
+
+## S45：TEST_BACK_monitor 网表与 Monte Carlo 启动修复（已完成有限验证）
+
+- 用户先要求修复 **`USB_TX_HW/TEST_BACK_monitor/adexl`** 持续网表失败，再追加 **`TEST_TX_RX_ALL_TOP_lvt` 蒙特卡洛报错一起解决**。[BACK 界面截图](attachments/214_codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png)、[MC 结果截图](attachments/215_codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png)只定位测试/现象，具体根因由来源读取实际日志确定；显示 netl err、未通过/零良率本身不定位错误。
+- **BACK 根因与修复**：三个角共同 OSSHNL-109 指向 **`CP_idea_5b_counter/calibre`**。S43 修正 12 个 MOS 长度后未同步连接检查状态，`dbIsConnCurrent=nil`。来源先与 `calibre_ready1128` 逐项比对 **150,072 个实例的 master、参数、坐标和端点连接**一致，再 `dbSetConnCurrent + dbSave`，并复核状态变为 current、实例数据仍一致。此次未改 MOS 参数、寄生 R/C 或物理版图，先前 12 个长度修正保持。[状态及一致性记录](source-docs/217_repair_status.txt)
+- 本次记录中 counter 的导入总实例数 **150,072、端口 40**；对照 testwindow **22,548/37**、clock **8,974/14**，后二者检查状态原已 current。这些是各子模块提取视图数据，不能与 S44 父 back monitor 的 77 端口混用。
+- **MC 根因与操作范围**：`USB_TX_HW/TEST_TX_RX_ALL_TOP_lvt/schematic3` 中四组并联理想电压源形成 **rigid-branch loop**。来源遇到编辑锁后要求保存关闭，用户 `01a22625-0913-7c42-9427-4cd28ae15bef` 明确答复已保存关闭；随后备份，核对每组全部 CDF 参数与端点等效，以 **`nlAction="ignore"`** 停用重复项，图中 **180 个实例全部保留**，没有删除文件或 cell。电路网表归一化别名后仅少以下四个重复源，不是任意修改激励的通用授权。[源参数与停用记录](source-docs/218_mc_source_fix.txt)
+
+| 节点 | 停用 | 保留 | 直流设置 |
+|---|---|---|---|
+| VCM1 | V19 | V173 | VDD/2 |
+| CAL_N | V171 | V97 | CAL_N |
+| CAL_P | V172 | V214 | CAL_P |
+| VDD_PRBS | V91 | V42 | VDD |
+
+- **BACK 验证范围**：TEST_BACK_monitor/config 的 **40tt900m、−20tt855m、105tt945m** 三个角全部重新生成网表；Spectre 模型展开、层级展开及拓扑检查每角 **0 errors、21 warnings、12 notices**。没有运行这三个角的完整瞬态。[四组验证摘要](source-docs/219_validation_summary.json)
+- **MC 有限启动验证**：原失败 MonteCarlo.3 的模型/参数，**seed=12345、variations=mismatch、sampling=lds、donominal=no**，只运行 **1 个采样点**；仅在独立验证网表中把瞬态缩短为 **1 ps**，DC 初始求解及短瞬态完成，**0 errors、40 warnings、36 notices**。不代表完整 **30 ns** 波形、全部采样点、眼图/时序或良率已通过。
+- **保留提示与使用限制**：BACK 仍有 DATA_PREDICT/INVX8_lvt 的 CDF 端口顺序 warning，网表器按真实端口名称排序后正常生成，未改该共享库。悬空/短接 dummy、S 参数 DC 外推及 MC 的 **CMI-2762 SOA** 等 warning 保留；报告实例 `I171.I483<0>.R1.c_soa` 为 Vc **−416.935 mV**、bv_max **86.9505 mV**，仅是本次告警证据，未被关闭、未改工艺模型或放宽检查。零 error 不代表零 warning 或电气性能签核。
+- **正式对象及用户设置**：只修复 counter calibre 检查状态和上述 schematic3 的四个重复源；用户 ADE 状态、正式分析时长、采样数和统计模型未改，旧结果不会自动刷新。来源指示在原 ADE 重新 Run 使用修复对象，未记录用户完整重跑结果。两个正式对象均有改前备份，无文件/cell/view 删除。完整服务器证据路径及正式 OA SHA256 见[主报告](source-docs/216_RESULT.txt)；本地保留主报告和三份关联报告，服务器完整运行日志通过报告路径追溯。
+- S43 的几何/参数交付与本次检查状态修复分开记录；S44 端口缓存指导、P21 父物理布局未完成、P22 5b DRC/锁问题不因这次启动检查变成全部解决。上述仿真、状态修复与源停用均为来源任务历史，本知识同步未执行这些动作。
+
+## S46：Monte Carlo 失配贡献定位与标注（已答复，未执行标注）
+
+- 用户要求从蒙卡失配贡献直接锁定具体 MOS 并标注贡献度。[用户消息 `01a2267b-fdfc-7b72-8c87-7e5abc87731a`]；[截图](attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png)为 **Sensitivity Analysis-MonteCarlo.19 → Mismatch Contribution**。此前只捕获到待核实状态，以下由本轮最终来源答复更新，不新增通用版图几何准则。
+- 来源助手称已核对服务器 **IC6.1.8 帮助**，说明选中完整路径行后，右键 **Highlight on Schematic** 或 **H** 会打开相应层次原理图并高亮实例；双击贡献数值用于下钻，不是定位。[来源所引 Cadence 功能说明](https://community.cadence.com/cadence_blogs_8/b/cic/posts/mismatch-contribution-analysis-in-ade-gxl)。此处保存来源查文档后的指导，不声称本次同步独立验证过软件功能或执行过高亮。
+- 图中已读出的路径/值：`/I7/I281/M206` **15%**、`/I7/I311/I801/M8` **10%**、`/I7/I282/M215` **8%**。来源解释为**所选输出指标方差的估计贡献**，不是 MOS 自身失配百分比；**R²=N.A.** 未给出拟合质量，先定位关键排名再核实估计可信度。
+- 原生文档明确支持的是高亮；在器件旁显示“`M206：15%`”的临时标注，来源提出导出表再按**完整层次实例路径**映射。未报告脚本生成、执行或原生百分比标注菜单。不同实例/输出指标可有不同贡献，不能给共享子单元的 MOS 固定写一个百分比。
+- 轮次 `01a2267b-f6b7-7d13-9736-6d10a4bc0b29` 已 **completed**，完成的是答复；没有原理图/版图修改、实际器件标注结果或完整 MC/良率验证。最终答复 `msg_00e14e73e070ffb1016b0be7723d5887d08008517d60a2cc72`。
+
+## S47：ADE XL 多工艺角中的单角打印/绘图（已答复，持久默认未配置）
+
+- 用户询问多角仿真后能否“默认只打印一个工艺角的值”，未明确限定 MOS 工作点打印还是自动弹出波形。[用户消息 `01a22691-535e-7181-9bb3-43c900104bd8`]；[截图](attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png)含 **40tt900m、-20tt855m、105tt945m** 三列，可见各格均为 **canceled**，仅用于说明结果表上下文，不能当作多角仿真已成功的记录。
+- 来源答复以 **40tt900m** 为例：在该列的**具体结果格**右键，打印器件参数选 **Print → 对应项目**，画波形选 **Direct Plot → Main Form**，随后到原理图选器件或节点，使用所选角的数据；从 Test/Output 名称进入通常会涉及多个角。[来源所引 Cadence 操作说明](https://community.cadence.com/cadence_technology_forums/f/custom-ic-design/23862/cannot-do-direct-plot-in-ade-xl)。
+- 来源称检查的 **IC6.1.8 普通 Printing/Plotting 设置未明确提供单角自动默认开关**，不能把一次选中说成以后每次都固定，也不能反推所有版本均不支持。固定角自动打印/绘图脚本仅为后续选项，未编写或配置；用户未确认选择哪种输出形式。
+- 保留所有角仿真与选择一个角的数据展示是不同操作。这里没有停用其他角、改变仿真设置、建立永久默认或重新运行仿真。轮次 `01a22691-52d8-7302-b189-7121f57c8a31` **completed**，最终答复 `msg_00e14e73e070ffb1016b0bec9c59b487d0878e961029b34e9d`。
+
+## S48：counter 新原图、独立 5b 比较器与寄生优化（已交付，未瞬态后仿）
+
+- 用户原文称“CP_5b_couner”后仿不通过，报告 **-20tt 855m** 时 5b 数字比较器的 **A greater/Bgreater 曾同时拉高**，计数受影响；用户已再次修改原理图。该用户报告尚无本轮独立波形/时序定位结果，不能仅凭截图认定是寄生原因，也不因 S43/S45 的几何或启动检查通过而判定此次新版正确。
+- 用户要求：减少[红箭头节点](attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png)寄生；将 5b 比较器“打回到小模块里面”，过 DRC/LVS 以便**用户单独仿真**；[两个 D 输入观察点](attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png)加 label，其他紧张路径按实际情况优化。[用户消息 `01a22729-c2f1-7f31-bbda-57eca02aff51`]。同步只记录要求，不执行布局或仿真。
+- 来源核对比较器是 **USB_TX_HW/5_bits_comparator**，原先仅有 schematic/symbol，**没有独立版图**；既有 counter 正式版图仍是上次版本。计划从顶层实现对应出比较器器件/走线并恢复独立层级，不将计划写成已完成 cell/view。
+- 来源核对新原图时钟链新增 **INVX4→INVX8→INVX16** 段，末端两级改为 **INVX32**；发现现有 **INVX32/layout 管宽与当前 schematic 不符**，按原图修版图后再接入，不能改原图迎合旧布局。具体 W 数值未在可见消息中提供，不补造尺寸。
+- 两个观察点确认为 **I31/D → A_greater 触发器**、**I28/D → B_greater 触发器**；来源已在原理图中加入 **A_GREATER_D、B_GREATER_D**，完成 Check and Save，并报告顶层新原理图可正常导出网表。这只是原理图标签/网表阶段；未证明新提取视图的内部节点可直接保存或已经产生波形。
+- 旧版 PEX 基线：**pair_pulse 对地寄生约 0.48 fF、与其他网耦合约 5.73 fF**。来源据此优先缩短连线、减少长并行段，而不是单纯加宽。两个 D 输入静态负载差异较大，但 **B 侧还驱动生成 A 判决的 NOR**，本来有功能负载差异；来源计划减少额外布线差异，不靠给轻载侧补 C 凑数。这些为旧测量及当前方案，尚无新版提取改善率。
+- 前次进展：把 pair_pulse 首级接收反相器靠近驱动端，比较器判决逻辑集中到两只输出触发器附近，按新脉冲缓冲链/末级尺寸更新；检查数据与 CLK/CLKB 接入。候选仍在修**局部 DRC**、恢复独立比较器层级，**正式旧版图保留，待验证后替换**。尚无新子块/顶层最终 DRC/LVS、PEX、正式交付或同时为高故障消除结果。
+- **上一阶段进度（由下述最终交付更新）**：来源已在**本次器件副本**中修正 INVX32 P/N 管宽，**公共 INVX32 单元未改**；比较器原有晶体管电路保持。NOR/NAND 源极短线延伸到共用电源条，延时单元中**四个按原图应接 VDD 的控制栅**已补连。具体管宽及完整外部供电结果未提供，不能扩大为公共单元已修或所有连接已通过。
+- **已报告的局部检查**：器件阵列内部 LVS 匹配，阵列局部几何 DRC 无违规、保留规则文件两条全局提示；比较器独立器件块边界检查通过。上述范围不包含最终完整上层连线、整块供电及顶层 LVS，也不是正式独立 cell 已完成提取。
+- **窄引脚进度**：来源将反相器链横移 **0.13 µm**，补齐输入合法双孔接入，原批 M1 冲突消除；这只是本候选的局部位移，不是通用间距规则。上层金属/交叉走线仍在收敛，最新说明冲突已减至个位数，**完整 LVS/DRC 及 PEX 尚待完成**。
+- **上一阶段尚待完成的交付与验证**：来源承诺 `5_bits_comparator` 作为独立版图由 counter 层级调用，并将两个 D 标签保留在提取后可观察节点；当前仅原理图标签/网表已证实，未见提取节点映射结果。pair_pulse 修改前后寄生对比仍待提取，不能把移近器件说成已量化降 C；正式旧版未覆盖、A/B 同时为高的后仿问题未验证消除。
+- **最终交付已完成**：[交付与寄生对比](source-docs/224_交付与寄生对比.txt)记录 `USB_TX_HW/CP_idea_5b_counter/layout、calibre` 以及 `USB_TX_HW/5_bits_comparator/layout、calibre` 已写回；counter **I2570** 调用独立比较器 layout，保持总体布局，按用户本次 schematic 更新。再次导出的 CDL 与验证源一致，原版已备份、未删除旧电路/库/视图；这更新前述未覆盖/待交付状态。
+- **最终物理验证**：两模块均 **LVS CORRECT、几何 DRC 0**；各保留两项 **IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING**。正式 GDS 与通过验证候选的逐层多边形完全一致。中间总线端口方括号命名差异在正式格式生成脚本统一，随后才完整通过；不把名称匹配问题当成新增物理连接。
+- **提取及导入核对**：比较器 **18,235**、counter **146,851** 个总实例（含寄生 R/C），模型、数值参数及所有器件/寄生端点与 Calibre 提参文件一致。counter **12 个非 30 nm MOS** 导入默认长度已按文件纠正为 **40/60 nm**。比较器导入 **0 warning/0 error**；counter 导入保留 **20 条 FDI3034** 标准单元晶体管回标定位提示，没有压制。xRC 原工艺映射、弃用语法、nominal 厚度提示仍在，提取错误 0。**两个正式 calibre 生成 Spectre 网表均 0 errors/0 warnings**，该结果与导入告警阶段分别表达。
+- **观察节点已落实**：I31/D = **A_GREATER_D**、I28/D = **B_GREATER_D**；独立比较器原理图、版图/提取中保留同名节点。counter 平坦 calibre 中对应 **XI2570_A_GREATER_D、XI2570_B_GREATER_D**。这是节点映射交付，未运行新波形或证明用户 ADE 已选中/保存这些节点。
+
+| 同口径节点电容，fF | 原版 | 本版 | 降低 |
+|---|---:|---:|---:|
+| pair_pulse：Cg | 0.4845 | 0.07573 | — |
+| pair_pulse：ΣCc | 5.7336 | 0.86420 | — |
+| pair_pulse：Cg＋ΣCc | 6.2181 | 0.93993 | 84.88% |
+| A_GREATER_D：Cg＋ΣCc | 2.3924 | 1.5858 | 33.72% |
+| B_GREATER_D：Cg＋ΣCc | 6.2433 | 2.5752 | 58.75% |
+
+- **同端点寄生电阻**以导纳矩阵求等效值：I2610/U7 输出 MOS 漏端→I2/MM3 栅端，**918.7–927.1 Ω → 664.4–672.7 Ω**；到 I2/MM4 栅端，**1202.1–1210.5 Ω → 947.9–956.2 Ω**。相同支路约少 **254 Ω、21%–28%**；包含 gate poly、接触、金属布线，**不含 MOS 通道 Ron**，不是纯金属 R 或把分布网络全部 R 串加。
+- **电容/性能口径**：Cg＋ΣCc 是统一静态比较口径，**不是指定开关活动下的 Miller 等效电容**，不含 MOS 模型内在 C，不能把表中 C 再外挂到已有完整 PEX。结果属于 **nominal/typical 提取**，不是 -20°C/855 mV 时序验证；B 输入仍有额外 NOR 功能负载，不为数字相等补 C。**未执行瞬态后仿，A_greater/B_greater 双高是否消失仍待用户仿真**，DRC/LVS 和静态 RC 改善不作替代。
+- 轮次 `01a22729-c206-7313-a465-b695df7a7717` 状态 **completed**；本次捕获轮内补读 6 页，28 条可见消息和 43 项文件变更引用完整。`cp_cmp_update_work` 脚本只留来源索引，本知识库未执行或将其作为独立验证报告。
+
+## S49：counter 小改与用户 map 的 FIR/FFE 四路径（进行中）
+
+- 用户再次小改 counter 原理图并要求更新版图；完整目标 **4_tap_FIR_quater_rate_lvt_w_cp_bk0923** 已大致 map，要求 DRC/LVS、四路径严格对称且失配尽量小。保留 `quater` 拼写，当前未提供数值失配预算。S48 交付属于上一版，不能沿用作本轮验证。[初始用户消息 `01a22bb1-0487-7bf0-807e-6f2f0c986db8`]
+- **用户补充纠正**：明确“`4_tap_FFE_FIR` 用这个模块，不要自己又另画一个，考虑他和 PRE_DRV 和 DRV 的相接过程”。来源随之采用现有核心的**层级调用**，完整父模块还包含 CP、时钟和控制外围。核对端口顺序、引出方向、负载及四路接入是当前执行计划；不能只交核心检查，或另做重复核心。[用户消息 `01a22bb8-6c2c-7882-9354-711a0f004ace`]
+- **counter 原图差异已识别**：两条控制支路各新增 **4 级 INVX4（共 8 级）**，脉冲延迟链删除 **4 级 INVX2**。来源将新器件安排到紧凑阵列，计划利用两行边缘空位保持大布局/外框，局部几何检查已报告通过。下一步**保留 348 条未变化网络走线、只重接 14 条受影响网络**是布线范围计划，未见最终差分审计或整个 counter LVS/PEX。
+- **电容组解释已纠正**：来源初次认为当前 map 缺少新原图电容组、部分时钟连线仍旧，并计划补齐；后续确认该电容组在用户原图中设为 **nlAction=ignore**，明确保持设置、**不作为漏放器件补入**。后者取代前者的电容补放方案；不推广为任意忽略器件的许可，也不声称已删除实体电容。时钟连接仍按当前原图核对。
+- **复用核心的证据与接口问题**：现有 **4_tap_FFE_FIR/layout_POWER** 对当前 schematic 的独立 LVS 已通过，核心几何 DRC 也通过、保留两条全局检查提示。随后发现部分**版图端口定义仍用旧名称，与 LVS 所依据的物理网络标签不一致**，来源计划层级调用前修正以确保四组时钟正确接入；不能把独立 LVS 通过直接当作接口定义已经正确。
+- **PI 子模块修复**：`PI_8bit_ulvt/layout` 先前缺 **8 个 PMOS、8 个 NMOS 的源极供电连接及 DVDD/DVSS 端口**，另有局部工艺层包围问题。来源在原有摆放修复，后续报告**修复后 PI 和 FFE 核心均独立 LVS 通过、几何 DRC 清零**；所需 **INV、NAND、TG、QEC** 子模块也通过。最新说明四路将统一调用同一版 PI；未提供总父级通过或实际四路差异结果。
+- **当前整合阶段**：开始组合外围四路，计划相同器件顺序/间距，并将 FFE 的 **SD 输出位置**对齐 **PRE_DRV 四个输入**，结合 DRV 完整接口。相同模板和单块通过不等于四路真实 RC/延时/失配已匹配；尚无完成布线、全顶层 DRC/LVS、PEX、寄生比对或正式交付。此前只捕获初始计划的状态由这些进度补充，整体仍 **inProgress**。
+- 轮次 **01a22bb0-efe9-79d3-9569-2fd5ea0ef516**，本次完整捕获 **13 条可见消息、13 项文件变更引用，轮内补读 2 页**；没有新增截图或明确链接报告。`cp_ffe_update_work` 脚本只存来源索引，本知识同步未执行源代码、连接服务器或代做电路任务。
+
+## TX 顶层和 PAD
+
+- 顶层基准`TX_TOP_HW_wocp_bk11242026`；早期`layout_MAP`有550实际宏和50预留框，仅规划，ADC/CML参考不一致已标明，未整TX DRC/LVS。[S21]
+- `USB_TX_HW/TX_PADRING_DRAFT/layout`：核心500×400µm，外框780×740µm，IO深度110µm，40µm单排pitch；上/下各14、左/右各13，共54PAD。[P15–P19]
+- 54PAD = 11电源 + 7地 + 36信号；36信号含4根SPI/复位（SCLK/MOSI/MISO/RSTB）和32其他信号；对应44个独立网络，无备用PAD。
+- `F_13_1`、`F_14_0`已获准由filler换成ESD钳位。历史LVS通过、ERC0、120个ESD宽度标记清除；仍有10个M3–M7密度梯度标记和2项工艺提示，核心集成/fill后重跑，不能称PAD DRC全通过。
+- 在相同单排pitch及转角条件下，820×740估计56PAD（多2），820×780估计58PAD（多4）。是容量估算，没有据此实际扩大版图或重新验证。

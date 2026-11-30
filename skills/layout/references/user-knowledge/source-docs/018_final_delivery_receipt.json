@@ -1,0 +1,68 @@
+{
+  "protected_schematics": [
+    {
+      "cell": "4_16decoder",
+      "unchanged": true
+    },
+    {
+      "cell": "ADC1_CODE_DIGITAL",
+      "unchanged": true
+    },
+    {
+      "cell": "CLK_2G_BUF",
+      "unchanged": true
+    },
+    {
+      "cell": "NORX4_lvt",
+      "unchanged": true
+    },
+    {
+      "cell": "OTA_NOISE_CC",
+      "unchanged": true
+    },
+    {
+      "cell": "QEC_lvtx4",
+      "unchanged": true
+    },
+    {
+      "cell": "TSPC_lvt_X4_DQ",
+      "unchanged": true
+    },
+    {
+      "cell": "TSPC_lvt_X8_DQ",
+      "unchanged": true
+    },
+    {
+      "cell": "div5_TSPC",
+      "unchanged": true
+    },
+    {
+      "cell": "four_bits_comparator",
+      "unchanged": true
+    }
+  ],
+  "layouts": [
+    {
+      "cell": "4_16decoder",
+      "view": "layout",
+      "bytes": 442780,
+      "sha256": "608739b9792fe6fec679473cefe95ff6748169f3e3b912fb2f35636b945eaf38"
+    },
+    {
+      "cell": "four_bits_comparator",
+      "view": "layout_LVS",
+      "bytes": 348932,
+      "sha256": "d270a190dae5919fdb0bfc1c8d7b38402c5041fc651ab103790415996c1a06e3"
+    },
+    {
+      "cell": "ADC1_CODE_DIGITAL",
+      "view": "layout_LVS",
+      "bytes": 1726804,
+      "sha256": "a9a308e11435ea1aa3619ed3f36a55d39a74a65e19e54a1e12d4e9a7b5e522fd"
+    }
+  ],
+  "ota_lock_files": [
+    "layout.oa.cdslck.RHEL30.sms.371909",
+    "layout.oa.cdslck"
+  ]
+}

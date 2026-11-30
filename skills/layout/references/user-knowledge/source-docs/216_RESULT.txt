@@ -1,0 +1,61 @@
+仿真网表与蒙特卡洛启动修复 — 2026-11-29
+
+已修改的正式对象
+1. USB_TX_HW/CP_idea_5b_counter/calibre
+   TEST_BACK_monitor/config 在三个角均绑定此提取视图。
+   当前运行日志的致命原因是 OSSHNL-109：提取后修改参数而连接检查状态未同步。
+   修复前 dbIsConnCurrent=nil；与已验证的 calibre_ready1128 对比全部150072个实例的主单元、参数、坐标和端点连接，完全一致。
+   用 dbSetConnCurrent + dbSave 更新状态，修复后再次逐实例比较，仍完全一致。
+   本次没有改变MOS参数、寄生R/C或者布局。此前按PEX更正的12个MOS长度保留。
+
+2. USB_TX_HW/TEST_TX_RX_ALL_TOP_lvt/schematic3
+   MonteCarlo.3 的致命原因是四组并联理想电压源产生 rigid-branch loop。
+   用户保存关闭此原理图后，先备份，再逐组比较源的全部CDF参数与端点，确认等效。
+   使用 nlAction="ignore" 停用重复实例，图中实例保留，没有删除文件或单元：
+   节点       停用    保留    直流设置
+   VCM1       V19     V173    VDD/2
+   CAL_N      V171    V97     CAL_N
+   CAL_P      V172    V214    CAL_P
+   VDD_PRBS   V91     V42     VDD
+   180个原理图实例全部保留，完成schematic Check and Save。
+   新生成网表与原失败网表相比，电路语句只少了以上四个重复源；自动生成的子电路别名变化已归一化核对。
+
+验证结果
+- TEST_BACK_monitor/config：40tt900m、-20tt855m、105tt945m三角，全部重新生成网表成功。
+- 三角均实际运行Spectre模型展开、层次展开和拓扑检查：各0 errors、21 warnings、12 notices。
+  本次没有运行这三个角的完整瞬态仿真。
+- TEST_TX_RX_ALL_TOP_lvt/schematic3：新生成网表，0 netlisting errors。
+- 以原失败MonteCarlo.3的模型、参数、seed=12345、variations=mismatch、sampling=lds、donominal=no，运行1个采样点，瞬态终止时间仅在独立验证网表中缩短为1 ps。
+  直流初始求解及1 ps瞬态完成：0 errors、40 warnings、36 notices。
+  此为蒙特卡洛启动验证，不是完整30 ns波形、全部采样点或良率验证。
+- 用户ADE状态、正式分析时长、采样数和统计模型未修改。旧运行结果不会自动更新；在原ADE重新Run即可使用修复后的正式对象。
+
+仍保留的告警
+- BACK网表有DATA_PREDICT/INVX8_lvt的CDF端口顺序告警，网表器按真实端口名称排序后正常生成；未修改该共享库。
+- 仿真存在悬空/短接dummy器件、S参数频域数据直流外推等告警。
+- 蒙特卡洛启动验证还有CMI-2762器件SOA告警，例如 I171.I483<0>.R1.c_soa：Vc=-416.935 mV，bv_max=86.9505 mV。
+  这些告警未被关闭，也未通过修改工艺模型或放宽检查掩盖。零error不表示零warning或全部电路性能通过。
+
+服务器证据与备份
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/netlist_repair_20261129
+- before_counter_calibre.tar.gz
+- before_mc_schematic3.tar.gz
+- repair_status.txt / mc_source_fix.txt
+- backv_netlist.log / mc_netlist.log
+- backv0_check/spectre.out / backv1_check/spectre.out / backv2_check/spectre.out
+- mc_check/spectre.out
+- validation_summary.json
+
+正式文件修复后SHA256
+CP_idea_5b_counter/calibre/layout.oa:
+0b746cacd33de4e87ad4721d0bf6db70c433a3da04fdf602c2cfceceeb64e1fe
+TEST_TX_RX_ALL_TOP_lvt/schematic3/sch.oa:
+41cb67baf4cd5630a4de0f4145d8598b2a64bb409bd63374fc01196314023102
+
+全部服务器写入限定在/home/hyjiang下，未删除文件、单元或视图。两个正式对象改前均已备份。
+
+所依据的Cadence官方社区说明
+提取视图连接状态更新（必须先确认连接完整性）：
+https://community.cadence.com/cadence_technology_forums/f/custom-ic-design/25244/want-skill-to-check-and-save-schematic/1320595
+以nlAction=ignore停用原理图实例：
+https://community.cadence.com/cadence_technology_forums/f/custom-ic-design/35333/virtuoso-comment-out/1345770

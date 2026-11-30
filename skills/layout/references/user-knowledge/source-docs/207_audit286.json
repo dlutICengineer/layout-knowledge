@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "counts": [
+    126051,
+    48,
+    74689
+  ],
+  "physical_devices": 1678,
+  "physical_models": {
+    "nch_lvt_mac": 220,
+    "pch_lvt_mac": 196,
+    "nch_ulvt_mac": 489,
+    "pch_ulvt_mac": 395,
+    "cfmom_2t": 378
+  },
+  "parasitic_devices": {
+    "c": 36629,
+    "r": 87744
+  },
+  "connections_checked": 254702,
+  "parameters_checked": 203719,
+  "all_extracted_devices_and_RC_retained": true,
+  "errors": [],
+  "error_count": 0,
+  "extra": [],
+  "missing": [],
+  "netlist_sha256": "f5bcf07009d7a347dbdf8f50ba8fd6fa1a7e1200ad9a32af38ffdde284cb33c2"
+}

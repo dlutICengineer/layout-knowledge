@@ -1,0 +1,50 @@
+OTA_NOISE_CC 版图交付 — 2026-11-24
+
+请打开：USB_TX_HW / OTA_NOISE_CC / layout_OPT_SYM3
+服务器工程：/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U
+本轮操作与验证目录：/home/hyjiang/ota_opt_20261124
+
+本次按 NMOS / PMOS 区域共轴、尽量保留内部排布的要求调整。
+PMOS 输入对中心、NMOS M9 阵列中心、外保护环中心均位于 x=37.115 µm。
+35 个下部实例（NMOS、补偿 R/C 及 dummy）整体右移 4.915 µm，纵坐标不变；其余 46 个实例固定。
+组内间距、器件方向、型号、尺寸、倍数及补偿元件保持不变。
+不同功能和尺寸的其他器件行保留原排布，没有强制做成所有器件完全镜像。
+随整体平移调整跨区连接，整理输入引出、输出 M2 路径和 net083 走线，并补充两段局部 AVSS 衬底接触。
+
+原生检查：
+- LVS：CORRECT。
+- ERC：35 项检查，无非零项目。
+- DRC：2724 项，非零项仍为原版两个全局提醒：
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。
+  原有 OFFGRID/STAMP/匹配歧义等运行提示保留，无新增警告类别；不称作零 warning。
+- 几何审计：81 个实例、10840 个 PCell 图形、1725 个 via 图形、229 个 via、3941 个顶层图形全部符合调整计划。
+- 原 layout 的原生对象与几何复读数据与修改前逐字节相同。本轮未写入原 schematic、calibre 或既有 ADE 历史。
+
+相同正确 PEX 设置下的互连比较：
+- VOUT 至 M9 输出端等效 R：21.490690 → 15.127836 Ω，降低 29.61%。
+- net083：M3 漏端至 M9 栅端等效 R：52.318658 → 49.023476 Ω，降低 6.30%。
+- VINP/VINN 至输入对栅端等效 R 均为 62.567863 Ω。
+- VOUT 互连 C：9.417582 → 9.294221 fF，降低 1.31%。
+- net083 互连 C：16.861786 → 16.21419 fF，降低约 3.84%。
+- net073 互连 C 增加约 3.03%，并非所有节点同时降低。
+R 由完整电阻网络及各指等权电流求解；不是分段电阻求和，也不表示栅极存在该直流电流。
+C 是其他节点固定时对地 C 与耦合 C 的和，不含模型内部或有意补偿电容，也不等于动态 Miller 负载。
+
+提取设置与入口：
+原 PDK 规则和 xcell 列表；PDB -rcc -xcell（无 -full）；FMT -all（无 -g）。
+保留 6 个 compact MOM 模型及真实外部耦合，避免 MOM 内部电容重复计数。
+typical / 25°C 提取入口：
+/home/hyjiang/ota_opt_20261124/sym3_pex/OTA_NOISE_CC.pex.sp
+该文件的配套 .pex 与 .pxi include 保留在同一目录，使用时不要只复制入口文件。
+
+按用户最新要求停止继续后仿，后续由用户在 TEST_OTA_NOISE_CC 验证。
+本交付以版图、DRC/LVS 和提取结果为范围，不作 GBW 或相位裕度提升/达标结论。
+
+本地证据（相对于 ota_opt_work）：
+- sym3.png：从实际保存 OA 几何生成的预览，颜色用于区分图形。
+- symmetry/sym3_audit.json：全部几何及原版保护审计。
+- pv/analysis/sym3_final_validation.json：原生 DRC/LVS/PEX 验证与哈希。
+- analysis/sym3_rc_comparison.json：完整等效 R/C 对比。
+- history_lessons.txt、lessons_ota.txt：历史复盘与本次操作教训。
+
+已验证 GDS SHA256：e1c4752fa74f4d3b166e183ff3058abf1b695d7a20af8991d0ddc6f5b621f20e

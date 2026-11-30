@@ -1,0 +1,10 @@
+USB_TX_HW 新建紧凑单元
+
+CP_idea_5b_counter_COMPACT：schematic、symbol、layout_LVS。边界 42.39 × 28.40 µm，约 1203.876 µm²。
+testwindow_switch_COMPACT：schematic、symbol、layout_LVS。边界 12.15 × 8.80 µm，约 106.920 µm²。
+
+两块均完成 Calibre 2724 项 DRC 检查：几何违规为 0，各有 2 项工艺提示（供电电压与 DIODMY）。LVS 均 CORRECT。信号左入右出，标签已放大；信号布线限制在 M5 及以下，供电主网采用 M6 横向/M7 纵向。延时和自定义模拟部分保留原结构；复用综合数字逻辑。未做整块时序签核或后仿真。原始两个单元没有修改。
+
+CP 原图连接问题尚未修改：I318/I319 的 START 分别位于未驱动的 net051/net052；SAMPLE_CLK 则与 I93/I102 的 NAND 输出并接。新紧凑版保持原连接。LVS 验证的是版图与该原理图的一致性，功能修正仍待确认。
+
+工程 cds.lib 已注册 USB_CW_COMPACT_PHYS、USB_CW_CP_PHYS 两个物理依赖库。若当前 Virtuoso 尚未识别新库，可在 CIW 执行 ddUpdateLibList() 后刷新 Library Manager。

@@ -1,0 +1,23 @@
+{
+  "CP_idea_5b_counter": {
+    "before": 87423,
+    "after": 87423,
+    "removed": 0,
+    "added": 0,
+    "same_geometry_multiset": true
+  },
+  "CP_idea_5b_counter_COMPACT": {
+    "before": 80354,
+    "after": 80354,
+    "removed": 0,
+    "added": 0,
+    "same_geometry_multiset": true
+  },
+  "testwindow_switch_COMPACT": {
+    "before": 6284,
+    "after": 6284,
+    "removed": 0,
+    "added": 0,
+    "same_geometry_multiset": true
+  }
+}

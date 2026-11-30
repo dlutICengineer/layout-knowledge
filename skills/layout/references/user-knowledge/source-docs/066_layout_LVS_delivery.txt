@@ -1,0 +1,38 @@
+已保存：USB_TX_HW / SST_DIFF_GROUPS / layout_LVS
+配套反相器视图：USB_TX_HW / INVX192_ulvt / layout_SST_LVS
+原 layout_routed_dense、原 INV layout 和 schematic 均保留。
+
+实际尺寸：16.15 × 58.61 µm；包围盒面积 946.5515 µm²。
+相比无环版本 943.16 µm² 增加约 0.36%，同时补齐反相器驱动宽度。
+P+/P- 保持严格镜像并从右侧引出。
+DRV PMOS 的 N+ 闭合环接 VDDQ；NMOS 的 P+ 闭合环接 DVSS。
+INV 采用参考版图的上下体连接条，分别接 VDD_PREDRV / DVSS。
+电源环使用 M1/M2、外侧 M4 加强和 M6 主干，接触孔/电源升层已补齐。
+
+Calibre LVS：CORRECT，141 端口、335 网络全部匹配。
+完整 DRC：2724 项，0 个非提示结果，保留 2 个原有全局提醒：
+IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1；DIODMY_L:WARNING。
+没有新增豁免或关闭规则。运行期诊断保留在原始报告中。
+ERC：35 项，0 个结果。
+独立实际保存几何审计：335 物理网络，0 开路/短路/悬浮导体；镜像与 5nm 网格通过。
+
+反相器修正：原 INV 版图为 32 指普通阈值器件，与原理图不匹配。
+新私有视图按原理图采用 N/P 各96指 ULVT，L=30nm，W分别210/270nm，分三行放置。
+INVX256_lvt 仅用于参考体接触结构，未用它替换电路规格。
+
+LVS 报告：../server/guard11_lvs.report
+DRC 报告：../server/guard11_engine.summary
+版图预览：SST_DIFF_GROUPS_layout_LVS_review.png
+详细证据和校验哈希：layout_LVS_delivery.json
+
+输出低阻优化：在原输出路径上增加 M8 并联 T 形干线和分布式过孔阵列；外框不变。
+P+：整体公共输出互连 R 从 8.6477 Ω 降至 3.3707 Ω（下降 61.02%）。
+  寄生到 DVSS：12.9343 fF；全部其他节点固定时总和：20.8386 fF；与另一差分输出的 CC：0.166672 fF。
+P-：整体公共输出互连 R 从 8.6477 Ω 降至 3.3707 Ω（下降 61.02%）。
+  寄生到 DVSS：12.9409 fF；全部其他节点固定时总和：20.8671 fF；与另一差分输出的 CC：0.166672 fF。
+R 定义：每侧 32 个逻辑 slice 等电流，从串联电阻输出端到外部输出脚的公共金属网络等效电阻；不含电路原有多晶电阻、MOS 导通电阻和供电电阻。不同 slice 使能组合需要按其电流重新等效。
+C 定义：额外提取的互连寄生；不能把全部 CC 无条件当作对地电容。完整后仿使用 server/pex_guard11 中的三份原生 HSPICE 文件，已包含这些寄生，不要再次外挂同一汇总电容。
+本次 xRC 为实际 1P9M 工艺 typical、25°C；三阶段提取均完成且 0 errors。保留 PDK 原有运行诊断：使用标称金属厚度（无密度窗口），存在部分 substrate/contact 映射提示。因此上述数字用于输出金属 RC 比较，不构成密度修正、衬底电阻或 EM 签核。
+完整寄生对比：../analysis/final_output_parasitics_comparison.json
+完整提取诊断：../analysis/guard11_pex_warning_audit.json
+M8 输出局部预览：SST_DIFF_GROUPS_layout_LVS_output.png

@@ -1,0 +1,61 @@
+SST_DIFF_GROUPS 新层分配版交付记录
+
+正式库/单元：USB_TX_HW / SST_DIFF_GROUPS
+正式版图：layout_LVS4
+配套提取视图：calibre（已更新为本版，不再是LVS3提取）
+保留：schematic、symbol、layout_LVS2、layout_LVS3。已清理本次四个临时检查视图。
+
+已落实的布线与布局要求
+信号、信号pin及INV内部布线全部在M5及以下；电源主干M7竖走、M6横走，下面保留必要器件接入。没有M8/M9布线。
+VDDQ与DVSS同步加强：每网M7双纵轨总宽4.945um，中央M6馈电条宽1.8um，源极接入及跨层过孔成阵列并联。
+P+、P-在右侧由M5引出，末段从0.46um加宽到1.0um。四处源极上层接入避开输出通道，缩短局部绕线。
+保留原差分对称、P/N分区、器件尺寸、dummy、guard/body连接。实体图形包围面积907.419um²；OA含标签包围盒约14.868×61.25um。
+
+实际PEX电阻比较（单位ohm）
+同一24组开启条件，两种差分方向的完整互连回路：
+  LVS3 23.2618 / 23.2690 → LVS4 19.7965 / 19.8298，下降14.90% / 14.78%。
+  相对最初未加强电源版的28.6700 / 28.6673，下降30.95% / 30.83%。
+  这里把MOS沟道和有意设置的poly电阻本体作为理想连接，只计算提取的布线、接触、过孔及接入电阻；不是整个DRV的输出阻抗。
+24组集合来自先前实际网表审计：0..18,21,22,24,25,26。不是把手述约25组当成相同电流分布。
+全32组的相同回路：16.3917 / 16.4214。
+
+电源网络单独比较（全部64支路等指电流口径）：
+  VDDQ：最初3.02149 → LVS3 0.28934 → LVS4 0.59471。
+  DVSS：最初3.03466 → LVS3 3.03466 → LVS4 0.60560。
+  相对最初版，这一口径分别下降80.32% / 80.04%。但24组单边等电流口径只下降约74.5%～75.8%，不能宣称所有工况都降80%。
+  限制不用M8/M9后，VDDQ单独电阻比LVS3上升；完整回路仍因DVSS及其他内部路径改善而下降。
+输出汇流段全32组等电流电阻为3.98513/端；比第一版M5候选4.72926降低15.73%，但仍高于LVS3高层输出的2.36234。
+
+输出节点互连电容（单位fF）
+             C0        CC        C0+CC
+P+        4.81303   16.98246    21.79548
+P-        4.83922   17.02664    21.86586
+相对LVS3的17.21175 / 17.18215，总C增加26.63% / 27.26%。本次最终加宽相对第一版M5候选只增加0.55% / 0.61%，换得输出段15.73%的降阻。
+C0是提取参考地电容，CC为耦合电容；C0+CC对应其他导体固定时的互连电容，不含器件模型内非线性电容，也不是所有开关场景通用的外加对地电容。
+使用calibre视图时不要再次额外挂上述R/C，以免重复计入。
+
+实际检查结果
+LVS：CORRECT。DRC执行2724项，无新增或非提醒类结果；仍有原来的两条全局提醒：
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1
+  DIODMY_L:WARNING
+正式OA的83,121个递归图形与验证候选一致；105,005条GDS记录除时间及工具生成名称外一致。
+CalibreView导入：0 warnings / 0 errors，94060实例/141端口。
+实际Spectre网表生成：0 errors / 0 warnings。58864个寄生R、33356个C的端点和值全部匹配PEX；1840个物理器件的模型、引脚、尺寸、倍数正确，99104个共用数值参数匹配。
+3196个参考地电容正确映射到global 0，不再落到局部_net0；DVSS保持独立的实际提取电源网络。
+按要求未运行后仿真，不能从这些静态互连数值保证CTLE电压恢复多少mV。
+
+使用方法与pin变化
+在ADE/config中使用SST_DIFF_GROUPS的calibre视图，先Recreate Netlist，避免沿用LVS3旧网表缓存。
+版图电源pin均为M7：VDDQ (5.73,0)，DVSS (-5.73,0)，VDD_PREDRV (-7.345,0)。
+输出pin均为M5：P+ (5.9,14.665)，P- (5.9,-14.665)，坐标单位um。
+六个输入pin改到M5：SDB_OUT<0/2/3>分别(-4.095,13.57/15.36/12.4)；SD_OUT<0/2/3>在对应负y镜像位置。其余接口名称不变。
+顶层物理连接需接新版pin位置和层，不能照旧高层pin接法。
+
+服务器交付路径
+工程根目录：/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U
+PEX：calibre_run_dir/calibre_pex/SST_DIFF_GROUPS.pex.netlist
+runset：calibre_run_dir/calibre_pex/SST_DIFF_GROUPS_LVS4_pex.runset
+规则包装：calibre_run_dir/calibre_pex/SST_DIFF_GROUPS_LVS4_keep_dummy.rcx
+审计和本记录：sst_path_20261124/release_layer5/
+旧canonical及SVDB备份：sst_path_20261124/previous_canonical/
+原OA备份：sst_path_20261124/SST_DIFF_GROUPS_before_path.tar.gz

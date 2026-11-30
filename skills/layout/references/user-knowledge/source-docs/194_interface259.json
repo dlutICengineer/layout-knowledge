@@ -1,0 +1,9 @@
+{
+  "interface_ports": 48,
+  "instance_nodes": 48,
+  "port_mapping_matches_current_schematic": true,
+  "source_tb": "/data/SIM/jianghaoyuan/SAR_4bit_2G_1p9m_hyj/test_SAR_buffer_w_FVF_buffer_bk1017/adexl_hyj/results/data/Interactive.526/1/DATA_PREDICT_TEST:TEST_1CHAN_TX_RX_20G:1/netlist/input.scs",
+  "candidate_netlist": "/home/hyjiang/compact_digital_20261125/sar4b2g_work/verify256/post259/test_SAR_buffer_w_FVF_buffer_bk1017/spectre/schematic/netlist/input.scs",
+  "replacement_definitions": 1,
+  "replacement_instances": 1
+}

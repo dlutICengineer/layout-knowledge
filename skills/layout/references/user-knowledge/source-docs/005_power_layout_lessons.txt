@@ -1,0 +1,6 @@
+POWER iteration lessons, 2026-11-25
+
+1. An other-net collision preflight cannot establish DRC cleanliness. Same-net metal gaps are still subject to spacing rules, and touching rectangles can create forbidden short edges. POWER1's 0.24um via landing on a 0.23um M1 guard produced 5nm local jogs despite no shorts. Native DRC identified the actual unions.
+2. Check new via cuts against all existing cuts, including same-net cuts and PCell-internal contacts. A new complete stack can duplicate an existing lower via or overlap an adjacent upper via. For POWER2, remove only the redundant M2_M1 at (36.6,-16.21) and M7_M6 at (44.32,-14.29); retain verified connectivity through the existing neighboring stacks.
+3. Fix guard metal with small continuous M1 coverage where possible; leave OD/implant/CO and original path objects intact. Place coverage endpoints so the adjacent remaining spans are longer than the minimum edge length. Final correctness requires the full native DRC deck, not rectangle-bbox reasoning.
+4. Count final supply vias/cuts from the native saved objects and full geometry, not just the original proposal: POWER2 adds208 via objects/1628 cut rectangles versus MILLER3, including36 new M2_M1 arrays. These counts were independently confirmed by both native array parameters and native cut-geometry multiset differences.

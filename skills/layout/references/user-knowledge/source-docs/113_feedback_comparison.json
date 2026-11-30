@@ -1,0 +1,121 @@
+{
+  "metric": "Explicit extracted access/interconnect resistance with selected TG/R bodies idealized.\n\nIntrinsic poly resistance and transistor on-resistance are excluded. Explicit\nresistor terminal-access and diffusion/contact parasitics remain. This must not\nbe described as added metal wire alone. No prediction of gain or circuit simulation.\n",
+  "note": "Includes explicit resistor terminal/contact and MOS access resistance; not added metal alone. Same selected-TG and poly-body idealization in both layouts. No circuit simulation.",
+  "rows": [
+    {
+      "code": 0,
+      "before_ohm": 747.8582820018526,
+      "after_ohm": 648.5029335288935,
+      "delta_ohm": -99.35534847295901,
+      "delta_percent": -13.285317668343065
+    },
+    {
+      "code": 1,
+      "before_ohm": 796.0708066418686,
+      "after_ohm": 716.1147613378994,
+      "delta_ohm": -79.95604530396918,
+      "delta_percent": -10.043835879531171
+    },
+    {
+      "code": 2,
+      "before_ohm": 722.5635324999716,
+      "after_ohm": 639.2187438682887,
+      "delta_ohm": -83.34478863168295,
+      "delta_percent": -11.534596597107704
+    },
+    {
+      "code": 3,
+      "before_ohm": 913.4710269167654,
+      "after_ohm": 820.1786876643874,
+      "delta_ohm": -93.29233925237793,
+      "delta_percent": -10.212950000972354
+    },
+    {
+      "code": 4,
+      "before_ohm": 1017.8293247179412,
+      "after_ohm": 937.5613422265293,
+      "delta_ohm": -80.26798249141189,
+      "delta_percent": -7.8861927576763025
+    },
+    {
+      "code": 5,
+      "before_ohm": 780.8574504115064,
+      "after_ohm": 701.0193421082878,
+      "delta_ohm": -79.83810830321863,
+      "delta_percent": -10.224415258014696
+    },
+    {
+      "code": 6,
+      "before_ohm": 539.4963198056262,
+      "after_ohm": 531.7437833940827,
+      "delta_ohm": -7.752536411543474,
+      "delta_percent": -1.4369952355442583
+    },
+    {
+      "code": 7,
+      "before_ohm": 316.29528396513416,
+      "after_ohm": 305.4345117568343,
+      "delta_ohm": -10.860772208299863,
+      "delta_percent": -3.4337445921252097
+    },
+    {
+      "code": 8,
+      "before_ohm": 307.006178429112,
+      "after_ohm": 331.0463093506846,
+      "delta_ohm": 24.040130921572597,
+      "delta_percent": 7.830503947699374
+    },
+    {
+      "code": 9,
+      "before_ohm": 325.41235288151364,
+      "after_ohm": 338.3635207803889,
+      "delta_ohm": 12.95116789887527,
+      "delta_percent": 3.9799250963256982
+    },
+    {
+      "code": 10,
+      "before_ohm": 323.27316589274284,
+      "after_ohm": 310.9521801426495,
+      "delta_ohm": -12.320985750093314,
+      "delta_percent": -3.811323379120568
+    },
+    {
+      "code": 11,
+      "before_ohm": 307.049167532452,
+      "after_ohm": 299.6920544639685,
+      "delta_ohm": -7.3571130684835,
+      "delta_percent": -2.3960700260507672
+    },
+    {
+      "code": 12,
+      "before_ohm": 335.08924557510466,
+      "after_ohm": 340.3223715366664,
+      "delta_ohm": 5.233125961561768,
+      "delta_percent": 1.5617111055236332
+    },
+    {
+      "code": 13,
+      "before_ohm": 313.94278154004024,
+      "after_ohm": 300.5773934121326,
+      "delta_ohm": -13.365388127907636,
+      "delta_percent": -4.257268812598269
+    },
+    {
+      "code": 14,
+      "before_ohm": 319.34155094523726,
+      "after_ohm": 333.25321027665024,
+      "delta_ohm": 13.911659331412977,
+      "delta_percent": 4.356357414259149
+    },
+    {
+      "code": 15,
+      "before_ohm": 329.7590679409104,
+      "after_ohm": 315.32075769054853,
+      "delta_ohm": -14.438310250361894,
+      "delta_percent": -4.3784422185924825
+    }
+  ],
+  "improved_codes": 12,
+  "max_increase_ohm": 24.040130921572597,
+  "max_increase_percent": 7.830503947699374
+}

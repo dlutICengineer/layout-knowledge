@@ -1,0 +1,42 @@
+SST 差分驱动器：紧凑布局与布线
+
+服务器中打开：USB_TX_HW / SST_DIFF_GROUPS / layout_routed_dense
+最终版本：routing_stage6；2026-11-23。
+原布局 layout_diff_compact 保留。
+
+布局和布线
+P+ 在上、P− 在下，器件与走线严格 MX 镜像；输出均从右侧引出。
+N 管、电阻、P 管分别集中成列，两个 INV 位于左侧。
+按用户确认，以工艺 DRC 优先：MOS/INV 使用 R0/MX，30 nm 栅极保持工艺允许的竖直方向。
+相邻两列同型 MOS 的中心距 0.78 µm，保留中间两个 dummy；行距 0.90 µm。
+实际保存 bbox：(-10.05,-29.20) 至 (6.10,29.20) µm。
+宽高 16.15 × 58.40 µm，面积 943.16 µm²。
+原 layout_diff_compact 为 16.35 × 63.92 µm、1045.092 µm²；面积减少约 9.75%。
+322 个实例：128 PMOS、128 NMOS、64 电阻、2 INV；器件尺寸和原理图网络映射保持一致。
+局部栅极/源漏、串联节点、电阻两端、数据信号、校准信号、差分输出及电源已布线。
+M6 输出汇流与电源主干，M5 向右输出；宽金属的层间连接按实际规则使用冗余过孔。
+新增 18 个离散体接触以满足体连接距离规则，未画 guard ring。
+
+验证范围
+Virtuoso Check Against Source：no mismatches。
+计划几何导通检查：335 网、零开路、零短路，覆盖 3797 个端口图形。
+最终实际保存几何另见 analysis/saved_routing_stage6_verification.json。
+完整执行现有 IP-level foundry deck：2724 个 rulechecks。
+最终 route6 结果为 2 (2)：非 warning 规则结果为 0；保留以下两条规则提示各 1 个：
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1（电压标记/检查选项提示）
+  DIODMY_L:WARNING（低漏电二极管标记适用性提示）
+未屏蔽违规、未改变工艺检查开关。运行时引擎提示保留在原始 summary/log 与 final_drc_report.json。
+这些检查不代替完整 Calibre LVS、PEX 或 EM；本轮未运行这三项，未声明寄生或高速性能已达标。
+
+关键文件
+output/routing_stage6.json：最终放置和布线坐标/网络。
+scripts/route_stage6.il：已在服务器执行的最终创建脚本。
+server/routed_final.txt、routed_geometry.txt、routed_vias.txt：最终实际保存数据库导出。
+server/route6_engine.summary、route6_engine.results：真实 foundry DRC 结果。
+analysis/final_drc_report.json：最终 DRC 摘要和原始 deck 完整性审计。
+server/SST_DIFF_GROUPS_routed_final.gds：本次 DRC 实际输入的 GDS，已比对服务器/本地 SHA-256。
+GDS SHA-256：34a93a4885ced3979a449b92199cb45fba92e79921263fa03a616f8daf656aa7
+output/SST_ROUTED_final_*：最终实际几何预览。
+
+服务器 DRC 结果目录
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst_route_20261123/route6_engine

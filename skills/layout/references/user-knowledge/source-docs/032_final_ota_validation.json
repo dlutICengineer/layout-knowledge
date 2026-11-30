@@ -1,0 +1,161 @@
+{
+  "label": "ota_rev2",
+  "status": "NATIVE_GEOMETRY_CONNECTIVITY_PASS_WITH_RETAINED_BASELINE_DIAGNOSTICS",
+  "layout": {
+    "library": "USB_TX_HW",
+    "cell": "OTA_NOISE_CC",
+    "view": "layout_OPT_REV1"
+  },
+  "drc_checks": 2724,
+  "geometric_drc_errors": 0,
+  "drc_process_reminders": {
+    "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+      "stored": 1,
+      "expanded": 1,
+      "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+    },
+    "DIODMY_L:WARNING": {
+      "stored": 1,
+      "expanded": 1,
+      "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+    }
+  },
+  "lvs": "CORRECT",
+  "erc_checks": 35,
+  "erc_errors": 0,
+  "ports": [
+    "AVDD",
+    "AVSS",
+    "CAL_N",
+    "CAL_P",
+    "VINN",
+    "VINP",
+    "VIpb1",
+    "VOUT"
+  ],
+  "schematic_oa_sha256": "e99af5210d104dba8ef56da8bacedc2a9ad4adf42bdece96f3d583eaf95ec01b",
+  "source_semantic_sha256": "2b2d73d39c67554d7495ceb91b5a891e61b0b911d8e0f812482c1690455a01fc",
+  "original_oa_unchanged": 9,
+  "source_and_original_layouts_written": false,
+  "pex_or_simulation_run": false,
+  "pdk_rules_waived_or_disabled": false,
+  "gds_sha256": "e1ad17fb6642e734cd3fa275b9cb38bfad8991e338d2e0e8de471e06a9b876e7",
+  "stage": "implant_v2",
+  "native_counts": {
+    "instances": 77,
+    "shapes": 4288,
+    "vias": 456
+  },
+  "native_snapshot": {
+    "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_revision_work\\server\\implant_v2_objects.txt",
+    "sha256": "b243236c7f0626fe96cd9a521c93f52fc70c97915055615611f294e504ddf613"
+  },
+  "maximum_metal": 7,
+  "native_warning_comparison": {
+    "label": "ota_rev2",
+    "reference": "power3",
+    "rule_configuration_changes": "Only input/output paths and top; original rule bodies and process switches preserved.",
+    "phases": {
+      "drc": {
+        "before_total": 115,
+        "after_total": 114,
+        "categories": {
+          "offgrid": {
+            "before_count": 78,
+            "after_count": 78,
+            "added": {},
+            "removed": {}
+          },
+          "stamping": {
+            "before_count": 4,
+            "after_count": 4,
+            "added": {},
+            "removed": {}
+          },
+          "unmapped": {
+            "before_count": 0,
+            "after_count": 0,
+            "added": {},
+            "removed": {}
+          },
+          "missing_unused_supply_name": {
+            "before_count": 0,
+            "after_count": 0,
+            "added": {},
+            "removed": {}
+          },
+          "all_engine_warnings": {
+            "before_count": 115,
+            "after_count": 114,
+            "added": {},
+            "removed": {
+              "WARNING: Software tree location not set or invalid, using $CALIBRE_HOME=/home/fwtop/apps/CadenceIC618/mentor/aoj_cal_2022.2_38.20": 1
+            }
+          }
+        }
+      },
+      "lvs": {
+        "before_total": 950,
+        "after_total": 949,
+        "categories": {
+          "offgrid": {
+            "before_count": 0,
+            "after_count": 0,
+            "added": {},
+            "removed": {}
+          },
+          "stamping": {
+            "before_count": 0,
+            "after_count": 0,
+            "added": {},
+            "removed": {}
+          },
+          "unmapped": {
+            "before_count": 298,
+            "after_count": 298,
+            "added": {},
+            "removed": {}
+          },
+          "missing_unused_supply_name": {
+            "before_count": 648,
+            "after_count": 648,
+            "added": {},
+            "removed": {}
+          },
+          "all_engine_warnings": {
+            "before_count": 950,
+            "after_count": 949,
+            "added": {},
+            "removed": {
+              "WARNING: Software tree location not set or invalid, using $CALIBRE_HOME=/home/fwtop/apps/CadenceIC618/mentor/aoj_cal_2022.2_38.20": 1
+            }
+          }
+        }
+      }
+    },
+    "lvs_ambiguity_before": true,
+    "lvs_ambiguity_after": true
+  },
+  "evidence": {
+    "native_validation": {
+      "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_revision_work\\pv\\analysis\\ota_rev2_validation.json",
+      "sha256": "ee492ad07c1e9ac6a5c7fdd68402ec09336ef20082d60dea15786f1f5833d44c"
+    },
+    "warnings_vs_power3": {
+      "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_revision_work\\pv\\analysis\\ota_rev2_warning_comparison.json",
+      "sha256": "d2bf296754c3324d5b1da0cf1b43c70f3a22fbca40da8a5a1ad3984b281fd5e8"
+    },
+    "original_oa_protection": {
+      "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_revision_work\\server\\protected_after.json",
+      "sha256": "650c813c2e48f9eb2f32af15041ec50240ebf5adbc104ac42f29bd76140ee5a1"
+    },
+    "hierarchical_max_metal": {
+      "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_revision_work\\pv\\analysis\\ota_rev2_layer_policy.json",
+      "sha256": "c3088a3605c94f85ef3ca59a1a64e203cdea92056876a3ee1981e49a298558c5"
+    },
+    "final_geometry_delta": {
+      "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_revision_work\\implant_v2_native_delta_audit.json",
+      "sha256": "28eb56e96be6a5b2b2773659f58f6c6b17aaae0e6255b607490c2fb920c3fb9c"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+交付记录：2026-11-28
+
+库：USB_TX_HW
+1. CP_idea_5b_counter/layout；CP_idea_5b_counter/calibre
+2. backmonitor_clk_sample/layout_LVS；backmonitor_clk_sample/calibre
+
+CP_idea_5b_counter
+- 按本次读取的最新原理图更新反相器链。复用原四只反相器的位置，净增加六只 INVX2。
+- 278 个原有物理组件的位置及原有端口位置不变。
+- 外框维持 26.325 × 22.700 um，面积 597.5775 um²。
+- 新增金属过孔已核查为双独立 cut；最终新增 cut 均有同阵列配对 cut。
+- 原生 MPP 共 10 条，通过 rodCheckMPPs。
+
+backmonitor_clk_sample
+- 上下两条外侧 guard ring 各内缩 0.12 um，最近异网 M1 间距为 0.185 um。
+- 内部共用 guard ring 保持已有 0.16–0.17 um 间距，原生 MPP 共 4 条，通过 rodCheckMPPs。
+- 外部端口及外框不变；本次收紧 guard ring，不宣称总边界面积缩小。
+
+验证
+- 两个模块均 LVS CORRECT。
+- 两者几何 DRC 违规均为 0。每个模块仍有两项工艺提示：
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1
+  DIODMY_L:WARNING
+- 已完成 Calibre RCC 提取，包含寄生电阻、对地电容及耦合电容。
+- clock sample 导入：0 warning，0 error。
+- counter 导入日志：20 条 FDI3034 标准单元内部原理图层级查找提示，0 error。未通过修改工艺规则或隐藏提示来声明零告警。
+- 发现原生导入将 XI241 下 12 个 40/60 nm MOS 的长度取成 30 nm；已在最终 calibre 视图中按原始提取网表修正这些长度。
+- 最终导入参数逐项核对：counter 150072 个实例，clock sample 8974 个实例；无缺失或额外实例；检查的器件参数及全部寄生 R/C 数值无差异。
+- 正式 calibre 与私有验证视图的实例属性及端点连接完全一致。
+- 正式版图重新导出后，与通过 DRC/LVS 的版图逐层几何 XOR 差异为零。
+- 正式版图均绑定当前 schematic。两模块 schematic/symbol 的 OA 哈希保持不变。
+- 本次未运行瞬态后仿真。
+
+服务器记录目录：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/cp_clk_update_20261128
+改前备份：baseline/before_targets.tar.gz
+全部服务器写入位于 /home/hyjiang/ 下；本次未删除文件、单元或视图。

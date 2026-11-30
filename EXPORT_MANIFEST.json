@@ -1,0 +1,1002 @@
+{
+  "export_date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    {
+      "name": "pad-ota-digital",
+      "messages": 628,
+      "turns": 28
+    },
+    {
+      "name": "sst-predrv-ffe",
+      "messages": 735,
+      "turns": 49
+    }
+  ],
+  "files": [
+    {
+      "path": "skills/layout/agents/openai.yaml",
+      "sha256": "e598e241a49cfb40ee2cf3d33b0e3df50b0356aeffc8e04907109999b33c1c2f"
+    },
+    {
+      "path": "skills/layout/LICENSE",
+      "sha256": "c46e0c20d4c2c5a3d0527c3f5a878a4bd1a63bc9c670e73eb92e9d6ee2097694"
+    },
+    {
+      "path": "skills/layout/references/high-speed.md",
+      "sha256": "8bed9f4a31491bc4354b0b1f2f74ede639f6fb81ef24b9c278e21d7eea62b813"
+    },
+    {
+      "path": "skills/layout/references/sources.md",
+      "sha256": "340a4566ad42c8b79cc8148182ab60d30926234ee6e037ae12520ad08d708521"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/manifest.json",
+      "sha256": "0eb8087bf0c7385e3980ebec3d2c4133933ad26b45370db5485ec11c5a304bc8"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital-artifacts.json",
+      "sha256": "f704ff55e4e7703a8f91441eaac3717931f8d211bd457d01bb74bf7970abdecb"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.jsonl",
+      "sha256": "e05e11d706a9198bd100091098fc28a012f9028e8d169d9714c86c2de5bbe04b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.md",
+      "sha256": "bb3de526f91e2797dd62362b7001cb691bc6571fcc7afa4dc15ced269f6487ec"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe-artifacts.json",
+      "sha256": "2eaa171bbb81c1bc9fa2d713bdd1cd856f20a9a842d6732d0bf7f4a06d858957"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.jsonl",
+      "sha256": "59ccae0d7d7c2ec849417f57775b7fb4cc5c2d2369781042e3d872ab0b5d47da"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.md",
+      "sha256": "aeb4a5ff06207c99387f4c5774f5cd3009fa7dd009f1202e14a17935800241f2"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/artifact-catalog.md",
+      "sha256": "4360d9f1022b8a141df15c4b82c8adec0762d41564909978ccf205cfafe9cfc8"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/artifact-manifest.json",
+      "sha256": "87ef8533d3a27a3694254e4253e814ed4f7c404406394b9ae751cf58396295b1"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/design-ledger.md",
+      "sha256": "0007c25f7b8a855edf2db6effb3a1c4da2edbd2cb231ce339f51a486d0f29589"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/INDEX.md",
+      "sha256": "51494f83e1dcde4af5608e7e13a2d9a529a0796853e32c3c856f7eb9a215a91f"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/lessons.md",
+      "sha256": "10ac4b62698cdd5cf45e7b597bbf3772dc157043335952e24f97656e27416823"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/001_history_lessons.txt",
+      "sha256": "601582aec8316f115e579addc6ca914399c4d71d89fd4ce3fd189e3a481fff80"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/002_lessons_ota.txt",
+      "sha256": "61a1949156c4c4b406e83c87d1bd0082149168e07f91fa999c962aad8dab5508"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/003_miller_layout_lessons.txt",
+      "sha256": "abee18a6ca2c95cee1e93bd3d8d8fca14d864126aa81bf55bdf35ac3dabc58a6"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/004_power_lessons.txt",
+      "sha256": "7ff3cdbf18764dc92ac6e02c63686a69cbb3817ace91926d613a8e8be24e5df8"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/005_power_layout_lessons.txt",
+      "sha256": "8179d2e9e02faa137929df0f99f989ab3a7d55d47e218110c4d63682beab2341"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/006_DRC_WORKFLOW.txt",
+      "sha256": "1a0fbe5ff8a5c48c0d38dc0c3bb7d18dd704227c895d9c804adaf5af33d125a1"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/007_PV_WORKFLOW.txt",
+      "sha256": "844b3dfa8a2bec392ae100b630c382a53649440477fec19952c65faa4e61e80e"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/008_SST_DIFF_GROUPS_PEX_FIX_README.txt",
+      "sha256": "8f9de02227c73c4a50d2680831c74d2bc4e8a8bc3524e89faad3d37eaef6f40f"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/009_README.txt",
+      "sha256": "99b4dae67c8be31cd8f85ecc361bb6acbee8f7f80c3945163c53002c14660ca2"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/010_README.txt",
+      "sha256": "8750814f9ef09deac3dedde88cdc10c49e8949e4f2b57f5b3544631a75596d34"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/011_README.txt",
+      "sha256": "93b22e6697c6cecde9bf5fa68a47ed21469a32ab823f1b088ef5fd4cf455754d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/012_WORKFLOW.txt",
+      "sha256": "8073a1c2e61c56d0ed214f08714fa2e37368bc1ef3cdfa308a25b558bebf192d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/013_PV_WORKFLOW.txt",
+      "sha256": "02f3083d7f41d0023e8272e3cc3c9fefc13e292abcd574e6a19194950442a25b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/014_tx_padring_handoff.json",
+      "sha256": "33f54f08f58794bb7c43fd1047f1ea8067d60a2f3147f93db06ae182082bf911"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/015_current_task_state.json",
+      "sha256": "33f54f08f58794bb7c43fd1047f1ea8067d60a2f3147f93db06ae182082bf911"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/016_tx_pad_assignment.csv",
+      "sha256": "0bdfdca484c68b42bf5bed6503fb6e1a130f6c953896c161f362e2113d02ab65"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/017_current_task_state.json",
+      "sha256": "e6ea022abc70c8aad3cced28e8bb6f1e01236e45b5ed6c836a45709d56bb5045"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/018_final_delivery_receipt.json",
+      "sha256": "69380025e288c0434f07a5c0de4a3c8018acb6cad0ea661568768c88163033c5"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/019_RESULT_MPP.txt",
+      "sha256": "913e6c07483e37be230ce54a0096f02af12c07dbf10eb3825441364d5a335e13"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/020_交付说明.txt",
+      "sha256": "470995d4cc9cf2c3394b6f5ce76b94bd4c0b526d697693a98649b27d6ab206f8"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/021_design_record.json",
+      "sha256": "4d23d9c193ad22620e4992c50bc2c92b5d5317f2fcdd97c6841f7248142deb48"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/022_netlist_validation.json",
+      "sha256": "53009a93944edbbe4e130759f6ae53df6f9fb7a691564d47ba8951474108f8ed"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/024_OTA_NOISE_CC_版图交付.txt",
+      "sha256": "3dac26edd2647d6466dd8da5647900253c551c0a3a871abd8027bf001b082378"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/026_miller3_delivery.txt",
+      "sha256": "af95826611291e1c9535293f3d8b9adb2cd858c2cd5654eb156e869b1aca3ae5"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/028_power2_static_report.txt",
+      "sha256": "2b3a94418b9d6ecb32dc271c94d1088275029d85949531739e47b5d6e19d50c2"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/031_power3_static_report.txt",
+      "sha256": "2dde02cd410321b11a852caf9a4f317089d454530925a92cf703ae6bc6b8a1f7"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/032_final_ota_validation.json",
+      "sha256": "8cc41ad6461d95276e500ba2baff86d88c2f82bdc07e581a7f4843d55a64aac3"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/033_final_tspc_validation.json",
+      "sha256": "406ef2511af73749247e804971a3f3c696e8e9c26e6adadac97a8323d3d73d66"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/036_final_compact_validation.json",
+      "sha256": "57895a45332643b11ce2ee7f484d1a6be7de8e92c53f3fd20bc9712fec41f80a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/038_FINAL_RVIA_VALIDATION.json",
+      "sha256": "5b99ea7b2c552760976619416fb4498faa051e97150d111adf73e4b081c06131"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/040_CLEANUP_RESULT.json",
+      "sha256": "79e6677036fe11ad3ac92b6530cfe66d26eab19f465a9abb79e80fd9b5636642"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/055_device_mapping.csv",
+      "sha256": "d0118ac62105ff275d964aad4a08ce2bc1c6a5ace45d8715e2cd959d8d147951"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/061_交付说明.txt",
+      "sha256": "07f061f2ba47d858844001b6dcc8abcca0221106053ae54cf12e124e9a3ca71b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/063_Y_resistor_segments.csv",
+      "sha256": "672606a85e9bfb2a39697ab70b5aedbcb0dbaef2efbdcd120dece9a4a0e22bb4"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/064_Y_to_each_drain_resistance.csv",
+      "sha256": "7176172515c85924b5f1d626207591167a38144f8a4531318f20be8648906747"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/065_INVX256_lvt_Y寄生分析.txt",
+      "sha256": "71f634d3b3c1740cd9f5d7e6d6da7cedb6c308032f1a6aa1cacce493188552c7"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/066_layout_LVS_delivery.txt",
+      "sha256": "cd7e157351292b13c171b4fab325e74db3b99d63aceea83748ec482dd647866a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/069_README_使用与验证.txt",
+      "sha256": "036a20dea67b1ebe2c5b137e5576698554394d3e2348d30d4e3eb4e749efa59d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/078_SST_DIFF_GROUPS_layout_LVS3_README.txt",
+      "sha256": "c1fb7202ec17432fa8975b1c7d212bb7022d207769d0af86eda4040fcde6ddb7"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/083_SST_DIFF_GROUPS_LVS4_交付说明.txt",
+      "sha256": "70a1cdc65412c001e6642ab55adb4ca8acb2473a224c128b92803e23512db400"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/085_交付说明_20261125.txt",
+      "sha256": "d97cec62d853762492d50f747176502aadc7594156e57a0dec07f7a0ee00453c"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/089_本轮修改说明.txt",
+      "sha256": "d1c35ed44b97c637d30833006918dac7796277e079bbaa36c258d011e4355bde"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/090_final_metrics.txt",
+      "sha256": "ca7a20dc13b7c38cf05d1250bd45a4be2a36b043bc1a17ce4e7a33499eab8454"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/091_all_64_slicers.csv",
+      "sha256": "fa455d95dcaeac6118080500f6ec4fba77a1f607fcb1ef1207b18b0cadcbf860"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/093_delivery.html",
+      "sha256": "ef9d0839c1e1a2b0efd503266a5312b63313bdb7b377949337653600d03c4706"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/094_delivery.html",
+      "sha256": "6f10527661d3feaf0fcc07d37bc4eb1967f523156d3ead3ac060bb00fb6bbbb1"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/095_report.html",
+      "sha256": "326efba5ee1cc2e7f06ff5250d455cfa05c615cf8067b2cf494b76cee932556a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/099_交付说明.txt",
+      "sha256": "9a6d6ed7ed322182107658ac9964c3bd5800f76a4f1e7005c1b9cabad8055b62"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/105_交付说明.txt",
+      "sha256": "11cb99f1c837489531312783618f1fe96e8f02d628a9ff17681cabdae1a20683"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/107_计算说明.txt",
+      "sha256": "fbec8e03918ffe49321eae0218034c03c1f32d0dc95c4068ba3bb65affe18315"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/108_per_slicer.txt",
+      "sha256": "a6935b5e6b9216152a1aab5f5c3502984b21cae780af5c5ad61fe5f2eddcf334"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/113_feedback_comparison.json",
+      "sha256": "e3039c386e1fd54da095aa8895d065d3b3080b69b89fb216877a0290a9ca1e2a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/117_交付说明.txt",
+      "sha256": "615837f09d9622456a29c1ad8f258cdae3eb71f9a7cb8da3f7c2d4a7e3b92063"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/120_交付说明.txt",
+      "sha256": "f7fa32bc363d87a1c596407ae8844ef6a2156d233565a66a045e9eda47fce6a5"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/125_delivery_notes.txt",
+      "sha256": "594f600e94e2573bd8c199ad7c9c5f81947965dc10e1505831a6da39adb1e349"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/138_delivery70.json",
+      "sha256": "a377da66088f8521168780e2ef4b608b9d773301d81d73b425fcdbc4f51ff7d0"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/144_delivery35.md",
+      "sha256": "3c0af187df83a80f91532977a66c3f0dfb115355336f96df6978ab10f4fe5ed5"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/145_ch32_counter_counter_validation.json",
+      "sha256": "e99ec573c416b0ebcf7389a0f7e7620b947d911246469e8e2effb8e85fd44c74"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/146_ch32_compact_counter_validation.json",
+      "sha256": "180e3e1cf8f974cd229c190eb7c4f8a0221c5a0a1ccdba245a643d62db8bbce2"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/147_ch32_compact_window_validation.json",
+      "sha256": "66df597c5630b347be2a8bffb184e94f19dbbd00be01c45c8487de1333db283d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/148_ch11_delays_svt_validation.json",
+      "sha256": "0691e1a40e56271809bd977d6a5d5ebe497dd9c7d9eb5e176a3da9c949782276"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/149_ch11_delays_ulvt_validation.json",
+      "sha256": "8d44121e8d822f495f3d1031558d49e562979c8ab238413593eb7a045ee36cc2"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/150_wc71_delivered_clock_validation.json",
+      "sha256": "b615c81e0a48fd73189507855a95b0e676163a1e1d6b2f11c835dcb50ee774e7"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/151_wc71_delivered_window_validation.json",
+      "sha256": "62f1a0f44adf38dd2b39e3baf4d5799badfd95e68f7c46566d1ecb7fbac286b7"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/152_final_audit35.json",
+      "sha256": "b1a55b260c538eb42c1f35d764ae2a9a2b5164b080a12d7fc6c51a565804d2b7"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/153_cleanup_result28.json",
+      "sha256": "c26bad576c9d43aeff5c453e23a5e786af714b954a7bc0c9d49cf907fe801770"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/154_parent_audit33.json",
+      "sha256": "28b6ab9360ff85c35f56d340cb02f216e2147bfcd0b7f4952e1e9043e02fa44f"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/155_alias_equivalence04.json",
+      "sha256": "fd13b542b3364f69cb2e128c83c3989a402f400ec8e9af17b4f20bf20059931d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/156_geometry_equivalence07.json",
+      "sha256": "23ed8a512ab0a11b918b8e1eb38a84ae48f1720b0bceb7e6968c05e13612c7b9"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/157_parent_geometry_equivalence11.json",
+      "sha256": "a629ddf194498574f396c0fbb231c933700a87617402367d6f500a50f32e32bf"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/158_dummy_audit29.json",
+      "sha256": "d2c83e23bc8ab6a752cfffa5934784940ad6f288d3239552f17b48a0ca669512"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/159_packing_search34.json",
+      "sha256": "5b77796040a62fc8ea97924896d6c3e917f7524917d60d3201e115deb18d6c1b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/180_交付说明.md",
+      "sha256": "d3db1cc026226f8263a5b6eeac08c121455c62329040fa9478ba673a056f852a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/186_delivery263.md",
+      "sha256": "6360a38acc73c77d6b67ad2b658290208f8ffb9d0b825f5892d65ff4f2b848e0"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/189_audit255.json",
+      "sha256": "758284bf5221e0841f194ffc4bc817de15ba46b7eb8af8c0c88844677dc30d03"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/190_hierarchy262.txt",
+      "sha256": "b9b499f5944c2c83ccf5a0853160791c0a490f60fad1278cde6299aa1e96e79d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/191_rc255_comparison.json",
+      "sha256": "6d24ef87404871bac195549b20ddc3cc96786cd397f329ae8e197ef3d7c43f15"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/192_final263.json",
+      "sha256": "d19ac2b1dfc335c1d75621af04478073b3bed5d2788debe8e0600a9b0fa47a27"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/193_audit256.json",
+      "sha256": "f16b91a2de213315400be974e673a73b507b5f9cce190f9781b6185182ed3047"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/194_interface259.json",
+      "sha256": "4654e13a473fb2e262e439d319b7f1ffc2c4ce1327835f771fda95c1734346c6"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/195_elaboration259.log",
+      "sha256": "8c467551d2d9dff301fa25f2a40781606f3cb1baed286e99edd1c99e7036fcd1"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/196_cleanup262.txt",
+      "sha256": "b4a9604c12244b636906fa3587db1df73d4ec4e72783342a9c374ada0d2711bf"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/199_delivery291.md",
+      "sha256": "982668b6dd98b4cdc314c962b6fe26376ac9bc09227ed64f73a62091c04dca16"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/200_audit287.json",
+      "sha256": "10c5bac0485702dba8583700688307535114ecc24283f95c48a62215beaae94d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/201_audit287b.json",
+      "sha256": "550af05ddf5aaafb94102e0e7241d419c0d96bba2fdf497c96ded5c028c11930"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/202_audit287c.json",
+      "sha256": "59d34933a9f31a3c75aa9175c2eb9bc9712ff41263a1376bba4c700c1a525310"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/203_hierarchy287.txt",
+      "sha256": "348889fdf0dfea4d4daf734d35f189f568c85b96a0497f3d9d4133d6e8757b62"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/204_rc285_comparison.json",
+      "sha256": "1b967947a82a7ace346228ada4e14e3c20ff4bedf667a50e92d1d9fc1431b09b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/205_pv291.json",
+      "sha256": "080f9375b82bc3b070e6b6c8a11013d7e62d41b6de7ee5c78a00a237b7d6c4d3"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/206_final291.json",
+      "sha256": "c8a55404467af73f8e388215ae6929d002c2b22792a62b3affab9c82d699a8ea"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/207_audit286.json",
+      "sha256": "6be2cb7427d5890f1dbacaf610a0e8571e0ca17a3ac7068412604630158e0ade"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/208_interface289.json",
+      "sha256": "1152b908f0e3746b4f28c75527473b00cb878a8ddd363624f8eb449c31348e66"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/209_elaboration289.log",
+      "sha256": "1851f33c9cd91698a9155dbadcdac6d71ca0fa54a818738d2443d276fae3a114"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/212_RESULT.txt",
+      "sha256": "a376e7135864fc8116c21c6e9d5ac137f9fd07488bb694460ac9334c79c3c22d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/216_RESULT.txt",
+      "sha256": "bbc77e132704ff4fd3ff70e0ac10985f51105e73e548f6dd656b6861b7181513"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/217_repair_status.txt",
+      "sha256": "6245b108432a009d16f8ce74e5cf031e1df55e7d61884b5280040f68f6f1de18"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/218_mc_source_fix.txt",
+      "sha256": "8883060d6fac5f95f9cca9902b7691deb40c396729237915b7cfbde0def8a515"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/219_validation_summary.json",
+      "sha256": "3882138d5529b05b0672e8ab44fe7dd57741bfd014c0963d84d2cb8f5f7fd606"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/224_交付与寄生对比.txt",
+      "sha256": "b3011dc0f4a9b842c67b4bbfcae9f928db10f86301c8930a6dae287ee4a370cc"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/sync-log.jsonl",
+      "sha256": "6b53a24d2b86a0159beea3b7e3456daa741d908a8dafb4433e4286104ebee110"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/sync-state.json",
+      "sha256": "37341797e6c7a15c1bbdd0f5adc16c954c8fec735f496c75e0000cb3ba0c85ff"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/turn-index.md",
+      "sha256": "62eae9ee4a3e68ea6079bb861091ffd21a6a91eccb798d16893813e2166b746d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/user-rules.md",
+      "sha256": "c28b75f8c3b2a18460781e82531172f377c6f183ba974f4856a1ca197a140ef1"
+    },
+    {
+      "path": "skills/layout/SKILL.md",
+      "sha256": "b639abe3c0c133b4babfa7ed3ca0539c0240a29d33c2643a5daa304101a915ce"
+    }
+  ],
+  "excluded_attachments": [
+    {
+      "path": "references/user-knowledge/attachments/023_sym3.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/025_miller3.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/027_power2.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/029_codex-clipboard-808c0c3d-1b91-4bbe-be52-b0ab77842f21.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/030_power3.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/034_codex-clipboard-04837a95-d81c-4e1f-87d5-864b4df15ad4.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/035_codex-clipboard-295d4f90-28b9-4f51-a482-b5a007ba89b0.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/037_codex-clipboard-54307df9-5925-4a6f-b844-f5df11b07d58.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/039_codex-clipboard-d62f30d7-6bc3-4356-9dae-5b1b6839c92f.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/041_codex-clipboard-8bdf4224-6051-4f40-86cd-455d62215a62.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/042_codex-clipboard-ca412178-c597-4a7f-88af-9190cf071a8c.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/043_codex-clipboard-0da8738c-f068-48d5-a511-eede5392fd3c.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/044_codex-clipboard-4291174c-b9da-4b04-8bd0-2ad63d2a2f9c.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/045_codex-clipboard-9144a7bd-bf64-4e94-b03f-ee4cb71cba5f.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/046_codex-clipboard-c081b707-bcb5-4bf3-a4d0-2a77ab46e70d.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/047_codex-clipboard-d01726cf-b3e3-4e34-ba8d-8393fa66a711.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/048_tx_padring_frame_preview.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/049_tx_padring_pinmap.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/050_codex-clipboard-ce64010c-f0b2-4528-b274-1c00a13044b1.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/051_codex-clipboard-e3ee939d-202b-43f5-9bd8-fa1cc34b317d.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/052_存储器接口ISSCC2022_Session_28_Slide.pdf",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/053_SST_GROUP_geometry.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/054_SST_GROUP_geometry_detail.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/056_codex-clipboard-b024b06b-60f0-40b7-a27c-977c23a9ba22.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/057_codex-clipboard-6f4dd0ec-771a-4f55-93a8-76dbd664ed67.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/058_SST_DIFF_geometry.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/059_SST_DIFF_dummy_interface.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/060_SST_DIFF_preview.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/062_SST_ROUTED_final_compact_review.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/067_SST_DIFF_GROUPS_layout_LVS_review.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/070_layout_LVS2_stage14_review.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/072_codex-clipboard-37a255db-738f-46b4-b113-00a31c986bc2.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/073_SST_DIFF_GROUPS_symbol.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/074_codex-clipboard-b419e7c7-83f4-46c1-b283-b6d484e0ac6b.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/075_codex-clipboard-d132b528-44a6-4bcf-a576-44410a6a5f9e.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/076_codex-clipboard-411a5305-dc9f-4897-b2f8-ad16fb1adaf0.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/077_codex-clipboard-b3854be2-1866-4712-9f68-00dabafb6022.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/079_codex-clipboard-acfeed7e-5203-4bb9-9765-61bfb58af7e5.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/080_codex-clipboard-b1e66a47-9062-497f-9b6a-1639191cd4c3.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/081_codex-clipboard-3e5d7081-171b-47fd-91d0-d79c5159794e.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/082_codex-clipboard-7709ad86-27d4-45cb-ba57-e4319eb367cc.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/084_codex-clipboard-b0c91a97-14e6-4999-aa1b-c5fc57a7b573.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/086_native_overview.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/087_codex-clipboard-f2fda1f6-6ce4-467b-bf85-30b69bec0675.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/088_native_overview.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/092_codex-clipboard-74619609-e94d-4c43-8ba6-5d434ff34ec0.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/096_codex-clipboard-b562ddf9-af26-4860-9428-bc5e5d4d076c.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/097_codex-clipboard-68d0dc97-1499-4449-b52d-38aae05bfeff.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/098_codex-clipboard-9ce5b865-0ae9-4290-8054-969c25488577.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/100_codex-clipboard-c4175ebe-8a5c-410f-b83a-5f35fcbb06a6.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/101_codex-clipboard-68c1033d-6495-4220-be8c-2bea843dccd2.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/102_codex-clipboard-f01e03e2-755e-41d8-beb3-702e841ee688.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/103_codex-clipboard-af5d8e91-2668-4cae-8c07-5b85da1163af.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/104_drv_signal_details.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/106_codex-clipboard-ff5d03ca-fd81-4bcb-b645-c93588234b75.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/109_codex-clipboard-8b25cf61-4b6f-415a-94d7-ae6cbb6ba562.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/110_codex-clipboard-371d9e0d-97cf-41bf-8b36-143c79b65d7a.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/111_layout_preview.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/112_layout_preview.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/114_codex-clipboard-e7424010-3d33-4af1-b3ab-96a02b499ef5.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/115_codex-clipboard-fbbf980a-1e74-4f4d-b5f8-9a8789153056.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/116_placement.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/118_codex-clipboard-77028bd9-5cc1-4c55-940f-725f563ff9f8.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/119_codex-clipboard-d5b6ea28-3c41-4d73-8edd-2ab970c79ea0.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/121_codex-clipboard-f876b422-2dea-4cc0-9c39-af966b47e6fd.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/122_codex-clipboard-cf9b64b1-e80b-4913-9117-91a5cbe4f7bb.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/123_area_review.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/124_draft_floorplan.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/126_replica_line2_layout.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/127_codex-clipboard-6898a6e0-9174-4e53-a3d6-347f0bbb68db.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/128_codex-clipboard-5f469954-b1a9-413b-8986-3a69e2c4d0ef.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/129_codex-clipboard-6c3f9d9a-e517-4eb2-8efa-820d4fc53fd1.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/130_codex-clipboard-21deaee0-cb2c-4714-a84f-d1ac51e659af.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/131_codex-clipboard-e0b0ea1d-b06e-41e2-8f43-73910a15ea7f.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/132_right_edge.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/133_layout_review.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/134_codex-clipboard-7c914edf-fd02-45d3-8e1e-c70eacc62043.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/135_codex-clipboard-8b00a77a-8476-49ed-9633-0c6deb7cd984.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/136_backmonitor_clk_sample_delivered70.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/137_testwindow_switch_delivered70.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/139_codex-clipboard-d58704b7-3ca9-426d-88fe-2e02dab899fa.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/140_two_dummy_abutment.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/141_packing16.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/142_remaining_pins.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/143_codex-clipboard-f88ed3d2-1623-49ab-9381-4124ad425f4f.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/160_cmp10.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/161_dff_edge.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/162_access_regions.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/163_layout_review.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/164_codex-clipboard-656e8db1-c665-464e-a8d0-e60b5418bb11.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/165_top70_floorplan.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/166_layout.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/167_vt86.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/168_detail98.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/169_layout.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/170_final107_layout.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/171_final107_comparator_path.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/172_compact110_counter_layout.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/173_compact110_SAR_ADC4b_ch1_5b_400M.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/174_top124_floorplan.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/175_top5b131_m12_floorplan.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/176_top166_conflict.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/177_progress210_m12_layout.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/178_codex-clipboard-f3b88493-5f92-4e3d-af3c-54a62be39ce9.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/179_codex-clipboard-55c9b0c9-e43d-4f76-9b52-21e301e4bc82.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/181_codex-clipboard-867a89a8-e898-4f4e-9103-a8c19feb07ee.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/182_codex-clipboard-1819974a-c5d7-431f-959a-83beceb843c7.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/183_codex-clipboard-5e2c7878-43db-4148-ac03-6134cecf794f.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/184_cmp252.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/185_top252.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/187_routes280.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/188_codex-clipboard-370be684-779c-41f8-90cd-e7be3b3b9f3b.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/197_routes287.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/198_cmp284.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/210_codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/211_codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/214_codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/215_codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    },
+    {
+      "path": "references/user-knowledge/attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png",
+      "reason": "Binary attachment: retained locally, not reviewed for upload"
+    }
+  ],
+  "redactions": {
+    "private_key": 0,
+    "github_token": 0,
+    "api_key": 0,
+    "aws_key": 0,
+    "credential_url": 0,
+    "credential_assignment": 0,
+    "ssh_password_arg": 0
+  },
+  "scope": "Existing skill snapshot; not live chat sync; binary attachments excluded; automatic scan is not a guarantee of zero sensitive data"
+}

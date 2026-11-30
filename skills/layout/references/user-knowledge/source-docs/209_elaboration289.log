@@ -1,0 +1,298 @@
+
+Spectre (R) Circuit Simulator
+Version 18.1.0.077 64bit -- 1 Aug 2018
+Copyright (C) 1989-2018 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: hyjiang   Host: sms   HostID: A8C00450   PID: 427444
+Memory  available: 150.5460 GB  physical: 1.6230 TB
+Linux   : CentOS Linux release 7.9.2009 (Core)
+CPU Type: AMD EPYC 9754 128-Core Processor
+        Socket: Processors [Frequency]
+        0:       0 [1500.0],  1 [1500.0],  2 [2250.0],  3 [2250.0],  4 [1500.0]
+                 5 [2250.0],  6 [1800.0],  7 [1800.0],  8 [1500.0],  9 [2250.0]
+                10 [2250.0], 11 [2250.0], 12 [1800.0], 13 [2250.0], 14 [2250.0]
+                15 [2250.0], 16 [1500.0], 17 [1800.0], 18 [1500.0], 19 [1800.0]
+                20 [1500.0], 21 [1800.0], 22 [2250.0], 23 [1800.0], 24 [1800.0]
+                25 [1500.0], 26 [1800.0], 27 [1500.0], 28 [1500.0], 29 [1500.0]
+                30 [1800.0], 31 [1500.0], 32 [1500.0], 33 [1500.0], 34 [1500.0]
+                35 [2250.0], 36 [1500.0], 37 [1500.0], 38 [1800.0], 39 [1800.0]
+                40 [1500.0], 41 [1500.0], 42 [2250.0], 43 [2250.0], 44 [2250.0]
+                45 [1500.0], 46 [1500.0], 47 [2250.0], 48 [2250.0], 49 [1500.0]
+                50 [1500.0], 51 [1500.0], 52 [1500.0], 53 [1500.0], 54 [1500.0]
+                55 [1500.0], 56 [2250.0], 57 [2250.0], 58 [1500.0], 59 [1500.0]
+                60 [1500.0], 61 [1500.0], 62 [1500.0], 63 [1800.0], 64 [2250.0]
+                65 [1500.0], 66 [1500.0], 67 [1500.0], 68 [2250.0], 69 [1500.0]
+                70 [1500.0], 71 [1500.0], 72 [1500.0], 73 [1800.0], 74 [1500.0]
+                75 [1500.0], 76 [1500.0], 77 [2250.0], 78 [1800.0], 79 [1500.0]
+                80 [1500.0], 81 [2250.0], 82 [2250.0], 83 [1800.0], 84 [1500.0]
+                85 [1500.0], 86 [1500.0], 87 [1500.0], 88 [2250.0], 89 [1500.0]
+                90 [1800.0], 91 [1800.0], 92 [1800.0], 93 [1500.0], 94 [1800.0]
+                95 [1800.0], 96 [1500.0], 97 [2250.0], 98 [1500.0], 99 [1500.0]
+                100 [1500.0], 101 [1800.0], 102 [1500.0], 103 [1500.0], 104 [2250.0]
+                105 [2250.0], 106 [1500.0], 107 [1500.0], 108 [1500.0], 109 [1500.0]
+                110 [1500.0], 111 [1500.0], 112 [1800.0], 113 [1800.0], 114 [1500.0]
+                115 [1500.0], 116 [1500.0], 117 [1500.0], 118 [2250.0], 119 [1500.0]
+                120 [2250.0], 121 [1500.0], 122 [1800.0], 123 [1500.0], 124 [1500.0]
+                125 [1500.0], 126 [1500.0], 127 [1500.0]
+        1:      128 [1500.0], 129 [1500.0], 130 [1500.0], 131 [1500.0], 132 [2250.0]
+                133 [2250.0], 134 [1800.0], 135 [1800.0], 136 [1500.0], 137 [1500.0]
+                138 [1500.0], 139 [1500.0], 140 [2250.0], 141 [1500.0], 142 [1500.0]
+                143 [1500.0], 144 [2250.0], 145 [1500.0], 146 [1500.0], 147 [2250.0]
+                148 [1500.0], 149 [2250.0], 150 [2250.0], 151 [2250.0], 152 [1500.0]
+                153 [2250.0], 154 [1500.0], 155 [2250.0], 156 [1500.0], 157 [2250.0]
+                158 [1500.0], 159 [1500.0], 160 [2250.0], 161 [1500.0], 162 [1500.0]
+                163 [1500.0], 164 [1500.0], 165 [1500.0], 166 [1500.0], 167 [1500.0]
+                168 [2250.0], 169 [1500.0], 170 [1500.0], 171 [1800.0], 172 [2250.0]
+                173 [1800.0], 174 [2250.0], 175 [1500.0], 176 [2250.0], 177 [1500.0]
+                178 [1500.0], 179 [1500.0], 180 [1500.0], 181 [1500.0], 182 [1500.0]
+                183 [1500.0], 184 [1500.0], 185 [2250.0], 186 [1500.0], 187 [1500.0]
+                188 [2250.0], 189 [2250.0], 190 [2250.0], 191 [2250.0], 192 [2250.0]
+                193 [2250.0], 194 [2250.0], 195 [1800.0], 196 [2250.0], 197 [2250.0]
+                198 [2250.0], 199 [2250.0], 200 [1800.0], 201 [1500.0], 202 [1500.0]
+                203 [1500.0], 204 [1800.0], 205 [1500.0], 206 [1500.0], 207 [1800.0]
+                208 [1500.0], 209 [2250.0], 210 [2250.0], 211 [1500.0], 212 [1500.0]
+                213 [2250.0], 214 [1800.0], 215 [2250.0], 216 [1800.0], 217 [2250.0]
+                218 [2250.0], 219 [2250.0], 220 [2250.0], 221 [1800.0], 222 [2250.0]
+                223 [2250.0], 224 [2250.0], 225 [2250.0], 226 [2250.0], 227 [2250.0]
+                228 [2250.0], 229 [2250.0], 230 [2250.0], 231 [2250.0], 232 [1500.0]
+                233 [1500.0], 234 [1500.0], 235 [2250.0], 236 [1500.0], 237 [1500.0]
+                238 [1500.0], 239 [1500.0], 240 [2250.0], 241 [2250.0], 242 [2250.0]
+                243 [2250.0], 244 [2250.0], 245 [1800.0], 246 [2250.0], 247 [2250.0]
+                248 [1500.0], 249 [1500.0], 250 [1500.0], 251 [1500.0], 252 [1500.0]
+                253 [1500.0], 254 [2250.0], 255 [1500.0]
+        
+System load averages (1min, 5min, 15min) : 27.3 %, 23.4 %, 19.3 %
+
+
+Simulating `elaboration289.scs' on sms at 3:04:27 PM, Sat Nov 28, 2026 (process id: 427444).
+Current working directory: /home/hyjiang/compact_digital_20261125/sar4b2g_work/verify286
+Command line:
+    /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/bin/spectre  \
+        -64 elaboration289.scs +escchars +log elaboration289.log  \
+        -format psfascii -raw elaboration289 +lqtimeout 60 -maxw 5  \
+        -maxn 5
+
+Loading /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/cmi/lib/64bit/5.0/libphilips_o_sh.so ...
+Loading /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/hyjiang/compact_digital_20261125/sar4b2g_work/verify286/elaboration289.scs
+Reading file:  /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/spectre/etc/configs/mapsubckt.cfg
+Reading file:  /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/yche/TSMCN28/spice_model/toplevel_wenning.scs
+Reading file:  /home/fwtop/PDK/RAW28HPCP/CRN28HPCP/models/spectre/crn28hpcp_1d8_elk_v1d0_2p2_shrink0d9_embedded_usage.scs
+Reading file:  /home/fwtop/PDK/RAW28HPCP/CRN28HPCP/models/spectre/crn28hpcp_1d8_elk_v1d0_2p2.scs
+Reading file:  /home/fwtop/PDK/RAW28HPCP/CRN28HPCP/models/spectre/res_metal.scs
+Reading file:  /home/fwtop/PDK/RAW28HPCP/CRN28HPCP/models/spectre/cln28hpcp_hv_1d8_elk_v1d1_2p1_shrink0d9_embedded_usage.scs
+Reading file:  /home/fwtop/PDK/RAW28HPCP/CRN28HPCP/models/spectre/cln28hpcp_hv_1d8_elk_v1d1_2p1.scs
+Reading file:  /home/yche/TSMCN28/spice_model/tcbn28hpcplus/tcbn28hpcplusbwp30p140ulvt_140a.spi
+Reading file:  /home/yche/TSMCN28/spice_model/tcbn28hpcplus/tcbn28hpcplusbwp30p140_110a.spi
+Reading file:  /home/yche/TSMCN28/spice_model/tcbn28hpcplus/tphn28hpcpgv18.spi
+Reading file:  /home/yche/TSMCN28/spice_model/tcbn28hpcplus/tcbn28hpcplusbwp30p140lvt_110a.spi
+Reading link:  /home/fwtop/apps/CadenceIC618/IC618/tools/dfII/samples/artist/ahdlLib/not_gate/veriloga/veriloga.va
+Reading link:  /home/fwtop/apps/CadenceIC618/IC618/tools
+Reading file:  /home/fwtop/apps/CadenceIC618/IC618/tools.lnx86/dfII/samples/artist/spectreHDL/Verilog-A/logic/not_gate.va
+Reading link:  /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /home/fwtop/apps/CadenceIC618/SPECTRE181/tools.lnx86/spectre/etc/ahdl/constants.vams
+
+Warning from spectre during AHDL read-in.
+    WARNING (VACOMP-2265): "$finish;<<--? "
+        "/home/fwtop/apps/CadenceIC618/IC618/tools/dfII/samples/artist/ahdlLib/not_gate/veriloga/veriloga.va", line 48: In Cadence Verilog-A, the $finish function always behaves as though the message level value is 0, regardless of the value you specify: The simulator does not report simulation time, location, or statistics about memory and CPU time usage.
+
+Reading file:  /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/ideal_adc_4b_res/veriloga/veriloga.va
+Time for NDB Parsing: CPU = 4.91981 s, elapsed = 4.14668 s.
+Time accumulated: CPU = 4.95115 s, elapsed = 4.14669 s.
+Peak resident memory used = 289 Mbytes.
+
+
+Warning from spectre during AHDL read-in.
+    WARNING (VACOMP-2265): "$finish;<<--? "
+        "/home/fwtop/apps/CadenceIC618/IC618/tools/dfII/samples/artist/ahdlLib/not_gate/veriloga/veriloga.va", line 48: In Cadence Verilog-A, the $finish function always behaves as though the message level value is 0, regardless of the value you specify: The simulator does not report simulation time, location, or statistics about memory and CPU time usage.
+
+Created directory elaboration289.ahdlSimDB/ (775)
+Created directory elaboration289.ahdlSimDB//1aee6bedc9758d9332d0cd712f3427c6.not_gate.ahdlcmi/ (775)
+Created directory elaboration289.ahdlSimDB//1aee6bedc9758d9332d0cd712f3427c6.not_gate.ahdlcmi/Linux-64/ (775)
+Compiling ahdlcmi module library for not_gate.
+Finished compilation in 1.05 s (elapsed) for not_gate.
+Installed compiled interface for not_gate.
+Opening directory elaboration289.ahdlSimDB/ (775)
+Created directory elaboration289.ahdlSimDB//965f45b6268b9ed153bcd61d5e448eef.ideal_adc_4b_res.ahdlcmi/ (775)
+Created directory elaboration289.ahdlSimDB//965f45b6268b9ed153bcd61d5e448eef.ideal_adc_4b_res.ahdlcmi/Linux-64/ (775)
+
+Warning from spectre during AHDL read-in.
+    WARNING (VACOMP-1116): "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/ideal_adc_4b_res/veriloga/veriloga.va", line 73: Transition filter contains a continuous signal in the expression. Since a transition filter can only be applied to piecewise constant signals, redefine the expression to ensure that the transition filter applies only to a piecewise constant signal.
+    WARNING (VACOMP-1116): "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/ideal_adc_4b_res/veriloga/veriloga.va", line 74: Transition filter contains a continuous signal in the expression. Since a transition filter can only be applied to piecewise constant signals, redefine the expression to ensure that the transition filter applies only to a piecewise constant signal.
+    WARNING (VACOMP-1116): "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/ideal_adc_4b_res/veriloga/veriloga.va", line 75: Transition filter contains a continuous signal in the expression. Since a transition filter can only be applied to piecewise constant signals, redefine the expression to ensure that the transition filter applies only to a piecewise constant signal.
+
+Compiling ahdlcmi module library for ideal_adc_4b_res.
+Finished compilation in 995 ms (elapsed) for ideal_adc_4b_res.
+Installed compiled interface for ideal_adc_4b_res.
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SFE-1131): Duplicate scope option `scalefactor' with scope `TopCircuit'. (using last value specified).
+    WARNING (SFE-1131): Duplicate scope option `scalefactor' with scope `TopCircuit'. (using last value specified).
+    WARNING (SFE-1131): Duplicate scope option `scalefactor' with scope `TopCircuit'. (using last value specified).
+    WARNING (SFE-1131): Duplicate scope option `scalefactor' with scope `TopCircuit'. (using last value specified).
+    WARNING (SFE-1131): Duplicate scope option `scalefactor' with scope `TopCircuit'. (using last value specified).
+        Further occurrences of this warning will be suppressed.
+
+Opening directory elaboration289.ahdlSimDB/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_965053.va.bsource_965053.ahdlcmi/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_965053.va.bsource_965053.ahdlcmi/Linux-64/ (775)
+Compiling ahdlcmi module library for bsource_965053.
+Finished compilation in 837 ms (elapsed) for bsource_965053.
+Installed compiled interface for bsource_965053.
+Opening directory elaboration289.ahdlSimDB/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_c73fd1.va.bsource_c73fd1.ahdlcmi/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_c73fd1.va.bsource_c73fd1.ahdlcmi/Linux-64/ (775)
+Compiling ahdlcmi module library for bsource_c73fd1.
+Finished compilation in 857 ms (elapsed) for bsource_c73fd1.
+Installed compiled interface for bsource_c73fd1.
+Opening directory elaboration289.ahdlSimDB/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_rupoly1_e3f928.va.bsource_rupoly1_e3f928.ahdlcmi/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_rupoly1_e3f928.va.bsource_rupoly1_e3f928.ahdlcmi/Linux-64/ (775)
+Compiling ahdlcmi module library for bsource_rupoly1_e3f928.
+Finished compilation in 865 ms (elapsed) for bsource_rupoly1_e3f928.
+Installed compiled interface for bsource_rupoly1_e3f928.
+Opening directory elaboration289.ahdlSimDB/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_rupoly2_c704ac.va.bsource_rupoly2_c704ac.ahdlcmi/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_rupoly2_c704ac.va.bsource_rupoly2_c704ac.ahdlcmi/Linux-64/ (775)
+Compiling ahdlcmi module library for bsource_rupoly2_c704ac.
+Finished compilation in 876 ms (elapsed) for bsource_rupoly2_c704ac.
+Installed compiled interface for bsource_rupoly2_c704ac.
+Opening directory elaboration289.ahdlSimDB/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_d18ee1.va.bsource_d18ee1.ahdlcmi/ (775)
+Created directory elaboration289.ahdlSimDB//bsource_d18ee1.va.bsource_d18ee1.ahdlcmi/Linux-64/ (775)
+Compiling ahdlcmi module library for bsource_d18ee1.
+Finished compilation in 857 ms (elapsed) for bsource_d18ee1.
+Installed compiled interface for bsource_d18ee1.
+Time for Elaboration: CPU = 4.42329 s, elapsed = 10.7659 s.
+Time accumulated: CPU = 9.37462 s, elapsed = 14.9128 s.
+Peak resident memory used = 574 Mbytes.
+
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SPECTRE-17101): The value 'psf' specified using the 'checklimitdest' option will no longer be supported in future releases.
+
+
+Time for EDB Visiting: CPU = 1.69645 s, elapsed = 1.69388 s.
+Time accumulated: CPU = 11.0713 s, elapsed = 16.6069 s.
+Peak resident memory used = 726 Mbytes.
+
+
+Notice from spectre during topology check.
+    Only one connection to the following 19 nodes:
+        CAL_P
+        CAL_N
+        Vpb1
+        VCM
+        clk_sample_eb
+        Further occurrences of this notice will be suppressed.
+    No DC path from node `I108.X146_X9_noxref_6' to ground, Gmin installed to provide path.
+    No DC path from node `I108.X146_X8_noxref_6' to ground, Gmin installed to provide path.
+    No DC path from node `I108.X146_noxref_69' to ground, Gmin installed to provide path.
+    No DC path from node `I108.X146_noxref_67' to ground, Gmin installed to provide path.
+    No DC path from node `I108.X146_noxref_29' to ground, Gmin installed to provide path.
+        Further occurrences of this notice will be suppressed.
+Warning from spectre during initial setup.
+    WARNING (SPECTRE-8282): `I108.I2' is not a device or subcircuit instance name.
+    WARNING (SPECTRE-8287): Ignoring invalid item `I108.I2:7' in save statement.
+
+
+Global user options:
+         psfversion = 1.1.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = -20
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../psf/sens.output
+     checklimitdest = psf
+               save = allpub
+        scalefactor = 0.9
+        scalefactor = 0.9
+        scalefactor = 0.9
+        scalefactor = 0.9
+        scalefactor = 0.9
+        scalefactor = 0.9
+        scalefactor = 0.9
+        scalefactor = 0.9
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 75538
+              bsim4 1309  
+     bsource_965053 380   
+     bsource_c73fd1 100   
+     bsource_d18ee1 100   
+bsource_rupoly1_e3f928 200   
+bsource_rupoly2_c704ac 400   
+          capacitor 37614 
+   ideal_adc_4b_res 1     
+            isource 1     
+           not_gate 16    
+           resistor 87744 
+               vcvs 8     
+            vsource 25    
+
+Analysis and control statement inventory:
+               info 6     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 1     
+
+
+Notice from spectre.
+    1146 notices suppressed.
+    2 warnings suppressed.
+
+Time for parsing: CPU = 387.124 ms, elapsed = 388.669 ms.
+Time accumulated: CPU = 11.4586 s, elapsed = 16.9957 s.
+Peak resident memory used = 752 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSFASCII file elaboration289/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSFASCII file elaboration289/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSFASCII file elaboration289/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file elaboration289/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file elaboration289/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file elaboration289/subckts.info.subckts ...
+
+Aggregate audit (3:04:48 PM, Sat Nov 28, 2026):
+Time used: CPU = 15.1 s, elapsed = 20.7 s, util. = 73.1%.
+Time spent in licensing: elapsed = 46.1 ms.
+Peak memory used = 825 Mbytes.
+Simulation started at: 3:04:27 PM, Sat Nov 28, 2026, ended at: 3:04:48 PM, Sat Nov 28, 2026, with elapsed time (wall clock): 20.7 s.
+spectre completes with 0 errors, 13 warnings, and 7 notices.

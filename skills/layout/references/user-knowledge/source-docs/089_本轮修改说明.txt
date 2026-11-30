@@ -1,0 +1,49 @@
+PRE_DRV 与 SST_DIFF_GROUPS：高速线收窄、guard 电源接入修订（2026-11-25）
+
+正式版图保持原名称：
+USB_TX_HW/PRE_DRV/layout_OPT_DRV
+USB_TX_HW/SST_DIFF_GROUPS/layout_LVS5
+DRV 的 calibre 提取视图随本轮更新；没有新增一批库内版图版本。
+
+修改内容
+PRE_DRV 长输出取消整段 M4/M5 双层并联，改成单层 M5、宽0.26–0.30µm；局部 drain 汇流段和必要跨层接入保留。8条M6横向电源轨补齐到对应M1 guard全跨度，原49处跨层tap保留，新增9处端部完整VIA1–VIA5链；9处VIA5统一为4×1，满足宽金属冗余孔规则。共58处供电链的真实landing和连续导通已核对。
+DRV 数据逃逸段收窄至0.20µm、长主干0.26µm，过孔附近局部保留0.30µm落点；高电流输出主路径维持必要宽度。既有128条M6横轨本已跨到外侧M1 guard上方，本轮增加106处低层接入塔（VDDQ64、DVSS42），接通原M1/VIA1/M2 guard、VIA2/3/4和原VIA5/M6。22处有控制线障碍的位置通过连续guard接附近塔，没有强行穿越信号。新增塔旁10处同电源M3细缝已填平。
+全部信号仍在M5及以下，电源M6横向、M7竖向；输入左入、输出右出和大标签保留。器件尺寸、逻辑权重及PRE横排保持，PRE面积仍369.8952µm²。
+
+PRE最终提取结果（与上轮正式route4比较）
+8个输出的C0+CC全部降低9.33%–26.21%。
+bit   C_SD/C_SDB(fF)   成对C相对差   SD/SDB最大金属R差(Ω)
+0     5.03297/4.73451    6.111%        0.02051
+1     7.00528/7.32955    4.524%        0.32110
+2     5.04216/5.23564    3.765%        0.49158
+3     4.95722/4.84397    2.311%        0.08879
+最坏成对C差由21.384%降到6.111%；bit3成对C差由0.518%略增到2.311%，并非每一对的每项指标都变好。
+收窄的代价：bit0/2/3到右侧pin的长线金属R由约7–10Ω增为约21–24Ω；bit1因INVX128末级靠近输出，仍约4–5Ω。未将此代价隐去，也未宣称传播延迟改善。
+四条FFE之间仍有原有尺寸及路径长度差别：bit1为INVX128，其余为INVX64。表中匹配指标是各bit内部SD/SDB；四条FFE完整路径的总R/C没有完全相等，亦未故意添加绕线/电容来凑相同数字。
+同一M7入口、全末级等指电流条件下：DVDD供电R从1.003367降到0.983488Ω，DVSS从0.618155降到0.611901Ω。
+
+DRV最终提取结果（与上轮stage61正式LVS5比较）
+8个数据输入寄生C均降低0.75%–4.40%；bit0/2/3门极互连R增加5.47–7.74Ω，是数据线收窄的代价。bit1门极R略降0.0288Ω。
+P+输出C：25.8764→25.8561fF；P-输出C：25.9508→25.9220fF，基本持平略降。
+同条件VDDQ/DVSS供电等流R：0.59471→0.55052Ω（−7.43%）/0.60560→0.56756Ω（−6.28%）。
+固定24支路集合下，两种差分方向仅互连回路R：18.15695→17.81424Ω、18.19023→17.83402Ω，本轮再降约1.9%，不是80%–90%。
+32组对应差分slicer的完整金属P/N路径R最大相对差为0.06517%/0.04882%；MIDDLE局部C最大配对差1.33735%。
+所有R均基于显式提取互连网络。DRV回路计算将选中MOS沟道和设计电阻本体理想短接，不代表完整DRV导通电阻；C为其他导体固定时的C0+CC，不含器件本征C，不是所有切换条件下唯一的动态等效电容。
+
+验证
+两个最终版图均为Calibre LVS CORRECT；各2724项完整DRC检查均只剩原有两条全局提醒：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。未删规则、未waive。引擎原有OFFGRID/STAMP等警告仍保留，不能称整份日志零警告。
+新版DRV calibre已生成；实际Spectre网表器统计0错误0警告。68234个寄生R、40011个C及1840个物理器件的端点、数值、尺寸与本轮PEX核对一致，3611个参考地电容正确映射至全局0。这是网表生成验证，没有运行仿真。
+PRE最终原生计数34实例/3275图形/467过孔/18端口，递归31107图形；DRV为598/15950/8292/141，递归93529图形。实际保存几何与冻结计划逐项一致，分层和标签审计PASS。
+本轮过程中SST源原理图文件发生一次保存，文件hash与开始时不同；我们只读重新导出CDL，去除空白/注释后429行电路内容与LVS使用的源网表完全一致。未用旧文件覆盖该保存。
+没有运行后仿真，也未创建或验证组合PRE→DRV顶层外部连线。使用完整calibre提取视图时，不要再叠加本说明中的等效R/C。
+
+文件位置与使用
+本轮最终PEX：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst6_20261125/pre/lowc2/pex/PRE_DRV.pex.netlist
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst6_20261125/drv/lowc2/pex/SST_DIFF_GROUPS.pex.netlist
+本轮DRV calibre从上述新PEX导入；PRE原calibre未覆盖。本轮没有覆盖公共calibre_run_dir的旧PEX/SVDB，读取本轮数据请使用上述路径。重新提取时选正式layout_OPT_DRV/layout_LVS5。
+修改前完整两cell备份：sst6_20261125/baseline/before_cells.tar.gz。
+本地详细证据：verify/PRE_FINAL_RC_RESULT.txt、verify/DRV_FINAL_RC_RESULT.txt、pre/final_review、drv/final_native_proof.json、release/source_current_comparison.json。
+PRE最终PEX SHA256：0e10e7f2780aabddd120e5432c4fd745a0f998101f13a4fba379c5b2b229520c
+DRV最终PEX SHA256：55b336aad658ad746a612c051b6ba23874f755a238b82a831eaf8b991998e237
+远程写入全部在 /home/hyjiang/ 内；系统和公共PDK未修改。

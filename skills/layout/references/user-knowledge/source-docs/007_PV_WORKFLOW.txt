@@ -1,0 +1,72 @@
+SST_DIFF_GROUPS / layout_LVS2 verification helpers
+Prepared 2026-11-24. These helpers generate local run artifacts only.
+No new source/layout has been verified merely by generating the files.
+
+Original project:
+  /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U
+Owned remote task root (R below):
+  /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst_dummy_20261124
+Candidate views:
+  USB_TX_HW/SST_DIFF_GROUPS/schematic_LVS2
+  USB_TX_HW/SST_DIFF_GROUPS/layout_LVS2
+
+1. Save the actual versioned schematic and layout before exporting.
+   node sst_dummy_work/scripts/make_lvs_source.js R source_dummy1 schematic_LVS2
+   Read output/lvs_source/source_dummy1/manifest.json.
+   Upload prepare_source.il to its manifest path. The native preparation
+   creates its own source directory, so do NOT pre-create source_dummy1.
+   Execute prepare_command, require SST_LVS_SOURCE_PREPARED, then execute
+   export_command. Require SST_CDL_EXPORT_OK and inspect source_export.log.
+   Verify si.env simViewName=schematic_LVS2 and the unchanged source.added
+   include. The native hierarchy still uses auCdl/schematic views.
+   This supports top-level dummy additions. If changing nested schematics,
+   first plan and verify an explicit hierarchy binding rather than assuming
+   native traversal will find arbitrary custom child-view names.
+
+2. Native stream out:
+   node sst_dummy_work/scripts/make_layout_export.js R dummy1 layout_LVS2
+   Read output/exports/dummy1/manifest.json. Create its listed directories,
+   upload listed files and run execute. Download all listed logs and GDS.
+   Require SST_GDS_EXPORT_OK and inspect PIPO errors/warnings.
+   GDS = R/dummy1/exports/layout.gds
+   CDL = R/source_dummy1/source.cdl
+
+3. Standalone actual Calibre checks:
+   node sst_dummy_work/scripts/make_lvs_engine.js R dummy1_lvs GDS CDL
+   node sst_dummy_work/scripts/make_drc_engine.js R dummy1_drc GDS
+   Read output/lvs_runs/dummy1_lvs/manifest.json and
+   output/drc_runs/dummy1_drc/manifest.json. Create fresh run directories,
+   upload the listed deck/scripts and execute the manifest commands.
+   No process switch, comparison rule, encrypted rule, waiver or tolerance
+   is changed. deck_audit.json records every public setup edit and hashes.
+   Native source CDL remains untouched. Supply names VDDQ/VDD_PREDRV are
+   explicitly declared, and remain electrically distinct.
+
+4. Inspect actual output:
+   node scripts/inspect_lvs_report.js REPORT ENGINE_LOG SST_DIFF_GROUPS
+   node scripts/inspect_drc_report.js SUMMARY RESULTS ENGINE_LOG
+   CORRECT requires actual LVS report and completed engine marker, not exit0.
+   Also inspect ERC results and supply diagnostics independently.
+   DRC parser retains every nonzero rule; two original deck-wide reminders
+   are reported separately, never suppressed. Compare against 2724 checks.
+   The original reminders are:
+     IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1
+     DIODMY_L:WARNING
+
+5. After actual standalone LVS CORRECT, run real R+C+CC extraction:
+   node sst_dummy_work/scripts/make_pex_engine.js R dummy1_pex GDS CDL
+   Read output/pex_runs/dummy1_pex/manifest.json.
+   Use its exact upload map. Source /home/fwtop/eda.sh and use existing
+   MGLS_LICENSE_FILE configuration as in the LVS/DRC manifest.
+   Run phdb first and inspect its real LVS report, then pdb and fmt in order.
+   Download every generated HSPICE include, not merely the main netlist.
+   Compare the final output network with guard11 using the same extraction
+   settings and equal slice-current weighting. Never sum individual resistor
+   values to claim a full output equivalent R.
+
+Local preparation regression:
+  Node syntax checks passed for all six generation/inspection scripts.
+  All three deck generators completed and their byte-level audits passed.
+  DRC parser recognized the previous actual route6 completed report:
+  2724 checks, 2 stored/expanded global reminders, no non-reminder results.
+  This regression does not constitute validation of the new candidate.

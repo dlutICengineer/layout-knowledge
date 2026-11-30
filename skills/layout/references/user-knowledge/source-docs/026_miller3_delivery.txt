@@ -1,0 +1,69 @@
+OTA_NOISE_CC 版图优化交付 — 2026-11-24
+最终版图：USB_TX_HW / OTA_NOISE_CC / layout_OPT_MILLER3
+直接比较基准：上一版 layout_OPT_SYM3。MILLER1/MILLER2 保留为过程记录；请用 MILLER3。
+本轮只进行版图编辑、原生 DRC/LVS/PEX 和提取电阻网络求解，未运行后仿真，未修改 TEST_OTA_NOISE_CC 的 ADE 设置。
+
+改动与范围
+- 保持 75 个非 MOM 实例的位置、方向及设计属性；六个完整 MOM PCell 排成三组左右镜像，中轴 x=37.115 um。
+- 六个 MOM、两个功能 R0 和八个 dummy 电阻的数量、尺寸及功能连接保持；未改原理图。
+- 参考 PAM3_TAPE_LAYOUT/StrongARM_DFE 的贴合式护环做法，压缩闲置区域；不照搬其器件 map。
+- 外部信号布线最高 M5。增加两条 AVDD、两条 AVSS 的 M7 竖向支路及 AVDD/AVSS 的 M6 横向接入。
+- 电源过孔使用局部 2x2/3x3/4x4 阵列。AVSS 外接处增加真实 OD/PP/CO/M1 接触臂；新增 72 个 CO。
+- 完整 MOM PCell 内部 M6/M7、器件阵列内部源漏/假管端子短接、护环接触和必要低层过孔落点保留。
+- 全部 432 个顶层电源金属已分类复核：4 条 M7 竖线、2 条 M6 横线，高层其余 20 个图形为方形过孔落点。
+- 补偿支路 net083 改 M5；net034 底部 M5 线宽 0.20 um，中心返回线 0.50 um，R0 的 M2-M5 接入使用 4x4 过孔。
+
+面积与保护核对
+- 实际 drawing/pin 外包矩形：22.380 x 18.080 = 404.6304 um² → 19.025 x 18.080 = 343.9720 um²，减少 14.991%。
+- 面积不含旧 ruler 与文字外框；新副本仅移除 9 个复制的旧 ruler，普通 marker 保留。
+- 最终为 81 个实例、3332 个顶层图形、297 个 via。完整 PCell/端口/过孔几何审计通过。
+- 原始 layout、SYM3、MILLER1、MILLER2 的 objects/geometry 重读均逐字节一致。未覆盖原 calibre view，未操作用户 GUI 锁。
+
+原生检查结果
+- LVS：CORRECT。ERC：35 项检查，0 个非零结果。
+- DRC：2724 项检查，无新增违规；保留原有 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1 和 DIODMY_L:WARNING 两项全局提醒。
+- 原有 OFFGRID、STAMP、ambiguity 等运行提醒保留，五阶段运行提醒与 SYM3 逐条一致；不将本结果描述为零警告。
+- 原 PDK xcell 正确保留六个 compact MOM 模型；6C 并联再串两只并联 R0 的连接已验证。
+- PDB 使用 -rcc -xcell，不加 -full；FMT 使用 -all，不加 -g；互耦电容保持显式。
+
+寄生电容对比（fF，SYM3 → MILLER3）
+口径：互连接地 C + 显式跨网 CC，假定其他节点固定；不含功能 MOM 模型电容，不代表动态 Miller 等效负载。
+节点：接地C；显式CC之和；合计及变化
+VOUT: 2.794335 → 2.841357; 6.499885 → 6.479508; 9.294221 → 9.320865 (+0.287%)
+net083: 1.772226 → 1.300208; 14.441961 → 14.364696; 16.214187 → 15.664904 (-3.388%)
+net087: 2.178832 → 2.137609; 14.038908 → 14.075678; 16.217739 → 16.213288 (-0.027%)
+net073: 6.402726 → 6.528318; 4.629583 → 4.597721; 11.032309 → 11.126040 (+0.850%)
+net034: 0.497242 → 0.766895; 0.532336 → 0.686699; 1.029578 → 1.453595 (+41.184%)
+VINP: 0.282691 → 0.282277; 7.490592 → 7.489876; 7.773283 → 7.772153 (-0.015%)
+VINN: 0.280287 → 0.280287; 7.449827 → 7.449827; 7.730114 → 7.730114 (+0.000%)
+
+互连电阻对比（Ω，SYM3 → MILLER3）
+口径：完整电阻网络，端子按等分电流注入/取出；不含 MOS 沟道和功能 R0 模型电阻。
+VOUT_port_to_M9_drain: 15.127836 → 15.197378 (+0.460%)
+VOUT_port_to_M11_drain: 2.280497 → 2.280497 (+0.000%)
+net083_M3_drain_to_M9_gate: 49.023476 → 48.971637 (-0.106%)
+net083_MOM_to_M9_gate: 61.115990 → 42.626160 (-30.254%)
+net087_M1_drain_to_Nmirror_gates: 50.444067 → 51.233064 (+1.564%)
+net073_Nmirror_drain_to_M11_gate: 34.572314 → 34.563045 (-0.027%)
+net034_MOM_to_R0: 31.827313 → 31.496562 (-1.039%)
+VOUT_port_to_R0: 56.030453 → 56.170225 (+0.249%)
+AVSS_port_to_M9_source: 8.767826 → 5.685322 (-35.157%)
+AVSS_port_to_M9_body: 0.618156 → 0.754912 (+22.123%)
+VINP_port_to_M3_gate: 62.567863 → 62.567863 (+0.000%)
+VINN_port_to_M1_gate: 62.567863 → 62.567863 (+0.000%)
+
+取舍与后续使用
+- 关键 net083 互连 C、MOM 至 M9 gate 的 R、M9 source 地线回流 R 下降；补偿返回节点 net034 的 R 略降，C 增加约 0.424 fF。
+- 增加项保留在上表，包括 net034/VOUT/net073 的 C、部分信号 R，以及 M9 body 至 AVSS 的 R；不能声称所有节点的 R/C 均降低。
+- 器件 L/W、数量和连接保持；与 SYM3 严格映射的 230 个 MOS 中，100 个有提取 LDE 参数变化。MILLER3 相对 MILLER2 的全部 230 个 MOS 提取参数相同。
+- AVDD 被原 PDK 提取设置排除，未改变该设置；没有 AVDD 数值 R、IR drop 或 EM 验证结论。
+- 未后仿，因此没有新的 GBW/相位裕度结论。后仿时请从 layout_OPT_MILLER3 提取或使用下面匹配的 PEX，原 calibre/ADE 并未切换到新版本。
+
+服务器检查目录：/home/hyjiang/ota_opt_20261124/
+GDS：miller3/exports/layout.gds
+DRC：miller3_drc/；LVS：miller3_lvs/；PEX：miller3_pex/
+详细 PEX 主文件：miller3_pex/OTA_NOISE_CC.pex.sp
+同目录必须同时保留 OTA_NOISE_CC.pex.sp.pex、OTA_NOISE_CC.pex.sp.OTA_NOISE_CC.pxi。
+本版 PEX 端口顺序：AVDD AVSS VOUT CAL_N VIpb1 VINN VINP CAL_P
+GDS SHA256：a1e4ce5fe9e51664cc6af9623fafcbc677c08336b505fd6829672137e257e676
+本地预览：miller3.png；完整数值与来源指纹见 miller3_delivery_manifest.json。

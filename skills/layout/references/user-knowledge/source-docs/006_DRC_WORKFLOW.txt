@@ -1,0 +1,161 @@
+SST differential driver: verified native stream-out and Calibre CLI DRC
+Updated 2026-11-23 from actual baseline_engine through final route6_engine runs.
+
+This workflow has executed the complete configured foundry deck, 2724 RuleChecks.
+Final route6 generated 2 stored hierarchical results (2 expanded results):
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1: 1 (1)
+  DIODMY_L:WARNING:                          1 (1)
+All other 2722 checks have zero results. These two original global reminders
+remain in the actual results database and match the baseline descriptions and
+counts. No rule was suppressed, no waiver added, and no deck/process switch was
+changed for this task. This is zero non-warning DRC results, not a claim of zero
+warnings or complete chip signoff. Engine runtime diagnostics remain separately
+recorded in the summary and final report.
+
+The voltage reminder records the original USE_IO_VOLTAGE_ON_CORE_TO_IO_NET-off
+configuration; mixed IO/core nets without voltage markers use core-voltage
+spacing rules. The DIODMY_L reminder concerns coverage of any low-leakage-sensitive
+diode cells, if present. Neither global reminder has been disabled or waived.
+The final evidence and audit are in analysis/final_drc_report.json; concise
+Chinese handoff entries are in analysis/final_drc_handoff.txt.
+
+VERIFIED CONFIGURATION
+
+Project:
+  /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U
+Task run root:
+  /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst_route_20261123
+OA design:
+  USB_TX_HW/SST_DIFF_GROUPS/layout_routed_dense
+Preserved original layout:
+  USB_TX_HW/SST_DIFF_GROUPS/layout_diff_compact
+Calibre executable:
+  /home/fwtop/apps/CadenceIC618/mentor/aoj_cal_2022.2_38.20/bin/calibre
+Original foundry deck:
+  <Project>/calibre_1p9m/drc_rule/CLN28HP_9M_6X1Z1U_002.23a_IP_LEVEL.encrypt
+Local byte-exact original deck snapshot:
+  server/foundry_original.encrypt
+  SHA256 c742e1dae8853ef873d187f62514a5b8d622f0b28fbf972913fc6c21e46e0349
+
+LICENSE ENVIRONMENT
+
+The existing working MGLS_LICENSE_FILE was found in the user's active process
+configuration. Use that existing configuration for this legitimate CLI engine:
+
+  export MGLS_LICENSE_FILE=/home/fwtop/apps/CadenceIC618/mentor/aoj_cal_2022.2_38.20/license/license.dat
+
+No license file was created, altered or bypassed. No password is recorded here.
+Use the existing project environment for strmout and OA/PDK resolution.
+
+1. SAVE AND EXPORT THE EXACT LAYOUT SNAPSHOT
+
+Save layout_routed_dense before export. Keep each iteration in a fresh directory.
+The exports/cds.lib includes the existing project's cds.lib. Run native strmout
+from that exports directory; the actual successful command is:
+
+  strmout -library USB_TX_HW \
+    -strmFile <TaskRoot>/<iteration>/exports/layout.gds \
+    -runDir <TaskRoot>/<iteration>/exports/ \
+    -topCell SST_DIFF_GROUPS -view layout_routed_dense \
+    -logFile PIPO.LOG.SST_DIFF_GROUPS \
+    -summaryFile PIPO.SUM.SST_DIFF_GROUPS \
+    -convertPin geometry -convertPcellPin geometry -case preserve
+
+For the baseline only, use view layout_diff_compact. The project-installed
+OA/PDK mapping is used; do not invent a layer map. Inspect export.log and the
+PIPO log/summary, require no export errors and a nonempty layout.gds, and retain
+all reported warnings with the snapshot. The initial export had 0 errors and
+1 warning; an export warning is not a foundry DRC waiver.
+
+The generated output/drc_runs/<iteration>/export.sh implements this native
+export, refuses to overwrite an existing GDS, and checks the resulting file.
+The sibling legacy run_drc.sh is NOT the verified DRC route; use step 3 below.
+
+2. CREATE AN AUDITED STANDALONE DECK COPY
+
+Local command, using a fresh label for every run:
+
+  node sst_route_work/scripts/make_drc_engine.js <iteration>_engine <iteration>
+
+Example:
+
+  node sst_route_work/scripts/make_drc_engine.js route4_engine route4
+
+This produces output/drc_runs/<iteration>_engine/ containing:
+  foundry_run.encrypt, run_drc_engine.sh, manifest.json, deck_audit.json
+
+Only five existing public I/O directives are targeted. Four change; SYSTEM was
+already GDSII and remains identical:
+  LAYOUT SYSTEM           GDSII (unchanged)
+  LAYOUT PATH             the exact new exported GDS
+  LAYOUT PRIMARY          SST_DIFF_GROUPS
+  DRC RESULTS DATABASE    fresh absolute results path, ASCII
+  DRC SUMMARY REPORT      fresh absolute summary path, REPLACE
+
+The byte-oriented generator verifies that all other bytes are identical, all
+9 encrypted blocks have unchanged SHA256 hashes, and the original deck remains
+unchanged. Process switches, rule bodies, thresholds, checks, exclusions and
+foundry configuration are not edited. Inspect deck_audit.json before upload.
+Upload the standalone copy and script to the exact paths in manifest.json.
+
+An INCLUDE wrapper with extra LAYOUT PRIMARY failed with SPC1 (duplicate
+singleton directive), because the original deck already contains that control.
+Do not use that wrapper or append duplicate input/output controls.
+
+3. RUN THE ACTUAL COMMAND-LINE ENGINE
+
+With MGLS_LICENSE_FILE set as above, the verified command is:
+
+  env -u MGC_CALIBRE_LAYOUT_SERVER -u MGC_CALIBRE_SCHEMATIC_SERVER \
+    /home/fwtop/apps/CadenceIC618/mentor/aoj_cal_2022.2_38.20/bin/calibre \
+    -drc -hier <TaskRoot>/<iteration>_engine/foundry_run.encrypt
+
+Normally invoke the generated script (it inherits MGLS_LICENSE_FILE):
+
+  /bin/sh <TaskRoot>/<iteration>_engine/run_drc_engine.sh
+
+The script checks the input GDS and refuses to overwrite run.log. It invokes
+the native CLI engine directly, with no interactive front end. The earlier
+"-gui -drc -runset ... -batch" attempt FAILED to license Calibre Interactive
+(server/baseline_status.txt); it is not a proven or recommended task workflow.
+
+4. VERIFY RESULTS, PRESERVE EVERY RULE AND ITERATE
+
+Inspect the exact files named by the engine manifest:
+  <iteration>/exports/export.log and PIPO.LOG.SST_DIFF_GROUPS
+  <iteration>_engine/run.log
+  <iteration>_engine/SST_DIFF_GROUPS.drc.summary
+  <iteration>_engine/SST_DIFF_GROUPS.drc.results
+  local output/drc_runs/<iteration>_engine/deck_audit.json
+
+Verify the summary's Layout Path(s), top cell and Calibre version, successful
+completion, and "TOTAL DRC RuleChecks Executed: 2724". Preserve and report all
+nonzero checks, deck/configuration warnings and runtime warnings. Do not remove
+or waive rules to obtain a clean count. Density/antenna/tap checks, if selected
+by the unmodified configured deck, remain included like every other check.
+
+Calibre prints counts as stored (expanded). The first number counts geometry
+stored in the hierarchical error database; the parenthesized number includes
+its repeated instance occurrences. A hierarchy/promotion change can alter the
+stored number without changing physical failures. Expanded results can also
+contain coincident markers from different reused masters; they are not always
+unique physical locations. Use both counts and inspect actual marker geometry.
+ASCII database coordinates in these runs have scale 1000 per micrometre.
+
+Local parser after downloading the summary and ASCII results to server/:
+
+  node sst_route_work/scripts/parse_drc.js baseline_engine route6_engine
+  node sst_route_work/scripts/write_final_drc_report.js
+
+The parser reconciles every stored marker and total, and writes
+analysis/drc_comparison.json. Its historical_baseline_route1_findings section
+describes baseline/route1 only; per-dataset rule counts, check text and representative
+geometry describe the actual named runs. Use the candidate's actual rules for
+current status. The final-report script reconciles all 2724 rule entries and
+independently verifies the final deck hashes, all 9 encrypted blocks, and all
+untargeted bytes. Additional route3 via-to-route matches are saved in
+analysis/route3_via_marker_matches.json.
+
+The 2724-check completion verifies the present foundry-deck configuration. It
+does not establish LVS, extraction, timing, or chip-level signoff. Report any
+remaining failures explicitly and rerun this same complete deck after fixes.

@@ -1,0 +1,175 @@
+{
+  "status": "REQUESTED_TSPC_AND_DIV5_NATIVE_GEOMETRY_CONNECTIVITY_PASS_WITH_NATIVE_PROCESS_REMINDERS",
+  "leafs": {
+    "x4_v6": {
+      "layout": {
+        "library": "USB_TX_HW",
+        "cell": "TSPC_lvt_X4_DQ",
+        "view": "layout_LVS"
+      },
+      "status": "PASS_CONNECTIVITY_GEOMETRY_PROCESS_REMINDERS_RETAINED",
+      "drc_checks": 2724,
+      "geometric_drc_errors": 0,
+      "retained_drc_reminders": {
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+        },
+        "DIODMY_L:WARNING": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+        }
+      },
+      "lvs": "CORRECT",
+      "erc_checks": 35,
+      "erc_errors": 0,
+      "source_ports": [
+        "CP",
+        "D",
+        "DVDD",
+        "DVSS",
+        "Q",
+        "QN",
+        "RESET"
+      ],
+      "source_semantic_sha256": "0940fb68cfda5653f431e29d6e85318f2fbee95bb59a4cab267709708fe82fcd",
+      "maximum_metal": 3,
+      "gds_sha256": "b77ec4e39f50297d887bf9e5f82bc4a3fd25f30ee0e22ac9f2d1cfb66f9206ba",
+      "evidence": {
+        "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\x4_v6_validation.json": "6eef5d2dd28dcc539693a2878dcf5be50b1fe558b00e4b28181bbc114a9d447e",
+        "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\x4_v6_layer_policy.json": "2fe0c95dd5273af8ae564391c1581a1b777bf03cf3fe1ceb28c29f9c65d05460"
+      }
+    },
+    "x8_v2": {
+      "layout": {
+        "library": "USB_TX_HW",
+        "cell": "TSPC_lvt_X8_DQ",
+        "view": "layout_LVS"
+      },
+      "status": "PASS_CONNECTIVITY_GEOMETRY_PROCESS_REMINDERS_RETAINED",
+      "drc_checks": 2724,
+      "geometric_drc_errors": 0,
+      "retained_drc_reminders": {
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+        },
+        "DIODMY_L:WARNING": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+        }
+      },
+      "lvs": "CORRECT",
+      "erc_checks": 35,
+      "erc_errors": 0,
+      "source_ports": [
+        "CP",
+        "D",
+        "DVDD",
+        "DVSS",
+        "Q",
+        "QN",
+        "RESET"
+      ],
+      "source_semantic_sha256": "9a31ea35994640af508c87195e32326061ffff0b8babea2ca84b14a2391cda5e",
+      "maximum_metal": 3,
+      "gds_sha256": "decdfb5592a5e36bd5d184897c92e07b9e088210ea709bcd47a4a47ecc603116",
+      "evidence": {
+        "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\x8_v2_validation.json": "354700fdefa7c0b370d791254d33a6fd20af177f7fe3bb9aa2d4a618773d91ae",
+        "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\x8_v2_layer_policy.json": "5fe9346a74f8aaf17df29932fdcedee1f26084fb2ce63eefd41a2399374ade8b"
+      }
+    },
+    "nor_v2": {
+      "layout": {
+        "library": "USB_TX_HW",
+        "cell": "NORX4_lvt",
+        "view": "layout_LVS_TSPC"
+      },
+      "status": "PASS_CONNECTIVITY_GEOMETRY_PROCESS_REMINDERS_RETAINED",
+      "drc_checks": 2724,
+      "geometric_drc_errors": 0,
+      "retained_drc_reminders": {
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+        },
+        "DIODMY_L:WARNING": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+        }
+      },
+      "lvs": "CORRECT",
+      "erc_checks": 35,
+      "erc_errors": 0,
+      "source_ports": [
+        "A",
+        "B",
+        "DVDD",
+        "DVSS",
+        "Y"
+      ],
+      "source_semantic_sha256": "494c795b7208f46749b342640f3a0dde4f570150167f786ea2deecab35b8ba61",
+      "maximum_metal": 2,
+      "gds_sha256": "72a09e035647893648dd68a07b0af1b0da45f4b9e80a67e42104e4e629c1f242",
+      "evidence": {
+        "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\nor_v2_validation.json": "226d540f71b46e5ba8cc75061864199d31544df90ea05e1333289a584e532320",
+        "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\nor_v2_layer_policy.json": "e99872fd7f6ad72ae34c05b3b6a4d502781f9b3ae28990175fbb6ee2b7667001"
+      }
+    }
+  },
+  "original_oa_protection": {
+    "files": 13,
+    "status": "PASS",
+    "evidence": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\server\\protected_after.json"
+  },
+  "pdk_rules_waived_or_disabled": false,
+  "layout_or_schematic_mutations_by_pv_flow": false,
+  "simulation_or_pex_performed": false,
+  "scope": "TSPC_lvt_X4_DQ, TSPC_lvt_X8_DQ, div5_TSPC and required NORX4_lvt layout; native DRC/LVS/ERC and actual hierarchical metal policy.",
+  "parent_div5": {
+    "layout": {
+      "library": "USB_TX_HW",
+      "cell": "div5_TSPC",
+      "view": "layout_LVS"
+    },
+    "status": "PASS_CONNECTIVITY_GEOMETRY_PROCESS_REMINDERS_RETAINED",
+    "drc_checks": 2724,
+    "geometric_drc_errors": 0,
+    "retained_drc_reminders": {
+      "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+        "stored": 1,
+        "expanded": 1,
+        "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+      },
+      "DIODMY_L:WARNING": {
+        "stored": 1,
+        "expanded": 1,
+        "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+      }
+    },
+    "lvs": "CORRECT",
+    "erc_checks": 35,
+    "erc_errors": 0,
+    "source_ports": [
+      "CLKIN",
+      "CLKOUT",
+      "GND",
+      "RESET",
+      "VDD"
+    ],
+    "source_semantic_sha256": "add499b619b4f0127d106fd33859d535e3712df099b29760ee4adfb8c73cc0b3",
+    "maximum_metal": 5,
+    "gds_sha256": "85f754361b4622dcb78b204384a48699199fb7b8911f99f30c4164426a9c7a91",
+    "evidence": {
+      "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\div5_v3_validation.json": "a5f651cbf73efe7ba4f60bf7f8e42813ea5cd92631180b34fa26f0314e0dbb27",
+      "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\div5_v3_layer_policy.json": "7acae4a236309dc75e7037cc8281e4ea346b2e21dc5a311c3b366412a5e92cda"
+    }
+  },
+  "functional_timing_simulation_performed": false
+}

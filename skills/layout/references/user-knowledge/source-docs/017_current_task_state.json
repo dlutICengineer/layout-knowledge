@@ -1,0 +1,308 @@
+{
+  "active": "Completed authorized m9 SAR variant and native verification; no circuit post-simulation performed. Any future deletion requires explicit prior user confirmation.",
+  "background_only": true,
+  "no_gui_or_computer_use": true,
+  "queued_after_current": {
+    "library": "SAR_4bit_2G_1p9m_hyj",
+    "new_cell": "SAR_ADC_5B_POST_SIM",
+    "copy_cdac_hierarchy": true,
+    "change_in_new_copy_only": "SDAC_SW5b C8 (cfmom_2t VIN-GND) m=12 to m=9, both halves",
+    "new_layout": "More compact, strict symmetry, complete dummy capacitors and MPP guard ring, M6 horizontal / M7 vertical power kept within devices, signals M5 and below, dual or larger vias, native DRC/LVS pass",
+    "post_layout_simulation": false,
+    "status": "complete"
+  },
+  "calibreview": {
+    "persistent_config_installed": true,
+    "native_import_test": "calview18: generation 0 warnings 0 errors; 1386 physical + 66004 parasitics all values/connections audited",
+    "active_existing_gui_session_profile_loaded": false,
+    "note": "Do not claim existing GUI session activated; user forbids GUI use. Profile loaded at future project startup. Current session activation through documented backend remains unverified."
+  },
+  "current_dense_candidate": "CODEX_AC_20261126/SAR_ADC5_DENSE28/layout",
+  "cap_per_half": {
+    "functional": 27,
+    "dummy": 28,
+    "functional_groups": {
+      "GND": 12,
+      "PA1": 8,
+      "PA2": 4,
+      "PA3": 2,
+      "PA4": 1
+    }
+  },
+  "progress": "New SAR_ADC_5B_POST_SIM schematic/symbol/layout published in SAR_4bit_2G_1p9m_hyj. Independent CDAC hierarchy uses C8 m9, 28 outer plus 3 internal grounded dummy per half. Native ac_postpublished47_sar LVS CORRECT; geometric DRC0 and ERC0; two native process reminders retained without disabling rules. 1614 pre-existing OA views byte unchanged. Prior m12 SAR and ADC1_CODE_DIGITAL completed and preserved. No files, views or modules deleted.",
+  "completed_current_sar": {
+    "library": "SAR_4bit_2G_1p9m_hyj",
+    "cell": "SAR_ADC4b_ch1_5b_400M",
+    "layout": "layout",
+    "schematic": "schematic",
+    "pv": "ac_published36_sar",
+    "lvs": "CORRECT",
+    "geometric_drc": 0,
+    "erc": 0,
+    "area_um2": 898.3275,
+    "reduction_percent": 19.91621011923945,
+    "bbox": [
+      [
+        -18.075,
+        -6.525
+      ],
+      [
+        18.075,
+        18.325
+      ]
+    ],
+    "functional_m": 12,
+    "full_perimeter_dummy_per_half": 28,
+    "backup": "/home/hyjiang/compact_digital_20261125/ac_before_dense36_publish",
+    "unmodified_other_views": 1606,
+    "layout_sha256": "f1db88c155e493b2347bf72542d9e990e6376f03af6a9fcddbed43fe8adde97d8",
+    "schematic_sha256": "15e1ff8acd02c24ac80be0202d0c60b99ff8f6fa07365fd144257c5e1b4aa3941"
+  },
+  "deletion_constraint": {
+    "user_instruction": "删除任何文件或 cell/view 前必须先询问；仅可考虑清理本任务中间态和紧邻的上一版本；绝不删除其他电路模块。",
+    "must_ask_before_deleting_any_file_or_cell_view": true,
+    "allowed_cleanup_only_after_confirmation": "Only this task intermediate states and the immediately preceding version.",
+    "never_delete_other_circuit_modules": true,
+    "preserve_existing_originals_and_backups": true,
+    "normal_authorized_layout_geometry_edits": "Local shape/via/instance-terminal edits within the new task-owned candidate remain part of authorized layout work; this does not authorize deleting files, views, or modules.",
+    "ssh_runner": "Use compact_work/reliability/run_steps_preserve.py; failed SFTP transfer temporaries are retained."
+  },
+  "new_post_candidate": {
+    "library": "CODEX_AC_20261126",
+    "cell": "SAR_ADC5_POST39",
+    "view": "layout",
+    "stage": "ac_sar_post46",
+    "official_target": "SAR_4bit_2G_1p9m_hyj/SAR_ADC_5B_POST_SIM/layout",
+    "official_layout_created": true,
+    "source_hierarchy": [
+      "SAR_ADC_5B_POST_SIM",
+      "SDAC_5b_POST_SIM",
+      "SDAC_SW5b_POST_SIM"
+    ],
+    "functional_m": 9,
+    "cdac_pv": "ac_post38_sdac",
+    "functional_caps_per_half": 24,
+    "outer_dummy_per_half": 28,
+    "inner_dummy_per_half": 3,
+    "full_top_pv_passed": true,
+    "last_full_lvs": "ac_postpublished47_sar CORRECT",
+    "last_erc": 0,
+    "last_geometric_drc": 0
+  },
+  "post44_tools": {
+    "audit": "audit_post_pv.py ac_post44_sar",
+    "geometry_audit": "audit_post_native.py ac_sar_post44",
+    "pv_steps": "post44_all_steps.json",
+    "repair_commit": "prepare_post44_commit.py",
+    "remote_candidate": "CODEX_AC_20261126/SAR_ADC5_POST39/layout",
+    "last_nodes": "sar_post42_nodes.json",
+    "last_route_config": "sar_post42_route.json",
+    "completed_routes": "sar_post42_routes.json"
+  },
+  "completed_new_post_sar": {
+    "status": "COMPLETED_NATIVE_LVS_AND_GEOMETRIC_DRC_PASS_PROCESS_REMINDERS_RETAINED",
+    "library": "SAR_4bit_2G_1p9m_hyj",
+    "top_cell": "SAR_ADC_5B_POST_SIM",
+    "top_views": [
+      "schematic",
+      "symbol",
+      "layout"
+    ],
+    "independent_cdac_source_cells": [
+      "SDAC_5b_POST_SIM",
+      "SDAC_SW5b_POST_SIM"
+    ],
+    "cdac_C8_m": 9,
+    "original_cdac_C8_m": 12,
+    "functional_caps_per_half": 24,
+    "dummy_caps_per_half": {
+      "perimeter": 28,
+      "internal": 3,
+      "both_plates": "GND",
+      "included_in_schematic": true
+    },
+    "physical_bbox_um": [
+      [
+        -17.925,
+        -6.525
+      ],
+      [
+        17.925,
+        18.325
+      ]
+    ],
+    "physical_area_um2": 890.8725000000001,
+    "comparison": {
+      "original_initial_area_um2": 1121.7345,
+      "reduction_vs_initial_percent": 20.580805885884757,
+      "completed_m12_area_um2": 898.3275,
+      "additional_reduction_vs_completed_m12_percent": 0.8298755186721962
+    },
+    "native_pv_label": "ac_postpublished47_sar",
+    "lvs": "CORRECT",
+    "geometric_drc_count": 0,
+    "erc_count": 0,
+    "native_drc_process_reminders": {
+      "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+        "stored": 1,
+        "expanded": 1,
+        "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+      },
+      "DIODMY_L:WARNING": {
+        "stored": 1,
+        "expanded": 1,
+        "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+      }
+    },
+    "lvs_report_warnings": [
+      "Ambiguity points were found and resolved arbitrarily.",
+      "Unbalanced smashed mosfets were matched."
+    ],
+    "foundry_rules_disabled_or_waived": false,
+    "layout_audit": {
+      "prefix": "ac_sar_post_published47",
+      "guard_count": 45,
+      "guard_gap_violations": [],
+      "root_single_cut_vias": [],
+      "masters": [
+        {
+          "master": [
+            "tsmcN28",
+            "nch_ulvt_mac",
+            "layout"
+          ],
+          "count": 179
+        },
+        {
+          "master": [
+            "tsmcN28",
+            "pch_ulvt_mac",
+            "layout"
+          ],
+          "count": 174
+        },
+        {
+          "master": [
+            "tsmcN28",
+            "pch_lvt_mac",
+            "layout"
+          ],
+          "count": 37
+        },
+        {
+          "master": [
+            "tsmcN28",
+            "nch_lvt_mac",
+            "layout"
+          ],
+          "count": 39
+        },
+        {
+          "master": [
+            "SAR_4bit_2G_1p9m_hyj",
+            "dummy_OD_PO",
+            "layout"
+          ],
+          "count": 6
+        },
+        {
+          "master": [
+            "tcbn28hpcplusbwp30p140",
+            "DFCND4BWP30P140",
+            "layout"
+          ],
+          "count": 5
+        },
+        {
+          "master": [
+            "tsmcN28",
+            "nch_mac",
+            "layout"
+          ],
+          "count": 7
+        },
+        {
+          "master": [
+            "tsmcN28",
+            "pch_mac",
+            "layout"
+          ],
+          "count": 1
+        },
+        {
+          "master": [
+            "tsmcN28",
+            "cfmom_2t",
+            "layout"
+          ],
+          "count": 114
+        }
+      ],
+      "bbox": [
+        [
+          -17.925,
+          -6.525
+        ],
+        [
+          17.925,
+          18.325
+        ]
+      ],
+      "area_um2": 890.8725000000001,
+      "reduction_percent": 20.580805885884757,
+      "analog": [
+        {
+          "right": "VPP",
+          "left": "VPN",
+          "mirror_diff_um2": {}
+        },
+        {
+          "right": "VIP",
+          "left": "VIN",
+          "mirror_diff_um2": {}
+        },
+        {
+          "right": "Vinp_osComp",
+          "left": "Vinn_osComp",
+          "mirror_diff_um2": {}
+        },
+        {
+          "right": "op2",
+          "left": "on2",
+          "mirror_diff_um2": {
+            "M4": 0.5159
+          }
+        },
+        {
+          "right": "VCM",
+          "left": "VCM",
+          "mirror_diff_um2": {}
+        },
+        {
+          "right": "VREFP",
+          "left": "VREFP",
+          "mirror_diff_um2": {}
+        },
+        {
+          "right": "VREFN",
+          "left": "VREFN",
+          "mirror_diff_um2": {}
+        }
+      ],
+      "high_nonpower": []
+    },
+    "symmetry_scope": "Matched input, sampling, compensation input and reference routing geometrically mirrored. Original comparator cross-coupled op2/on2 M4 topology retained; do not claim every internal polygon mirrors exactly.",
+    "circuit_post_simulation_performed": false,
+    "deletion_performed": false,
+    "existing_originals_and_backups_preserved": true,
+    "publication_isolation": {
+      "unchanged_preexisting_oa": 1614,
+      "changed_existing": [],
+      "new_layout": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/SAR_4bit_2G_1p9m_hyj/SAR_ADC_5B_POST_SIM/layout/layout.oa",
+      "new_layout_sha256": "bcfce0c26e26ee1eed2ca460bcf61ed16e77fd8e979d6e979494002467a96e12",
+      "backup": "/home/hyjiang/compact_digital_20261125/ac_before_post47_publish"
+    },
+    "validation_report": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\ac_postpublished47_sar_validation.json",
+    "geometry_report": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\adc_compact_sar\\ac_sar_post_published47_audit.json"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "top_bbox": [
+    [
+      -16.88,
+      -9.87
+    ],
+    [
+      16.88,
+      27.43
+    ]
+  ],
+  "comparator_before_bbox": [
+    [
+      -3.165,
+      -1.175
+    ],
+    [
+      3.165,
+      3.575
+    ]
+  ],
+  "comparator_after_bbox": [
+    [
+      -3.165,
+      -1.175
+    ],
+    [
+      3.165,
+      3.225
+    ]
+  ],
+  "top_instances": 44,
+  "primitive_top_instances": [],
+  "hierarchical_references": {
+    "I90": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "SDAC_4b",
+      "layout_LVS"
+    ],
+    "I257": [
+      "USB_TX_HW",
+      "INVX64_lvt",
+      "layout_LVS"
+    ],
+    "I174": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_4X",
+      "layout_LVS"
+    ],
+    "I54": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_4X",
+      "layout_LVS"
+    ],
+    "I68": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_4X",
+      "layout_LVS"
+    ],
+    "I11": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "asclk_dylogic3_CI1st_2G",
+      "layout_LVS"
+    ],
+    "I91": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "Fivth_stg_cdac_btsw",
+      "layout_LVS"
+    ],
+    "I183": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "Fivth_stg_cdac_btsw",
+      "layout_LVS"
+    ],
+    "I82<4>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "SAR_DYN_BITLOGIC_V3",
+      "layout_LVS"
+    ],
+    "I1<3>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "SAR_DYN_BITLOGIC_V3",
+      "layout_LVS"
+    ],
+    "I1<2>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "SAR_DYN_BITLOGIC_V3",
+      "layout_LVS"
+    ],
+    "I1<1>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "SAR_DYN_BITLOGIC_V3",
+      "layout_LVS"
+    ],
+    "I272<4>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "TSPC_DFF_14B_FICSJIANG_LAYOUT1",
+      "layout_LVS"
+    ],
+    "I28<4>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "TSPC_DFF_14B_FICSJIANG_LAYOUT1",
+      "layout_LVS"
+    ],
+    "I272<3>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "TSPC_DFF_14B_FICSJIANG_LAYOUT1",
+      "layout_LVS"
+    ],
+    "I28<3>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "TSPC_DFF_14B_FICSJIANG_LAYOUT1",
+      "layout_LVS"
+    ],
+    "I272<2>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "TSPC_DFF_14B_FICSJIANG_LAYOUT1",
+      "layout_LVS"
+    ],
+    "I28<2>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "TSPC_DFF_14B_FICSJIANG_LAYOUT1",
+      "layout_LVS"
+    ],
+    "I272<1>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "TSPC_DFF_14B_FICSJIANG_LAYOUT1",
+      "layout_LVS"
+    ],
+    "I28<1>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "TSPC_DFF_14B_FICSJIANG_LAYOUT1",
+      "layout_LVS"
+    ],
+    "I277": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_tunable_1X",
+      "layout_LVS"
+    ],
+    "I21": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_tunable_1X",
+      "layout_LVS"
+    ],
+    "I175": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_tunable_1X",
+      "layout_LVS"
+    ],
+    "I176": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_tunable_1X",
+      "layout_LVS"
+    ],
+    "I221": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_tunable_1X",
+      "layout_LVS"
+    ],
+    "I220": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_tunable_1X",
+      "layout_LVS"
+    ],
+    "I60": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "nor_CLK_SmallW_2X",
+      "layout_LVS"
+    ],
+    "I114": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "nor_CLK_SmallW_2X",
+      "layout_LVS"
+    ],
+    "I301": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_6X",
+      "layout_LVS"
+    ],
+    "I34": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_6X",
+      "layout_LVS"
+    ],
+    "I173": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_2X",
+      "layout_LVS"
+    ],
+    "I299": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_2X",
+      "layout_LVS"
+    ],
+    "I132": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_2X",
+      "layout_LVS"
+    ],
+    "I123": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "nand_CLK_SmallW_2X",
+      "layout_LVS"
+    ],
+    "I124": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "nand_CLK_SmallW_2X",
+      "layout_LVS"
+    ],
+    "I120": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "nand_CLK_SmallW_2X",
+      "layout_LVS"
+    ],
+    "I274": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INV_CLK_1X",
+      "layout_LVS"
+    ],
+    "I128<1>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "nor_CLK_SmallW_1X",
+      "layout_LVS"
+    ],
+    "I128<2>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "nor_CLK_SmallW_1X",
+      "layout_LVS"
+    ],
+    "I128<3>": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "nor_CLK_SmallW_1X",
+      "layout_LVS"
+    ],
+    "I203": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "NANDX8_lvt",
+      "layout_LVS"
+    ],
+    "I254": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INVX16_lvt",
+      "layout_LVS"
+    ],
+    "I256": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "INVX32_lvt",
+      "layout_LVS"
+    ],
+    "I2": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "StrongARM2_bk",
+      "layout_LVS"
+    ]
+  },
+  "top_single_cut": [],
+  "comparator_single_metal_cut": [],
+  "comparator_poly_contacts": 80,
+  "top_mirror_metal_area_difference": {
+    "VPP/VPN": {
+      "M1": 0.0,
+      "M2": 0.0,
+      "M3": 0.0,
+      "M4": 0.0,
+      "M5": 0.0
+    },
+    "on2/op2": {
+      "M1": 0.0,
+      "M2": 0.0,
+      "M3": 0.0,
+      "M4": 0.0,
+      "M5": 0.0
+    }
+  },
+  "gate_OD_edge_to_nearest_contact_center_um": {
+    "M3": {
+      "before": 0.185,
+      "after": 0.145,
+      "reduction_percent": 21.62
+    },
+    "M2": {
+      "before": 0.185,
+      "after": 0.145,
+      "reduction_percent": 21.62
+    },
+    "M4": {
+      "before": 0.135,
+      "after": 0.125,
+      "reduction_percent": 7.41
+    },
+    "M12": {
+      "before": 0.185,
+      "after": 0.145,
+      "reduction_percent": 21.62
+    },
+    "M8": {
+      "before": 0.185,
+      "after": 0.145,
+      "reduction_percent": 21.62
+    },
+    "M28": {
+      "before": 0.185,
+      "after": 0.115,
+      "reduction_percent": 37.84
+    },
+    "M27": {
+      "before": 0.185,
+      "after": 0.115,
+      "reduction_percent": 37.84
+    },
+    "M24": {
+      "before": 0.285,
+      "after": 0.105,
+      "reduction_percent": 63.16
+    },
+    "M23": {
+      "before": 0.285,
+      "after": 0.105,
+      "reduction_percent": 63.16
+    },
+    "M5": {
+      "before": 0.285,
+      "after": 0.105,
+      "reduction_percent": 63.16
+    },
+    "M6": {
+      "before": 0.285,
+      "after": 0.105,
+      "reduction_percent": 63.16
+    },
+    "M1": {
+      "before": 0.285,
+      "after": 0.105,
+      "reduction_percent": 63.16
+    },
+    "M0": {
+      "before": 0.285,
+      "after": 0.105,
+      "reduction_percent": 63.16
+    }
+  }
+}

@@ -1,0 +1,51 @@
+CP counter / 5-bit comparator delivery — 2026-11-29
+
+正式视图（USB_TX_HW）：
+  CP_idea_5b_counter/layout
+  CP_idea_5b_counter/calibre
+  5_bits_comparator/layout
+  5_bits_comparator/calibre
+
+更新到用户本次修改后的 schematic；再次导出的 CDL 与验证源一致。
+CP counter 中 I2570 已恢复为对 USB_TX_HW/5_bits_comparator/layout 的层级调用。
+保持总体布局，局部调整脉冲源位置、反相器链和窄引脚双孔接入。
+两个 D 输入标签：I31/D = A_GREATER_D；I28/D = B_GREATER_D。
+独立比较器提参中的节点同名；counter 的平坦 calibre 中对应 XI2570_A_GREATER_D、XI2570_B_GREATER_D。
+
+验证：
+  两个模块 LVS 均 CORRECT。
+  两个模块几何 DRC 违规均为 0。
+  各有 2 项 deck 提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。
+  正式输出 GDS 与已经验证的候选 GDS 的逐层多边形完全一致。
+  两个正式 calibre 视图生成 Spectre 网表：0 errors、0 warnings。
+  比较器 18,235 实例，counter 146,851 实例（包含寄生 R/C），
+  导入后的模型、数值参数、器件/寄生端点全部与 Calibre 原始提参文件核对一致。
+  counter 中 12 个非 30 nm MOS 的导入默认长度已按提参文件修正为原本的 40/60 nm。
+
+寄生对比（原版本 -> 本版，fF）：
+  pair_pulse:       Cground 0.4845 -> 0.07573; CC 5.7336 -> 0.86420;
+                   Cground + sum(CC) 6.2181 -> 0.93993，减少 84.88%。
+  A_GREATER_D:      Cground + sum(CC) 2.3924 -> 1.5858，减少 33.72%。
+  B_GREATER_D:      Cground + sum(CC) 6.2433 -> 2.5752，减少 58.75%。
+
+pair_pulse 同端点等效寄生电阻（用导纳矩阵求解）：
+  I2610/U7 的输出 MOS 漏端 -> I2/MM3 栅端：918.7–927.1 ohm -> 664.4–672.7 ohm。
+  I2610/U7 的输出 MOS 漏端 -> I2/MM4 栅端：1202.1–1210.5 ohm -> 947.9–956.2 ohm。
+  相同支路约减少 254 ohm；含 gate poly、接触和金属布线，不含 MOS 通道 Ron。
+  不应把该数值解读为纯金属串联电阻，或将分布网络全部电阻直接相加。
+
+说明：
+  Cground + sum(CC) 是统一比较口径，不是指定开关活动下的 Miller 等效电容；
+  不包含 MOS 模型内在电容，不应用本表电容再次外挂到完整 PEX 仿真上。
+  这些为 nominal/typical 提参结果，不是 -20C/855mV 下完整时序验证。
+  未执行后仿真，不能由 DRC/LVS 保证 A_greater/B_greater 瞬态双高已消失。
+  B_GREATER_D 还驱动上游 NOR，负载拓扑与 A_GREATER_D 不同，不应为了数值相等补电容。
+  counter 的 Calibre 导入日志有 20 条 FDI3034 定位提示，来自标准单元无晶体管级 schematic 的回标定位；
+  未压制这些提示。数值参数和全部端点核对一致，Spectre 网表生成已零错误、零告警。
+  xRC 日志还包含原工艺规则的映射、弃用语法及 nominal 厚度提示，提取错误为 0。
+
+备份：
+  /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/cp_cmp_update_20261129/delivery/before_install.tar.gz
+验证和提参：
+  同任务目录 final_comparator_pv、verified_counter_pv、delivery。
+未删除任何旧电路、库或视图。

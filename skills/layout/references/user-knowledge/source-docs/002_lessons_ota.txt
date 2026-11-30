@@ -1,0 +1,18 @@
+OTA_NOISE_CC 本次操作教训（2026-11-24）
+
+1. 先复制新 layout view，再修改；默认 schematic、layout、calibre 及用户 ADE history 均不可覆盖。
+2. “N/P 对称”应确认是 NMOS/PMOS 区域对齐还是 VINN/VINP 镜像。本次用户确认前者；最终保留 PMOS 区，35 个下部实例统一右移 4.915 um，主轴 x=37.115 um。
+3. MPP/ROD 护环是关联对象。直接逐图形 dbMoveFig 或修改 master path points 会自动更新子图形，导致重复平移或后续旧 bbox 匹配失效。必须先在新副本中对涉及的三个 MPP 根对象 rodUnNameShape(rodGetObj(dbId))，保留原几何，再逐图形操作。不能解除原版的关联。
+4. Attached label 会随 pin figure 自动移动。再次对 label 执行相同平移会产生双移。本次 VIpb1 和局部 AVSS label 多移 4.915 um，LVS 报 VIpb1 外部端口缺失；修复只移动这两个标签，不改金属。
+5. 路径 bbox 经宽度计算可能有浮点差异；几何身份匹配用小于 1e-6 um 的容差，同时核对类型、LPP、网络和唯一匹配。容差不能代替实际图形审计。
+6. OA net metadata 不能替代物理连通。原版 MOM 引脚、偏置网名中有陈旧属性，但真实 LVS 正确；修改/优化必须以物理提取和完整 LVS 为依据。
+7. OTA 包含 modeled MOM 电容，不能直接沿用没有 MOM 的 SST 提取脚本。必须使用已安装 PDK 的 xcell 列表，对 compact-model 内部正确划分。验证最终保留 6 个 cfmom_2t 模型，内部 net083-net034 的约 101 fF 显式重复电容消失，同时保留外部耦合。
+8. 正确本次 PEX：原规则和原 PDK xcell；PDB -rcc -xcell <PDK xcell>（不加 -full）；FMT -all -corner typical -report all（不加 -g，-g 会把耦合接地）。最终可用 baseline_boxed_pex 与 sym2_pex。raw、xcell/full、gate 探索数据不可用作最终后仿。
+9. Spectre 必须复用用户实际 64bit wrapper 和 license 环境：本次使用原 SPECTRE181 wrapper 加 -64 及 CDS_AUTO_64BIT=ALL 才复现成功；不要修改用户全局配置。32bit/错误运行环境会报 SPECTRE-209。
+10. 所有仿真在独立服务器任务目录中运行，只替换 DUT 定义并做端口顺序 wrapper。TB 其他文本用哈希证明不变，包括原负载、偏置、反馈、模型、分析及仿真选项。
+11. 用户 TB 的 VOUT2 0 dB 交点是闭环响应指标，不可称为独立 OTA 开环 GBW。分别报告 STB phaseMargin、STB 单位环路增益频率和原 VOUT2 交点。
+12. 线短不等于端口等效 R 必然下降。须以完整电阻网络求解，而不是相加电阻；compact-model 内部电容、补偿电容和互连 C/CC 分开统计。
+13. 最终审计应覆盖所有 81 个实例参数/方向/网络、各 bank 内相对位移、PCell 递归图形、顶层图形、via 真实几何、标签位置、原版复读字节一致，以及最终 GDS 对应的 LVS/DRC/PEX。
+14. 不应把最先想到的机理写成结论。SYM2 出现开环增益下降后，曾检查 LDE 与 AVSS 回流：只在诊断网表中固定原 MOS 参数仍未恢复原增益；完整 AVSS 网络求解也显示 M9 回流 R 几乎不变。两项证据均不支持把主要下降归因于 LDE 或 AVSS。诊断混合网表不能冒充真实版图后仿。
+15. 原测试台开环 VOUT 的直流点靠近低电源轨，原版约 0.16955 V，SYM2 约 0.15790 V；闭环 VOUT2 则都在约 0.444 V。比较原 TB 的开环 AC 增益与 0 dB 交越时必须说明工作点不同，同时保留实际下降数字。PM 改善不能掩盖环路单位增益频率略降。
+16. 补充局部 OD/PP/CO/M1 保护环并未恢复 SYM3 主要 MOS 的 enx/enx1/rex/sca；不要从护环外观直接推断 PDK 的 LDE 算法。局部 AVSS 回流 R 有轻微改善，是否采用仍应由真实 DRC/LVS/PEX/后仿和改动范围决定。

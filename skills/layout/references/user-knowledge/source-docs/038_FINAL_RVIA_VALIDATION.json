@@ -1,0 +1,356 @@
+{
+  "status": "PASS_NATIVE_DRC_LVS_ERC_AND_MINIMUM_TWO_METAL_VIA_CUTS_WITH_RETAINED_PROCESS_REMINDERS",
+  "cells": {
+    "ota": {
+      "layout": {
+        "library": "USB_TX_HW",
+        "cell": "OTA_NOISE_CC",
+        "view": "layout_OPT_RVIA"
+      },
+      "label": "rv1_ota",
+      "lvs": "CORRECT",
+      "geometric_drc_errors": 0,
+      "drc_checks": 2724,
+      "erc_errors": 0,
+      "erc_checks": 35,
+      "retained_process_reminders": {
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+        },
+        "DIODMY_L:WARNING": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+        }
+      },
+      "single_metal_vias": 0,
+      "metal_via_arrays_by_cut_count": {
+        "4": 107,
+        "8": 151,
+        "10": 2,
+        "16": 39,
+        "6": 17,
+        "2": 17,
+        "3": 1,
+        "9": 9,
+        "30": 6,
+        "36": 9,
+        "28": 12,
+        "24": 4,
+        "54": 1,
+        "63": 2,
+        "60": 1,
+        "70": 3,
+        "48": 45,
+        "18": 20,
+        "26": 5,
+        "32": 5
+      },
+      "maximum_metal": 7,
+      "devices_masks_ports_unchanged": true,
+      "overall_bbox_unchanged": true,
+      "source_semantics_unchanged": true,
+      "source_semantic_sha256": "2b2d73d39c67554d7495ceb91b5a891e61b0b911d8e0f812482c1690455a01fc",
+      "frozen_inputs": {
+        "label": "rv1_ota",
+        "cell": "OTA_NOISE_CC",
+        "view": "layout_OPT_RVIA",
+        "layout_oa": {
+          "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/OTA_NOISE_CC/layout_OPT_RVIA/layout.oa",
+          "sha256": "d3d33d6a36d5a61bdf3d1e6fcfdc919babbfe15703ec3dc14c8e560025e4c169",
+          "size": 394436,
+          "mtime_ns": 1795609739794532832
+        },
+        "source_oa": {
+          "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/OTA_NOISE_CC/schematic/sch.oa",
+          "sha256": "e99af5210d104dba8ef56da8bacedc2a9ad4adf42bdece96f3d583eaf95ec01b",
+          "size": 81340,
+          "mtime_ns": 1795593416700505764
+        },
+        "gds": {
+          "path": "/home/hyjiang/compact_digital_20261125/pv/rv1_ota/exports/layout.gds",
+          "sha256": "d1bfb12e23966c6e79195750e48ec2b46aba6262424b53c01d013b04820ad1a6",
+          "size": 731136,
+          "mtime_ns": 1795610192097505873
+        },
+        "cdl": {
+          "path": "/home/hyjiang/compact_digital_20261125/pv/rv1_ota/source/source.cdl",
+          "sha256": "82ad125a197c92d4c6099d43b70de748ebca835ebe8479a741ba009556694b64",
+          "size": 2334,
+          "mtime_ns": 1795610189933506002
+        }
+      },
+      "native_report_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\rv1_ota_validation.json",
+      "native_audit_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\reliability\\rv1_ota_audit.json"
+    },
+    "clk": {
+      "layout": {
+        "library": "USB_TX_HW",
+        "cell": "CLK_2G_BUF",
+        "view": "layout_LVS_RVIA"
+      },
+      "label": "rv3_clk",
+      "lvs": "CORRECT",
+      "geometric_drc_errors": 0,
+      "drc_checks": 2724,
+      "erc_errors": 0,
+      "erc_checks": 35,
+      "retained_process_reminders": {
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+        },
+        "DIODMY_L:WARNING": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+        }
+      },
+      "single_metal_vias": 0,
+      "metal_via_arrays_by_cut_count": {
+        "2": 286,
+        "3": 15,
+        "5": 6,
+        "4": 12,
+        "6": 6
+      },
+      "maximum_metal": 5,
+      "devices_masks_ports_unchanged": true,
+      "overall_bbox_unchanged": true,
+      "source_semantics_unchanged": true,
+      "source_semantic_sha256": "93ce27e1bed473f120845f5400cecb4f1b255535711de8acdf907078b73b9a28",
+      "frozen_inputs": {
+        "label": "rv3_clk",
+        "cell": "CLK_2G_BUF",
+        "view": "layout_LVS_RVIA",
+        "layout_oa": {
+          "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/CLK_2G_BUF/layout_LVS_RVIA/layout.oa",
+          "sha256": "a6641ae4cad5d3830fb4fc5efcdcac4aab144c31520a4dddbcddce638969135b",
+          "size": 165780,
+          "mtime_ns": 1795611014297456866
+        },
+        "source_oa": {
+          "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/CLK_2G_BUF/schematic/sch.oa",
+          "sha256": "5257ed8f3d34ec87fe1ad70a709a8d68420319cf16112429e1160f3fee63c3a2",
+          "size": 33308,
+          "mtime_ns": 1795594463825443351
+        },
+        "gds": {
+          "path": "/home/hyjiang/compact_digital_20261125/pv/rv3_clk/exports/layout.gds",
+          "sha256": "75c71b1d362ccaffef44cb802d82c7bcd5a6609340e7951cc61993f7226524f4",
+          "size": 180224,
+          "mtime_ns": 1795611027381456086
+        },
+        "cdl": {
+          "path": "/home/hyjiang/compact_digital_20261125/pv/rv3_clk/source/source.cdl",
+          "sha256": "6a806519eb7ded9400245e0b33b08e96c9d026d030637a3c6c786b80c868d9d1",
+          "size": 4499,
+          "mtime_ns": 1795611026185456157
+        }
+      },
+      "native_report_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\rv3_clk_validation.json",
+      "native_audit_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\reliability\\rv3_clk_audit.json"
+    },
+    "div5": {
+      "layout": {
+        "library": "USB_TX_HW",
+        "cell": "div5_TSPC",
+        "view": "layout_LVS_RVIA"
+      },
+      "label": "rv2_div5",
+      "lvs": "CORRECT",
+      "geometric_drc_errors": 0,
+      "drc_checks": 2724,
+      "erc_errors": 0,
+      "erc_checks": 35,
+      "retained_process_reminders": {
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+        },
+        "DIODMY_L:WARNING": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+        }
+      },
+      "single_metal_vias": 0,
+      "metal_via_arrays_by_cut_count": {
+        "2": 235,
+        "4": 12,
+        "5": 6,
+        "6": 6,
+        "3": 15
+      },
+      "maximum_metal": 5,
+      "devices_masks_ports_unchanged": true,
+      "overall_bbox_unchanged": true,
+      "source_semantics_unchanged": true,
+      "source_semantic_sha256": "add499b619b4f0127d106fd33859d535e3712df099b29760ee4adfb8c73cc0b3",
+      "frozen_inputs": {
+        "label": "rv2_div5",
+        "cell": "div5_TSPC",
+        "view": "layout_LVS_RVIA",
+        "layout_oa": {
+          "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/div5_TSPC/layout_LVS_RVIA/layout.oa",
+          "sha256": "2dad6eb5f8f0ebefce61acc5d987e0ae5d1abf2caeaec324f9fae7b3ee082433",
+          "size": 144428,
+          "mtime_ns": 1795610808333469142
+        },
+        "source_oa": {
+          "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/div5_TSPC/schematic/sch.oa",
+          "sha256": "dba41e2f1281576a66dabb0e97f5b588b431bd139d9b15639a77363363190fed",
+          "size": 41356,
+          "mtime_ns": 1794576323076129272
+        },
+        "gds": {
+          "path": "/home/hyjiang/compact_digital_20261125/pv/rv2_div5/exports/layout.gds",
+          "sha256": "c33018e2f2f5c42f9f28d3ec11ac7bb6e57abf147fc5fef905311c2bd33a515b",
+          "size": 141312,
+          "mtime_ns": 1795610821270468371
+        },
+        "cdl": {
+          "path": "/home/hyjiang/compact_digital_20261125/pv/rv2_div5/source/source.cdl",
+          "sha256": "ff40a46a5f864e87541595e2ea50b66a9bdc9143af83231807c454f492fbf20d",
+          "size": 2574,
+          "mtime_ns": 1795610820082468442
+        }
+      },
+      "native_report_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\rv2_div5_validation.json",
+      "native_audit_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\reliability\\rv2_div5_audit.json"
+    },
+    "qec": {
+      "layout": {
+        "library": "USB_TX_HW",
+        "cell": "QEC_lvtx4",
+        "view": "layout_LVS_RVIA"
+      },
+      "label": "rv1_qec",
+      "lvs": "CORRECT",
+      "geometric_drc_errors": 0,
+      "drc_checks": 2724,
+      "erc_errors": 0,
+      "erc_checks": 35,
+      "retained_process_reminders": {
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+        },
+        "DIODMY_L:WARNING": {
+          "stored": 1,
+          "expanded": 1,
+          "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+        }
+      },
+      "single_metal_vias": 0,
+      "metal_via_arrays_by_cut_count": {
+        "2": 12
+      },
+      "maximum_metal": 3,
+      "devices_masks_ports_unchanged": true,
+      "overall_bbox_unchanged": true,
+      "source_semantics_unchanged": true,
+      "source_semantic_sha256": "9db3f9988fd6e92e5acfacb9206434a0806553e632b20bdd51a2aa76e0cbfaee",
+      "frozen_inputs": {
+        "label": "rv1_qec",
+        "cell": "QEC_lvtx4",
+        "view": "layout_LVS_RVIA",
+        "layout_oa": {
+          "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/QEC_lvtx4/layout_LVS_RVIA/layout.oa",
+          "sha256": "a449a467724dd4a8d1a3320681dc25e5a37fef3c5fa3fe06fedd1025ee4e91be",
+          "size": 63636,
+          "mtime_ns": 1795610098854511431
+        },
+        "source_oa": {
+          "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/QEC_lvtx4/schematic/sch.oa",
+          "sha256": "7904c6371f7a607b2fc6d2568155d35456813b0db14582daf7b64cb95a508d5a",
+          "size": 35772,
+          "mtime_ns": 1791274211205950489
+        },
+        "gds": {
+          "path": "/home/hyjiang/compact_digital_20261125/pv/rv1_qec/exports/layout.gds",
+          "sha256": "58739812f2656fd5111e1c6182603bcd7cfca4830233b94f4622505533973d6a",
+          "size": 22528,
+          "mtime_ns": 1795610221360504129
+        },
+        "cdl": {
+          "path": "/home/hyjiang/compact_digital_20261125/pv/rv1_qec/source/source.cdl",
+          "sha256": "9e38b267526668b0611c99c757450924b4b9e9e764b6949394c5b56ae8c2989d",
+          "size": 1366,
+          "mtime_ns": 1795610220307504191
+        }
+      },
+      "native_report_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\rv1_qec_validation.json",
+      "native_audit_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\reliability\\rv1_qec_audit.json"
+    }
+  },
+  "unchanged_leaf_cells": {
+    "x4": {
+      "layout": [
+        "USB_TX_HW",
+        "TSPC_lvt_X4_DQ",
+        "layout_LVS"
+      ],
+      "single_metal_vias": 0,
+      "minimum_cuts_per_metal_via": 2,
+      "layout_not_modified": true,
+      "native_snapshot_sha256": "9ceb95b49726e724e7163bc34b98ab9ed9d0f449f0e9ba27ecfab9b2fc08d89b"
+    },
+    "x8": {
+      "layout": [
+        "USB_TX_HW",
+        "TSPC_lvt_X8_DQ",
+        "layout_LVS"
+      ],
+      "single_metal_vias": 0,
+      "minimum_cuts_per_metal_via": 2,
+      "layout_not_modified": true,
+      "native_snapshot_sha256": "763cc32b963e57c9f8c84fc18d47c1d3db8b5dfe3b04fccb1fd91cb25670c585"
+    },
+    "nor": {
+      "layout": [
+        "USB_TX_HW",
+        "NORX4_lvt",
+        "layout_LVS_TSPC"
+      ],
+      "single_metal_vias": 0,
+      "minimum_cuts_per_metal_via": 2,
+      "layout_not_modified": true,
+      "native_snapshot_sha256": "0c623d6a50d578dbbe9fe6b3bbb85106a91283582efa5833016f2d7ada40678b"
+    },
+    "inv": {
+      "layout": [
+        "USB_TX_HW",
+        "INVX4_lvt",
+        "layout"
+      ],
+      "single_metal_vias": 0,
+      "minimum_cuts_per_metal_via": 2,
+      "layout_not_modified": true,
+      "native_snapshot_sha256": "ba8776b45e04f1a98ddb9cdd57902666f2728c2dd317c0dd9937cde5deddaa5b"
+    }
+  },
+  "scope": "Metal-to-metal via arrays, local metal notch filling and protrusion removal. PCell poly/diffusion contact construction, all device geometry and placement remain unchanged.",
+  "original_file_protection": {
+    "byte_identical": 15,
+    "total": 16,
+    "saved_file_difference": [
+      {
+        "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/INVX4_lvt/schematic/sch.oa",
+        "sha256": "256bf7a07c047f39572eb50646636e2a15f18eb98ad49c6558d39641ece279ff",
+        "size": 35876,
+        "mtime_ns": 1795608829300587102,
+        "unchanged": false
+      }
+    ],
+    "note": "INVX4_lvt schematic storage changed during work; cause is not attributed. All final complete source CDL semantic hashes match the earlier passed versions, and final LVS used current saved sources. No schematic writes were requested by task scripts; no source was restored or overwritten."
+  },
+  "native_freeze_path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\reliability\\freeze_review_v3.json",
+  "pex_or_simulation_performed": false,
+  "pdk_rules_waived_or_disabled": false
+}

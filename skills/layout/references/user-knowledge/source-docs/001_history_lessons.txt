@@ -1,0 +1,79 @@
+OTA_NOISE_CC 优化前的历史复盘（2026-11-24，只读复盘）
+
+已读取原聊天 01a2077e-5ce5-7f50-8899-b627c4a8c4bf 的全部 14 个 turn（两页），
+以及本地 SST 的 DRC_WORKFLOW、PV_WORKFLOW、LVS/LVS2 交付和 PEX 修复记录。
+原聊天当前仍在进行 SST_DIFF_GROUPS 供电优化；此任务不应修改其候选视图、脚本或运行目录。
+
+一、过去实际踩过的坑
+1. 看起来对称不等于工艺允许。30 nm 栅器件旋转 90 度后成为水平 poly，
+   违反 PO.W.2：水平 poly 最小 80 nm。应保留合法栅方向，通过镜像/位置实现对称。
+2. 不能用一条 poly 横条把多指栅直接并起来；历史 DRC 要求逐栅接触，再用金属汇接。
+3. 只看 PCell bbox、XL net assignment 或连通预检不能证明物理正确。
+   原 INVX192_ulvt 的既有 layout 实为 32 指 SVT，与 schematic 的 96 指 ULVT 不符；
+   必须递归核对型号、有效 W/L/nf/m、所有端子和实际几何，最终以真实 LVS 为准。
+4. 新子单元的内部输出竖线曾碰到顶层电源升层。修改 master 后必须检查跨层级边界，
+   独立子单元通过不代表在顶层无短路。
+5. 顶层 pin 有图形但缺少 Calibre 可识别的文字标记，会造成 LVS 端口缺失。
+6. 压紧阵列后，注入层空隙、窄缝、小凸角、metal 最小面积/孔洞/端间距、
+   宽金属冗余过孔要求都会产生 DRC；不能只按最小 metal spacing 估计可行性。
+7. 归档 default schematic、只留 schematic_LVS2 曾导致 ADE OSSHNL-116。
+   清理 physConfig 曾丢失部分 XL 对应。保留原视图和配置，别改变现有仿真入口。
+8. 后仿 304 条 _noxref warning 来自等电位 dummy 被 LVS unused-device filter 去掉，
+   不是 arrayed 摆放。修复通过该 cell 专用、官方支持的空 unused-device filter 保留映射，
+   不能删除 dummy、寄生或放宽比较掩盖问题。
+9. 生成 schematic 留下 m_ov_nf="m/nf=..." 显示缓存，被 Calibre 当表达式解析。
+   必须核对有效倍数；CalibreView split 器件使用 Reset Properties=(m=1)，
+   callbacks=off，并验证导入前后器件和 R/C 图一致。历史 runset 还误指 1P10M，
+   实际工程为 1P9M，层映射和 backannotation 文件必须相符。
+10. R(UpperBound)=0 不代表没有电阻；全部 segment 电阻相加也不是等效串联 R。
+    用完整电阻网络及清楚的激励/电流权重求解，保留并联与共享干线，KCL/功耗交叉验证。
+11. C、CC、MOS 模型电容分开。只有其他节点 AC 固定时 C+CC 能作固定负载；
+    反相/共模运动会改变 CC 有效负载，完整 PEX 后仿不能再外挂同一组集总 RC。
+12. 降 R 会增加 C：历史 M8 加强使输出 R 8.65→3.37 ohm，但 C 每侧约增 2.30 fF。
+    更粗/更多金属不自动提升 GBW 或 PM，必须用相同 bias/load/feedback 的后仿比较。
+
+二、本次 OTA 应执行的约束（根据当前用户要求，不把 SST 特定结构强加给 OTA）
+- 原始 OA schematic/layout/calibre 保留；新建独立 layout view，副本上改。
+- 以当前保存的 OTA 原理图和现有版图为准，先建立 baseline，核对实际 master/参数/网络。
+- 保留功能拓扑、器件尺寸与 compensation 元件；对称改善优先针对真实匹配对、连线和过孔。
+- 有意的补偿电容/电阻不能当作寄生删掉；对高阻节点、输入差分对、镜像/偏置支路逐项分析。
+- 对称需包含器件环境、走线拓扑、层数、过孔阵列、接触位置；不要为了视觉对称强加长导线。
+- 用新 layout 的实际保存/重开/OA 导出数据核对改动，不用计划图代替最终实物。
+- 每一轮保留新目录和唯一文件名，避免当前 SST/其他聊天的 shared calibre_run_dir 被覆盖。
+- DRC/LVS/PEX 后才量化寄生改善；GBW/PM 需要同一测试台、偏置、负载、反馈和模型角验证。
+  没有可用测试台时只能报告实际 RC 变化，不能宣称 GBW/PM 已提高。
+
+三、已经跑通过的服务器流程
+工程 /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U
+Calibre /home/fwtop/apps/CadenceIC618/mentor/aoj_cal_2022.2_38.20/bin/calibre
+原 DRC deck <工程>/calibre_1p9m/drc_rule/CLN28HP_9M_6X1Z1U_002.23a_IP_LEVEL.encrypt
+合法已有 MGLS_LICENSE_FILE=/home/fwtop/apps/CadenceIC618/mentor/aoj_cal_2022.2_38.20/license/license.dat
+复用工程环境 . /home/fwtop/eda.sh，原生 strmout -library USB_TX_HW -topCell <cell>
+ -view <new_view> -strmFile <fresh_dir>/layout.gds -runDir <fresh_dir>/
+ -convertPin geometry -convertPcellPin geometry -case preserve
+使用工程安装的 PDK/OA 层映射，不发明 layer map。检查实际 PIPO log 和 GDS。
+DRC 原 deck 已含 singleton 控制，额外 INCLUDE wrapper 追加 LAYOUT PRIMARY 曾 SPC1 失败。
+经验证方法：新独立 deck 仅定点替换公共 I/O 控制（路径、top、结果/summary），
+保留其他字节及所有 9 个 encrypted blocks hash，绝不改阈值、规则、waiver、工艺开关。
+CLI env -u MGC_CALIBRE_LAYOUT_SERVER -u MGC_CALIBRE_SCHEMATIC_SERVER calibre -drc -hier <deck>
+旧 -gui -drc -runset ... -batch 曾 license 失败，不用作已验证路线。
+DRC 应确认 2724 RuleChecks 完整执行，保留非零条目、stored 和 expanded 数量。
+历史仅两条全局提醒：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。
+不能把“无几何错误”写成“0 warning”或“全芯片 signoff”。
+原生 CDL 导出应指当前 schematic，并检查 simViewName、层级 binding、source.added 原 include。
+LVS 必须读实际 completed report 的 CORRECT 和 ERC，exit code=0 不足以证明通过。
+PEX 三阶段 phdb→pdb→fmt，先检查 phdb LVS；下载全部 HSPICE include，保留相同设置比较。
+历史 typical/25C xRC 存在 nominal metal thickness 和 substrate/contact mapping 提示；
+不能将该 RC 结果扩展为密度修正、完整衬底或 EM 签核。
+
+四、可以参考、但需改成 OTA 专用命名的本地实现
+sst_route_work/DRC_WORKFLOW.txt
+sst_dummy_work/scripts/PV_WORKFLOW.txt
+sst_dummy_work/scripts/make_layout_export.js、make_lvs_source.js
+sst_dummy_work/scripts/make_drc_engine.js、make_lvs_engine.js、make_pex_engine.js
+sst_dummy_work/scripts/inspect_drc_report.js、inspect_lvs_report.js
+sst_route_work/scripts/audit_routed.il（原生递归几何/端子 dump）
+sst_guard_work/output/layout_LVS_delivery.txt
+sst_warning_work/SST_DIFF_GROUPS_PEX_FIX_README.txt
+invx256_pex_work/analysis/independent_resistance.py
+invx256_pex_work/analysis/independent_capacitance.py

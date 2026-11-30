@@ -1,0 +1,30 @@
+本聊天版图 guard ring MPP 修改结果
+
+已写回 13 个原视图，重建 51 个原生 MPP。
+参考：USB_TX_HW/INVX4_lvt/layout_LVS。每条 guard rail / 每个环的 OD、M1、注入层、阱层及 CO 保持 MPP 关联。
+器件、排布、端口、金属过孔以及金属/OD/注入层/阱层覆盖范围与修改前相同。
+CO 按 MPP 子矩形重新排布；交汇处设置仅影响 CO 的避让，收口处满足接触孔间距。
+
+视图：
+USB_TX_HW/OTA_NOISE_CC/layout_OPT_RVIA: 5 MPP; CO 2952 -> 3050; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+USB_TX_HW/OTA_NOISE_CC/layout_OPT_REV1: 5 MPP; CO 2952 -> 3050; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+USB_TX_HW/OTA_NOISE_CC/layout_OPT_POWER3: 5 MPP; CO 2724 -> 2808; DRC几何错误0 / LVS CORRECT / ERC 0（历史原理图网表）
+USB_TX_HW/OTA_NOISE_CC/layout_OPT_POWER2: 5 MPP; CO 2724 -> 2808; DRC几何错误0 / LVS CORRECT / ERC 0（历史原理图网表）
+USB_TX_HW/OTA_NOISE_CC/layout_OPT_POWER: 5 MPP; CO 2724 -> 2808; 保留原有93项金属/过孔DRC，规则及结果数与历史基线一致；无新增guard ring错误 / LVS CORRECT / ERC 0（历史原理图网表）
+USB_TX_HW/OTA_NOISE_CC/layout_OPT_MILLER3: 5 MPP; CO 2724 -> 2808; DRC几何错误0 / LVS CORRECT / ERC 0（历史原理图网表）
+USB_TX_HW/TSPC_lvt_X8_DQ/layout_LVS: 3 MPP; CO 168 -> 174; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+USB_TX_HW/div5_TSPC/layout_LVS_RVIA: 3 MPP; CO 366 -> 378; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+USB_TX_HW/div5_TSPC/layout_LVS_COMPACT: 3 MPP; CO 366 -> 378; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+USB_TX_HW/QEC_lvtx4/layout_LVS_RVIA: 3 MPP; CO 86 -> 86; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+USB_TX_HW/QEC_lvtx4/layout_LVS_CLK: 3 MPP; CO 86 -> 86; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+USB_TX_HW/CLK_2G_BUF/layout_LVS_RVIA: 3 MPP; CO 444 -> 462; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+USB_TX_HW/CLK_2G_BUF/layout_LVS_COMPACT: 3 MPP; CO 444 -> 462; DRC几何错误0 / LVS CORRECT / ERC 0（当前原理图）
+
+TSPC X4、NOR 已是原生 MPP，本次确认完整性，未改动；层次版 div5 继承这些子单元。
+4 个历史 OTA 视图（POWER3、POWER2、POWER、MILLER3）按 2026-11-24 存档原理图 CDL 核对，不代表与修改后的现版原理图一致。
+所有 13 次最终验证执行 2724 项 DRC、35 项 ERC；保留原有两项工艺提醒：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。
+原理图、用户原始 layout、INVX4_lvt 参考均通过校验确认未修改。
+未做后仿真；未声称 GBW、相位裕度或提取 RC 的新测量结果。
+
+备份：/home/hyjiang/compact_digital_20261125/mpp_backup_20261125_v2
+测试副本已归档后从设计库清理。

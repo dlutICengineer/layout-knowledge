@@ -1,0 +1,21 @@
+{
+  "target_helpers_remaining": [],
+  "backup_exists": true,
+  "backup_sha256": "4eb2103494d0af46ed36b2284fb87b11d8e7de3bb02478a6a17bf1518826aeda",
+  "parent_schematic_symbol_unchanged": {
+    "USB_TX_HW/back_monitor_5bit_adc_lvt_replica_line/schematic/sch.oa": "29836505bd3f5fcbb68366711fc087ffe6c7497c01298f495503778589052525",
+    "USB_TX_HW/back_monitor_5bit_adc_lvt_replica_line/symbol/symbol.oa": "1137f29a798ceac76ab979006b02e7ad76c25e005d8c2542d7b1d841e725aeb8"
+  },
+  "retained_layout_oa_sha256": {
+    "USB_TX_HW/CP_idea_5b_counter/layout": "cbaad51abe2f90b78fd1019ca06e7993d052ef526cb5a62fd88e0baae0fffe1c",
+    "USB_TX_HW/CP_idea_5b_counter_COMPACT/layout_LVS": "5ef633cc5dfdaa79882dbb0bd11b6d83b24229bf64f9a2289146efcb86cd8053",
+    "USB_TX_HW/testwindow_switch_COMPACT/layout_LVS": "d864523ff1601fe28af8b6444b556630e8380916b3c26227f7f118870d7d7c01",
+    "USB_TX_HW/testwindow_switch/layout_LVS": "7952ca4037b5383cc15969e4615426ae553228a481e8806e9f04ce3afccbb9c1",
+    "USB_TX_HW/backmonitor_clk_sample/layout_LVS": "f09104f3fa89b596f126e49e10e82286ad69ef0a0d91f08355df2fa8c5fd7842",
+    "USB_TX_HW/delay_passive_100p_gjy/layout_LVS": "931722b8761bfdb2dda15fb109f2c92cbaff469c65dbc7c83f8304f2a5b9497c",
+    "USB_TX_HW/delay_passive_ulvt_pvt/layout_LVS": "cbac7cb8c1e98d6a09755cb0a4bddee524c498b6bdce8a3cfae3495aef905803",
+    "USB_TX_HW/back_monitor_5bit_adc_lvt_replica_line/layout_DRAFT50": "37c89db3be6a453ff0d92fc8095a46ed0ce8a8ef39e0a9f1f6a0ad58ef16811e",
+    "SAR_4bit_2G_1p9m_hyj/SAR_ADC_5B_POST_SIM/layout": "3f41d606b4aad6766abcf80ae93d7275582e8eec4becca4f384152d8d5bd5afe"
+  },
+  "recovery_library_registered": false
+}

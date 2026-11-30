@@ -1,0 +1,32 @@
+{
+  "StrongARM2_bk": {
+    "LVS": "CORRECT",
+    "geometric_DRC": 0,
+    "ERC": 0,
+    "DRC_warnings": [
+      [
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1",
+        1
+      ],
+      [
+        "DIODMY_L:WARNING",
+        1
+      ]
+    ]
+  },
+  "SAR_ADC4b_ch1_v2": {
+    "LVS": "CORRECT",
+    "geometric_DRC": 0,
+    "ERC": 0,
+    "DRC_warnings": [
+      [
+        "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1",
+        1
+      ],
+      [
+        "DIODMY_L:WARNING",
+        1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+DELETED SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_v2/calibre_portfix222
+BACKUP /home/hyjiang/compact_digital_20261125/sar4b2g_work/edit242/before.tar.gz
+VIEW calibre
+VIEW layout_work247
+VIEW layout_LVS
+VIEW symbol
+VIEW schematic
+VIEW layout

@@ -1,0 +1,132 @@
+OTA_NOISE_CC native validation flow (2026-11-24)
+
+Use separate saved layout views; never write the source schematic or original layout.
+Native source CDL: baseline_source/source.cdl, exported by installed Calibre/Virtuoso
+auCdl integration, not hand reconstructed. Top source is schematic.
+
+Native GDS: strmout -library USB_TX_HW -topCell OTA_NOISE_CC -view <saved view>
+  -convertPin geometry -convertPcellPin geometry -case preserve
+Use the installed technology mapping, inspect PIPO logs, retain exact GDS hash.
+
+DRC and LVS: same original full foundry decks as baseline; generators preserve all
+bytes except enumerated public I/O/report paths, plus original PDK include paths.
+AVDD and AVSS are already present in the foundry supply lists; no supply edits.
+Require actual completed LVS CORRECT, full DRC summary, and separate ERC summary.
+Baseline: DRC2724 checks,2 original global reminders; ERC35 checks,0 results.
+All runtime OFFGRID/STAMPing and other diagnostics remain recorded, not waived.
+
+CRITICAL CAPACITOR PARTITION:
+SST transistor-only extraction is unsuitable for this OTA because its six intentional
+cfmom_2t compact models would coexist with ~101 fF of additionally extracted internal
+metal coupling. Do not use initial baseline_pex/candidate*_pex raw exploratory files.
+
+Correct native pipeline uses the existing original PDK xcell list:
+  /home/fwtop/PDK/T28PDK_updata/calibre_1P9M_6X1Z1U/rcx/xcell
+  SHA256 b35646a16d5410b3073f052d423ed64dd50e7ba90417a59181f6674c05c4c038
+  It maps cfmom_2t* to cfmom_2t and other modelled PDK cells.
+
+  calibre -xrc -phdb foundry_run.rcx
+  calibre -xrc -pdb -rcc -xcell <original PDK xcell> foundry_run.rcx
+  calibre -xrc -fmt -all -corner typical -report all foundry_run.rcx
+
+Do NOT add -full: it extracts xcell interiors in a full hierarchical network.
+Do NOT add -g: it grounds coupling capacitors; it is NOT a gate-level selector.
+The PDB log must explicitly say PEX EXTRACTION MODE: GATE-LEVEL.
+Preserve the original PDK physical rules, compact models, exclusion/ignore settings.
+Original AVDD interconnect exclusion remains; no measured AVDD-R claim is supported.
+
+Verified baseline dataset: baseline_boxed_pex.
+Verified candidate2 dataset: candidate2_boxed_pex.
+Verified final saved layout_OPT_SYM dataset: sym2_pex (same corrected xcell flow).
+Final native main file: /home/hyjiang/ota_opt_20261124/sym2_pex/OTA_NOISE_CC.pex.sp
+Final port order: AVDD AVSS VOUT CAL_N VIpb1 VINN VINP CAL_P.
+Read each native .subckt header; port order and internal numeric net IDs can change.
+Resolve role-to-net mapping by functional device topology (rc_network.Native),
+not old numeric IDs. Final net083=11,net087=7,net073=5,net079=6,net032=3,net034=13.
+Final acceptance: analysis/sym2_final_validation.json (audit_final.py sym2).
+Separate guard-return trial layout_OPT_SYM3: sym3_pex, same fully verified pipeline.
+Its acceptance: analysis/sym3_final_validation.json; same eight-port order as sym2.
+It adds two local AVSS legs, preserving the sym2 signal geometry and devices.
+Do not describe these legs as restoring all LDE parameters: native comparison shows
+major enx/enx1/rex/sca changes versus baseline persist; AVSS return R slightly improves.
+Full mapped MOS comparison: compare_lde.py and analysis/sym3_lde_diffs.json.
+The diagnostic/ directory contains counterfactual model-swapped files ONLY for
+causal simulations, explicitly not physical extraction or final deliverables.
+LVS CORRECT; DRC2724 with exactly the original2 reminders; ERC35 with0 findings.
+All phase warning categories match the correct baseline. Two inherited OFFGRID M2
+coordinates shifted rigidly by4.915um with their lower bank, with no new warnings.
+Existing LVS symmetric matching ambiguity is unchanged and recorded.
+Six cfmom_2t models remain with w50nm,s50nm,nr28,lr1um,stm1,spm7.
+Explicit net083-net034 CC remains0.06547892fF in corrected baseline and final.
+Net083 has965 incident explicit inter-net capacitors in baseline and922 in final.
+Full functional device-parameter multisets are unchanged (246).
+These checks are in analysis/xcell_partition_validation.json and audit_xcell.py.
+Future complete runs apply prepare_xcell.py after make_pex_engine.js and before upload.
+
+Discard as simulation inputs (retain as diagnostics):
+  raw initial baseline/candidate1/candidate2 PEX, *_xcell (-full), *_gate (-g).
+DRC/LVS evidence remains valid for their exact GDS regardless of provisional PEX mode.
+
+Operational lessons:
+Write shell scripts with LF bytes. Python Path.write_text on Windows changes newlines.
+Upload helper refuses differing existing bytes; use a versioned helper filename.
+-xrc -phdb produces .lvs.report.ext extraction report, not an LVS comparison report;
+standalone LVS has already compared the identical immutable GDS/source pair.
+Download after status completion; a file listing captured during FMT can omit new outputs.
+
+Option semantics were cross-checked against the primary-authored Mentor Calibre xRC
+User's Manual (2016.2 invocation reference: -g grounds coupled capacitors), surfaced at
+https://www.scribd.com/document/690835837/xrc-user and the installed calibre help.
+Final acceptance uses actual native generated content, not command exit0 or recollection.
+
+Miller symmetry round (current user instruction: NO post-layout simulation):
+  Reference is sym3_pex. Only native DRC/LVS/xcell PEX plus static RC comparisons.
+  miller1 = layout_OPT_MILLER, diagnostic only: 23 new DRC results, later signal
+    layer constraint not met. Retain for history, never describe as final signoff.
+  miller2 = layout_OPT_MILLER2, stage miller2_layers. LVS CORRECT and ERC0,
+    correct six-cap/two-series-resistor topology and coupled extraction, but six
+    new DRC results in three supply landing regions. Diagnostic only.
+  miller2 runtime warnings match sym3 exactly across all five verification phases.
+  miller3 = layout_OPT_MILLER3, stage miller3, now fully verified:
+    native LVS CORRECT; DRC2724 with exactly original2 reminders and0new results;
+    ERC35 with0 findings; all five phase warning sets identical to sym3.
+    Six MOM and compensation topology preserved, correct coupled xcell PEX.
+    Final evidence: analysis/miller3_final_validation.json.
+    Native PEX: /home/hyjiang/ota_opt_20261124/miller3_pex/OTA_NOISE_CC.pex.sp
+    Native GDS: /home/hyjiang/ota_opt_20261124/miller3/exports/layout.gds
+    Static RC comparison only; current round has not launched simulation.
+
+Latest routing policy: external signals at or below M5; main power distribution
+vertical M7 and horizontal M6. Intact MOM PCell internal M1-M7 is preserved.
+Low-metal device/finger terminal ties, real OD/implant/CO guard contacts, vias and
+local pin access remain explicitly inventoried, not blanket-exempted as old wires.
+audit_routing_policy.py checks all top high metal and standard vias.
+audit_power_geometry.py inventories ALL top supply conductors with native pin,
+via-metal envelope, recursive geometry and physical guard evidence. Conservative
+REVIEW entries require classification; they are not automatically noncompliant.
+review_power_components.py records the explicit inspected device/bank/dummy/pin
+component dispositions; final miller3 has432 supply shapes inventoried and no
+unresolved components. Four verticalM7/twohorizontalM6 mainroutes are distinct
+from squarevia landings and lowmetal device/guard/terminal access.
+Two original M1 bank ties (x29.515..35.015 and39.035..44.335,y-12.44..-12.34)
+connect repeated S/D terminals at0.24/0.25um gaps. Their guard access ends are
+1.03um and0.53um respectively, explicitly retained as local terminal access.
+
+2026-11-25 power expansion round (NO simulation):
+  Source MILLER3 was reopened read-only; full native objects and recursive
+  geometry are byte-identical to the saved verified snapshot. Separate views:
+  power1/layout_OPT_POWER is diagnostic only (93 DRC results,17 local regions).
+  power2/layout_OPT_POWER2 is verified:2724 full DRC with exactly original2
+  reminders and0new results; LVS CORRECT;35ERC0; exact warning sets sameMILLER3.
+  Final native evidence: analysis/power2_final_validation.json.
+  Native PEX: /home/hyjiang/ota_opt_20261124/power2_pex/OTA_NOISE_CC.pex.sp
+  Native GDS: /home/hyjiang/ota_opt_20261124/power2/exports/layout.gds
+  External routing policy: analysis/power2_routing_policy.json, PASS.
+  All710 top supply metals reviewed: analysis/power2_power_policy_review.json.
+  Main distribution includes10 verticalM7 and7horizontalM6 routes; an additional
+  M6 rectangle is a local via-to-via gap bridge, not a long distribution route.
+  Higher-level landings are44square plus49nonsquare with exact native via-metal
+  bbox evidence. M1 .24um overlays cover original .23um guardOD tracks with
+  precisely5nm border; original implant/contact/OD and all original devices
+  remain. Parent independent native geometry delta audit is separate evidence.
+  Do not claim AVDD interconnectR/EM signoff: original PDK AVDD-R exclusion stays.

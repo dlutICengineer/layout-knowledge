@@ -1,0 +1,28 @@
+{
+  "native_instances": 145,
+  "native_geometry_records": 233924,
+  "source_layout_masters_verified": true,
+  "unmigrated_helpers": [],
+  "native_physical_bbox": [
+    [
+      0.2,
+      0.2
+    ],
+    [
+      45.06,
+      60.795
+    ]
+  ],
+  "dimensions_um": [
+    44.86,
+    60.595
+  ],
+  "area_um2": 2718.2916999999998,
+  "reduction_percent": 14.480403075606574,
+  "ports": 76,
+  "matching_packed_macro_boxes": true,
+  "min_block_gap_um": 0.15,
+  "top_routed": false,
+  "top_LVS_passed": false,
+  "parent_source_sampling_update_pending_user": true
+}

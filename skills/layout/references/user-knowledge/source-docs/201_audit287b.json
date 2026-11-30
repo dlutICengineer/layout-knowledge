@@ -1,0 +1,48 @@
+{
+  "top_physical_bbox": [
+    [
+      -16.88,
+      -9.87
+    ],
+    [
+      16.88,
+      27.43
+    ]
+  ],
+  "all_44_top_instances_preserved": true,
+  "child_master_changes": {
+    "I2": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "StrongARM2_bk",
+      "layout_LVS"
+    ]
+  },
+  "via_symmetry": {
+    "COMP_OUTN": {
+      "M1": 0.0,
+      "M2": 0.0,
+      "M3": 0.0,
+      "M4": 0.0,
+      "VIA1": 0.0,
+      "VIA2": 0.0,
+      "VIA3": 0.0
+    },
+    "COMP_OUTP": {
+      "M1": 0.0,
+      "M2": 0.0,
+      "M3": 0.0,
+      "M4": 0.0,
+      "VIA1": 0.0,
+      "VIA2": 0.0,
+      "VIA3": 0.0
+    }
+  },
+  "metal_cut_minimum": {
+    "M3_M2": 2,
+    "M4_M3": 2,
+    "M5_M4": 2,
+    "M2_M1": 2,
+    "M7_M6": 4,
+    "M6_M5": 4
+  }
+}

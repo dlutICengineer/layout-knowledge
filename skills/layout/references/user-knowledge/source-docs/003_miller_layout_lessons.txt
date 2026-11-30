@@ -1,0 +1,15 @@
+OTA_NOISE_CC Miller/guard/power round — 2026-11-24
+
+1. 本轮明确不做后仿：只运行原生版图导出、DRC、LVS、正确 xcell 的 PEX 以及提取电阻网络的被动求解，不启动 Spectre/OCEAN/AC/STB/瞬态分析。
+2. 用户最终层约束优先于中间设计：外部信号最高 M5；电源主干竖 M7、横 M6。已取消的 M8 补偿回路草案不应执行。完整 PDK MOM PCell 的内部层与必要的器件/护环低层接触须单独分类。
+3. map 不动：以 SYM3 为本轮位置基准，75 个非 MOM 实例固定，仅 6 个完整 MOM PCell 镜像排布。不能依据陈旧 OA net 名改写 MOM 的功能连接，必须检查 native LVS。
+4. dbCreatePath 默认截断开放端点，与原 MPP 延伸端点不同。护环中心线看似接近不代表 OD/M1 接通；应检查原生几何、端点和 DRC。
+5. 闭合 dbCreatePath 的起终点设在直边中部，避免闭合点位于转角产生非简单多边形、缺口和孤立 CO。路径 bbox 不能代替实际转角检查。
+6. 大量 SKILL 图形创建表达式会触发 literal stack overflow。生成脚本按完整操作拆分为小 helper，每段约 80 个操作，且包含保存前实例/图形/via 计数断言。
+7. 用户 GUI 写锁属于在用会话，不能删除锁或终止用户进程。只读复制已保存的源到独立新 view，再在新 view 修改；未保存 GUI 编辑不会包含在副本中。
+8. 旧测量 ruler 会撑大 cellView bbox。面积应分别报告真实 drawing/pin 图形 bbox 与护环封闭多边形；仅在新优化副本中删除复制的旧 rulers，保留普通 marker。
+9. 高层电源并非天然更低阻，跨层 via 栈也有串联电阻。扩大阵列前应核对所有层上的异网间距和 MOMDMY；不可为了更大阵列侵入 VOUT 或 AVSS 护环。
+10. 比较真实提取的全部关键 R/C，保留增加项。等效 R 应解完整网络，固定其他节点的 C 不是工作状态 Miller 电容。AVDD 被原 PDK 提取设置排除时，不给 AVDD R、IR drop 或 EM 的数字结论。
+11. 护环变形可以改变 LDE 参数，即便器件 map 和参数不动。按 model/L/W/XY 映射比较原生 MOS 参数，不能仅凭外观声称 GBW 或相位裕度改善。
+12. 当前 IC618 环境没有 dbFindPropByName。复制前的只读源保护使用已验证的 i~>prop 遍历及 setof 获取属性；首次失败发生在 dbCopy 之前，修正后用唯一新脚本名重试，避免覆盖远程不可变审计文件。
+13. CO 筛选阈值与最终实际最小距离分开记录。本轮新增 72 个 CO 的实际全局最小间距为 0.090 um，OD/M1 最小包围 0.045 um；最终仍由原生 DRC 判定。

@@ -1,0 +1,29 @@
+2026-11-25 版图修正交付记录
+
+库：USB_TX_HW。正式视图沿用现有名称，未增加新的编号版本。
+PRE_DRV             layout_OPT_DRV    calibre_OPT_DRV
+SST_DIFF_GROUPS      layout_LVS7       calibre_LVS7
+4_tap_FFE_FIR        layout_POWER      calibre_POWER
+INVX192_ulvt         layout_SST_LVS2（DRV内部子版图）
+
+已撤回上一轮误加的外部整体DVSS guard ring。PRE_DRV、FFE原有OD/implant/well/contact环图形恢复到加外环前；继续保留并完成落点方正化及冗余过孔修正。
+
+SST现有VDDQ、DVSS环参考USB_TX_HW/INVX4_lvt/layout_LVS改为原生ROD multipart path，P、N两个bank各一个可整体编辑的MPP。原有内侧窄边和外侧宽边保留，每环1458个CO（原1469个）；两条主环的导体轮廓左右对称、接触数相等。共享子版图INVX192_ulvt/layout_SST_LVS2中的16段既有guard也转换为MPP，OD/M1/CO实体几何不变；该子版图在DRV中使用两次，共32段实例。保存重开及发布后再次检查MPP参数关联。
+
+已修正截图Z_DOWN±<8>等台阶、零碎落点和输出M5接续处。器件位置、参数、端口、标签和原理图逻辑均保持。M6横向/M7纵向电源主干、M5及以下信号及原有P±的M9引出保持。三个模块合计8308处独立via落点（PRE 1247、DRV 5248、FFE 1813）的实际cut数全部至少2个；该统计为金属层间via落点，不把guard的CO接触孔混入其中。
+
+验证：三模块DRC几何错误0、LVS CORRECT；各有两条既有规则提示（IO/core电压标记、DIODMY_L），没有宣称warning清零。PEX及导入后的正式Calibre视图已经逐个R/C、物理器件参数/连接、端口和参考地映射核对，并成功生成Spectre网表。没有执行DC/瞬态后仿真。
+
+寄生比较（以sst11误加外环之前的正式视图为基线，即本轮要求回退的几何起点；以下数据含此后保留的冗余过孔优化，并非仅本轮新增收益。R在相同逻辑端口、相同端点电流分配下比较，只含显式提取互连，不含MOS导通/模型内部电阻、原理图电阻体和未提取的上层/PAD走线）：
+DRV：VDDQ约0.55055→0.52544Ω，DVSS约0.56756→0.54212Ω；P±输出互连约4.54015→4.18020Ω（-7.93%）。P+输出C约27.8808→27.9528fF，P-约27.8232→27.9150fF（+0.258%、+0.330%）。同编号完整支路R最差±失配为P约0.0430%、N约0.0248%。部分内部节点因局部加宽，C增加约1.8%～8.9%，对应R下降；不能据此宣称所有节点C下降或电流已恢复到前仿真。
+PRE：输出互连R保持，输出C最大约+1.05%。
+FFE：输出互连R变化0～-0.42%，输出C变化约-0.04%～+0.19%；四路R跨度改善，C跨度仍约5.67%，并非完全相同。
+为区分“回退基线”和“上一次交付”，另列相对sst11误加外环版的DRV结果：输出互连R约4.27635→4.18020Ω（-2.25%），P+、P-输出C分别约+1.29%、+1.19%；VDDQ/DVSS供电互连R基本持平（约+0.017%、+0.038%）。
+C采用其他导体固定的C0+CC边界和原提取设置，非瞬态Miller等效。完整口径见rc_comparison.json。
+
+本次DRV PEX沿用用户的规则设置：xRC汇总为pdb 45项、fmt 16项warning，error为0。独立比较未发现新增warning类别或数量增加（pdb参照此前FFE的同规则提取，fmt参照此前DRV提取）。其中含未指定density window而使用nominal金属厚度、已有层映射/参考地等提示。没有新增数组或端口未匹配类警告；这些结果不代表新增了体区电阻模型或完成了全芯片density分析。
+
+预览来自最终Calibre输入GDS：blocks_overview.png、drv_signal_details.png、drv_guard_details.png。GDS本身不承载ROD编辑关联，MPP关联由原生OpenAccess检查确认。
+
+本次远端文件和备份均写在/home/hyjiang下。回退备份及验证记录：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst12_20261125/

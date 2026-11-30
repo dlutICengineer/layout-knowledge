@@ -1,0 +1,4 @@
+interface:
+  display_name: "Layout 模拟芯片与高速接口"
+  short_description: "优先按我的 PAD 和 SST 对话准则，调用版图知识、纠正与教训"
+  default_prompt: "使用 $layout，先读取我在 PAD 和 SST 两段对话中教过的版图准则与相关模块记录，再处理本次版图任务。"

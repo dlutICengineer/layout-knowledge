@@ -1,0 +1,86 @@
+{
+  "backmonitor_clk_sample": {
+    "library": "USB_TX_HW",
+    "view": "layout_LVS",
+    "dimensions_um": [
+      11.475,
+      10.88
+    ],
+    "area_um2": 124.848,
+    "pcells": 102,
+    "mpp_count": 27,
+    "min_guard_m1_gap_um": 0.15,
+    "single_metal_vias": 0,
+    "bar_cuts": 0,
+    "isolated_cuts": 0,
+    "M6_M7_inter_device_routes_only_power": true,
+    "original_floating_M6_dummy_shapes_retained": 0,
+    "original_MOM_PCell_internal_M6_retained": false,
+    "lvs_correct": true,
+    "geometric_drc_errors": 0,
+    "erc_errors": 0,
+    "process_reminders": {
+      "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+        "stored": 1,
+        "expanded": 1,
+        "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+      },
+      "DIODMY_L:WARNING": {
+        "stored": 1,
+        "expanded": 1,
+        "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+      }
+    },
+    "validation_report": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\wc71_delivered_clock_validation.json"
+  },
+  "testwindow_switch": {
+    "library": "USB_TX_HW",
+    "view": "layout_LVS",
+    "dimensions_um": [
+      12.96,
+      16.4
+    ],
+    "area_um2": 212.54399999999998,
+    "pcells": 220,
+    "mpp_count": 26,
+    "min_guard_m1_gap_um": 0.15,
+    "single_metal_vias": 0,
+    "bar_cuts": 0,
+    "isolated_cuts": 0,
+    "M6_M7_inter_device_routes_only_power": true,
+    "original_floating_M6_dummy_shapes_retained": 22,
+    "original_MOM_PCell_internal_M6_retained": true,
+    "lvs_correct": true,
+    "geometric_drc_errors": 0,
+    "erc_errors": 0,
+    "process_reminders": {
+      "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+        "stored": 1,
+        "expanded": 1,
+        "description": "Native rule says this is a voltage-mode reminder, not a tape-out gated item; no rule option was changed."
+      },
+      "DIODMY_L:WARNING": {
+        "stored": 1,
+        "expanded": 1,
+        "description": "Native rule requests coverage of low-leakage-concern diode cells; applicability must be reviewed. It is not a width/spacing violation."
+      }
+    },
+    "validation_report": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\wc71_delivered_window_validation.json"
+  },
+  "_scope": {
+    "original_schematic_symbol_preserved": true,
+    "area_reduction_50_percent_achieved": false,
+    "area_comparison_limitation": "Original targets had no layout baseline; old COMPACT used a different circuit and is not an equivalent area baseline.",
+    "deleted": [
+      "/home/hyjiang/compact_digital_20261125/wc_work/CODEX_WC_20261127",
+      "/home/hyjiang/compact_digital_20261125/wc_work/import11/CODEX_WC_IMPORT11",
+      "/home/hyjiang/compact_digital_20261125/wc_work/import21/CODEX_WC_IMPORT21",
+      "/home/hyjiang/compact_digital_20261125/wc_work/import28/CODEX_WC_IMPORT28",
+      "/home/hyjiang/compact_digital_20261125/wc_work/import31/CODEX_WC_IMPORT31",
+      "/home/hyjiang/compact_digital_20261125/wc_work/import43/CODEX_WC_IMPORT43"
+    ],
+    "backup": "/home/hyjiang/compact_digital_20261125/wc_delivery70/final_targets.tar.gz",
+    "no_electrical_post_simulation": true,
+    "cleanup_record": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\window_clock_migrate\\cleanup_result74.json"
+  }
+}

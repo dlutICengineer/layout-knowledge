@@ -1,0 +1,10 @@
+*.oa
+*.gds
+*.gdsii
+*.oasis
+*.cdslck*
+.env*
+*.pem
+*.key
+__pycache__/
+*.zip

@@ -1,0 +1,49 @@
+{
+  "cell": "USB_TX_HW/SST_DRV_POST_SIM",
+  "views": [
+    "schematic",
+    "symbol",
+    "layout",
+    "calibre"
+  ],
+  "poly_equivalent_ohm": 449.914,
+  "original_poly_equivalent_ohm": 601.217,
+  "parallel_strips": 2,
+  "per_strip_W_um": 0.475,
+  "per_strip_L_um": 0.63,
+  "functional_resistors": 64,
+  "dummy_resistors": 4,
+  "DRC_geometry_errors": 0,
+  "DRC_global_reminders": [
+    "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1",
+    "DIODMY_L:WARNING"
+  ],
+  "LVS": "CORRECT",
+  "via_landing_groups": 5248,
+  "single_cut_landings": 0,
+  "layout_changes": {
+    "resistor_center_x_shift_per_side_um": 0.075,
+    "outer_bank_x_shift_per_side_um": 0.15,
+    "width_increase_um": 0.3,
+    "MOS_dimensions_orientation_unchanged": true,
+    "Y_placement_unchanged": true,
+    "routing_preserved_with_symmetric_horizontal_stretch": true
+  },
+  "private_schematic_dependencies": [
+    "SST_DRV_POST_SIM_SLICE",
+    "SST_DRV_POST_SIM_GRP_M",
+    "SST_DRV_POST_SIM_GRP_P"
+  ],
+  "original_cells_backup": "sst_post_20261126/backup/original_cells",
+  "verification_directory": "sst_post_20261126/pv/release",
+  "waveform_post_simulation_run": false,
+  "netlist_validation": "PASS",
+  "schematic_netlist": "PASS",
+  "extracted_R_count": 78454,
+  "extracted_C_count": 41196,
+  "physical_device_count": 1840,
+  "physical_resistor_count": 136,
+  "physical_strip_multiplicity": 1,
+  "physical_strip_nominal_resistance_ohm": 899.828,
+  "schematic_parallel_multiplicity": 2
+}

@@ -1,0 +1,614 @@
+[
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_INVX4_d10baa",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "INVX4",
+      "layout_LVS"
+    ],
+    "count": 4,
+    "old_box": [
+      [
+        0.255,
+        -2.35
+      ],
+      [
+        1.44,
+        -0.67
+      ]
+    ],
+    "target_box": [
+      [
+        0.255,
+        -2.35
+      ],
+      [
+        1.44,
+        -0.67
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_TGX8_lvt_adc082",
+      "layout_LVS"
+    ],
+    "target": [
+      "PAM3_TAPE",
+      "TGX8_lvt",
+      "layout_LVS"
+    ],
+    "count": 6,
+    "old_box": [
+      [
+        0.04,
+        -2.425
+      ],
+      [
+        1.745,
+        -0.615
+      ]
+    ],
+    "target_box": [
+      [
+        0.04,
+        -2.425
+      ],
+      [
+        1.745,
+        -0.615
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_VCDL_ONLY_P_lvt4_replica_line_e2b480",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "VCDL_ONLY_P_lvt4_replica_line",
+      "layout_LVS"
+    ],
+    "count": 24,
+    "old_box": [
+      [
+        0.22,
+        -3.395
+      ],
+      [
+        2.205,
+        -1.65
+      ]
+    ],
+    "target_box": [
+      [
+        0.22,
+        -3.395
+      ],
+      [
+        2.205,
+        -1.65
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_INVX2_lvt_649e4b",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "INVX2_lvt",
+      "layout_LVS"
+    ],
+    "count": 19,
+    "old_box": [
+      [
+        0.255,
+        -2.35
+      ],
+      [
+        1.44,
+        -0.67
+      ]
+    ],
+    "target_box": [
+      [
+        0.255,
+        -2.35
+      ],
+      [
+        1.44,
+        -0.67
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_INVX2_2b8972",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "INVX2",
+      "layout_LVS"
+    ],
+    "count": 8,
+    "old_box": [
+      [
+        0.255,
+        -2.35
+      ],
+      [
+        1.44,
+        -0.67
+      ]
+    ],
+    "target_box": [
+      [
+        0.255,
+        -2.35
+      ],
+      [
+        1.44,
+        -0.67
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_NORX4_bf9f0d",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "NORX4",
+      "layout_LVS"
+    ],
+    "count": 2,
+    "old_box": [
+      [
+        1.515,
+        -2.515
+      ],
+      [
+        3.265,
+        -0.54
+      ]
+    ],
+    "target_box": [
+      [
+        1.515,
+        -2.515
+      ],
+      [
+        3.265,
+        -0.54
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_QEC_lvtx4_2cfa26",
+      "layout_LVS_RVIA"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "QEC_lvtx4",
+      "layout_LVS_RVIA"
+    ],
+    "count": 3,
+    "old_box": [
+      [
+        0.44,
+        -5.89
+      ],
+      [
+        2.395,
+        -2.545
+      ]
+    ],
+    "target_box": [
+      [
+        0.44,
+        -5.89
+      ],
+      [
+        2.395,
+        -2.545
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_INVX8_594757",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "INVX8",
+      "layout_LVS"
+    ],
+    "count": 2,
+    "old_box": [
+      [
+        0.36,
+        -2.35
+      ],
+      [
+        1.6,
+        -0.67
+      ]
+    ],
+    "target_box": [
+      [
+        0.36,
+        -2.35
+      ],
+      [
+        1.6,
+        -0.67
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_testwindow_switch_COMPACT_4be293",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "testwindow_switch",
+      "layout_LVS"
+    ],
+    "count": 1,
+    "old_box": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        12.15,
+        8.8
+      ]
+    ],
+    "target_box": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        12.96,
+        16.4
+      ]
+    ],
+    "same_geometry_multiset": false,
+    "removed": 5706,
+    "added": 21831
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_VCDL_ONLY_P_lvt4_211f0a",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "VCDL_ONLY_P_lvt4",
+      "layout_LVS"
+    ],
+    "count": 1,
+    "old_box": [
+      [
+        0.22,
+        -3.395
+      ],
+      [
+        2.205,
+        -1.65
+      ]
+    ],
+    "target_box": [
+      [
+        0.22,
+        -3.395
+      ],
+      [
+        2.205,
+        -1.65
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_div5_TSPC_ecff8b",
+      "layout_LVS_RVIA"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "div5_TSPC",
+      "layout_LVS_RVIA"
+    ],
+    "count": 2,
+    "old_box": [
+      [
+        0.5,
+        -6.03
+      ],
+      [
+        8.635,
+        -2.46
+      ]
+    ],
+    "target_box": [
+      [
+        0.5,
+        -6.03
+      ],
+      [
+        8.635,
+        -2.46
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_CP_idea_5b_counter_COMPACT_f91d9b",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "CP_idea_5b_counter",
+      "layout"
+    ],
+    "count": 1,
+    "old_box": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        42.39,
+        28.4
+      ]
+    ],
+    "target_box": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        30.105,
+        25.0
+      ]
+    ],
+    "same_geometry_multiset": false,
+    "removed": 72987,
+    "added": 84005
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_NORX4_lvt_667569",
+      "layout_LVS_TSPC"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "NORX4_lvt",
+      "layout_LVS_TSPC"
+    ],
+    "count": 1,
+    "old_box": [
+      [
+        1.79,
+        -2.46
+      ],
+      [
+        2.895,
+        -0.595
+      ]
+    ],
+    "target_box": [
+      [
+        1.79,
+        -2.46
+      ],
+      [
+        2.895,
+        -0.595
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_delay_passive_ulvt_pvt_6d6d02",
+      "layout_gjy"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "delay_passive_ulvt_pvt",
+      "layout_gjy"
+    ],
+    "count": 3,
+    "old_box": [
+      [
+        -0.815,
+        -1.955
+      ],
+      [
+        3.725,
+        0.585
+      ]
+    ],
+    "target_box": [
+      [
+        -0.815,
+        -1.955
+      ],
+      [
+        3.725,
+        0.585
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_Fivth_stg_cdac_btsw_33ed87",
+      "layout"
+    ],
+    "target": [
+      "SAR_4bit_2G_1p9m",
+      "Fivth_stg_cdac_btsw",
+      "layout"
+    ],
+    "count": 2,
+    "old_box": [
+      [
+        -22.89,
+        8.865
+      ],
+      [
+        -7.925,
+        16.98
+      ]
+    ],
+    "target_box": [
+      [
+        -22.89,
+        8.865
+      ],
+      [
+        -7.925,
+        16.98
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_SAR_ADC4b_ch1_5b_400M_wo_bs_207c8c",
+      "layout_COMPACT_DRAFT"
+    ],
+    "target": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "SAR_ADC_5B_POST_SIM",
+      "layout"
+    ],
+    "count": 1,
+    "old_box": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        32.4,
+        27.065
+      ]
+    ],
+    "target_box": [
+      [
+        -17.925,
+        -6.525
+      ],
+      [
+        17.925,
+        18.325
+      ]
+    ],
+    "same_geometry_multiset": false,
+    "removed": 73441,
+    "added": 65485
+  },
+  {
+    "old": [
+      "USB_TX_HW",
+      "BM50_TGX32_lvt_56d140",
+      "layout_LVS"
+    ],
+    "target": [
+      "USB_TX_HW",
+      "TGX32_lvt",
+      "layout_LVS"
+    ],
+    "count": 4,
+    "old_box": [
+      [
+        0.28,
+        -2.485
+      ],
+      [
+        3.5,
+        -0.55
+      ]
+    ],
+    "target_box": [
+      [
+        0.28,
+        -2.485
+      ],
+      [
+        3.5,
+        -0.55
+      ]
+    ],
+    "same_geometry_multiset": true,
+    "removed": 0,
+    "added": 0
+  }
+]

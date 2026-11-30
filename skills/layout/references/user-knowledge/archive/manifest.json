@@ -1,0 +1,56 @@
+{
+  "importDate": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    {
+      "key": "pad-ota-digital",
+      "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
+      "title": "版图PAD OTA 数字模块",
+      "turns": 28,
+      "messages": 628,
+      "turnsComplete": true,
+      "itemsComplete": true,
+      "captureUpdatedAt": 1795850161,
+      "status": {
+        "type": "idle"
+      },
+      "sourceTool": "read_thread",
+      "maxOutputCharsPerItem": 20000,
+      "textTruncationDetected": false,
+      "lastSyncedAt": "2026-11-28T08:12:58.538968+00:00",
+      "activeTailTurnId": "01a220de-0fca-70a2-a298-a379440c63c2",
+      "activeTailStatus": "completed",
+      "capturedTurnStatuses": {
+        "01a220de-0fca-70a2-a298-a379440c63c2": "completed"
+      }
+    },
+    {
+      "key": "sst-predrv-ffe",
+      "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
+      "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
+      "turns": 49,
+      "messages": 735,
+      "turnsComplete": true,
+      "itemsComplete": true,
+      "captureUpdatedAt": 1796032704,
+      "status": {
+        "type": "active",
+        "activeFlags": []
+      },
+      "sourceTool": "read_thread",
+      "maxOutputCharsPerItem": 20000,
+      "textTruncationDetected": false,
+      "lastSyncedAt": "2026-11-30T10:03:22.912863+00:00",
+      "activeTailTurnId": "01a22bb0-efe9-79d3-9569-2fd5ea0ef516",
+      "activeTailStatus": "inProgress",
+      "capturedTurnStatuses": {
+        "01a22bb0-efe9-79d3-9569-2fd5ea0ef516": "inProgress"
+      }
+    }
+  ],
+  "itemPagesFetched": 413,
+  "remainingItemCursors": 0,
+  "scope": "Visible user/assistant messages and artifact references. Tool outputs and internal reasoning are not duplicated. S49 active. User explicitly requires reusing 4_tap_FFE_FIR core and considering its PRE_DRV/DRV connections. Source reports counter plus eight INVX4/minus four INVX2, local geometry pass, plan to preserve 348 unchanged routed nets and reconnect 14 affected nets. FFE layout_POWER and repaired PI/peripheral child blocks passed standalone LVS/geometry DRC; FFE has two global hints, old port-definition mismatch identified. Initially suspected missing capacitor group is intentionally nlAction=ignore and will not be added. Four-path composition/routing begins; no complete top-level validation, extraction or mismatch result. Historical S48 retained. No source work executed by sync. No EDA work executed by sync.",
+  "lastSyncAt": "2026-11-30T10:03:22.912863+00:00",
+  "lastSyncRunId": "20261130T095908Z"
+}

@@ -1,0 +1,256 @@
+{
+  "baseline": {
+    "meta": {
+      "COMP_OUTP": {
+        "C0_fF": 0.6465639999999999,
+        "CC_fF": 4.988359999999999,
+        "total_fF": 5.634924
+      },
+      "COMP_OUTN": {
+        "C0_fF": 0.665716,
+        "CC_fF": 5.00256,
+        "total_fF": 5.668276
+      },
+      "on2": {
+        "C0_fF": 0.19545600000000002,
+        "CC_fF": 2.08349,
+        "total_fF": 2.278946
+      },
+      "op2": {
+        "C0_fF": 0.204483,
+        "CC_fF": 2.07959,
+        "total_fF": 2.284073
+      },
+      "VPP": {
+        "C0_fF": 12.4198,
+        "CC_fF": 166.963,
+        "total_fF": 179.3828
+      },
+      "VPN": {
+        "C0_fF": 12.7599,
+        "CC_fF": 167.38799999999998,
+        "total_fF": 180.1479
+      },
+      "CLKC": {
+        "C0_fF": 0.9473840000000001,
+        "CC_fF": 7.24848,
+        "total_fF": 8.195863999999998
+      }
+    },
+    "resistance": {
+      "on2": {
+        "nodes": 159,
+        "sources": 10,
+        "sinks": 8,
+        "pair_min": 680.6662152917671,
+        "pair_max": 941.3467275917664,
+        "pair_mean": 809.0418994417684,
+        "KCL_max_residual": 9.094947017729282e-13,
+        "worst_pair": {
+          "source": "XI2/MM27@3_d",
+          "sink": "XI68/MM10@2_g",
+          "R_ohm": 941.3467275917664
+        }
+      },
+      "op2": {
+        "nodes": 161,
+        "sources": 10,
+        "sinks": 8,
+        "pair_min": 681.2694417917655,
+        "pair_max": 941.805870191762,
+        "pair_mean": 809.7166741717583,
+        "KCL_max_residual": 9.094947017729282e-13,
+        "worst_pair": {
+          "source": "XI2/MM28@3_d",
+          "sink": "XI54/MM10@2_g",
+          "R_ohm": 941.805870191762
+        }
+      },
+      "COMP_OUTP": {
+        "nodes": 278,
+        "sources": 8,
+        "sinks": 6,
+        "pair_min": 886.3824102456175,
+        "pair_max": 2145.530267145619,
+        "pair_mean": 1307.5861860289308,
+        "KCL_max_residual": 1.2812493032757883e-12,
+        "worst_pair": {
+          "source": "XI68/MM10@4_d",
+          "sink": "XI11/XI10/MM1@2_g",
+          "R_ohm": 2145.530267145619
+        }
+      },
+      "COMP_OUTN": {
+        "nodes": 266,
+        "sources": 8,
+        "sinks": 6,
+        "pair_min": 705.5978919755735,
+        "pair_max": 959.00017187557,
+        "pair_mean": 873.0392792628849,
+        "KCL_max_residual": 8.160630755295273e-13,
+        "worst_pair": {
+          "source": "XI54/MM10@4_d",
+          "sink": "XI11/XI10/MM0@2_g",
+          "R_ohm": 959.00017187557
+        }
+      }
+    }
+  },
+  "current": {
+    "meta": {
+      "COMP_OUTP": {
+        "C0_fF": 0.638379,
+        "CC_fF": 5.359249999999999,
+        "total_fF": 5.997629
+      },
+      "COMP_OUTN": {
+        "C0_fF": 0.724103,
+        "CC_fF": 5.20147,
+        "total_fF": 5.925573
+      },
+      "on2": {
+        "C0_fF": 0.19905699999999998,
+        "CC_fF": 2.0361000000000002,
+        "total_fF": 2.235157
+      },
+      "op2": {
+        "C0_fF": 0.20938299999999999,
+        "CC_fF": 2.0822499999999997,
+        "total_fF": 2.291633
+      },
+      "VPP": {
+        "C0_fF": 12.4046,
+        "CC_fF": 166.983,
+        "total_fF": 179.38760000000002
+      },
+      "VPN": {
+        "C0_fF": 12.740499999999999,
+        "CC_fF": 167.406,
+        "total_fF": 180.1465
+      },
+      "CLKC": {
+        "C0_fF": 0.886216,
+        "CC_fF": 7.419560000000001,
+        "total_fF": 8.305776
+      }
+    },
+    "resistance": {
+      "on2": {
+        "nodes": 161,
+        "sources": 10,
+        "sinks": 8,
+        "pair_min": 680.8570092917669,
+        "pair_max": 941.5278976917674,
+        "pair_mean": 809.2297378717648,
+        "KCL_max_residual": 5.188107601886836e-13,
+        "worst_pair": {
+          "source": "XI2/MM27@3_d",
+          "sink": "XI68/MM10@2_g",
+          "R_ohm": 941.5278976917674
+        }
+      },
+      "op2": {
+        "nodes": 162,
+        "sources": 10,
+        "sinks": 8,
+        "pair_min": 681.5127947917676,
+        "pair_max": 942.089806991767,
+        "pair_mean": 809.9721339117648,
+        "KCL_max_residual": 1.3065126604399256e-12,
+        "worst_pair": {
+          "source": "XI2/MM28@3_d",
+          "sink": "XI54/MM10@2_g",
+          "R_ohm": 942.089806991767
+        }
+      },
+      "COMP_OUTP": {
+        "nodes": 279,
+        "sources": 8,
+        "sinks": 6,
+        "pair_min": 886.4950425271236,
+        "pair_max": 2145.642899427125,
+        "pair_mean": 1307.698818310461,
+        "KCL_max_residual": 1.5573491959743878e-12,
+        "worst_pair": {
+          "source": "XI68/MM10@4_d",
+          "sink": "XI11/XI10/MM1@2_g",
+          "R_ohm": 2145.642899427125
+        }
+      },
+      "COMP_OUTN": {
+        "nodes": 291,
+        "sources": 8,
+        "sinks": 6,
+        "pair_min": 713.3933698833254,
+        "pair_max": 966.7956497833252,
+        "pair_mean": 880.8347571706548,
+        "KCL_max_residual": 1.952442822015195e-12,
+        "worst_pair": {
+          "source": "XI54/MM10@4_d",
+          "sink": "XI11/XI10/MM0@2_g",
+          "R_ohm": 966.7956497833252
+        }
+      }
+    }
+  },
+  "capacitance_changes": {
+    "COMP_OUTP": {
+      "before_fF": 5.634924,
+      "after_fF": 5.997629,
+      "change_percent": 6.436732775810294
+    },
+    "COMP_OUTN": {
+      "before_fF": 5.668276,
+      "after_fF": 5.925573,
+      "change_percent": 4.539246148211551
+    },
+    "on2": {
+      "before_fF": 2.278946,
+      "after_fF": 2.235157,
+      "change_percent": -1.921458428589351
+    },
+    "op2": {
+      "before_fF": 2.284073,
+      "after_fF": 2.291633,
+      "change_percent": 0.3309876698336822
+    },
+    "VPP": {
+      "before_fF": 179.3828,
+      "after_fF": 179.38760000000002,
+      "change_percent": 0.0026758418310013354
+    },
+    "VPN": {
+      "before_fF": 180.1479,
+      "after_fF": 180.1465,
+      "change_percent": -0.0007771392283695278
+    },
+    "CLKC": {
+      "before_fF": 8.195863999999998,
+      "after_fF": 8.305776,
+      "change_percent": 1.3410666648446368
+    }
+  },
+  "resistance_changes": {
+    "on2": {
+      "before_max_ohm": 941.3467275917664,
+      "after_max_ohm": 941.5278976917674,
+      "change_percent": 0.019245841589587975
+    },
+    "op2": {
+      "before_max_ohm": 941.805870191762,
+      "after_max_ohm": 942.089806991767,
+      "change_percent": 0.030148123832263174
+    },
+    "COMP_OUTP": {
+      "before_max_ohm": 2145.530267145619,
+      "after_max_ohm": 2145.642899427125,
+      "change_percent": 0.005249624450920365
+    },
+    "COMP_OUTN": {
+      "before_max_ohm": 959.00017187557,
+      "after_max_ohm": 966.7956497833252,
+      "change_percent": 0.8128755485527384
+    }
+  },
+  "note": "Extracted C0+CC sums, not operating effective capacitance. Resistance solved from explicit R network; excludes transistor channel conductance. No circuit simulation or verified speed assertion."
+}

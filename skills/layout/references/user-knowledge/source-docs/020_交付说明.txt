@@ -1,0 +1,34 @@
+USB_TX_HW / SST_DRV_POST_SIM
+完成日期：2026-11-26
+
+交付视图：schematic、symbol、layout、calibre。
+需要保留的私有原理图子单元：SST_DRV_POST_SIM_SLICE、SST_DRV_POST_SIM_GRP_M、SST_DRV_POST_SIM_GRP_P。
+原来的 SST_DIFF_GROUPS 及原 slicer/group 原理图未改动；另有完整备份。
+
+电阻：64 个有效 slicer 和 4 个边缘 dummy 同步修改。
+每个 slicer 的 poly 合成标称值：原 601.217 Ω -> 449.914 Ω。
+实现方式：两条并联，每条 W=0.475 µm、L=0.630 µm；单条约 899.828 Ω。
+原理图的 parallel/multi=2；提取视图已分成实际条带，每条 multi=1，避免重复并联。
+
+版图：保留原排布、MOS 尺寸和方向，保持两侧对称。
+电阻中心每侧外移 0.075 µm，外围器件/电源/guard ring 每侧外移 0.15 µm。
+总宽度增加 0.30 µm；没有宣称总面积缩小。缩小 dummy 间距的方案不满足工艺规则，未采用。
+原主走线按同一对称规则水平延伸；Y 排布和原布线层次保留。
+
+验证：
+- Foundry DRC：0 条几何违规，2 条全局规则提醒。
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1；DIODMY_L:WARNING。
+- LVS：CORRECT。
+- GDS 独立过孔检查：5248 处连接，无单孔连接。
+- 原理图和 calibre 视图都已通过 Spectre 网表生成。
+- 78454 个寄生 R、41196 个 C、1840 个物理器件与原始 PEX 逐项一致。
+- 未运行 DC / 瞬态后仿真。
+
+服务器交付：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/SST_DRV_POST_SIM
+原版备份：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst_post_20261126/backup/original_cells
+最终校验记录：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst_post_20261126/finish
+
+中间态清理结果见 final_cleanup.json。私有子单元属于最终设计依赖，需要保留。

@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "scope": "Read-only exact connectivity/value comparison of candidate CalibreView PEX to actual flat Spectre createNetlist. No transient, DC, or other simulation run. Numeric edge values compared to 12 significant digits; shared physical parameters relative tolerance 1e-10.",
+  "files": {
+    "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_post_work\\pv\\release\\SST_DRV_POST_SIM.pex.netlist": {
+      "sha256": "f4fbdbe71c635eae155b1aa38a1386b41d5c4e7a37132370f7e19c4f3e622fae",
+      "bytes": 10673580
+    },
+    "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_post_work\\release_drv\\input.scs": {
+      "sha256": "8a2adeabad7c7bc028e6865bb6dcd2069af8b1a822aac884dc20a24b24679e32",
+      "bytes": 9958893
+    }
+  },
+  "R_count_native": 78454,
+  "R_count_actual": 78454,
+  "all_R_edges_values_match": true,
+  "C_count_native": 41196,
+  "C_count_actual": 41196,
+  "all_C_edges_values_match_ground_gnd_bang_to_global0": true,
+  "R_differences": [
+    [],
+    []
+  ],
+  "C_differences": [
+    [],
+    []
+  ],
+  "physical_device_count_native": 1840,
+  "physical_device_count_actual": 1840,
+  "physical_device_pin_model_param_errors": [],
+  "shared_numeric_parameters_compared": 99104,
+  "native_properties_not_emitted_under_same_name": [
+    {
+      "model": "pch_ulvt_mac",
+      "property": "lpe",
+      "count": 852
+    },
+    {
+      "model": "rupolym_m",
+      "property": "lpe",
+      "count": 136
+    },
+    {
+      "model": "nch_ulvt_mac",
+      "property": "lpe",
+      "count": 852
+    }
+  ],
+  "multiplicity_distribution": [
+    {
+      "model": "pch_ulvt_mac",
+      "multi": "1",
+      "nf": "1",
+      "m": null,
+      "count": 852
+    },
+    {
+      "model": "rupolym_m",
+      "multi": "1",
+      "nf": null,
+      "m": "1",
+      "count": 136
+    },
+    {
+      "model": "nch_ulvt_mac",
+      "multi": "1",
+      "nf": "1",
+      "m": null,
+      "count": 852
+    }
+  ],
+  "sizing_distribution": [
+    {
+      "model": "pch_ulvt_mac",
+      "w_or_wr": "5.5e-07",
+      "l_or_lr": "3e-08",
+      "count": 660
+    },
+    {
+      "model": "rupolym_m",
+      "w_or_wr": "4.75e-07",
+      "l_or_lr": "6.3e-07",
+      "count": 136
+    },
+    {
+      "model": "nch_ulvt_mac",
+      "w_or_wr": "5e-07",
+      "l_or_lr": "3e-08",
+      "count": 660
+    },
+    {
+      "model": "nch_ulvt_mac",
+      "w_or_wr": "2.1e-07",
+      "l_or_lr": "3e-08",
+      "count": 192
+    },
+    {
+      "model": "pch_ulvt_mac",
+      "w_or_wr": "2.7e-07",
+      "l_or_lr": "3e-08",
+      "count": 192
+    }
+  ],
+  "global_declarations": [
+    "global 0"
+  ],
+  "global0_declared": true,
+  "native_ground_capacitors": 3730,
+  "actual_capacitors_to_literal_global0": 3730,
+  "grounded_C_sum_F": 1.2546008292e-13,
+  "local_or_unmapped_ground_nodes": []
+}

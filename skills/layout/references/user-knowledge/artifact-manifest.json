@@ -1,0 +1,3578 @@
+[
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\history_lessons.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 6629,
+    "source_sha256": "545cf4fbe020b912f4f9ff2ade2b09764cbab0bf74b1884f9ec496b11ef5a6e0",
+    "snapshot": "source-docs/001_history_lessons.txt",
+    "snapshot_sha256": "545cf4fbe020b912f4f9ff2ade2b09764cbab0bf74b1884f9ec496b11ef5a6e0",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\lessons_ota.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 3857,
+    "source_sha256": "05cff2822332c654fff2ec2978b94df26fff573a129399d622d8023154497942",
+    "snapshot": "source-docs/002_lessons_ota.txt",
+    "snapshot_sha256": "05cff2822332c654fff2ec2978b94df26fff573a129399d622d8023154497942",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\miller\\miller_layout_lessons.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 2678,
+    "source_sha256": "b131d6042adb1a217c08a58dba3c5e1e24e36cc70ee942c13c4b88151c7f7e3a",
+    "snapshot": "source-docs/003_miller_layout_lessons.txt",
+    "snapshot_sha256": "b131d6042adb1a217c08a58dba3c5e1e24e36cc70ee942c13c4b88151c7f7e3a",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\power\\power_lessons.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 1119,
+    "source_sha256": "14f26f6571b26a2b3b2430b3ac89247dda82682717f5711609b69a09a66971f8",
+    "snapshot": "source-docs/004_power_lessons.txt",
+    "snapshot_sha256": "14f26f6571b26a2b3b2430b3ac89247dda82682717f5711609b69a09a66971f8",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\power\\power_layout_lessons.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 1338,
+    "source_sha256": "ea18424c78ff7fd2aac81f416d08398ffd498456e25d8c304b206913a4a066a6",
+    "snapshot": "source-docs/005_power_layout_lessons.txt",
+    "snapshot_sha256": "ea18424c78ff7fd2aac81f416d08398ffd498456e25d8c304b206913a4a066a6",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_route_work\\DRC_WORKFLOW.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 8050,
+    "source_sha256": "7600964cbcff3c6ad7b4bb81b71727a3f7c13c2b15904510766cb01723c9ac32",
+    "snapshot": "source-docs/006_DRC_WORKFLOW.txt",
+    "snapshot_sha256": "7600964cbcff3c6ad7b4bb81b71727a3f7c13c2b15904510766cb01723c9ac32",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_dummy_work\\scripts\\PV_WORKFLOW.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 4000,
+    "source_sha256": "7da06a5f34d666b705c31a4a57e8996a8f67f9a4c70e9924e645fdb74b00b97b",
+    "snapshot": "source-docs/007_PV_WORKFLOW.txt",
+    "snapshot_sha256": "7da06a5f34d666b705c31a4a57e8996a8f67f9a4c70e9924e645fdb74b00b97b",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_warning_work\\SST_DIFF_GROUPS_PEX_FIX_README.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 2194,
+    "source_sha256": "f66065f206eb5a7cd4192118eff81c04a8d1c50805ac2430497a78ec39999eeb",
+    "snapshot": "source-docs/008_SST_DIFF_GROUPS_PEX_FIX_README.txt",
+    "snapshot_sha256": "f66065f206eb5a7cd4192118eff81c04a8d1c50805ac2430497a78ec39999eeb",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst12_work\\mpp_review\\README.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 5028,
+    "source_sha256": "cdce55ddb832d9b46d18ac805c0fbccd6fc8b16b92e7fc6d7d0f01e22b6751c4",
+    "snapshot": "source-docs/009_README.txt",
+    "snapshot_sha256": "cdce55ddb832d9b46d18ac805c0fbccd6fc8b16b92e7fc6d7d0f01e22b6751c4",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst12_work\\route_review\\README.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 2582,
+    "source_sha256": "4ad25b0d1429a9603d0cd48c46cd290c30a5df056dc63e6b7939893d9889ffe8",
+    "snapshot": "source-docs/010_README.txt",
+    "snapshot_sha256": "4ad25b0d1429a9603d0cd48c46cd290c30a5df056dc63e6b7939893d9889ffe8",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst12_work\\publish_review\\README.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 6359,
+    "source_sha256": "0633e37b859f96ea7cb41212a87b1f48f060211b052c3a853cae82d23a4c54b1",
+    "snapshot": "source-docs/011_README.txt",
+    "snapshot_sha256": "0633e37b859f96ea7cb41212a87b1f48f060211b052c3a853cae82d23a4c54b1",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\WORKFLOW.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 1189,
+    "source_sha256": "82e072ec3dbe60ecb939d73752817949e33ced5a2f51f2f202c38ba191c931bb",
+    "snapshot": "source-docs/012_WORKFLOW.txt",
+    "snapshot_sha256": "82e072ec3dbe60ecb939d73752817949e33ced5a2f51f2f202c38ba191c931bb",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\pv\\PV_WORKFLOW.txt",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 8966,
+    "source_sha256": "cda3f5a2d4e1ca34588b9c280822ff11fdf63fe64bf480fe38e76b1ea40a1adc",
+    "snapshot": "source-docs/013_PV_WORKFLOW.txt",
+    "snapshot_sha256": "cda3f5a2d4e1ca34588b9c280822ff11fdf63fe64bf480fe38e76b1ea40a1adc",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\tx_padring\\tx_padring_handoff.json",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 5706,
+    "source_sha256": "c65c24c8d07520a8ee5560a8395a0049f637f427d9737e24f535ea8eebde82c6",
+    "snapshot": "source-docs/014_tx_padring_handoff.json",
+    "snapshot_sha256": "c65c24c8d07520a8ee5560a8395a0049f637f427d9737e24f535ea8eebde82c6",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\tx_padring\\current_task_state.json",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 5706,
+    "source_sha256": "c65c24c8d07520a8ee5560a8395a0049f637f427d9737e24f535ea8eebde82c6",
+    "snapshot": "source-docs/015_current_task_state.json",
+    "snapshot_sha256": "c65c24c8d07520a8ee5560a8395a0049f637f427d9737e24f535ea8eebde82c6",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\tx_padring\\tx_pad_assignment.csv",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 3080,
+    "source_sha256": "22da473da8a93b82b02e58ff979c2a5b4382c15829ec75bf5458500fd880227f",
+    "snapshot": "source-docs/016_tx_pad_assignment.csv",
+    "snapshot_sha256": "22da473da8a93b82b02e58ff979c2a5b4382c15829ec75bf5458500fd880227f",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\adc_compact_sar\\current_task_state.json",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 10683,
+    "source_sha256": "24d74f64f27b3ff47194e964f8c089a2292aa9273cd6cbf3941e4afa752c77f2",
+    "snapshot": "source-docs/017_current_task_state.json",
+    "snapshot_sha256": "24d74f64f27b3ff47194e964f8c089a2292aa9273cd6cbf3941e4afa752c77f2",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\decoder_adc\\final_delivery_receipt.json",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 1360,
+    "source_sha256": "6d1c1eddb1e7020f93ebb84c98336451f6d0f26f9c04245f8eaf29cfefcd285d",
+    "snapshot": "source-docs/018_final_delivery_receipt.json",
+    "snapshot_sha256": "6d1c1eddb1e7020f93ebb84c98336451f6d0f26f9c04245f8eaf29cfefcd285d",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\mpp\\RESULT_MPP.txt",
+    "sources": [
+      "curated-evidence",
+      "P09"
+    ],
+    "kinds": [
+      "report",
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 2892,
+    "source_sha256": "913e6c07483e37be230ce54a0096f02af12c07dbf10eb3825441364d5a335e13",
+    "snapshot": "source-docs/019_RESULT_MPP.txt",
+    "snapshot_sha256": "913e6c07483e37be230ce54a0096f02af12c07dbf10eb3825441364d5a335e13",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_post_work\\final\\交付说明.txt",
+    "sources": [
+      "curated-evidence",
+      "S30"
+    ],
+    "kinds": [
+      "report",
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 1891,
+    "source_sha256": "470995d4cc9cf2c3394b6f5ce76b94bd4c0b526d697693a98649b27d6ab206f8",
+    "snapshot": "source-docs/020_交付说明.txt",
+    "snapshot_sha256": "470995d4cc9cf2c3394b6f5ce76b94bd4c0b526d697693a98649b27d6ab206f8",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_post_work\\final\\design_record.json",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 1510,
+    "source_sha256": "d573dd6195eea64082d60bf5adbaefff73baa850f54ea7adeef710e7f437ea4b",
+    "snapshot": "source-docs/021_design_record.json",
+    "snapshot_sha256": "d573dd6195eea64082d60bf5adbaefff73baa850f54ea7adeef710e7f437ea4b",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_post_work\\final\\netlist_validation.json",
+    "sources": [
+      "curated-evidence"
+    ],
+    "kinds": [
+      "report"
+    ],
+    "status": "copied",
+    "bytes": 2912,
+    "source_sha256": "7f2d8c1b679bf3de8b825d0150916ccdc13fff6da269ae04947560d7b18e13a7",
+    "snapshot": "source-docs/022_netlist_validation.json",
+    "snapshot_sha256": "7f2d8c1b679bf3de8b825d0150916ccdc13fff6da269ae04947560d7b18e13a7",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\sym3.png",
+    "sources": [
+      "P01"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 132635,
+    "source_sha256": "72946e20c686b9956b92f04d450c4b6f066f7f86d0ca7d6aad267210dfea0e6c",
+    "snapshot": "attachments/023_sym3.png",
+    "snapshot_sha256": "72946e20c686b9956b92f04d450c4b6f066f7f86d0ca7d6aad267210dfea0e6c",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\OTA_NOISE_CC_版图交付.txt",
+    "sources": [
+      "P01"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 3289,
+    "source_sha256": "54248927f8d4127baf0c0606baf71df823fc5dfbdefc0b482657e5ec573f92c2",
+    "snapshot": "source-docs/024_OTA_NOISE_CC_版图交付.txt",
+    "snapshot_sha256": "54248927f8d4127baf0c0606baf71df823fc5dfbdefc0b482657e5ec573f92c2",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\miller3.png",
+    "sources": [
+      "P02"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 132460,
+    "source_sha256": "2f07b9cd932bdc6e8c12340ff5da753ccb6c32382292f6ceddd6ccbc32a5f022",
+    "snapshot": "attachments/025_miller3.png",
+    "snapshot_sha256": "2f07b9cd932bdc6e8c12340ff5da753ccb6c32382292f6ceddd6ccbc32a5f022",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\miller3_delivery.txt",
+    "sources": [
+      "P02"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 5589,
+    "source_sha256": "af95826611291e1c9535293f3d8b9adb2cd858c2cd5654eb156e869b1aca3ae5",
+    "snapshot": "source-docs/026_miller3_delivery.txt",
+    "snapshot_sha256": "af95826611291e1c9535293f3d8b9adb2cd858c2cd5654eb156e869b1aca3ae5",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\power2.png",
+    "sources": [
+      "P03"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 139478,
+    "source_sha256": "31ae06d45b9e19921e81a52b19e4fd4be4b18971b6b5176d67a5c99040d4f835",
+    "snapshot": "attachments/027_power2.png",
+    "snapshot_sha256": "31ae06d45b9e19921e81a52b19e4fd4be4b18971b6b5176d67a5c99040d4f835",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\power2_static_report.txt",
+    "sources": [
+      "P03"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 4382,
+    "source_sha256": "2b3a94418b9d6ecb32dc271c94d1088275029d85949531739e47b5d6e19d50c2",
+    "snapshot": "source-docs/028_power2_static_report.txt",
+    "snapshot_sha256": "2b3a94418b9d6ecb32dc271c94d1088275029d85949531739e47b5d6e19d50c2",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-808c0c3d-1b91-4bbe-be52-b0ab77842f21.png",
+    "sources": [
+      "P04"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 246925,
+    "source_sha256": "92f0bbf82f054a08f7cd858bd82e7d601b2bed56206832c60eb15c8578087bcf",
+    "snapshot": "attachments/029_codex-clipboard-808c0c3d-1b91-4bbe-be52-b0ab77842f21.png",
+    "snapshot_sha256": "92f0bbf82f054a08f7cd858bd82e7d601b2bed56206832c60eb15c8578087bcf",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\power3.png",
+    "sources": [
+      "P04"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 138924,
+    "source_sha256": "f51e78a4cc877a4947de26a46b3d7e09b5db3da60abe65b324075248a4f7b856",
+    "snapshot": "attachments/030_power3.png",
+    "snapshot_sha256": "f51e78a4cc877a4947de26a46b3d7e09b5db3da60abe65b324075248a4f7b856",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_opt_work\\power3_static_report.txt",
+    "sources": [
+      "P04"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 4390,
+    "source_sha256": "2dde02cd410321b11a852caf9a4f317089d454530925a92cf703ae6bc6b8a1f7",
+    "snapshot": "source-docs/031_power3_static_report.txt",
+    "snapshot_sha256": "2dde02cd410321b11a852caf9a4f317089d454530925a92cf703ae6bc6b8a1f7",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ota_revision_work\\pv\\analysis\\final_ota_validation.json",
+    "sources": [
+      "P06"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 5598,
+    "source_sha256": "173429f73781444315d2e432a48103caae5683462f03db2463f493df7bd7fa36",
+    "snapshot": "source-docs/032_final_ota_validation.json",
+    "snapshot_sha256": "173429f73781444315d2e432a48103caae5683462f03db2463f493df7bd7fa36",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\tspc_work\\pv\\analysis\\final_tspc_validation.json",
+    "sources": [
+      "P06"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 7261,
+    "source_sha256": "a81331c4d4d72f2f50e479fad05c5a1423831f810ca235ad2102e24ab301952b",
+    "snapshot": "source-docs/033_final_tspc_validation.json",
+    "snapshot_sha256": "a81331c4d4d72f2f50e479fad05c5a1423831f810ca235ad2102e24ab301952b",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-04837a95-d81c-4e1f-87d5-864b4df15ad4.png",
+    "sources": [
+      "P07"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 745157,
+    "source_sha256": "00a2c12f92bf5786b2f3ddb05f32ee30d3a28ca403d2c12f4d16f61c95b494c0",
+    "snapshot": "attachments/034_codex-clipboard-04837a95-d81c-4e1f-87d5-864b4df15ad4.png",
+    "snapshot_sha256": "00a2c12f92bf5786b2f3ddb05f32ee30d3a28ca403d2c12f4d16f61c95b494c0",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-295d4f90-28b9-4f51-a482-b5a007ba89b0.png",
+    "sources": [
+      "P07"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 163212,
+    "source_sha256": "61698b8dcbc1b825a7302e6c63e9e6476409c11ea4dac909f64e3edebb4756bf",
+    "snapshot": "attachments/035_codex-clipboard-295d4f90-28b9-4f51-a482-b5a007ba89b0.png",
+    "snapshot_sha256": "61698b8dcbc1b825a7302e6c63e9e6476409c11ea4dac909f64e3edebb4756bf",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\final_compact_validation.json",
+    "sources": [
+      "P07"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 122435,
+    "source_sha256": "b60caa2a8d2175ff5415fbfac8c3546017549a4bedcc119c086a5be52b68d51d",
+    "snapshot": "source-docs/036_final_compact_validation.json",
+    "snapshot_sha256": "b60caa2a8d2175ff5415fbfac8c3546017549a4bedcc119c086a5be52b68d51d",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-54307df9-5925-4a6f-b844-f5df11b07d58.png",
+    "sources": [
+      "P08"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 12252,
+    "source_sha256": "95bdc3d0e3effe64c00abd632d0ae3aa5f2b45aee8c053d6d384119f8583de98",
+    "snapshot": "attachments/037_codex-clipboard-54307df9-5925-4a6f-b844-f5df11b07d58.png",
+    "snapshot_sha256": "95bdc3d0e3effe64c00abd632d0ae3aa5f2b45aee8c053d6d384119f8583de98",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\reliability\\FINAL_RVIA_VALIDATION.json",
+    "sources": [
+      "P08"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 14390,
+    "source_sha256": "444d99fabc60ea9b9aa61cbb5c2c4731f4bd63af8438c5ae660a82b9fd5a1811",
+    "snapshot": "source-docs/038_FINAL_RVIA_VALIDATION.json",
+    "snapshot_sha256": "444d99fabc60ea9b9aa61cbb5c2c4731f4bd63af8438c5ae660a82b9fd5a1811",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-d62f30d7-6bc3-4356-9dae-5b1b6839c92f.png",
+    "sources": [
+      "P10"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 21347,
+    "source_sha256": "e81b8a12d6b8535186bdb5a91b246b1d676087548c77c49265654575482e65a1",
+    "snapshot": "attachments/039_codex-clipboard-d62f30d7-6bc3-4356-9dae-5b1b6839c92f.png",
+    "snapshot_sha256": "e81b8a12d6b8535186bdb5a91b246b1d676087548c77c49265654575482e65a1",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\mpp\\CLEANUP_RESULT.json",
+    "sources": [
+      "P11"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 2236,
+    "source_sha256": "389f49ad0da5ffd66c49089af02a0368daa207743dfdbad4ae6350d003a18cdd",
+    "snapshot": "source-docs/040_CLEANUP_RESULT.json",
+    "snapshot_sha256": "389f49ad0da5ffd66c49089af02a0368daa207743dfdbad4ae6350d003a18cdd",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-8bdf4224-6051-4f40-86cd-455d62215a62.png",
+    "sources": [
+      "P12"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 106073,
+    "source_sha256": "91da08739772fcf05fbe14cd75241af5dc32f1670803d184a22802b2b5ebc1b6",
+    "snapshot": "attachments/041_codex-clipboard-8bdf4224-6051-4f40-86cd-455d62215a62.png",
+    "snapshot_sha256": "91da08739772fcf05fbe14cd75241af5dc32f1670803d184a22802b2b5ebc1b6",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-ca412178-c597-4a7f-88af-9190cf071a8c.png",
+    "sources": [
+      "P12"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 275652,
+    "source_sha256": "e0214da008be2ce660056f6688e3abcc223e0459a24f1fab6c26a01c095fa729",
+    "snapshot": "attachments/042_codex-clipboard-ca412178-c597-4a7f-88af-9190cf071a8c.png",
+    "snapshot_sha256": "e0214da008be2ce660056f6688e3abcc223e0459a24f1fab6c26a01c095fa729",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-0da8738c-f068-48d5-a511-eede5392fd3c.png",
+    "sources": [
+      "P13"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 639841,
+    "source_sha256": "dd162980259e2882e43e30088c8c44a29a26fd838834be3a39ecb863b4846071",
+    "snapshot": "attachments/043_codex-clipboard-0da8738c-f068-48d5-a511-eede5392fd3c.png",
+    "snapshot_sha256": "dd162980259e2882e43e30088c8c44a29a26fd838834be3a39ecb863b4846071",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-4291174c-b9da-4b04-8bd0-2ad63d2a2f9c.png",
+    "sources": [
+      "P13"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 115333,
+    "source_sha256": "889f0c1d37a52ded043ffa8f99501bca1fe4b68067e8d8a808be1f6f170712de",
+    "snapshot": "attachments/044_codex-clipboard-4291174c-b9da-4b04-8bd0-2ad63d2a2f9c.png",
+    "snapshot_sha256": "889f0c1d37a52ded043ffa8f99501bca1fe4b68067e8d8a808be1f6f170712de",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-9144a7bd-bf64-4e94-b03f-ee4cb71cba5f.png",
+    "sources": [
+      "P13"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 417607,
+    "source_sha256": "c9c534a168135e18af86dd2d9c508d7fd81afd7542e09a3398bf6e52d2ac5f93",
+    "snapshot": "attachments/045_codex-clipboard-9144a7bd-bf64-4e94-b03f-ee4cb71cba5f.png",
+    "snapshot_sha256": "c9c534a168135e18af86dd2d9c508d7fd81afd7542e09a3398bf6e52d2ac5f93",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-c081b707-bcb5-4bf3-a4d0-2a77ab46e70d.png",
+    "sources": [
+      "P13"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 104082,
+    "source_sha256": "16be54aaee0a13e9ac609cb595955008c0a419ee1fe457150c40123631954d6f",
+    "snapshot": "attachments/046_codex-clipboard-c081b707-bcb5-4bf3-a4d0-2a77ab46e70d.png",
+    "snapshot_sha256": "16be54aaee0a13e9ac609cb595955008c0a419ee1fe457150c40123631954d6f",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-d01726cf-b3e3-4e34-ba8d-8393fa66a711.png",
+    "sources": [
+      "P14"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 21201,
+    "source_sha256": "4d35f97c5df28ebe91c3c72d6066d8e9282e2b61efbb3eac3f186d9b50d05592",
+    "snapshot": "attachments/047_codex-clipboard-d01726cf-b3e3-4e34-ba8d-8393fa66a711.png",
+    "snapshot_sha256": "4d35f97c5df28ebe91c3c72d6066d8e9282e2b61efbb3eac3f186d9b50d05592",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\tx_padring\\tx_padring_frame_preview.png",
+    "sources": [
+      "P15"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 66628,
+    "source_sha256": "3eec54c0906e7071e2b35b3d0273e18758701324281eb9286e01d7f8474d8eba",
+    "snapshot": "attachments/048_tx_padring_frame_preview.png",
+    "snapshot_sha256": "3eec54c0906e7071e2b35b3d0273e18758701324281eb9286e01d7f8474d8eba",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\tx_padring\\tx_padring_pinmap.png",
+    "sources": [
+      "P16"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 176078,
+    "source_sha256": "c1902d44480e79758598db80047d1d4270d9b228597034e6981e58fa4b5be573",
+    "snapshot": "attachments/049_tx_padring_pinmap.png",
+    "snapshot_sha256": "c1902d44480e79758598db80047d1d4270d9b228597034e6981e58fa4b5be573",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-ce64010c-f0b2-4528-b274-1c00a13044b1.png",
+    "sources": [
+      "S01"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 55092,
+    "source_sha256": "2687e537ef48ec6b61bdd24dc785c16e48f7b7f66d31d79b8978de752e6d8a8f",
+    "snapshot": "attachments/050_codex-clipboard-ce64010c-f0b2-4528-b274-1c00a13044b1.png",
+    "snapshot_sha256": "2687e537ef48ec6b61bdd24dc785c16e48f7b7f66d31d79b8978de752e6d8a8f",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-e3ee939d-202b-43f5-9bd8-fa1cc34b317d.png",
+    "sources": [
+      "S01"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 105529,
+    "source_sha256": "d32a336ec636989e5664c8be9983a95a2909ce75260eb5069b21476bc9cb9ffe",
+    "snapshot": "attachments/051_codex-clipboard-e3ee939d-202b-43f5-9bd8-fa1cc34b317d.png",
+    "snapshot_sha256": "d32a336ec636989e5664c8be9983a95a2909ce75260eb5069b21476bc9cb9ffe",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Desktop\\存储器接口ISSCC2022_Session_28_Slide.pdf",
+    "sources": [
+      "S02"
+    ],
+    "kinds": [
+      "user-attachment",
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 50293653,
+    "source_sha256": "8a69ed8e52ca6ae876dd612d02ba06aaff2aec64f40718695fb535c3bb393dc2",
+    "snapshot": "attachments/052_存储器接口ISSCC2022_Session_28_Slide.pdf",
+    "snapshot_sha256": "8a69ed8e52ca6ae876dd612d02ba06aaff2aec64f40718695fb535c3bb393dc2",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_group_work\\output\\SST_GROUP_geometry.png",
+    "sources": [
+      "S02"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 98141,
+    "source_sha256": "672e3977ccc841179cdabbef2d5eeec53df737c769964cd2c4f4a4b4be956e33",
+    "snapshot": "attachments/053_SST_GROUP_geometry.png",
+    "snapshot_sha256": "672e3977ccc841179cdabbef2d5eeec53df737c769964cd2c4f4a4b4be956e33",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_group_work\\output\\SST_GROUP_geometry_detail.png",
+    "sources": [
+      "S02"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 98653,
+    "source_sha256": "71a2ea5da63899d49889abd863080fcfa6b53e4d49f0cd5c59c1b257a41daf95",
+    "snapshot": "attachments/054_SST_GROUP_geometry_detail.png",
+    "snapshot_sha256": "71a2ea5da63899d49889abd863080fcfa6b53e4d49f0cd5c59c1b257a41daf95",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_group_work\\output\\device_mapping.csv",
+    "sources": [
+      "S02"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 8580,
+    "source_sha256": "2116250c4ee63d22e0f851eac5a053fc0f588617f9e79b0970920300bf3d1e13",
+    "snapshot": "source-docs/055_device_mapping.csv",
+    "snapshot_sha256": "2116250c4ee63d22e0f851eac5a053fc0f588617f9e79b0970920300bf3d1e13",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-b024b06b-60f0-40b7-a27c-977c23a9ba22.png",
+    "sources": [
+      "S03"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 145511,
+    "source_sha256": "f139d8450455211a8386d9a3214fb6a9ebc0eb9fb78e380cbd4aaf52c9b25dd6",
+    "snapshot": "attachments/056_codex-clipboard-b024b06b-60f0-40b7-a27c-977c23a9ba22.png",
+    "snapshot_sha256": "f139d8450455211a8386d9a3214fb6a9ebc0eb9fb78e380cbd4aaf52c9b25dd6",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-6f4dd0ec-771a-4f55-93a8-76dbd664ed67.png",
+    "sources": [
+      "S03"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 128532,
+    "source_sha256": "1b832bdcbf5c9b041e8d6832987efe737216061c3ee0458a6626e433a8854e8e",
+    "snapshot": "attachments/057_codex-clipboard-6f4dd0ec-771a-4f55-93a8-76dbd664ed67.png",
+    "snapshot_sha256": "1b832bdcbf5c9b041e8d6832987efe737216061c3ee0458a6626e433a8854e8e",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_diff_work\\output\\SST_DIFF_geometry.png",
+    "sources": [
+      "S03"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 180178,
+    "source_sha256": "9045ae4f6c51679b198dd96ed38289b5d023de5a94abf8468172e69fd481ffec",
+    "snapshot": "attachments/058_SST_DIFF_geometry.png",
+    "snapshot_sha256": "9045ae4f6c51679b198dd96ed38289b5d023de5a94abf8468172e69fd481ffec",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_diff_work\\output\\SST_DIFF_dummy_interface.png",
+    "sources": [
+      "S03"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 74910,
+    "source_sha256": "8556b2f908269ba9f8a7209c51a4022561d57921abcda6c2f3c955c275b76137",
+    "snapshot": "attachments/059_SST_DIFF_dummy_interface.png",
+    "snapshot_sha256": "8556b2f908269ba9f8a7209c51a4022561d57921abcda6c2f3c955c275b76137",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_diff_work\\output\\SST_DIFF_preview.png",
+    "sources": [
+      "S03"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 360225,
+    "source_sha256": "bbc45e3a0a2048c96841565a1c2f4c8536d47c86fdd3aa4796afb6dfdeaa1494",
+    "snapshot": "attachments/060_SST_DIFF_preview.png",
+    "snapshot_sha256": "bbc45e3a0a2048c96841565a1c2f4c8536d47c86fdd3aa4796afb6dfdeaa1494",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_route_work\\交付说明.txt",
+    "sources": [
+      "S04"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 2800,
+    "source_sha256": "2ce3a34bcd4ef105aae76005d4da359957f369118611f5c61867aeae9a7e6aa3",
+    "snapshot": "source-docs/061_交付说明.txt",
+    "snapshot_sha256": "2ce3a34bcd4ef105aae76005d4da359957f369118611f5c61867aeae9a7e6aa3",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_route_work\\output\\SST_ROUTED_final_compact_review.png",
+    "sources": [
+      "S04"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 106239,
+    "source_sha256": "d8b434c114330b0bb41d51c4c44d3305a35be665e4a03d28ed2e30c0bb597264",
+    "snapshot": "attachments/062_SST_ROUTED_final_compact_review.png",
+    "snapshot_sha256": "d8b434c114330b0bb41d51c4c44d3305a35be665e4a03d28ed2e30c0bb597264",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\invx256_pex_work\\output\\Y_resistor_segments.csv",
+    "sources": [
+      "S05"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 32526,
+    "source_sha256": "d829b14c05830c53b0b41352c11b4d261f68872febe96cce45e1d42ef96d20b9",
+    "snapshot": "source-docs/063_Y_resistor_segments.csv",
+    "snapshot_sha256": "d829b14c05830c53b0b41352c11b4d261f68872febe96cce45e1d42ef96d20b9",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\invx256_pex_work\\output\\Y_to_each_drain_resistance.csv",
+    "sources": [
+      "S05"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 17204,
+    "source_sha256": "5ea51064ed3b7dd003394295a1f04210d9a9c4137e7d83e9dd9c78f04381cff9",
+    "snapshot": "source-docs/064_Y_to_each_drain_resistance.csv",
+    "snapshot_sha256": "5ea51064ed3b7dd003394295a1f04210d9a9c4137e7d83e9dd9c78f04381cff9",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\invx256_pex_work\\output\\INVX256_lvt_Y寄生分析.txt",
+    "sources": [
+      "S05"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 4909,
+    "source_sha256": "2f09af36defb62b4e152bae485d499a6085fdb9b31974475748129076370fb44",
+    "snapshot": "source-docs/065_INVX256_lvt_Y寄生分析.txt",
+    "snapshot_sha256": "2f09af36defb62b4e152bae485d499a6085fdb9b31974475748129076370fb44",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_guard_work\\output\\layout_LVS_delivery.txt",
+    "sources": [
+      "S07"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 3096,
+    "source_sha256": "cd7e157351292b13c171b4fab325e74db3b99d63aceea83748ec482dd647866a",
+    "snapshot": "source-docs/066_layout_LVS_delivery.txt",
+    "snapshot_sha256": "cd7e157351292b13c171b4fab325e74db3b99d63aceea83748ec482dd647866a",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_guard_work\\output\\SST_DIFF_GROUPS_layout_LVS_review.png",
+    "sources": [
+      "S07"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 284199,
+    "source_sha256": "6a090314f760fada5b6bcd0fe9a81e6af1b171ea9c11578a587d812a20665794",
+    "snapshot": "attachments/067_SST_DIFF_GROUPS_layout_LVS_review.png",
+    "snapshot_sha256": "6a090314f760fada5b6bcd0fe9a81e6af1b171ea9c11578a587d812a20665794",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\comparator_work\\delivery\\USB_TX_HW_comparator_2G_20261123_final.zip",
+    "sources": [
+      "S08"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "source-design-archive-not-duplicated",
+    "bytes": 3764006
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\comparator_work\\delivery\\USB_TX_HW_comparator_2G_20261123_final\\README_使用与验证.txt",
+    "sources": [
+      "S08"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 12685,
+    "source_sha256": "0e753a352c065a70c823511a3509e6253d6913a7946e96e34fcd5230b548fc6d",
+    "snapshot": "source-docs/069_README_使用与验证.txt",
+    "snapshot_sha256": "0e753a352c065a70c823511a3509e6253d6913a7946e96e34fcd5230b548fc6d",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_dummy_work\\output\\previews\\layout_LVS2_stage14_review.png",
+    "sources": [
+      "S09"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 345188,
+    "source_sha256": "515ec15d43921aba52a483aa0f32e0b19ca57cf951298eb1ea832c4a2ddbef0f",
+    "snapshot": "attachments/070_layout_LVS2_stage14_review.png",
+    "snapshot_sha256": "515ec15d43921aba52a483aa0f32e0b19ca57cf951298eb1ea832c4a2ddbef0f",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_dummy_work\\delivery\\SST_DIFF_GROUPS_layout_LVS2_20261124.zip",
+    "sources": [
+      "S09"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "source-design-archive-not-duplicated",
+    "bytes": 6310082
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-37a255db-738f-46b4-b113-00a31c986bc2.png",
+    "sources": [
+      "S10"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 40340,
+    "source_sha256": "ebbf2006e3edce5250b8717ad0ad626c714d6e30675428cd70bae31fa6450375",
+    "snapshot": "attachments/072_codex-clipboard-37a255db-738f-46b4-b113-00a31c986bc2.png",
+    "snapshot_sha256": "ebbf2006e3edce5250b8717ad0ad626c714d6e30675428cd70bae31fa6450375",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_symbol_work\\output\\SST_DIFF_GROUPS_symbol.png",
+    "sources": [
+      "S10"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 109706,
+    "source_sha256": "1804714062fabed02266c8bbb6b8abc233099c58e539515314fafb05fc841f01",
+    "snapshot": "attachments/073_SST_DIFF_GROUPS_symbol.png",
+    "snapshot_sha256": "1804714062fabed02266c8bbb6b8abc233099c58e539515314fafb05fc841f01",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-b419e7c7-83f4-46c1-b283-b6d484e0ac6b.png",
+    "sources": [
+      "S11"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 2770,
+    "source_sha256": "cdcd0c59986abe6a61fe6e1e60cf8a77b1226799f424e7dad32d5f5522a89c74",
+    "snapshot": "attachments/074_codex-clipboard-b419e7c7-83f4-46c1-b283-b6d484e0ac6b.png",
+    "snapshot_sha256": "cdcd0c59986abe6a61fe6e1e60cf8a77b1226799f424e7dad32d5f5522a89c74",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-d132b528-44a6-4bcf-a576-44410a6a5f9e.png",
+    "sources": [
+      "S12"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 203589,
+    "source_sha256": "e21114543bb4f5bdcaf72616bc6b8753c28b113dd928b53e5fa48a95d69ea894",
+    "snapshot": "attachments/075_codex-clipboard-d132b528-44a6-4bcf-a576-44410a6a5f9e.png",
+    "snapshot_sha256": "e21114543bb4f5bdcaf72616bc6b8753c28b113dd928b53e5fa48a95d69ea894",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-411a5305-dc9f-4897-b2f8-ad16fb1adaf0.png",
+    "sources": [
+      "S13"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 41665,
+    "source_sha256": "10d62816d611b89a3dbb3a59adffb58602352021e969a6ed6dd1d0f907b84fc4",
+    "snapshot": "attachments/076_codex-clipboard-411a5305-dc9f-4897-b2f8-ad16fb1adaf0.png",
+    "snapshot_sha256": "10d62816d611b89a3dbb3a59adffb58602352021e969a6ed6dd1d0f907b84fc4",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-b3854be2-1866-4712-9f68-00dabafb6022.png",
+    "sources": [
+      "S14"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 307157,
+    "source_sha256": "4f2998b1b8f72574f6f46429f957603cdc78b50f8a753a4351c2362633cfffa9",
+    "snapshot": "attachments/077_codex-clipboard-b3854be2-1866-4712-9f68-00dabafb6022.png",
+    "snapshot_sha256": "4f2998b1b8f72574f6f46429f957603cdc78b50f8a753a4351c2362633cfffa9",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_power_work\\release\\SST_DIFF_GROUPS_layout_LVS3_README.txt",
+    "sources": [
+      "S14"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 4446,
+    "source_sha256": "2535107e9fcf828faf08ed0d3b98c053bdfb7a0458958b5590a1a632a3256c6f",
+    "snapshot": "source-docs/078_SST_DIFF_GROUPS_layout_LVS3_README.txt",
+    "snapshot_sha256": "2535107e9fcf828faf08ed0d3b98c053bdfb7a0458958b5590a1a632a3256c6f",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-acfeed7e-5203-4bb9-9765-61bfb58af7e5.png",
+    "sources": [
+      "S15"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 188866,
+    "source_sha256": "dfb1586ebda7cf14f163804b54366fb12f47f028c3baabf2737303eb575c2ba3",
+    "snapshot": "attachments/079_codex-clipboard-acfeed7e-5203-4bb9-9765-61bfb58af7e5.png",
+    "snapshot_sha256": "dfb1586ebda7cf14f163804b54366fb12f47f028c3baabf2737303eb575c2ba3",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-b1e66a47-9062-497f-9b6a-1639191cd4c3.png",
+    "sources": [
+      "S15"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 211092,
+    "source_sha256": "c7b0b4c83672b850d5199c0da5c8547e6f3bcb23e7e030cdcfaf1a71581f45ec",
+    "snapshot": "attachments/080_codex-clipboard-b1e66a47-9062-497f-9b6a-1639191cd4c3.png",
+    "snapshot_sha256": "c7b0b4c83672b850d5199c0da5c8547e6f3bcb23e7e030cdcfaf1a71581f45ec",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-3e5d7081-171b-47fd-91d0-d79c5159794e.png",
+    "sources": [
+      "S15"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 67149,
+    "source_sha256": "54e5cea7b0684631107b1be4cb971f4cbb2f7f27df288a6239897d8b22b48ab2",
+    "snapshot": "attachments/081_codex-clipboard-3e5d7081-171b-47fd-91d0-d79c5159794e.png",
+    "snapshot_sha256": "54e5cea7b0684631107b1be4cb971f4cbb2f7f27df288a6239897d8b22b48ab2",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-7709ad86-27d4-45cb-ba57-e4319eb367cc.png",
+    "sources": [
+      "S15"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 17867,
+    "source_sha256": "c69771c4c676b858dcb0b21b11d510ff07c8b34e01757478fd992f4c2a89e03c",
+    "snapshot": "attachments/082_codex-clipboard-7709ad86-27d4-45cb-ba57-e4319eb367cc.png",
+    "snapshot_sha256": "c69771c4c676b858dcb0b21b11d510ff07c8b34e01757478fd992f4c2a89e03c",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst_path_work\\release_layer5\\SST_DIFF_GROUPS_LVS4_交付说明.txt",
+    "sources": [
+      "S15"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 4577,
+    "source_sha256": "70a1cdc65412c001e6642ab55adb4ca8acb2473a224c128b92803e23512db400",
+    "snapshot": "source-docs/083_SST_DIFF_GROUPS_LVS4_交付说明.txt",
+    "snapshot_sha256": "70a1cdc65412c001e6642ab55adb4ca8acb2473a224c128b92803e23512db400",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-b0c91a97-14e6-4999-aa1b-c5fc57a7b573.png",
+    "sources": [
+      "S16"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 197138,
+    "source_sha256": "a83dbad8f328039c56bb4f1749d3b1926990fa53c094ed4cc0f4111f8892aa9b",
+    "snapshot": "attachments/084_codex-clipboard-b0c91a97-14e6-4999-aa1b-c5fc57a7b573.png",
+    "snapshot_sha256": "a83dbad8f328039c56bb4f1749d3b1926990fa53c094ed4cc0f4111f8892aa9b",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst5_work\\release\\交付说明_20261125.txt",
+    "sources": [
+      "S16"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 7981,
+    "source_sha256": "861189ca5a3fc1e6ba2d6d4cd2b5f315fcd5f4318eef9614a0d867e296f4abe7",
+    "snapshot": "source-docs/085_交付说明_20261125.txt",
+    "snapshot_sha256": "861189ca5a3fc1e6ba2d6d4cd2b5f315fcd5f4318eef9614a0d867e296f4abe7",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst5_work\\predrv\\route4_review\\native_overview.png",
+    "sources": [
+      "S16"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 145126,
+    "source_sha256": "a3675d2892408636e82cef8572712c24255314f282e6351fee94aed7a6afdb71",
+    "snapshot": "attachments/086_native_overview.png",
+    "snapshot_sha256": "a3675d2892408636e82cef8572712c24255314f282e6351fee94aed7a6afdb71",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-f2fda1f6-6ce4-467b-bf85-30b69bec0675.png",
+    "sources": [
+      "S17"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 88535,
+    "source_sha256": "ca3066b1a8cd4f1d5807b61f81f946fd0c10f8d54b637bf61069acebd59e5256",
+    "snapshot": "attachments/087_codex-clipboard-f2fda1f6-6ce4-467b-bf85-30b69bec0675.png",
+    "snapshot_sha256": "ca3066b1a8cd4f1d5807b61f81f946fd0c10f8d54b637bf61069acebd59e5256",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst6_work\\pre\\final_review\\native_overview.png",
+    "sources": [
+      "S17"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 146832,
+    "source_sha256": "0af8cc0cc3484f75dfe418d2d53460119f0ec186cdfa23a6aa14c89e0d64efdb",
+    "snapshot": "attachments/088_native_overview.png",
+    "snapshot_sha256": "0af8cc0cc3484f75dfe418d2d53460119f0ec186cdfa23a6aa14c89e0d64efdb",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst6_work\\release\\本轮修改说明.txt",
+    "sources": [
+      "S17"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 5427,
+    "source_sha256": "00af5a8fc557aad00a3b0c83e805a3cb54ed12e38bc1fc902ad05159ce782a33",
+    "snapshot": "source-docs/089_本轮修改说明.txt",
+    "snapshot_sha256": "00af5a8fc557aad00a3b0c83e805a3cb54ed12e38bc1fc902ad05159ce782a33",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst7_work\\delivery\\final_metrics.txt",
+    "sources": [
+      "S19"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 1908,
+    "source_sha256": "ca7a20dc13b7c38cf05d1250bd45a4be2a36b043bc1a17ce4e7a33499eab8454",
+    "snapshot": "source-docs/090_final_metrics.txt",
+    "snapshot_sha256": "ca7a20dc13b7c38cf05d1250bd45a4be2a36b043bc1a17ce4e7a33499eab8454",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst7_work\\delivery\\all_64_slicers.csv",
+    "sources": [
+      "S19"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 33682,
+    "source_sha256": "9852309db5cb0e7bd93394c7d61f973eb5c6c73bc339ccb620d42b6f8db50ef3",
+    "snapshot": "source-docs/091_all_64_slicers.csv",
+    "snapshot_sha256": "9852309db5cb0e7bd93394c7d61f973eb5c6c73bc339ccb620d42b6f8db50ef3",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-74619609-e94d-4c43-8ba6-5d434ff34ec0.png",
+    "sources": [
+      "S20"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 566427,
+    "source_sha256": "719a39ad8a2077ae68c1ffb78b679edd577713f8352c6bf9587073c0f02b7bbe",
+    "snapshot": "attachments/092_codex-clipboard-74619609-e94d-4c43-8ba6-5d434ff34ec0.png",
+    "snapshot_sha256": "719a39ad8a2077ae68c1ffb78b679edd577713f8352c6bf9587073c0f02b7bbe",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst8_work\\delivery\\delivery.html",
+    "sources": [
+      "S20"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 5321,
+    "source_sha256": "ef9d0839c1e1a2b0efd503266a5312b63313bdb7b377949337653600d03c4706",
+    "snapshot": "source-docs/093_delivery.html",
+    "snapshot_sha256": "ef9d0839c1e1a2b0efd503266a5312b63313bdb7b377949337653600d03c4706",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst9_work\\delivery\\delivery.html",
+    "sources": [
+      "S21"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 241899,
+    "source_sha256": "6f10527661d3feaf0fcc07d37bc4eb1967f523156d3ead3ac060bb00fb6bbbb1",
+    "snapshot": "source-docs/094_delivery.html",
+    "snapshot_sha256": "6f10527661d3feaf0fcc07d37bc4eb1967f523156d3ead3ac060bb00fb6bbbb1",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst10_work\\delivery\\report.html",
+    "sources": [
+      "S22"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 65825,
+    "source_sha256": "326efba5ee1cc2e7f06ff5250d455cfa05c615cf8067b2cf494b76cee932556a",
+    "snapshot": "source-docs/095_report.html",
+    "snapshot_sha256": "326efba5ee1cc2e7f06ff5250d455cfa05c615cf8067b2cf494b76cee932556a",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-b562ddf9-af26-4860-9428-bc5e5d4d076c.png",
+    "sources": [
+      "S23"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 12252,
+    "source_sha256": "95bdc3d0e3effe64c00abd632d0ae3aa5f2b45aee8c053d6d384119f8583de98",
+    "snapshot": "attachments/096_codex-clipboard-b562ddf9-af26-4860-9428-bc5e5d4d076c.png",
+    "snapshot_sha256": "95bdc3d0e3effe64c00abd632d0ae3aa5f2b45aee8c053d6d384119f8583de98",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-68d0dc97-1499-4449-b52d-38aae05bfeff.png",
+    "sources": [
+      "S23"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 25972,
+    "source_sha256": "f400899ad91e74edfc56afb50025505843eb4140e8e70d04c01c37d0191fab13",
+    "snapshot": "attachments/097_codex-clipboard-68d0dc97-1499-4449-b52d-38aae05bfeff.png",
+    "snapshot_sha256": "f400899ad91e74edfc56afb50025505843eb4140e8e70d04c01c37d0191fab13",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-9ce5b865-0ae9-4290-8054-969c25488577.png",
+    "sources": [
+      "S23"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 133648,
+    "source_sha256": "7a72629c5cb6046dc0e4de11604a105ccfa1de87a7297216fbec8cb55d5d10e9",
+    "snapshot": "attachments/098_codex-clipboard-9ce5b865-0ae9-4290-8054-969c25488577.png",
+    "snapshot_sha256": "7a72629c5cb6046dc0e4de11604a105ccfa1de87a7297216fbec8cb55d5d10e9",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst11_work\\delivery\\交付说明.txt",
+    "sources": [
+      "S23"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 2350,
+    "source_sha256": "9a6d6ed7ed322182107658ac9964c3bd5800f76a4f1e7005c1b9cabad8055b62",
+    "snapshot": "source-docs/099_交付说明.txt",
+    "snapshot_sha256": "9a6d6ed7ed322182107658ac9964c3bd5800f76a4f1e7005c1b9cabad8055b62",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-c4175ebe-8a5c-410f-b83a-5f35fcbb06a6.png",
+    "sources": [
+      "S24"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 47028,
+    "source_sha256": "c80c899409ea18dd627a9c7d56a671c20399b6db2ba8f5e8f95b933b9450ba7f",
+    "snapshot": "attachments/100_codex-clipboard-c4175ebe-8a5c-410f-b83a-5f35fcbb06a6.png",
+    "snapshot_sha256": "c80c899409ea18dd627a9c7d56a671c20399b6db2ba8f5e8f95b933b9450ba7f",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-68c1033d-6495-4220-be8c-2bea843dccd2.png",
+    "sources": [
+      "S24"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 40976,
+    "source_sha256": "1586dd6c697604cd06209bd7943d5c0c1834abed03ae08ea9b99d015165556c1",
+    "snapshot": "attachments/101_codex-clipboard-68c1033d-6495-4220-be8c-2bea843dccd2.png",
+    "snapshot_sha256": "1586dd6c697604cd06209bd7943d5c0c1834abed03ae08ea9b99d015165556c1",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-f01e03e2-755e-41d8-beb3-702e841ee688.png",
+    "sources": [
+      "S24"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 86699,
+    "source_sha256": "1bd054f2f787320a5664da8fd2c77bde5bb34dc828531f2722287e7ecdab5ade",
+    "snapshot": "attachments/102_codex-clipboard-f01e03e2-755e-41d8-beb3-702e841ee688.png",
+    "snapshot_sha256": "1bd054f2f787320a5664da8fd2c77bde5bb34dc828531f2722287e7ecdab5ade",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-af5d8e91-2668-4cae-8c07-5b85da1163af.png",
+    "sources": [
+      "S24"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 365507,
+    "source_sha256": "ab88819149f68615a779234e7d933f7b2361ef687ab0fe782f19e150895e9059",
+    "snapshot": "attachments/103_codex-clipboard-af5d8e91-2668-4cae-8c07-5b85da1163af.png",
+    "snapshot_sha256": "ab88819149f68615a779234e7d933f7b2361ef687ab0fe782f19e150895e9059",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst12_work\\delivery\\drv_signal_details.png",
+    "sources": [
+      "S24"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 150672,
+    "source_sha256": "631eea4926cce21d92c3632793f6499690eda458b15ecc4eb86a84b2edad382c",
+    "snapshot": "attachments/104_drv_signal_details.png",
+    "snapshot_sha256": "631eea4926cce21d92c3632793f6499690eda458b15ecc4eb86a84b2edad382c",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\sst12_work\\delivery\\交付说明.txt",
+    "sources": [
+      "S24"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 3958,
+    "source_sha256": "11cb99f1c837489531312783618f1fe96e8f02d628a9ff17681cabdae1a20683",
+    "snapshot": "source-docs/105_交付说明.txt",
+    "snapshot_sha256": "11cb99f1c837489531312783618f1fe96e8f02d628a9ff17681cabdae1a20683",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-ff5d03ca-fd81-4bcb-b645-c93588234b75.png",
+    "sources": [
+      "S26"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 106073,
+    "source_sha256": "91da08739772fcf05fbe14cd75241af5dc32f1670803d184a22802b2b5ebc1b6",
+    "snapshot": "attachments/106_codex-clipboard-ff5d03ca-fd81-4bcb-b645-c93588234b75.png",
+    "snapshot_sha256": "91da08739772fcf05fbe14cd75241af5dc32f1670803d184a22802b2b5ebc1b6",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\drv_r_report_20261126\\计算说明.txt",
+    "sources": [
+      "S27"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 3013,
+    "source_sha256": "fbec8e03918ffe49321eae0218034c03c1f32d0dc95c4068ba3bb65affe18315",
+    "snapshot": "source-docs/107_计算说明.txt",
+    "snapshot_sha256": "fbec8e03918ffe49321eae0218034c03c1f32d0dc95c4068ba3bb65affe18315",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\drv_r_report_20261126\\per_slicer.txt",
+    "sources": [
+      "S27"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 1644,
+    "source_sha256": "a6935b5e6b9216152a1aab5f5c3502984b21cae780af5c5ad61fe5f2eddcf334",
+    "snapshot": "source-docs/108_per_slicer.txt",
+    "snapshot_sha256": "a6935b5e6b9216152a1aab5f5c3502984b21cae780af5c5ad61fe5f2eddcf334",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-8b25cf61-4b6f-415a-94d7-ae6cbb6ba562.png",
+    "sources": [
+      "S31"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 230594,
+    "source_sha256": "9bb7d4045f71d677668575e4f9c76735dca4c92dda7b05c8f44cb286cf304010",
+    "snapshot": "attachments/109_codex-clipboard-8b25cf61-4b6f-415a-94d7-ae6cbb6ba562.png",
+    "snapshot_sha256": "9bb7d4045f71d677668575e4f9c76735dca4c92dda7b05c8f44cb286cf304010",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-371d9e0d-97cf-41bf-8b36-143c79b65d7a.png",
+    "sources": [
+      "S31"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 59382,
+    "source_sha256": "848cfb036835d926b0ac723523af323fb4adaa509e6e843e6fd11e3489c2c600",
+    "snapshot": "attachments/110_codex-clipboard-371d9e0d-97cf-41bf-8b36-143c79b65d7a.png",
+    "snapshot_sha256": "848cfb036835d926b0ac723523af323fb4adaa509e6e843e6fd11e3489c2c600",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\vga_match_work\\release\\layout_preview.png",
+    "sources": [
+      "S31"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 195872,
+    "source_sha256": "b34730959101c26c742a0e7c0f8c0e5181d14abdecfdfeab9bcb88c1305927b5",
+    "snapshot": "attachments/111_layout_preview.png",
+    "snapshot_sha256": "b34730959101c26c742a0e7c0f8c0e5181d14abdecfdfeab9bcb88c1305927b5",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\vga_compact_work\\release_final\\layout_preview.png",
+    "sources": [
+      "S32"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 186115,
+    "source_sha256": "5747b7d66f423010d9cfa8a8895a97fa2b87ae55b74a79ed0301bd9d60a7a61b",
+    "snapshot": "attachments/112_layout_preview.png",
+    "snapshot_sha256": "5747b7d66f423010d9cfa8a8895a97fa2b87ae55b74a79ed0301bd9d60a7a61b",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\vga_compact_work\\release_final\\feedback_comparison.json",
+    "sources": [
+      "S32"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 3821,
+    "source_sha256": "5716834629e765ca942a5c274294ddf11371ee1767d9402c6b5999bf9ed701de",
+    "snapshot": "source-docs/113_feedback_comparison.json",
+    "snapshot_sha256": "5716834629e765ca942a5c274294ddf11371ee1767d9402c6b5999bf9ed701de",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-e7424010-3d33-4af1-b3ab-96a02b499ef5.png",
+    "sources": [
+      "S33"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 497798,
+    "source_sha256": "a6320645017db22dc50aff443b5b9cdfa8a5efc806c8257acd15bf6baeddaf0f",
+    "snapshot": "attachments/114_codex-clipboard-e7424010-3d33-4af1-b3ab-96a02b499ef5.png",
+    "snapshot_sha256": "a6320645017db22dc50aff443b5b9cdfa8a5efc806c8257acd15bf6baeddaf0f",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-fbbf980a-1e74-4f4d-b5f8-9a8789153056.png",
+    "sources": [
+      "S33"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 59412,
+    "source_sha256": "129dd57501b3976f891417f861fd20efdbf0c5f4e2ffab3ab66f91f5dafc807b",
+    "snapshot": "attachments/115_codex-clipboard-fbbf980a-1e74-4f4d-b5f8-9a8789153056.png",
+    "snapshot_sha256": "129dd57501b3976f891417f861fd20efdbf0c5f4e2ffab3ab66f91f5dafc807b",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\vga_minarea_work\\release_final\\placement.png",
+    "sources": [
+      "S34"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 67448,
+    "source_sha256": "70f8a715f9c88d20a8ae5e3e50e5a3355d4f611a3688bc33206f78f3fd6909b7",
+    "snapshot": "attachments/116_placement.png",
+    "snapshot_sha256": "70f8a715f9c88d20a8ae5e3e50e5a3355d4f611a3688bc33206f78f3fd6909b7",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\vga_minarea_work\\release_final\\交付说明.txt",
+    "sources": [
+      "S34"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 2754,
+    "source_sha256": "2ff2e12e26a3952e386e99dba7084fc37e6a1e2169d56c013bb4ffaf7a24927b",
+    "snapshot": "source-docs/117_交付说明.txt",
+    "snapshot_sha256": "2ff2e12e26a3952e386e99dba7084fc37e6a1e2169d56c013bb4ffaf7a24927b",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-77028bd9-5cc1-4c55-940f-725f563ff9f8.png",
+    "sources": [
+      "S35"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 260150,
+    "source_sha256": "c3cab0e5b78b352c40d872493a36c46e67e4223476cbb15df7ad49732152e165",
+    "snapshot": "attachments/118_codex-clipboard-77028bd9-5cc1-4c55-940f-725f563ff9f8.png",
+    "snapshot_sha256": "c3cab0e5b78b352c40d872493a36c46e67e4223476cbb15df7ad49732152e165",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-d5b6ea28-3c41-4d73-8edd-2ab970c79ea0.png",
+    "sources": [
+      "S35"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 74949,
+    "source_sha256": "c25cd5f513241db49751d53f10c8eac079e10fcc0376012512b2851bdc3f85be",
+    "snapshot": "attachments/119_codex-clipboard-d5b6ea28-3c41-4d73-8edd-2ab970c79ea0.png",
+    "snapshot_sha256": "c25cd5f513241db49751d53f10c8eac079e10fcc0376012512b2851bdc3f85be",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_window_work\\delivery\\交付说明.txt",
+    "sources": [
+      "S35"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 1119,
+    "source_sha256": "f7fa32bc363d87a1c596407ae8844ef6a2156d233565a66a045e9eda47fce6a5",
+    "snapshot": "source-docs/120_交付说明.txt",
+    "snapshot_sha256": "f7fa32bc363d87a1c596407ae8844ef6a2156d233565a66a045e9eda47fce6a5",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-f876b422-2dea-4cc0-9c39-af966b47e6fd.png",
+    "sources": [
+      "S36"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 74949,
+    "source_sha256": "c25cd5f513241db49751d53f10c8eac079e10fcc0376012512b2851bdc3f85be",
+    "snapshot": "attachments/121_codex-clipboard-f876b422-2dea-4cc0-9c39-af966b47e6fd.png",
+    "snapshot_sha256": "c25cd5f513241db49751d53f10c8eac079e10fcc0376012512b2851bdc3f85be",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-cf9b64b1-e80b-4913-9117-91a5cbe4f7bb.png",
+    "sources": [
+      "S36"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 74949,
+    "source_sha256": "c25cd5f513241db49751d53f10c8eac079e10fcc0376012512b2851bdc3f85be",
+    "snapshot": "attachments/122_codex-clipboard-cf9b64b1-e80b-4913-9117-91a5cbe4f7bb.png",
+    "snapshot_sha256": "c25cd5f513241db49751d53f10c8eac079e10fcc0376012512b2851bdc3f85be",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_area_work\\area_review.png",
+    "sources": [
+      "S36"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 456604,
+    "source_sha256": "ebb77fcfed24dd96d26489e34a9497fc047aab605a5d767320a5339f45949449",
+    "snapshot": "attachments/123_area_review.png",
+    "snapshot_sha256": "ebb77fcfed24dd96d26489e34a9497fc047aab605a5d767320a5339f45949449",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\back_monitor_work\\draft_floorplan.png",
+    "sources": [
+      "S37"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 166807,
+    "source_sha256": "4b7c9500dfdedbb088ad4cf2ad40a3a5a78a15699a44e17edad94b94e2cb7d24",
+    "snapshot": "attachments/124_draft_floorplan.png",
+    "snapshot_sha256": "4b7c9500dfdedbb088ad4cf2ad40a3a5a78a15699a44e17edad94b94e2cb7d24",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\back_monitor_work\\delivery_notes.txt",
+    "sources": [
+      "S37"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 2232,
+    "source_sha256": "594f600e94e2573bd8c199ad7c9c5f81947965dc10e1505831a6da39adb1e349",
+    "snapshot": "source-docs/125_delivery_notes.txt",
+    "snapshot_sha256": "594f600e94e2573bd8c199ad7c9c5f81947965dc10e1505831a6da39adb1e349",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\replica_line_work\\replica_line2_layout.png",
+    "sources": [
+      "S38"
+    ],
+    "kinds": [
+      "report-link"
+    ],
+    "status": "copied",
+    "bytes": 248299,
+    "source_sha256": "b3cbf9f21f10eb969092bbf262a5621058404ab4f437ae259fb9d11e659fbbcb",
+    "snapshot": "attachments/126_replica_line2_layout.png",
+    "snapshot_sha256": "b3cbf9f21f10eb969092bbf262a5621058404ab4f437ae259fb9d11e659fbbcb",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-6898a6e0-9174-4e53-a3d6-347f0bbb68db.png",
+    "sources": [
+      "S39"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 128553,
+    "source_sha256": "765dbc129997e3358388fc0c7bd0d92dd45155d5bb4338305edd38cba267295f",
+    "snapshot": "attachments/127_codex-clipboard-6898a6e0-9174-4e53-a3d6-347f0bbb68db.png",
+    "snapshot_sha256": "765dbc129997e3358388fc0c7bd0d92dd45155d5bb4338305edd38cba267295f",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-5f469954-b1a9-413b-8986-3a69e2c4d0ef.png",
+    "sources": [
+      "S39"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 75297,
+    "source_sha256": "3d3d017eb39195e8504ccc832f557d36cdb1874dbdf7a4301b1b9482bb471a96",
+    "snapshot": "attachments/128_codex-clipboard-5f469954-b1a9-413b-8986-3a69e2c4d0ef.png",
+    "snapshot_sha256": "3d3d017eb39195e8504ccc832f557d36cdb1874dbdf7a4301b1b9482bb471a96",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-6c3f9d9a-e517-4eb2-8efa-820d4fc53fd1.png",
+    "sources": [
+      "S39"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 480439,
+    "source_sha256": "f1351be395b3efac3e7d05cf2679b2bffe3a43869549675441204b23527bc86b",
+    "snapshot": "attachments/129_codex-clipboard-6c3f9d9a-e517-4eb2-8efa-820d4fc53fd1.png",
+    "snapshot_sha256": "f1351be395b3efac3e7d05cf2679b2bffe3a43869549675441204b23527bc86b",
+    "redactions": 0
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-21deaee0-cb2c-4714-a84f-d1ac51e659af.png",
+    "sources": [
+      "P20"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 36935,
+    "source_sha256": "dc048ca33c10efbced0b51f8b378bc03ed2683c89199c69c8f4c23270da998e2",
+    "snapshot": "attachments/130_codex-clipboard-21deaee0-cb2c-4714-a84f-d1ac51e659af.png",
+    "snapshot_sha256": "dc048ca33c10efbced0b51f8b378bc03ed2683c89199c69c8f4c23270da998e2",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T07:48:17.934061+00:00",
+    "syncRunId": "20261127T074126Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-e0b0ea1d-b06e-41e2-8f43-73910a15ea7f.png",
+    "sources": [
+      "S39"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 143358,
+    "source_sha256": "674a6de940584f27d7161933f1e143c43e2a736ccf9d06686159fb8ff8bddd6a",
+    "snapshot": "attachments/131_codex-clipboard-e0b0ea1d-b06e-41e2-8f43-73910a15ea7f.png",
+    "snapshot_sha256": "674a6de940584f27d7161933f1e143c43e2a736ccf9d06686159fb8ff8bddd6a",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T07:48:17.934061+00:00",
+    "syncRunId": "20261127T074126Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_dense_work\\route_access_native\\right_edge.png",
+    "sources": [
+      "S39"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 83353,
+    "source_sha256": "ba8cd37857bac16e69a5e4ef149829b07a41c36b12f8a18bdffad9fc6098cdc6",
+    "snapshot": "attachments/132_right_edge.png",
+    "snapshot_sha256": "ba8cd37857bac16e69a5e4ef149829b07a41c36b12f8a18bdffad9fc6098cdc6",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T07:48:17.934061+00:00",
+    "syncRunId": "20261127T074126Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_dense_work\\release\\layout_review.png",
+    "sources": [
+      "S39"
+    ],
+    "kinds": [
+      "image-view",
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 654408,
+    "source_sha256": "f7f9f9a6de3fbf4ef4ea21b07a89c68cd3c3ea20bc0524365074e407f4ae2844",
+    "snapshot": "attachments/133_layout_review.png",
+    "snapshot_sha256": "f7f9f9a6de3fbf4ef4ea21b07a89c68cd3c3ea20bc0524365074e407f4ae2844",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T08:49:40.983754+00:00",
+    "syncRunId": "20261127T084628Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-7c914edf-fd02-45d3-8e1e-c70eacc62043.png",
+    "sources": [
+      "S40"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 387014,
+    "source_sha256": "31b6aa5d7603c9b023b0b126414c2b2d898d0d84973d4dab29e72e9346bb8fa5",
+    "snapshot": "attachments/134_codex-clipboard-7c914edf-fd02-45d3-8e1e-c70eacc62043.png",
+    "snapshot_sha256": "31b6aa5d7603c9b023b0b126414c2b2d898d0d84973d4dab29e72e9346bb8fa5",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T08:49:40.983754+00:00",
+    "syncRunId": "20261127T084628Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-8b00a77a-8476-49ed-9633-0c6deb7cd984.png",
+    "sources": [
+      "S40"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 155100,
+    "source_sha256": "a904f3040f4f409f647a15d7859913d63e0ea78b4985d6359d9c02528e331d17",
+    "snapshot": "attachments/135_codex-clipboard-8b00a77a-8476-49ed-9633-0c6deb7cd984.png",
+    "snapshot_sha256": "a904f3040f4f409f647a15d7859913d63e0ea78b4985d6359d9c02528e331d17",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T08:49:40.983754+00:00",
+    "syncRunId": "20261127T084628Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\window_clock_migrate\\backmonitor_clk_sample_delivered70.png",
+    "sources": [
+      "P20"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 70309,
+    "source_sha256": "32ca271dbf9820dcdd10056d4db6d1c961cbab21154a741ed6af45f1d8353a4e",
+    "snapshot": "attachments/136_backmonitor_clk_sample_delivered70.png",
+    "snapshot_sha256": "32ca271dbf9820dcdd10056d4db6d1c961cbab21154a741ed6af45f1d8353a4e",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T09:47:41.085387+00:00",
+    "syncRunId": "20261127T094558Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\window_clock_migrate\\testwindow_switch_delivered70.png",
+    "sources": [
+      "P20"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 119012,
+    "source_sha256": "77377ed7735648ce98d64fddde2e184072f0379b8843b17dc5694e54863d52c2",
+    "snapshot": "attachments/137_testwindow_switch_delivered70.png",
+    "snapshot_sha256": "77377ed7735648ce98d64fddde2e184072f0379b8843b17dc5694e54863d52c2",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T09:47:41.085387+00:00",
+    "syncRunId": "20261127T094558Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\window_clock_migrate\\delivery70.json",
+    "sources": [
+      "P20"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 3581,
+    "source_sha256": "d1700e739832dfb31192206bf0dd4792ce47d3b766d1fff042ce0d644b516a04",
+    "snapshot": "source-docs/138_delivery70.json",
+    "snapshot_sha256": "d1700e739832dfb31192206bf0dd4792ce47d3b766d1fff042ce0d644b516a04",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T09:47:41.085387+00:00",
+    "syncRunId": "20261127T094558Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-d58704b7-3ca9-426d-88fe-2e02dab899fa.png",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 33732,
+    "source_sha256": "a7a3b081e39b5b97f4731bab4eef503ab15142cfe66f9fcdd4b9c6c1ee988b98",
+    "snapshot": "attachments/139_codex-clipboard-d58704b7-3ca9-426d-88fe-2e02dab899fa.png",
+    "snapshot_sha256": "a7a3b081e39b5b97f4731bab4eef503ab15142cfe66f9fcdd4b9c6c1ee988b98",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T10:50:51.786810+00:00",
+    "syncRunId": "20261127T104929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_dense_work\\edge_delivery\\two_dummy_abutment.png",
+    "sources": [
+      "S40"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 70410,
+    "source_sha256": "1ad74e6aae8b6b8ed7c163d3aa334494de2483c173468987601606aa58edde38",
+    "snapshot": "attachments/140_two_dummy_abutment.png",
+    "snapshot_sha256": "1ad74e6aae8b6b8ed7c163d3aa334494de2483c173468987601606aa58edde38",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T10:50:51.786810+00:00",
+    "syncRunId": "20261127T104929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\packing16.png",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 19358,
+    "source_sha256": "d4f669c6ea4172b51673450ab6e5ec5e95b5592c79aa7cc56eedbbc9caecc3f2",
+    "snapshot": "attachments/141_packing16.png",
+    "snapshot_sha256": "d4f669c6ea4172b51673450ab6e5ec5e95b5592c79aa7cc56eedbbc9caecc3f2",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T11:47:49.355954+00:00",
+    "syncRunId": "20261127T114630Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_dense_work\\std_stagger\\remaining_pins.png",
+    "sources": [
+      "S40"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 207388,
+    "source_sha256": "8abfd8e9b4efba8c06c3edec718978e8636d4e5b75a3b4f050a054ccfa95f908",
+    "snapshot": "attachments/142_remaining_pins.png",
+    "snapshot_sha256": "8abfd8e9b4efba8c06c3edec718978e8636d4e5b75a3b4f050a054ccfa95f908",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T11:47:49.355954+00:00",
+    "syncRunId": "20261127T114630Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-f88ed3d2-1623-49ab-9381-4124ad425f4f.png",
+    "sources": [
+      "S40"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 586911,
+    "source_sha256": "e57bf348fb7771d63f5fac2cfa2782aec9ea71561f24713e1aff75d20c7cdba7",
+    "snapshot": "attachments/143_codex-clipboard-f88ed3d2-1623-49ab-9381-4124ad425f4f.png",
+    "snapshot_sha256": "e57bf348fb7771d63f5fac2cfa2782aec9ea71561f24713e1aff75d20c7cdba7",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T11:47:49.355954+00:00",
+    "syncRunId": "20261127T114630Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\delivery35.md",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 4122,
+    "source_sha256": "cf58f5b7138d146cf5e80ca6e3a343b8d08bcfce0b497fc7a8b7ef8a439d4642",
+    "snapshot": "source-docs/144_delivery35.md",
+    "snapshot_sha256": "3c0af187df83a80f91532977a66c3f0dfb115355336f96df6978ab10f4fe5ed5",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z",
+    "relativeLinksRewritten": 15,
+    "linkRewritePolicy": "Evidence links point to copied sibling snapshots; original report hash retained."
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\ch32_counter_counter_validation.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 55048,
+    "source_sha256": "e99ec573c416b0ebcf7389a0f7e7620b947d911246469e8e2effb8e85fd44c74",
+    "snapshot": "source-docs/145_ch32_counter_counter_validation.json",
+    "snapshot_sha256": "e99ec573c416b0ebcf7389a0f7e7620b947d911246469e8e2effb8e85fd44c74",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\ch32_compact_counter_validation.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 55892,
+    "source_sha256": "180e3e1cf8f974cd229c190eb7c4f8a0221c5a0a1ccdba245a643d62db8bbce2",
+    "snapshot": "source-docs/146_ch32_compact_counter_validation.json",
+    "snapshot_sha256": "180e3e1cf8f974cd229c190eb7c4f8a0221c5a0a1ccdba245a643d62db8bbce2",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\ch32_compact_window_validation.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 44541,
+    "source_sha256": "66df597c5630b347be2a8bffb184e94f19dbbd00be01c45c8487de1333db283d",
+    "snapshot": "source-docs/147_ch32_compact_window_validation.json",
+    "snapshot_sha256": "66df597c5630b347be2a8bffb184e94f19dbbd00be01c45c8487de1333db283d",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\ch11_delays_svt_validation.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 38808,
+    "source_sha256": "0691e1a40e56271809bd977d6a5d5ebe497dd9c7d9eb5e176a3da9c949782276",
+    "snapshot": "source-docs/148_ch11_delays_svt_validation.json",
+    "snapshot_sha256": "0691e1a40e56271809bd977d6a5d5ebe497dd9c7d9eb5e176a3da9c949782276",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\ch11_delays_ulvt_validation.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 38809,
+    "source_sha256": "8d44121e8d822f495f3d1031558d49e562979c8ab238413593eb7a045ee36cc2",
+    "snapshot": "source-docs/149_ch11_delays_ulvt_validation.json",
+    "snapshot_sha256": "8d44121e8d822f495f3d1031558d49e562979c8ab238413593eb7a045ee36cc2",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\wc71_delivered_clock_validation.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 43932,
+    "source_sha256": "b615c81e0a48fd73189507855a95b0e676163a1e1d6b2f11c835dcb50ee774e7",
+    "snapshot": "source-docs/150_wc71_delivered_clock_validation.json",
+    "snapshot_sha256": "b615c81e0a48fd73189507855a95b0e676163a1e1d6b2f11c835dcb50ee774e7",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\pv\\analysis\\wc71_delivered_window_validation.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 44725,
+    "source_sha256": "62f1a0f44adf38dd2b39e3baf4d5799badfd95e68f7c46566d1ecb7fbac286b7",
+    "snapshot": "source-docs/151_wc71_delivered_window_validation.json",
+    "snapshot_sha256": "62f1a0f44adf38dd2b39e3baf4d5799badfd95e68f7c46566d1ecb7fbac286b7",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\final_audit35.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 1641,
+    "source_sha256": "6d0486a4b46590ba231e14a82018c1b811f45fce94b40433c7442f5a62b9ea5d",
+    "snapshot": "source-docs/152_final_audit35.json",
+    "snapshot_sha256": "6d0486a4b46590ba231e14a82018c1b811f45fce94b40433c7442f5a62b9ea5d",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\cleanup_result28.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 4770,
+    "source_sha256": "f0ce2711a09bc2b203c2e62321f3906fd10d6b024529c879c3fc9fef6175b209",
+    "snapshot": "source-docs/153_cleanup_result28.json",
+    "snapshot_sha256": "f0ce2711a09bc2b203c2e62321f3906fd10d6b024529c879c3fc9fef6175b209",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\parent_audit33.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 579,
+    "source_sha256": "6228f40349d14dd561c3cd883f8b7a7a9016318aed5a307e4b2a5c7cb6d11c96",
+    "snapshot": "source-docs/154_parent_audit33.json",
+    "snapshot_sha256": "6228f40349d14dd561c3cd883f8b7a7a9016318aed5a307e4b2a5c7cb6d11c96",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\alias_equivalence04.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 688,
+    "source_sha256": "bd9ef7dd6bfd0041252190edde4968d9f85a2e8563fe29593b0bce1093ec84e7",
+    "snapshot": "source-docs/155_alias_equivalence04.json",
+    "snapshot_sha256": "bd9ef7dd6bfd0041252190edde4968d9f85a2e8563fe29593b0bce1093ec84e7",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\geometry_equivalence07.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 460,
+    "source_sha256": "08fc33d31f59864d9c01bf16d70d652084febe11bd7611bc3ecb423f95090ea1",
+    "snapshot": "source-docs/156_geometry_equivalence07.json",
+    "snapshot_sha256": "08fc33d31f59864d9c01bf16d70d652084febe11bd7611bc3ecb423f95090ea1",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\parent_geometry_equivalence11.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 9234,
+    "source_sha256": "902e75f8590426e901d8051fa5b6d380edfd713f191660ddba465388eff0fb81",
+    "snapshot": "source-docs/157_parent_geometry_equivalence11.json",
+    "snapshot_sha256": "902e75f8590426e901d8051fa5b6d380edfd713f191660ddba465388eff0fb81",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\dummy_audit29.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 403800,
+    "source_sha256": "8a8ae51be4400cf7aa976b33d30f8a67dd8dbf2c8b82da66e329fe4bad36522b",
+    "snapshot": "source-docs/158_dummy_audit29.json",
+    "snapshot_sha256": "8a8ae51be4400cf7aa976b33d30f8a67dd8dbf2c8b82da66e329fe4bad36522b",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\cell_home_migration\\packing_search34.json",
+    "sources": [
+      "P21"
+    ],
+    "kinds": [
+      "delivery-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 118,
+    "source_sha256": "418500bb08a49dad7532bcb1cd99a0851df0098b23be01bcaed43134404ae85b",
+    "snapshot": "source-docs/159_packing_search34.json",
+    "snapshot_sha256": "418500bb08a49dad7532bcb1cd99a0851df0098b23be01bcaed43134404ae85b",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T12:56:07.769724+00:00",
+    "syncRunId": "20261127T125331Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\cmp10.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 37937,
+    "source_sha256": "9d4fa9da84e8650fd076f9c83b97e8379cdd21977fcd78914b695975c0c6d39c",
+    "snapshot": "attachments/160_cmp10.png",
+    "snapshot_sha256": "9d4fa9da84e8650fd076f9c83b97e8379cdd21977fcd78914b695975c0c6d39c",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T13:57:50.961615+00:00",
+    "syncRunId": "20261127T135402Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_dense_work\\bank_supply_fix\\dff_edge.png",
+    "sources": [
+      "S40"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 126722,
+    "source_sha256": "f8964fb3df7951567a2be72053a40de2c467ea5367d14ea35224f154cb3d35fd",
+    "snapshot": "attachments/161_dff_edge.png",
+    "snapshot_sha256": "f8964fb3df7951567a2be72053a40de2c467ea5367d14ea35224f154cb3d35fd",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T13:57:50.961615+00:00",
+    "syncRunId": "20261127T135402Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_dense_work\\shared_final_eco_native\\access_regions.png",
+    "sources": [
+      "S40"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 38692,
+    "source_sha256": "dc5a87db933831124f229113db0f6806008b39bc6a1c8f95897e24251f1091b4",
+    "snapshot": "attachments/162_access_regions.png",
+    "snapshot_sha256": "dc5a87db933831124f229113db0f6806008b39bc6a1c8f95897e24251f1091b4",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T13:57:50.961615+00:00",
+    "syncRunId": "20261127T135402Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_dense_work\\dense_delivery\\layout_review.png",
+    "sources": [
+      "S40"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 737494,
+    "source_sha256": "caf81326a2ee679721b3b253355f4c4b7de37b5700fc2baf25af306fc6510e7e",
+    "snapshot": "attachments/163_layout_review.png",
+    "snapshot_sha256": "caf81326a2ee679721b3b253355f4c4b7de37b5700fc2baf25af306fc6510e7e",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T14:51:01.353385+00:00",
+    "syncRunId": "20261127T144933Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-656e8db1-c665-464e-a8d0-e60b5418bb11.png",
+    "sources": [
+      "S41"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 24280,
+    "source_sha256": "a1750ca0e29e1cc28a51811e7b122f8f9883f92e7ab5464b5e59431aaf60d851",
+    "snapshot": "attachments/164_codex-clipboard-656e8db1-c665-464e-a8d0-e60b5418bb11.png",
+    "snapshot_sha256": "a1750ca0e29e1cc28a51811e7b122f8f9883f92e7ab5464b5e59431aaf60d851",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T14:51:01.353385+00:00",
+    "syncRunId": "20261127T144933Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\top70_floorplan.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 42926,
+    "source_sha256": "6909876fb02c7d5c56012b3b6c246a52a69d0021bbdacac5ac6aed161c3dca45",
+    "snapshot": "attachments/165_top70_floorplan.png",
+    "snapshot_sha256": "6909876fb02c7d5c56012b3b6c246a52a69d0021bbdacac5ac6aed161c3dca45",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T15:59:49.279391+00:00",
+    "syncRunId": "20261127T155834Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\wc_dense_work\\delivery\\backmonitor_clk_sample\\layout.png",
+    "sources": [
+      "S41"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 168282,
+    "source_sha256": "aaf0e63828c0394df3d58cabd342f4436f90ef6cb550f9cfb210d993286ee8de",
+    "snapshot": "attachments/166_layout.png",
+    "snapshot_sha256": "aaf0e63828c0394df3d58cabd342f4436f90ef6cb550f9cfb210d993286ee8de",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T15:59:49.279391+00:00",
+    "syncRunId": "20261127T155834Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\vt86.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 13413,
+    "source_sha256": "63cd756062c5d93aec6e098f70f85a3eef95051ed3eab659da75fe58f5751a49",
+    "snapshot": "attachments/167_vt86.png",
+    "snapshot_sha256": "63cd756062c5d93aec6e098f70f85a3eef95051ed3eab659da75fe58f5751a49",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T17:03:03.198682+00:00",
+    "syncRunId": "20261127T170136Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\detail98.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 43323,
+    "source_sha256": "80e1757dd1ddc9d1c0497266b24d157f8dcca821f77967a2d3d0922cb37853de",
+    "snapshot": "attachments/168_detail98.png",
+    "snapshot_sha256": "80e1757dd1ddc9d1c0497266b24d157f8dcca821f77967a2d3d0922cb37853de",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T17:03:03.198682+00:00",
+    "syncRunId": "20261127T170136Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\wc_dense_work\\delivery\\testwindow_switch\\layout.png",
+    "sources": [
+      "S41"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 452585,
+    "source_sha256": "6b3528367dde355918c1d40453b31e14edcd65ef5141ceda93dd43b204b11bf9",
+    "snapshot": "attachments/169_layout.png",
+    "snapshot_sha256": "6b3528367dde355918c1d40453b31e14edcd65ef5141ceda93dd43b204b11bf9",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T17:03:03.198682+00:00",
+    "syncRunId": "20261127T170136Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\final107_layout.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 215618,
+    "source_sha256": "c31c9eb76c33cf3bc11e072615c42d7f9effced710a11a36e245c88cb1311308",
+    "snapshot": "attachments/170_final107_layout.png",
+    "snapshot_sha256": "c31c9eb76c33cf3bc11e072615c42d7f9effced710a11a36e245c88cb1311308",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T18:00:48.582235+00:00",
+    "syncRunId": "20261127T175936Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\final107_comparator_path.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 121154,
+    "source_sha256": "8410fc08af50e51c5e400380d6de427bcbe04c55726525928df7a9aebf9a905a",
+    "snapshot": "attachments/171_final107_comparator_path.png",
+    "snapshot_sha256": "8410fc08af50e51c5e400380d6de427bcbe04c55726525928df7a9aebf9a905a",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T18:00:48.582235+00:00",
+    "syncRunId": "20261127T175936Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\compact110_counter_layout.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 493431,
+    "source_sha256": "84107e8c4da79b831afec06d992613c456927701b4deca55834ebd94299f531f",
+    "snapshot": "attachments/172_compact110_counter_layout.png",
+    "snapshot_sha256": "84107e8c4da79b831afec06d992613c456927701b4deca55834ebd94299f531f",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T18:00:48.582235+00:00",
+    "syncRunId": "20261127T175936Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\compact110_SAR_ADC4b_ch1_5b_400M.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 190184,
+    "source_sha256": "d6ba5f6d0896f74c9895db55dd9813ee35c8cf56c69e6b5ac090febdb23a65d7",
+    "snapshot": "attachments/173_compact110_SAR_ADC4b_ch1_5b_400M.png",
+    "snapshot_sha256": "d6ba5f6d0896f74c9895db55dd9813ee35c8cf56c69e6b5ac090febdb23a65d7",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T18:00:48.582235+00:00",
+    "syncRunId": "20261127T175936Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\top124_floorplan.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 20602,
+    "source_sha256": "41c2e9beedc56fa82cfc3904a51ea38e5711571900858610c99c8e4024fc29a9",
+    "snapshot": "attachments/174_top124_floorplan.png",
+    "snapshot_sha256": "41c2e9beedc56fa82cfc3904a51ea38e5711571900858610c99c8e4024fc29a9",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T18:58:42.540601+00:00",
+    "syncRunId": "20261127T185736Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\top5b131_m12_floorplan.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 13510,
+    "source_sha256": "9ab9a753225f8498bf8738c8ced8e671038ad46b9b214e065d2d2df70aca0370",
+    "snapshot": "attachments/175_top5b131_m12_floorplan.png",
+    "snapshot_sha256": "9ab9a753225f8498bf8738c8ced8e671038ad46b9b214e065d2d2df70aca0370",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T18:58:42.540601+00:00",
+    "syncRunId": "20261127T185736Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\top166_conflict.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 30215,
+    "source_sha256": "7759b6b55e303f656696abf75cdf25318a4865b6fefb778652e0b1e64fa65f9f",
+    "snapshot": "attachments/176_top166_conflict.png",
+    "snapshot_sha256": "7759b6b55e303f656696abf75cdf25318a4865b6fefb778652e0b1e64fa65f9f",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T20:06:15.442490+00:00",
+    "syncRunId": "20261127T200508Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\progress210_m12_layout.png",
+    "sources": [
+      "P22"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 197090,
+    "source_sha256": "dfa304445c4eeffbc57dc92b4f62fcabd801004555b1da1f49e87e71ba9bbb10",
+    "snapshot": "attachments/177_progress210_m12_layout.png",
+    "snapshot_sha256": "dfa304445c4eeffbc57dc92b4f62fcabd801004555b1da1f49e87e71ba9bbb10",
+    "redactions": 0,
+    "capturedAt": "2026-11-27T22:02:57.829654+00:00",
+    "syncRunId": "20261127T220139Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-f3b88493-5f92-4e3d-af3c-54a62be39ce9.png",
+    "sources": [
+      "P24"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 174534,
+    "source_sha256": "5bb83248df54ddcd5dc3bf248021b875e245ae375ec78cf71ba029702d09d8b4",
+    "snapshot": "attachments/178_codex-clipboard-f3b88493-5f92-4e3d-af3c-54a62be39ce9.png",
+    "snapshot_sha256": "5bb83248df54ddcd5dc3bf248021b875e245ae375ec78cf71ba029702d09d8b4",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T05:13:46.125016+00:00",
+    "syncRunId": "20261128T051216Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-55c9b0c9-e43d-4f76-9b52-21e301e4bc82.png",
+    "sources": [
+      "P24"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 22519,
+    "source_sha256": "4c7b9f6685acacc8e76d3c0fc005bd58efa6e85867690efe57239ce22fe2ddc7",
+    "snapshot": "attachments/179_codex-clipboard-55c9b0c9-e43d-4f76-9b52-21e301e4bc82.png",
+    "snapshot_sha256": "4c7b9f6685acacc8e76d3c0fc005bd58efa6e85867690efe57239ce22fe2ddc7",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T05:13:46.125016+00:00",
+    "syncRunId": "20261128T051216Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\port222\\交付说明.md",
+    "sources": [
+      "P24"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 1853,
+    "source_sha256": "a1dfe7f51f8a4fa38d576cb29ceb1bdb2489a54c981872f79d19c3f29bcfad4e",
+    "snapshot": "source-docs/180_交付说明.md",
+    "snapshot_sha256": "a1dfe7f51f8a4fa38d576cb29ceb1bdb2489a54c981872f79d19c3f29bcfad4e",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T05:13:46.125016+00:00",
+    "syncRunId": "20261128T051216Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-867a89a8-e898-4f4e-9103-a8c19feb07ee.png",
+    "sources": [
+      "P25"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 38691,
+    "source_sha256": "4967d2384779a847e6e1b192fb943670952b14894bde33f5c34bfc04ed764ee4",
+    "snapshot": "attachments/181_codex-clipboard-867a89a8-e898-4f4e-9103-a8c19feb07ee.png",
+    "snapshot_sha256": "4967d2384779a847e6e1b192fb943670952b14894bde33f5c34bfc04ed764ee4",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T06:14:04.959812+00:00",
+    "syncRunId": "20261128T061248Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-1819974a-c5d7-431f-959a-83beceb843c7.png",
+    "sources": [
+      "P25"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 526660,
+    "source_sha256": "4473d77a7222fc0b8c019efcd2343c25b3f0ce87b7d0d6b29d6dc74631bbe0cd",
+    "snapshot": "attachments/182_codex-clipboard-1819974a-c5d7-431f-959a-83beceb843c7.png",
+    "snapshot_sha256": "4473d77a7222fc0b8c019efcd2343c25b3f0ce87b7d0d6b29d6dc74631bbe0cd",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T06:14:04.959812+00:00",
+    "syncRunId": "20261128T061248Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-5e2c7878-43db-4148-ac03-6134cecf794f.png",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 76811,
+    "source_sha256": "07b1bde7f0968e579f081f8ffaa5c4dfe4828e9d87e7dcc2a766dfa48aed8383",
+    "snapshot": "attachments/183_codex-clipboard-5e2c7878-43db-4148-ac03-6134cecf794f.png",
+    "snapshot_sha256": "07b1bde7f0968e579f081f8ffaa5c4dfe4828e9d87e7dcc2a766dfa48aed8383",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T06:14:04.959812+00:00",
+    "syncRunId": "20261128T061248Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\cmp252.png",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 36812,
+    "source_sha256": "b7af40e4ed967f7973982bb27f2689792e5b199e86370825a16d4a84af0f9039",
+    "snapshot": "attachments/184_cmp252.png",
+    "snapshot_sha256": "b7af40e4ed967f7973982bb27f2689792e5b199e86370825a16d4a84af0f9039",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\top252.png",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 133738,
+    "source_sha256": "119c7b9891016bbb470133e917a7a2659355ed54940d8240828851173e794b13",
+    "snapshot": "attachments/185_top252.png",
+    "snapshot_sha256": "119c7b9891016bbb470133e917a7a2659355ed54940d8240828851173e794b13",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\delivery263.md",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 4176,
+    "source_sha256": "9b074c3cb2f5e99c71040646c5b2d991af1ca8f387236b26524b2126f5825d9f",
+    "snapshot": "source-docs/186_delivery263.md",
+    "snapshot_sha256": "6360a38acc73c77d6b67ad2b658290208f8ffb9d0b825f5892d65ff4f2b848e0",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z",
+    "snapshotTransform": "Eight named local evidence references rewritten as sibling snapshot links; source text otherwise retained.",
+    "linkRewrites": {
+      "audit255.json": "189_audit255.json",
+      "hierarchy262.txt": "190_hierarchy262.txt",
+      "rc255_comparison.json": "191_rc255_comparison.json",
+      "verify256/final263.json": "192_final263.json",
+      "verify256/audit256.json": "193_audit256.json",
+      "verify256/interface259.json": "194_interface259.json",
+      "verify256/elaboration259.log": "195_elaboration259.log",
+      "verify256/cleanup262.txt": "196_cleanup262.txt"
+    }
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\routes280.png",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 31722,
+    "source_sha256": "a9005d236adaa04b7404c0834ca6d22900c3347621633f11839396b6d111544b",
+    "snapshot": "attachments/187_routes280.png",
+    "snapshot_sha256": "a9005d236adaa04b7404c0834ca6d22900c3347621633f11839396b6d111544b",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-370be684-779c-41f8-90cd-e7be3b3b9f3b.png",
+    "sources": [
+      "S42"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 203494,
+    "source_sha256": "685f14d25288aeed97f5809a0a7e303de07153054ae28ea3f3aba48744ddf80b",
+    "snapshot": "attachments/188_codex-clipboard-370be684-779c-41f8-90cd-e7be3b3b9f3b.png",
+    "snapshot_sha256": "685f14d25288aeed97f5809a0a7e303de07153054ae28ea3f3aba48744ddf80b",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\audit255.json",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 6734,
+    "source_sha256": "426948ffcde31bc58941a5da717ed15220971ff68e83f2a3483c523f274c68cb",
+    "snapshot": "source-docs/189_audit255.json",
+    "snapshot_sha256": "426948ffcde31bc58941a5da717ed15220971ff68e83f2a3483c523f274c68cb",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\hierarchy262.txt",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 2567,
+    "source_sha256": "ae1c93ce7c77f68ca869b35fa37bdfcf58cf0927e325d65d33dc51764e3bc724",
+    "snapshot": "source-docs/190_hierarchy262.txt",
+    "snapshot_sha256": "ae1c93ce7c77f68ca869b35fa37bdfcf58cf0927e325d65d33dc51764e3bc724",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\rc255_comparison.json",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 7010,
+    "source_sha256": "a307595b49ac5ba50172e5bb854e0e9a55d1cad6e5d82dc6ad98c27e3397dda1",
+    "snapshot": "source-docs/191_rc255_comparison.json",
+    "snapshot_sha256": "a307595b49ac5ba50172e5bb854e0e9a55d1cad6e5d82dc6ad98c27e3397dda1",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify256\\final263.json",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 2108,
+    "source_sha256": "6c746df79874999e055a12b094af40302fa35b68975a8148ce6d4b7a6f2fc620",
+    "snapshot": "source-docs/192_final263.json",
+    "snapshot_sha256": "6c746df79874999e055a12b094af40302fa35b68975a8148ce6d4b7a6f2fc620",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify256\\audit256.json",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 576,
+    "source_sha256": "cc03362a403cdbb2cb93d478d39feefb6bb3680d11f8efc73098a552d01ee43d",
+    "snapshot": "source-docs/193_audit256.json",
+    "snapshot_sha256": "cc03362a403cdbb2cb93d478d39feefb6bb3680d11f8efc73098a552d01ee43d",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify256\\interface259.json",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 529,
+    "source_sha256": "c8c73f406abffc12171ce0b14fee07fc07236c685f1bbf74719bde79555992c7",
+    "snapshot": "source-docs/194_interface259.json",
+    "snapshot_sha256": "c8c73f406abffc12171ce0b14fee07fc07236c685f1bbf74719bde79555992c7",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify256\\elaboration259.log",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 18084,
+    "source_sha256": "3fa540e9506e3923520b93f463b502c750c4b0310ffae9a92990eb02f2ce5cb2",
+    "snapshot": "source-docs/195_elaboration259.log",
+    "snapshot_sha256": "3fa540e9506e3923520b93f463b502c750c4b0310ffae9a92990eb02f2ce5cb2",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify256\\cleanup262.txt",
+    "sources": [
+      "P27"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 234,
+    "source_sha256": "43340fb777fc24c4d7373d37dbffaa9477f4540834bd25ce71913b983d48557e",
+    "snapshot": "source-docs/196_cleanup262.txt",
+    "snapshot_sha256": "43340fb777fc24c4d7373d37dbffaa9477f4540834bd25ce71913b983d48557e",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T07:10:15.882840+00:00",
+    "syncRunId": "20261128T070718Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\routes287.png",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "image-view",
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 30846,
+    "source_sha256": "b6fa9cb62d83a76507aed39aea40eb10d1ad072c28f3a85ccd08a52913b4afd1",
+    "snapshot": "attachments/197_routes287.png",
+    "snapshot_sha256": "b6fa9cb62d83a76507aed39aea40eb10d1ad072c28f3a85ccd08a52913b4afd1",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\cmp284.png",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 37161,
+    "source_sha256": "9677ffae8a266f079b48575cace3fca51c0ad2bd848961aa7d5e6e3b47c47d74",
+    "snapshot": "attachments/198_cmp284.png",
+    "snapshot_sha256": "9677ffae8a266f079b48575cace3fca51c0ad2bd848961aa7d5e6e3b47c47d74",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\delivery291.md",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 4285,
+    "source_sha256": "1712e5b9280bf52c449afabbf7c9b8a0a794910566b3285529c8e77140fa4786",
+    "snapshot": "source-docs/199_delivery291.md",
+    "snapshot_sha256": "982668b6dd98b4cdc314c962b6fe26376ac9bc09227ed64f73a62091c04dca16",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z",
+    "snapshotTransform": "Rewrote explicit related-evidence and route-image references to local snapshot links; original source unchanged.",
+    "linkRewrites": {
+      "audit287.json": "200_audit287.json",
+      "audit287b.json": "201_audit287b.json",
+      "audit287c.json": "202_audit287c.json",
+      "hierarchy287.txt": "203_hierarchy287.txt",
+      "rc285_comparison.json": "204_rc285_comparison.json",
+      "pv291.json": "205_pv291.json",
+      "verify286/final291.json": "206_final291.json",
+      "verify286/audit286.json": "207_audit286.json",
+      "verify286/interface289.json": "208_interface289.json",
+      "verify286/elaboration289.log": "209_elaboration289.log",
+      "routes287.png": "../attachments/197_routes287.png"
+    }
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\audit287.json",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 5977,
+    "source_sha256": "fa32c33ce3bd9d7702d6f4f3ec6a41350289f6acef3a6527359e54365d75180e",
+    "snapshot": "source-docs/200_audit287.json",
+    "snapshot_sha256": "fa32c33ce3bd9d7702d6f4f3ec6a41350289f6acef3a6527359e54365d75180e",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\audit287b.json",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 769,
+    "source_sha256": "8b3a42e73d9639023f4447dfb93d61023ada51760232eb7354d84ed42d84519e",
+    "snapshot": "source-docs/201_audit287b.json",
+    "snapshot_sha256": "8b3a42e73d9639023f4447dfb93d61023ada51760232eb7354d84ed42d84519e",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\audit287c.json",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 6709,
+    "source_sha256": "f96a4e37f1c7344a4d60e6cc047427bc3de8b54ee6387ce3446b06831dd25c35",
+    "snapshot": "source-docs/202_audit287c.json",
+    "snapshot_sha256": "f96a4e37f1c7344a4d60e6cc047427bc3de8b54ee6387ce3446b06831dd25c35",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\hierarchy287.txt",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 2579,
+    "source_sha256": "17df9ce11e2d168cb6bc2e7696893c1d077de38c35a03426c9eef38d5c8be91e",
+    "snapshot": "source-docs/203_hierarchy287.txt",
+    "snapshot_sha256": "17df9ce11e2d168cb6bc2e7696893c1d077de38c35a03426c9eef38d5c8be91e",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\rc285_comparison.json",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 7027,
+    "source_sha256": "83b6cf3f50eaeeaf42ee7734758f90440ab23205b64f407f28dbb8446f8cd34f",
+    "snapshot": "source-docs/204_rc285_comparison.json",
+    "snapshot_sha256": "83b6cf3f50eaeeaf42ee7734758f90440ab23205b64f407f28dbb8446f8cd34f",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\pv291.json",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 538,
+    "source_sha256": "b5137beb8864d4e1a1735aafb40c5a098999c57e1e4696f468aa704018672db1",
+    "snapshot": "source-docs/205_pv291.json",
+    "snapshot_sha256": "b5137beb8864d4e1a1735aafb40c5a098999c57e1e4696f468aa704018672db1",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify286\\final291.json",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 2120,
+    "source_sha256": "cf99935a4ec58da773b5eb2c9996ad3e363ae8b6e768098ac622ad559cbf78c3",
+    "snapshot": "source-docs/206_final291.json",
+    "snapshot_sha256": "cf99935a4ec58da773b5eb2c9996ad3e363ae8b6e768098ac622ad559cbf78c3",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify286\\audit286.json",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 576,
+    "source_sha256": "9530a056780a7f4729203dac073f06cc0859c9cb9b1c1f65119f13f275bab7dc",
+    "snapshot": "source-docs/207_audit286.json",
+    "snapshot_sha256": "9530a056780a7f4729203dac073f06cc0859c9cb9b1c1f65119f13f275bab7dc",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify286\\interface289.json",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 529,
+    "source_sha256": "756fa11a793a470bace245aaf09cdc792dc177f3ff9be7f558d4f369b0c6fa23",
+    "snapshot": "source-docs/208_interface289.json",
+    "snapshot_sha256": "756fa11a793a470bace245aaf09cdc792dc177f3ff9be7f558d4f369b0c6fa23",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\verify286\\elaboration289.log",
+    "sources": [
+      "P28"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 18092,
+    "source_sha256": "013db78d0a66833b61e6e86a27c0a6e2f75e3391fac72b14612f6b27243a0ee8",
+    "snapshot": "source-docs/209_elaboration289.log",
+    "snapshot_sha256": "013db78d0a66833b61e6e86a27c0a6e2f75e3391fac72b14612f6b27243a0ee8",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T08:12:58.538968+00:00",
+    "syncRunId": "20261128T080749Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png",
+    "sources": [
+      "S43"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 37437,
+    "source_sha256": "69620597d547aab0b245d6f1ff85d50185e4f7dda493a43017cf69148927da79",
+    "snapshot": "attachments/210_codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png",
+    "snapshot_sha256": "69620597d547aab0b245d6f1ff85d50185e4f7dda493a43017cf69148927da79",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T09:18:31.920825+00:00",
+    "syncRunId": "20261128T091651Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png",
+    "sources": [
+      "S43"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 88497,
+    "source_sha256": "de7105d554a6674ac49545a41f9f82e3dda982c0c838972bc190a9d9f6c8484c",
+    "snapshot": "attachments/211_codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png",
+    "snapshot_sha256": "de7105d554a6674ac49545a41f9f82e3dda982c0c838972bc190a9d9f6c8484c",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T09:18:31.920825+00:00",
+    "syncRunId": "20261128T091651Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_clk_update_work\\delivery\\RESULT.txt",
+    "sources": [
+      "S43"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 2252,
+    "source_sha256": "cf2a87986550fed64244b03a86cac7ec814985d0716b61d7752b482a912d2964",
+    "snapshot": "source-docs/212_RESULT.txt",
+    "snapshot_sha256": "cf2a87986550fed64244b03a86cac7ec814985d0716b61d7752b482a912d2964",
+    "redactions": 0,
+    "capturedAt": "2026-11-28T10:21:52.717969+00:00",
+    "syncRunId": "20261128T102021Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png",
+    "sources": [
+      "S44"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 68139,
+    "source_sha256": "6be8b19c2a8989b2deeac47001cc1b14a7bea4ce02e18f30e181dcf4c72b6711",
+    "snapshot": "attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png",
+    "snapshot_sha256": "6be8b19c2a8989b2deeac47001cc1b14a7bea4ce02e18f30e181dcf4c72b6711",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T06:31:09.965747+00:00",
+    "syncRunId": "20261129T062912Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png",
+    "sources": [
+      "S45"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 175169,
+    "source_sha256": "8bd3c357d075d5b57c3d4f41d4e8341d078f0d7e51e9ad3b3338f72e01ba4ce6",
+    "snapshot": "attachments/214_codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png",
+    "snapshot_sha256": "8bd3c357d075d5b57c3d4f41d4e8341d078f0d7e51e9ad3b3338f72e01ba4ce6",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T07:36:06.937076+00:00",
+    "syncRunId": "20261129T073142Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png",
+    "sources": [
+      "S45"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 455570,
+    "source_sha256": "11530babc0b55988968a1501450bfd4f368f1ddde67e87ad209ba1bcfd0f4715",
+    "snapshot": "attachments/215_codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png",
+    "snapshot_sha256": "11530babc0b55988968a1501450bfd4f368f1ddde67e87ad209ba1bcfd0f4715",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T07:36:06.937076+00:00",
+    "syncRunId": "20261129T073142Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\netlist_repair_work\\RESULT.txt",
+    "sources": [
+      "S45"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 3982,
+    "source_sha256": "58ec49a7004e561ad009b323daf3921942153af7508ee7b111bb5fc33a9f2a05",
+    "snapshot": "source-docs/216_RESULT.txt",
+    "snapshot_sha256": "58ec49a7004e561ad009b323daf3921942153af7508ee7b111bb5fc33a9f2a05",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T07:36:06.937076+00:00",
+    "syncRunId": "20261129T073142Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\netlist_repair_work\\repair_status.txt",
+    "sources": [
+      "S45"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 334,
+    "source_sha256": "32880b926caeaab272e0ceb8743ef0b59246eec84cdf34f630ed390f8efd58eb",
+    "snapshot": "source-docs/217_repair_status.txt",
+    "snapshot_sha256": "32880b926caeaab272e0ceb8743ef0b59246eec84cdf34f630ed390f8efd58eb",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T07:36:06.937076+00:00",
+    "syncRunId": "20261129T073142Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\netlist_repair_work\\mc_source_fix.txt",
+    "sources": [
+      "S45"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 5517,
+    "source_sha256": "33f2a09e6c150c9b421391393125964b80a5cb879e2e1d7fd2a245c2be5807b4",
+    "snapshot": "source-docs/218_mc_source_fix.txt",
+    "snapshot_sha256": "33f2a09e6c150c9b421391393125964b80a5cb879e2e1d7fd2a245c2be5807b4",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T07:36:06.937076+00:00",
+    "syncRunId": "20261129T073142Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\netlist_repair_work\\validation_summary.json",
+    "sources": [
+      "S45"
+    ],
+    "kinds": [
+      "linked-report-evidence"
+    ],
+    "status": "copied",
+    "bytes": 1265,
+    "source_sha256": "e22bde4ba82cb4e505854a714bd9dcc9c2a28773ea2f1298ad591fde48e7b5e5",
+    "snapshot": "source-docs/219_validation_summary.json",
+    "snapshot_sha256": "e22bde4ba82cb4e505854a714bd9dcc9c2a28773ea2f1298ad591fde48e7b5e5",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T07:36:06.937076+00:00",
+    "syncRunId": "20261129T073142Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png",
+    "sources": [
+      "S46"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 91988,
+    "source_sha256": "60ba316284e07fa86dcced8d2bc18487b560c100f27233abfe71cb330d1783b7",
+    "snapshot": "attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png",
+    "snapshot_sha256": "60ba316284e07fa86dcced8d2bc18487b560c100f27233abfe71cb330d1783b7",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T08:51:25.015628+00:00",
+    "syncRunId": "20261129T083227Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png",
+    "sources": [
+      "S47"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 33402,
+    "source_sha256": "57314375d3c02f9718733b483d92390093b947befa5ad08afa5ba70f1b4aad39",
+    "snapshot": "attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png",
+    "snapshot_sha256": "57314375d3c02f9718733b483d92390093b947befa5ad08afa5ba70f1b4aad39",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T09:36:06.663287+00:00",
+    "syncRunId": "20261129T093445Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png",
+    "sources": [
+      "S48"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 106911,
+    "source_sha256": "d8bf66e10462223781768741d14e3dccf24f5135399fe7fd764d161e8562e61a",
+    "snapshot": "attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png",
+    "snapshot_sha256": "d8bf66e10462223781768741d14e3dccf24f5135399fe7fd764d161e8562e61a",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T12:37:41.278880+00:00",
+    "syncRunId": "20261129T123618Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png",
+    "sources": [
+      "S48"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 86057,
+    "source_sha256": "eb4bcde965a584280ceee42d5876a7680a4ba8ee825ce299eee3d7d6d9e94bf7",
+    "snapshot": "attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png",
+    "snapshot_sha256": "eb4bcde965a584280ceee42d5876a7680a4ba8ee825ce299eee3d7d6d9e94bf7",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T12:37:41.278880+00:00",
+    "syncRunId": "20261129T123618Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_cmp_update_work\\delivery\\交付与寄生对比.txt",
+    "sources": [
+      "S48"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 3244,
+    "source_sha256": "b3011dc0f4a9b842c67b4bbfcae9f928db10f86301c8930a6dae287ee4a370cc",
+    "snapshot": "source-docs/224_交付与寄生对比.txt",
+    "snapshot_sha256": "b3011dc0f4a9b842c67b4bbfcae9f928db10f86301c8930a6dae287ee4a370cc",
+    "redactions": 0,
+    "capturedAt": "2026-11-29T14:35:02.579244+00:00",
+    "syncRunId": "20261129T143319Z"
+  }
+]

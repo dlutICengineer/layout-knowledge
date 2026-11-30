@@ -1,0 +1,107 @@
+{
+  "status": "COMPLETE",
+  "finished_utc": "2026-11-25T13:48:52.842595+00:00",
+  "removed": [
+    {
+      "cell": "OTA_NOISE_CC",
+      "view": "layout_OPT_MILLER3"
+    },
+    {
+      "cell": "OTA_NOISE_CC",
+      "view": "layout_OPT_POWER"
+    },
+    {
+      "cell": "OTA_NOISE_CC",
+      "view": "layout_OPT_POWER2"
+    },
+    {
+      "cell": "OTA_NOISE_CC",
+      "view": "layout_OPT_POWER3"
+    },
+    {
+      "cell": "OTA_NOISE_CC",
+      "view": "calibre_warning_check"
+    },
+    {
+      "cell": "OTA_NOISE_CC",
+      "view": "layout_OPT_REV1"
+    },
+    {
+      "cell": "TSPC_lvt_X8_DQ",
+      "view": "layout_X8_probe"
+    },
+    {
+      "cell": "div5_TSPC",
+      "view": "layout_LVS"
+    },
+    {
+      "cell": "div5_TSPC",
+      "view": "layout_LVS_COMPACT"
+    },
+    {
+      "cell": "QEC_lvtx4",
+      "view": "layout_LVS_CLK"
+    },
+    {
+      "cell": "CLK_2G_BUF",
+      "view": "layout_LVS_COMPACT"
+    }
+  ],
+  "kept_latest": {
+    "OTA_NOISE_CC": "layout_OPT_RVIA",
+    "TSPC_lvt_X4_DQ": "layout_LVS",
+    "TSPC_lvt_X8_DQ": "layout_LVS",
+    "NORX4_lvt": "layout_LVS_TSPC",
+    "div5_TSPC": "layout_LVS_RVIA",
+    "QEC_lvtx4": "layout_LVS_RVIA",
+    "CLK_2G_BUF": "layout_LVS_RVIA"
+  },
+  "remaining_views": {
+    "OTA_NOISE_CC": [
+      "calibre",
+      "layout",
+      "layout_OPT_RVIA",
+      "schematic",
+      "symbol"
+    ],
+    "TSPC_lvt_X4_DQ": [
+      "layout_LVS",
+      "schematic",
+      "symbol"
+    ],
+    "TSPC_lvt_X8_DQ": [
+      "layout_LVS",
+      "schematic",
+      "symbol"
+    ],
+    "NORX4_lvt": [
+      "calibre",
+      "layout",
+      "layout_LVS",
+      "layout_LVS_TSPC",
+      "schematic",
+      "symbol"
+    ],
+    "div5_TSPC": [
+      "layout_LVS_RVIA",
+      "schematic",
+      "symbol"
+    ],
+    "QEC_lvtx4": [
+      "layout",
+      "layout_LVS",
+      "layout_LVS_RVIA",
+      "schematic",
+      "symbol"
+    ],
+    "CLK_2G_BUF": [
+      "layout_LVS_RVIA",
+      "schematic",
+      "symbol"
+    ]
+  },
+  "archive": "/home/hyjiang/compact_digital_20261125/cleanup_archive_20261125_final",
+  "retained_oa_files_unchanged": 28,
+  "new_drc_lvs_needed": false,
+  "reason": "Retained OA files are byte-for-byte unchanged; only obsolete views removed after archive and reference checks."
+}

@@ -1,0 +1,197 @@
+{
+  "status": "INITIAL_PAD_RING_COMPLETE_DENSITY_PENDING_CORE_INTEGRATION",
+  "layout": [
+    "USB_TX_HW",
+    "TX_PADRING_DRAFT",
+    "layout"
+  ],
+  "pad_only_source": [
+    "USB_TX_HW",
+    "TX_PADRING_DRAFT",
+    "schematic"
+  ],
+  "latest_tx_backup": [
+    "USB_TX_HW",
+    "TX_TOP_HW_wocp_bk11242026",
+    "schematic"
+  ],
+  "source_backup_mtime_shanghai": "2026-11-24 20:04:12",
+  "spi_reference": [
+    "PAM3_TAPE",
+    "PAM3_SPI_TX",
+    "schematic"
+  ],
+  "spi_external": [
+    "PAD_SPI_SCLK",
+    "PAD_SPI_MOSI",
+    "PAD_SPI_MISO",
+    "RSTB"
+  ],
+  "register_logic_implemented": false,
+  "core_instantiated": false,
+  "pad_count": 54,
+  "unique_nets": 44,
+  "core_um": [
+    500,
+    400
+  ],
+  "outer_um": [
+    780,
+    740
+  ],
+  "pad_pitch_um": 40,
+  "scope_audit": {
+    "layout": [
+      "USB_TX_HW",
+      "TX_PADRING_DRAFT",
+      "layout"
+    ],
+    "native_counts": [
+      219,
+      447,
+      251
+    ],
+    "pad_count": 54,
+    "terminal_count": 44,
+    "physical_access_pin_figures": 108,
+    "source_top": [
+      "USB_TX_HW",
+      "TX_TOP_HW_wocp_bk11242026",
+      "schematic"
+    ],
+    "spi": [
+      "PAD_SPI_SCLK",
+      "PAD_SPI_MOSI",
+      "PAD_SPI_MISO",
+      "RSTB"
+    ],
+    "core_um": [
+      500,
+      400
+    ],
+    "outer_um": [
+      780,
+      740
+    ],
+    "native_io_depth_um": 110,
+    "top_signal_routes_above_M5": [],
+    "core_instance_intrusions": [],
+    "minimum_root_via_array_cuts": 12,
+    "root_via_arrays": 251,
+    "native_master_counts": {
+      "tphn28hpcpgv18/PFILLER10A_G/layout": 106,
+      "tphn28hpcpgv18/PVDD1AC_V_G/layout": 3,
+      "tphn28hpcpgv18/PVSS1AC_H_G/layout": 6,
+      "tphn28hpcpgv18/PDB3AC_V_G/layout": 25,
+      "tphn28hpcpgv18/PVSS1AC_V_G/layout": 1,
+      "tphn28hpcpgv18/PCORNERA_G/layout": 4,
+      "USB_TX_HW/TX_PAD25_IO/layout": 54,
+      "tphn28hpcpgv18/PVDD1AC_H_G/layout": 9,
+      "tphn28hpcpgv18/PDB3AC_H_G/layout": 11
+    },
+    "note": "Scope audit, not a substitute for native Calibre. Native IO/bond internals use M8/M9/AP. Earlier OA metal preflight omitted mosaic arrays and is not authoritative."
+  },
+  "calibre": {
+    "run": "txpad23_pad",
+    "lvs": "CORRECT",
+    "erc_nonzero_rules": {},
+    "esd_40_1g_markers": 0,
+    "drc_passed": false,
+    "drc_remaining": {
+      "M3.DN.3": {
+        "stored": 2,
+        "expanded": 2
+      },
+      "M4.DN.3": {
+        "stored": 2,
+        "expanded": 2
+      },
+      "M5.DN.3": {
+        "stored": 2,
+        "expanded": 2
+      },
+      "M6.DN.3": {
+        "stored": 2,
+        "expanded": 2
+      },
+      "M7.DN.3": {
+        "stored": 2,
+        "expanded": 2
+      }
+    },
+    "density_markers": 10,
+    "foundry_reminders": 2,
+    "density_note": "M3-M7 density-gradient checks include the reserved empty core. Recheck after TX core integration and fill.",
+    "rules_waived_or_disabled": false,
+    "full_rule_counts": {
+      "drc": 2724,
+      "erc": 35
+    }
+  },
+  "isolation": {
+    "protected_existing_oa_count": 1615,
+    "unchanged_existing_oa_count": 1615,
+    "changed_existing": [],
+    "missing_existing": [],
+    "task_owned_files": [
+      {
+        "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/TX_PADRING_DRAFT/layout/layout.oa",
+        "bytes": 67420,
+        "sha256": "2625effbe1a8353939a4b3d27a51a232b420df52340755e01f547be3d9dd05e0"
+      },
+      {
+        "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/TX_PADRING_DRAFT/schematic/sch.oa",
+        "bytes": 68596,
+        "sha256": "8ad1991b7e179f8104ef6558b5076688291ee08370ac71978d75d5e0ed49ec76"
+      },
+      {
+        "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/TX_PAD25_BASE/layout/layout.oa",
+        "bytes": 23188,
+        "sha256": "43adcda9acc0f2dcf843f0f2c72ee62d6c118697f15c648de63ba168a8bae433"
+      },
+      {
+        "path": "/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/USB_TX_HW/TX_PAD25_IO/layout/layout.oa",
+        "bytes": 32364,
+        "sha256": "0b8c931dfa50deaa0d6891ae4999ed527cca9dbd1baa53b0cabcff975ef4c06b"
+      }
+    ],
+    "backups": [
+      "/home/hyjiang/compact_digital_20261125/txpad07_before_spi_pads",
+      "/home/hyjiang/compact_digital_20261125/txpad11_before_fix",
+      "/home/hyjiang/compact_digital_20261125/txpad17_before_aux",
+      "/home/hyjiang/compact_digital_20261125/txpad22_before_aux"
+    ],
+    "no_files_or_views_deleted_by_task": true,
+    "aux_clamp_instance_replacement_pending_user_approval": false,
+    "aux_clamp_replacement_completed": true
+  },
+  "pending_action": null,
+  "artifacts": [
+    "tx_padring_native_preview.png",
+    "tx_padring_pinmap.png",
+    "tx_pad_assignment.csv"
+  ],
+  "no_files_deleted": true,
+  "published_stage": "TXPAD24_INITIAL_RING_VERIFIED",
+  "approved_replacement": {
+    "user_reply": "允许",
+    "completed": true,
+    "removed_instances": [
+      "F_13_1",
+      "F_14_0"
+    ],
+    "new_instance": "ESD_AUX_01",
+    "master": "tphn28hpcpgv18/PVDD1AC_V_G/layout",
+    "origin_um": [
+      230,
+      -370
+    ],
+    "reference_master_unchanged": true,
+    "other_instances_unchanged": true,
+    "external_pins_and_outline_unchanged": true,
+    "files_cells_views_deleted": []
+  },
+  "remaining_work_for_full_chip": "Integrate TX core, then perform full-chip density fill and signoff. PAD-only initial draft and approved ESD replacement are complete.",
+  "latest_native_snapshot": "txpad22_layout",
+  "latest_remote_pv": "/home/hyjiang/compact_digital_20261125/pv/txpad23_pad"
+}

@@ -1,0 +1,28 @@
+Back monitor 5-bit LVT 布局初稿交付
+
+库 / cell / view：
+BM5_USB_TX_HW / back_monitor_5bit_adc_lvt_replica_line / layout_DRAFT
+独立库配置：/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/back_monitor_20261127/cds.lib
+主工程 cds.lib 未修改：追加 BM5_* 库定义被自动审批拒绝，正在等待用户明确授权。
+拒绝原因：主工程配置共享给其他电路，而用户禁止影响其他电路。
+
+边界 196 × 48 µm，9408 µm²。176 个物理实例，76 个标量端口。
+原生保存后已回读，实例坐标/方向一致；子模块边界无重叠；未使用 90 度栅极旋转。
+输入端口放左侧、输出端口放右侧、标签高度 0.45 µm。
+已建立与可用物理端口对应的网络关联；顶层尚未布线，也未通过顶层 DRC/LVS。
+ADC 147.805 × 46.435 µm 的旧版图仅作为布局参考。
+87 个物理接口未对应：ADC 54 个，3 个延时块各 7 个，两组 CDAC 各 6 个。
+选用的参考版图层次中有 23 项原本缺失的 master/view 引用；没有猜测替换其电路。
+原理图中的 7 个理想电压/脉冲源保留在备份中，未伪造物理元件。
+
+CP：目前最小已验证候选仍为 587.992 µm²（几何 DRC=0、LVS CORRECT，电气验证仍待完成）。
+继续搜索同样器件/间距的排布，未找到更小可行排列；这不是对理论极限的证明。
+由于用户尚未确认采用其触发器/QEC 修改，本初稿先用 1203.876 µm² 的保守 CP 实现。
+
+备份：249 个找到的自定义 cell，1493 个文件，9 个独立 BM5_* 工作库。
+所有可用自定义 master 的工作引用已切换到副本；PDK/标准库保持外部只读依赖。
+原先缺失的引用无法备份，已记录在层次清单中。
+原始 1493 个文件重新计算校验值，均未改变。
+原始层次备份：/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/back_monitor_20261127/back_monitor_children_backup.tar.gz
+588 µm² CP 候选独立备份：/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/back_monitor_20261127/cp_area_candidate_backup.tar.gz
+没有删除任何文件、cell 或 view。删除任何内容前仍须列清单并征得用户确认。

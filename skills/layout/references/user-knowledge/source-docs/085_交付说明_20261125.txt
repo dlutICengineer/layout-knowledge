@@ -1,0 +1,79 @@
+SST_DIFF_GROUPS 与 PRE_DRV 本轮交付（2026-11-25）
+
+可用视图
+USB_TX_HW / SST_DIFF_GROUPS / layout_LVS5
+USB_TX_HW / SST_DIFF_GROUPS / calibre —— 已更新为本轮 LVS5 的完整 RC 提取。
+USB_TX_HW / PRE_DRV / layout_OPT_DRV —— 新版原生版图，保留横排骨架。
+原有 schematic、symbol、layout_LVS4、PRE_DRV/layout 与 layout_LVS 均保留，最终 SHA256 复验一致。
+全部远程写入仅在 /home/hyjiang/ 内；系统与公共 PDK 未修改。没有运行瞬态后仿真。
+
+本轮修改
+1. DRV 的 136 个输入 pin 全部移到左侧 x=-8.95µm，差分输出仍从右侧引出。控制输入 M3，数据输入 M5。
+2. 标签加大：DRV 控制0.28µm、数据0.30µm、供电/输出0.40µm；实际141个顶层标签包围框无重叠。PRE信号0.30µm、电源0.40µm，34个顶层标签无重叠。
+3. DRV 对瓶颈金属和过孔增加并联截面，左右差分对应支路保持对称；对新增控制线的长距离平行重叠缩短，避免把试验版更大的耦合电容一并交付。
+4. 两个版图递归检查均满足：所有信号及端口不高于M5；M6供电横走、M7供电竖走，低层作局部接入。
+5. PRE_DRV 增加分布电源过孔、M6横轨/M7竖干线，输入左、输出右；输出采用M4/M5并联宽线。保留原逻辑的不同延时级数和驱动尺寸，不能将四FFE意图不同的电路强行视为同延时。
+6. PRE原layout/layout_LVS与原理图存在器件型号及缺失级问题。仅在新layout_OPT_DRV纠正TGX8/TGX16相关实例与连接，使其匹配未改动的源原理图。最后一轮I420沿原横排右移2.08µm，以改善bit1成对电阻；其余33实例在该轮未移动。
+
+原生验证
+DRV：Calibre LVS CORRECT；完整2724项DRC检查，只有原来已有的两条全局提醒。
+PRE：Calibre LVS CORRECT；完整2724项DRC检查，同样只有这两条全局提醒。
+提醒名：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。没有删规则或waive。
+这不表示整份引擎日志零警告：PRE仍有14条OFFGRID和4条STAMP警告，与用户原layout_LVS逐行、计数完全一致，无新增；完整日志已保留。
+DRV正式layout_LVS5与已验证候选原生几何一致；流出的129932个GDS记录在忽略日期/工具自动名字后完全一致。
+DRV正式calibre的实际Spectre网表生成成功，网表器统计0错误0警告；67537个R、40169个C、1840个物理器件的端点/数值/尺寸与最终PEX一致，gnd!正确落到全局0。
+这只是实际生成网表和一致性检查，未启动电路仿真。
+PRE实际保存：34实例/3248图形/468过孔/18端口；递归31214图形。物理外框33.505×11.040µm，约369.895µm²。
+
+DRV 实测提取结果与适用边界
+对比基线为本轮开始时用户正在使用的LVS4提取；其全部58864个R边/数值、1840物理器件及P±节点C0/CC与受控LVS4完全相同。
+在固定24支路集合 {0..18,21,22,24,25,26} 下，两种差分方向的“仅互连回路R”：
+  19.79653Ω → 18.15695Ω，降低8.282%；
+  19.82981Ω → 18.19023Ω，降低8.268%。
+这是对提取电阻网络的线性计算：选中MOS沟道与设计中的poly电阻本体理想短接，保留显式互连R。不是完整DRV导通电阻、不是任意码型下的统一串联R，也不是后仿真电流恢复率。
+本轮没有达到80%或90%的整体回路电阻下降，不能据此承诺电流恢复到前仿真。
+32组对应差分slicer的完整金属支路R最大相对差：P支路0.07044%、N支路0.04808%；MIDDLE局部寄生C最大配对差1.33734%。这些是确定性的PEX结果，不是随机失配/Monte Carlo保证，也不是数学上零差。
+输出节点C0+CC（其他导体固定时，器件本征C不计）：
+  P+：21.79548fF → 25.87640fF；
+  P-：21.86586fF → 25.95076fF。
+宽线和输入改向的代价是每边约增加4.08fF（约18.7%），没有把这项说成降低。两输出C配对差0.28696%。
+新增输入方向要求使bit0/2/3门极互连R较旧LVS4仍增加约11–13Ω；已通过合法宽线和多孔接入从新左入初版回收约5–7Ω。它是门极充电路径R，不是静态输出IR。
+此前已强化的VDDQ/DVSS电源网本轮保持；不能把旧轮约80%的单独供电网络改善当作本轮总回路改善。
+
+PRE_DRV 最终提取数据
+R是末级到新右侧输出pin的显式金属/接触寄生等流R，不含MOS/TG导通电阻；C为其他导体固定时的寄生边界C，不含器件本征C。
+bit  N路径R_SD/R_SDB(Ω)   P路径R_SD/R_SDB(Ω)   C_SD/C_SDB(fF)  最大R差(Ω)  C配对差
+0    7.10381/7.09083       7.45801/7.44441       6.70690/5.62249  0.01360     17.591%
+1    3.85904/4.31449       2.75052/3.20596       7.72582/8.29877  0.45544      7.151%
+2    9.71599/9.76462      10.06937/10.11901      5.72439/7.09502  0.04964     21.384%
+3    7.46847/7.41670       7.82286/7.77010       6.19565/6.22785  0.05275      0.518%
+bit1的配对R差由首个合法宽线版1.82713Ω改善为0.45544Ω。
+bit0/bit2的C仍有明显残差，未达到四条FFE全路径寄生完全一致，未人为增加补偿电容来制造报表相等。
+DVDD全末级等指电流供电R：3.00475Ω → 1.00337Ω，降低66.607%；DVSS：1.56529Ω → 0.61816Ω，降低60.508%。入口已改为新M7。基线是修正LVS后的repair4，仅此条件下比较，不代表所有负载情形。
+I565→I420门极充电互连R由20.57223Ω增为24.03857Ω（+3.46635Ω），是挪动末级改善输出R匹配的代价，未用传播延迟仿真验证。
+旧PRE输出pin靠近局部末级，新pin统一右出，不能把两者不同边界的输出R直接说成全都降低。
+
+集成与使用
+DRV后仿真继续选SST_DIFF_GROUPS/calibre；建议在ADE重新生成网表，避免复用旧增量网表。不需要再外加本报告的等效R/C，否则会重复计算。
+重提DRV时加载新runset：
+  /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/calibre_run_dir/calibre_pex/SST_DIFF_GROUPS_LVS5_pex.runset
+旧hyj_log未改，不能假定它自动指向layout_LVS5。
+PRE交付layout_OPT_DRV及完整PEX结果，未覆盖PRE原calibre视图。已验证PEX在：
+  /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst5_20261124/predrv/route4/pex/
+PRE八个输出统一x=33.875µm、M5；八输入x=0.850µm、M5。18个端口名称保持不变。
+把PRE放在DRV左侧、纵向中心大致对齐，按网络名接M4/M5扇出。PRE输出纵向顺序并不等于DRV输入顺序，需要跨层交叉；未创建组合PRE→DRV顶层版图，外部连线R/C和完整时延尚未验证。
+
+证据与备份
+远程工作根：/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/sst5_20261124
+开始前原生备份：baseline/before_oa.tar.gz；旧正式calibre完整备份：release/backup_before_calibre/calibre。
+旧canonical PEX/源网表/GDS/SVDB已在previous_canonical完整保留。正式源原理图、symbol及旧版图六项SHA256复验均OK。
+三个本轮临时视图layout_DRV_WORK、layout_DRV_VIA_ONLY、calibre_LVS5_CHECK已可逆归档到release/archived_private_views，移出设计库，逐文件哈希与归档前一致；全部正式视图未受影响。
+PRE快照复提取脚本和说明位于predrv/delivery，只复用已验证route4的GDS/CDL，使用独立user_pex目录并拒绝覆盖；新打包脚本未执行、不自动导入视图，也不会自动包含以后对OA的修改。
+本地证据：
+  release/final_netlist_identity.json、formal_identity.json、formal_gds_identity.json
+  matching/finish_drv/：DRV成对R/C、完整电阻网络、LVS4对比
+  matching/pre_drv/PRE_DRV_FINAL_RC_COMPARISON.json：PRE最终R/C
+  predrv/route4_review/：最终native匹配、标签、原警告对比、详细接口和实际几何预览
+  predrv/server/route4/：实际DRC/LVS/PEX日志与报告
+最终DRV PEX SHA256：3c6931f0cf0c7905f77e76be5772bbf6a4996d0acd8042b87d8be0d1ab184391
+最终PRE PEX SHA256：b3d39f58c6d05b78e272f10ee9a8c1c918338f0637b78460ce3c2e15057ed974

@@ -1,0 +1,736 @@
+# 逐轮检索索引
+
+P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完整正文为准。进行中轮次不表示任务完成。
+
+## 版图PAD OTA 数字模块
+
+### P01 — 01a20d27-94e9-7cb0-8aea-a72f46916f7c
+
+[完整对话](archive/pad-ota-digital.md#p01--01a20d27-94e9-7cb0-8aea-a72f46916f7c) · 状态：completed
+
+- 用户：OK你读取我询问版图那个聊天，读取你做过的事情和教训，访问我服务器里面USB_TX_HW的OTA_NOISE_CC，读取我绘制的版图，做以下优化，首先先把他改的对称一些，结构参考不要改，其次降低他的寄生电容和电阻，如果我有走线不合理的地方，然后尽量提升他的GBW,相位裕度，另外开一个版图来保存你的优化版图 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_c45a2b235bc7415ea90f38d92527513c\",0]","question":"OTA_NOISE_CC 的 GBW／相位裕度，你希望按哪个 testbench 或 ADE state 验证？如有固定的供电、偏置电流、负载电容和反馈连接，也请一并说明。我先读取已有仿真设置并继续版图检查。","answer":"TEST_OTA_NOISE_CC这个TB最近的两次是一个后仿真的一个前仿真的，暂时不要改原理图，版图也不要大改map"}] </send_user_message_question
+- 用户：OK现在你稍微动一下，整体对称一下，至少做到N和P关于一个中轴线对称，但是排布尽量不要改 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_fb5ca1915c1946ef94381415b9fdbad3\",0]","question":"你说“N 和 P 关于一个中轴线对称”，是指下面哪一种？这会决定需要移动哪些器件组。","answer":"NMOS区域和PMOS区域对称，类似你的第一种回答"}] </send_user_message_question_reply> 
+- 用户：OK你不用做后仿真，我自己做 
+
+末次答复摘要：好的，不再启动后仿，后续由你验证。 优化版已保存为 **`USB_TX_HW / OTA_NOISE_CC / layout_OPT_SYM3`**。 - P 输入对、N 主阵列与外环已共轴；组内排布、器件尺寸和方向保留。 - 原理图、原版图保留；LVS 通过，DRC 无新增违规，保留原两项提醒。 - VOUT 至 M9 的等效互连电阻降低约 **29.6%**。 [版图预览](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_opt_work/sym3.png) · [交付说明](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_opt_work/OTA_NOISE_CC_版图交付.txt)
+
+### P02 — 01a20d6f-9efa-7211-934b-edd707df9706
+
+[完整对话](archive/pad-ota-digital.md#p02--01a20d6f-9efa-7211-934b-edd707df9706) · 状态：completed
+
+- 用户：OK现在再次改动一些布局，把米勒电容也考虑进去，让他整体对称，并且尽可能优化面积和寄生，不用做后仿真 
+- 用户：OK因为你的guard ring占用了很多空闲面积，可以参考PAM3_TAPE_LAYOUT中的DFE，把guard ring拉变形，并且补充部分的电源走线，因为这个模块还是有相当的静态电流的，但是寄生一定要keep住 
+- 用户：参考就行，我的运放大体的map不要改动，优化面积，keep住寄生优化寄生电阻和电容 
+- 用户：OK现在重新提一下我的要求，除了电源线外，信号线要走M5以及一下，VDD和VSS的电源线竖着的用M7，横着的用M6 
+- 用户：记得补上一点电源线 
+
+末次答复摘要：电源线已补上，最终版保存为 **`USB_TX_HW / OTA_NOISE_CC / layout_OPT_MILLER3`**。 - 电源增加 **4 条 M7 竖向支路、2 条 M6 横向接入**；外部信号使用 M5 及以下。 - 保持整体 map，米勒电容左右镜像，面积较 SYM3 减少约 **15%**。 - LVS 通过，DRC 无新增违规，保留原有两项提醒；**未做后仿真**。 寄生有取舍：net083 电容下降约 **3.39%**，M9 源极回流电阻下降 **35.16%**；net034 电容增加 **0.424 fF**，M9 体回流电阻增加 **22.12%**。 [版图预览](<C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_opt_work/miller3.png>) · [完整检查与寄生报告](<C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_opt_work/miller3_delivery.txt>)
+
+### P03 — 01a2110e-4751-70e3-b480-99336356795b
+
+[完整对话](archive/pad-ota-digital.md#p03--01a2110e-4751-70e3-b480-99336356795b) · 状态：completed
+
+- 用户：电源走线太少，多走一点M6走横线，M7走竖线，然后打孔打穿到M1合并到guardring上，多打孔 
+- 用户：速度稍微快一点 
+
+末次答复摘要：已加强，最终保存为 **`USB_TX_HW / OTA_NOISE_CC / layout_OPT_POWER2`**。 - 新增 **5 条 M6 横线、6 条 M7 竖线**。 - 新增 **36 处直达 M1 护环的连接，共 1628 个过孔切孔**。 - 原 map、信号线和面积保持；LVS 通过，DRC 无新增违规，保留原两项提醒。未做后仿。 相对 MILLER3，M9 源极回流电阻下降 **8.58%**；最大节点电容增加为 net032 的 **0.445 fF（3.83%）**。 [版图预览](<C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_opt_work/power2.png>) · [寄生检查报告](<C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_opt_work/power2_static_report.txt>)
+
+### P04 — 01a21138-378d-7f20-862f-d388bd4570ac
+
+[完整对话](archive/pad-ota-digital.md#p04--01a21138-378d-7f20-862f-d388bd4570ac) · 状态：completed
+
+- 用户： M6M7走线太细了，孔还是少，这里面还能打，参考询问版图那个聊天看看数字的M6 M7能打多宽 
+
+末次答复摘要：已改好，保存为 **`USB_TX_HW / OTA_NOISE_CC / layout_OPT_POWER3`**。 已参考“询问版图”：数字版图实际使用过 **M6 1.8 µm、M7 3.0 µm**。本版按现有空间完成： - **M6 横向主干加宽至 0.8–1.0 µm**；P 区 M7 竖向侧干至 **1.2–1.3 µm**，N 区内侧干至 **0.8 µm**。 - 补密叠孔连接到 **M1 guard ring**。总切孔 **5303→8273，增加 56%**；其中 M6–M7 切孔 **486→1130**。 - 器件排布、信号走线和面积边界保持不变。 **LVS 通过；2724 项 DRC 新增违规 0，仅保留原有两项提醒。未做后仿。** 静态提取相对 POWER2：M9 源端回流电阻下降 **17.55%**。加宽的代价是 net032 寄生电容增加 **1.42 fF（11.79%）**，最大信号电阻增幅约 **0.65%**。 [查看版图预览](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_opt_wo
+
+### P05 — 01a21163-349c-7250-934c-b0c72cf1908b
+
+[完整对话](archive/pad-ota-digital.md#p05--01a21163-349c-7250-934c-b0c72cf1908b) · 状态：completed
+
+- 用户：运放提取calire有warning修复一下 
+
+末次答复摘要：已修复这次 **59 条 `_noxref` 实例映射警告**，正式视图已更新： `USB_TX_HW / OTA_NOISE_CC / calibre` 原因是沿用了 SST 专用配置，OTA 的 dummy 缺少原理图对应关系。现在已建立 OTA 专用配置，**CalibreView 生成结果为 0 warnings、0 errors**。 LVS 通过，器件参数和完整 RC 网络保持一致；未改原理图、版图，未做后仿。 以后提取请加载原 `calibre_run_dir/calibre_pex` 目录下的 **`OTA_NOISE_CC_pex.runset`**。 [查看实际导入日志](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_opt_work/warning_fix/import_publish_calview.log)。原生工具中的工艺提示、等价 dummy 分组提示仍保留。
+
+### P06 — 01a21196-6b4f-7a83-a0f7-c4dbf9681332
+
+[完整对话](archive/pad-ota-digital.md#p06--01a21196-6b4f-7a83-a0f7-c4dbf9681332) · 状态：completed
+
+- 用户：读取PAM3_TAPE中TSPC_svt_X4_DQ中Layout_LVS_V2的画法（布局连线高度类似），将USB_TX_HW中的TSPC_lvt_X4_DQ，TSPC_lvt_X8_DQ版图补充完整，DRC LVS全过，然后画div5_TSPC 
+- 用户：后台进行，SSH和密码全在锁相环的聊天里面 
+- 用户：1.OK现在我的OTA_NOISE_CC原理图改了一些，主要是第一级以及米勒电容和调零电阻，帮我重新画版图，布局沿用以前，走线也大致沿用以前，DRC LVS全都要过，尽量减少寄生电容和电阻，稳住相位裕度但是不用后仿真 2.那几个小单元尽量走更少层数的线，尤其是单独的TSPC，尽量和参考走一样层数的线 
+
+末次答复摘要：已完成，结果保存在 `USB_TX_HW`： | 单元 | 交付视图 | 走线层数 | |---|---|---| | OTA_NOISE_CC | `layout_OPT_REV1` | 信号≤M5；电源 M6 横、M7 竖 | | TSPC_lvt_X4_DQ | `layout_LVS` | M1–M3 | | TSPC_lvt_X8_DQ | `layout_LVS` | M1–M3 | | div5_TSPC | `layout_LVS` | 最高 M5 | OTA 已按新原理图更新第一级、米勒电容和调零电阻，保留原有分区与主要路由，维持左右对称。原理图及旧版图未改。 **全部 LVS 正确、ERC 为零、DRC 几何违规为零。** 保留两项工艺提醒及原有 OFFGRID/STAMP 日志警告，未新增 warning。 按要求未做后仿真，GBW／相位裕度留给你验证。 [OTA 验证报告](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ota_revision_work/pv/analysis/final_ota_validation
+
+### P07 — 01a2123c-783c-74d0-8195-9a741e6bc90a
+
+[完整对话](archive/pad-ota-digital.md#p07--01a2123c-783c-74d0-8195-9a741e6bc90a) · 状态：completed
+
+- 用户： 1.div5的布局可以紧凑一些这里只留两个绿色的dummy，然后那三排guard ring可以只用一条长的guard ring，不用非得中断开， 2.然后画这个模块，布局紧凑，还是按照我这个要求，只留两个dummy，过掉DRC LVS,CLK_2G_BUF 
+
+末次答复摘要：已完成，保存在 `USB_TX_HW`： - `div5_TSPC/layout_LVS_COMPACT`：**8.135 × 3.345 µm**，宽度缩小约 **24%**。 - `CLK_2G_BUF/layout_LVS_COMPACT`：**9.825 × 3.345 µm**。 交界处均保留两条 dummy，三排 guard ring 连续贯通，最高使用 M5。 两份均为 **LVS CORRECT、DRC 几何违规 0、ERC 0**；两项原有 PDK 工艺提示保留，未屏蔽。原理图和旧版图未改，未做后仿。 [完整验证报告](<C:/Users/admin/Documents/ChatGPT/ADC_based补偿/compact_work/pv/analysis/final_compact_validation.json>)
+
+### P08 — 01a2129e-9a04-7f23-8952-09190e75c547
+
+[完整对话](archive/pad-ota-digital.md#p08--01a2129e-9a04-7f23-8952-09190e75c547) · 状态：completed
+
+- 用户： 简单修改一下，包括OTA还有这个，尽量减少这种空出来的或者阻抗不连续点，以及不要只用一个过孔，一次至少打两个 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_4bea021522844af489c417a308a49af2\",0]","question":"截图里的信号像是 DOWN<29>，看不出所属单元。“还有这个”具体是哪一个 cell/view？我先检查 OTA_NOISE_CC 和刚完成的 CLK_2G_BUF/div5。","answer":"截图的信号只是一个示例，修改刚完成的2G_BUFF以及他的单位，包括运放也看一看，有没有这种断开了一块的不连续点以及单个的过孔"}] </send_user_message_question_reply> 
+
+末次答复摘要：已改好：清理了局部缺口、突出小块和落孔台阶，**金属层间过孔全部至少双孔**，器件排布和外框尺寸不变。 新版位于 `USB_TX_HW`： - OTA：`OTA_NOISE_CC/layout_OPT_RVIA` - CLK、div5、QEC：各自的 `layout_LVS_RVIA` TSPC、INV、NOR 原先已满足双孔要求，保留原版。 四份修改版均 **LVS CORRECT、DRC 几何违规 0、ERC 0**。两项原有 PDK 提示保留，未做后仿。 [完整验证报告](<C:/Users/admin/Documents/ChatGPT/ADC_based补偿/compact_work/reliability/FINAL_RVIA_VALIDATION.json>)
+
+### P09 — 01a212d1-04d7-7d41-90d2-bf58f277a044
+
+[完整对话](archive/pad-ota-digital.md#p09--01a212d1-04d7-7d41-90d2-bf58f277a044) · 状态：completed
+
+- 用户：修改上述我让你画过的所有版图的guard ring，打成类似INV4_lvt中的layout_LVS的那种一个整体的multi_path,修改我让你在这个聊天里面画的所有的guardring 
+
+末次答复摘要：已完成：参照 `INVX4_lvt/layout_LVS`，原地更新了 **13 个视图、51 个 guard ring**，均为可整体编辑的原生 MPP。TSPC X4、NOR 原有 MPP 也已核验。 布局、信号线及金属覆盖范围保持不变，已备份，未做后仿真。 **12 个视图 DRC 几何错误为 0**；早期 `layout_OPT_POWER` 原有的 93 项 DRC 完全未变。13 个视图均通过对应版本网表的 LVS，原有工艺提醒保留。 [查看修改与验证清单](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/compact_work/mpp/RESULT_MPP.txt)
+
+### P10 — 01a212f5-64ce-7950-a74b-1f081a8861ff
+
+[完整对话](archive/pad-ota-digital.md#p10--01a212f5-64ce-7950-a74b-1f081a8861ff) · 状态：completed
+
+- 用户： 放大器哪个是你改过guard ring的 
+
+末次答复摘要：打开你截图选中的 **`layout_OPT_RVIA`**，这是最新运放版图，guard ring 已改成整体 MPP。 `layout_OPT_REV1`、`POWER/POWER2/POWER3`、`MILLER3` 也同步改过 guard ring；原始 **`layout` 没动**。
+
+### P11 — 01a212f6-db7f-7ef1-acd0-5f22e148b2ee
+
+[完整对话](archive/pad-ota-digital.md#p11--01a212f6-db7f-7ef1-acd0-5f22e148b2ee) · 状态：completed
+
+- 用户：清理一下中间版图，只留改过的最新版，所有的都清理 
+
+末次答复摘要：已清理，**10 个中间版图和 1 个临时提取视图已归档移除**。本聊天的修改版仅保留： - OTA：`layout_OPT_RVIA` - CLK_2G_BUF、div5、QEC：`layout_LVS_RVIA` - TSPC X4/X8：`layout_LVS` - NOR：`layout_LVS_TSPC` 原始版图、原理图和参考版本保留。最新版内容未变，MPP 检查通过。刷新 Library Manager 即可看到。 [清理及备份记录](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/compact_work/mpp/CLEANUP_RESULT.json)
+
+### P12 — 01a21308-f4c8-70e2-b21c-8b92be71f086
+
+[完整对话](archive/pad-ota-digital.md#p12--01a21308-f4c8-70e2-b21c-8b92be71f086) · 状态：completed
+
+- 用户： 1.直接覆盖当前版本，微调，guard ring和这种地方的距离不要卡着低层金属DRC的极限0.1，给我留到0.15 2.4_16decoder已经大致排布好了，连线过DRC,LVS，按照你前面学习到的习惯 3.画这个模块，布局紧凑按照前面的要求，过DRC LVS 
+
+末次答复摘要：除 OTA 被编辑窗口锁定外，其余已完成并保存： | 单元 / View | 验证结果 | |---|---| | `4_16decoder/layout` | 几何 DRC 0，ERC 0，LVS 通过 | | `ADC1_CODE_DIGITAL/layout_LVS` | 几何 DRC 0，ERC 0，LVS 通过 | | `four_bits_comparator/layout_LVS` | 几何 DRC 0，ERC 0，LVS 通过 | 此前数字单元也已完成间距检查及所需微调。Guard ring 间距达到 **0.15 µm**；金属过孔至少双孔；信号≤M5，电源 M6 横向、M7 纵向。原理图未改，未做后仿真。Calibre 保留两项工艺提醒，未屏蔽规则。 **OTA 尚未完成本次间距微调**：`OTA_NOISE_CC/layout_OPT_RVIA` 仍被正在运行的 Virtuoso 编辑会话锁定，无法覆盖。请保存并关闭这个版图窗口，释放后才能完成最后这一项。
+
+### P13 — 01a21640-2deb-7d51-80f7-562c5adc7978
+
+[完整对话](archive/pad-ota-digital.md#p13--01a21640-2deb-7d51-80f7-562c5adc7978) · 状态：completed
+
+- 用户： 1.拼接`ADC1_CODE_DIGITAL/layout_LVS`，这些逻辑的东西要优化下面积，我可以给你提出来几个点 第一个就是边界能缩紧就缩紧（最好边界只留两个dummy），guard ring 能融合就融合，其次电源线不要走到外面，最后再想想如何优化面积（包括小模块） 2.学习ADC,ADC的画法就是面积尽量小，寄生尽量小，对称性必须严格保证，学习，首先先画比较器的改了，按照SAR_4bit_2G_1p9m_hyj这个库里面的比较器和ADC的画法，布局一定要学习，然后先画出来一版5b 400M的，电源线先不用连，guard ring先画上过掉DRC LVS他的电源线布局不符合我的场景需求。记住对称第一，面积和寄生第二，学习他的对称布局 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_bba07aa4bd2e4262a5e0b7d6042fc7ad\",0]","question":"5b 400M 这一版，是否直接修改截图中的 `SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_5b_400M/layout`，并按它最新原理图中的比较器来画？","answer":"直接修改，但是只修改它一个"},{"questionItemId":"[\"request_user_input_async\",\"call_bba07aa4bd2e4262a5e0b7d6042fc7ad
+- 用户：找不到的模块去找SAR_4bit_2G_1p9m这个库，但是不要改，如果有再引用别的库的东西全都换成SAR_4bit_2G_1p9m_hyj就行，作为 参考 
+- 用户：1.拼接\`ADC1_CODE_DIGITAL/layout_LVS\`，这些逻辑的东西要优化下面积，我可以给你提出来几个点 第一个就是边界能缩紧就缩紧（最好边界只留两个dummy），guard ring 能融合就融合，其次电源线不要走到外面，最后再想想如何优化面积（包括小模块） 这个东西别忘了，搞完SAR ADC就搞这个 
+- 用户： 1.dummy电容加上，按照示例版图，至少围上一圈，电容还可以排布密一些，然后围一圈guard ring，整体布局还可以再致密些，按照我前面跟你的训练，至少能优化百分之二十到三十的面积。 2.calibre netlist给我让他自动生成，现在他提取calibre会报warning，那个5b SAR那里 先解决calibre的设置，那个这里自动设置，我不想每次提取一次都改一次，等搞定ADC1 code digital这个工作再来搞这个 
+- 用户：5b SAR 原理图又有更新，原理图哪里有更新，先终断任务告诉我一下 
+
+末次答复摘要：已暂停任务。 检测到变化的是 **`SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_5b_400M/schematic/sch.oa`** 的文件校验记录，**尚未确认任何具体器件、参数或连线发生变化**。保存或数据库属性变化也可能导致文件哈希改变。 所以我刚才说“原理图又有更新”不够准确，抱歉。我没有执行原理图修改，目前不能据此认定电路变了。 自动审批也已按你的暂停要求拦下新的远程检查，该检查没有运行。
+
+### P14 — 01a21802-5fdd-79b0-aed4-bf86773711bf
+
+[完整对话](archive/pad-ota-digital.md#p14--01a21802-5fdd-79b0-aed4-bf86773711bf) · 状态：completed
+
+- 用户：OK继续你的任务 
+- 用户：OK要加dummy电容直接在原理图里面补 
+- 用户：不要用，后台去做 
+- 用户： 完成现在这个任务后新备份一个原理图，SAR ADC_5B_POST_SIM，包括那个CDAC的原理图也可以备份，因为后仿真存在寄生，m减到9，再画一份SAR ADC，同样要求更加紧凑，dummy也要撒上去 
+- 用户：删掉文件前一定问我绝对禁止删除其他电路模块只允许删除中间太和前一个状态态。 
+
+末次答复摘要：记住了：**删除任何文件或 cell/view 前都先问你**；只允许清理你确认的本任务中间态和上一版，绝不删除其他电路模块。本次没有删除文件。 新的 `SAR_4bit_2G_1p9m_hyj/SAR_ADC_5B_POST_SIM/layout` 已完成： - 独立复制原理图和 CDAC，C8 改为 **m=9**，dummy 已补齐。 - LVS 通过，几何 DRC、ERC 均为 0；保留两项工艺提示。 - 面积 **890.87 µm²**，比初版缩小 **20.58%**。 - 原 m=12 版本和备份均保留，未做后仿真。
+
+### P15 — 01a21ada-adc6-7ae2-8caa-5f64f0b7c7c0
+
+[完整对话](archive/pad-ota-digital.md#p15--01a21ada-adc6-7ae2-8caa-5f64f0b7c7c0) · 状态：completed
+
+- 用户：按照前面我让你干过的活，帮我生成一组TX padring 初版，引脚按照我TXto里面考虑，面积的话项目的核心面积不超过500u×400u，你放PAD ring可以横向纵向再扩展一些比如50u- 
+
+末次答复摘要：已新建 `USB_TX_HW/TX_PADRING_DRAFT/layout`，目前是 **corner＋filler 外围框架**，尚未分配信号 PAD、未跑 DRC/LVS。已有电路未改动，也没有删除文件。 核心预留 **500×400 µm**；现有 IO/ESD 单元深度为 **110 µm**，因此暂定外框 **720×620 µm**。[查看框架](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/compact_work/tx_padring/tx_padring_frame_preview.png) 继续排引脚需要明确两点： 1. “TXto”具体是哪一个？`TX_TOP_HW` 展开后是 **14 根引脚**，`TX_TOP_HW_wocp_bk11242026` 是 **182 根**。 2. 若用近期版本，EN/QEC 等控制总线是通过已有串行接口配置，还是全部独立引出？全部引出需要显著扩大 PAD 环。
+
+### P16 — 01a21b1b-e94e-7113-bb52-d18ed22d0a02
+
+[完整对话](archive/pad-ota-digital.md#p16--01a21b1b-e94e-7113-bb52-d18ed22d0a02) · 状态：completed
+
+- 用户：按照最新时间备份的一版数字引脚用SPI，做好spi的外围PAD就行， 
+
+末次答复摘要：初版已保存到 **`USB_TX_HW/TX_PADRING_DRAFT/layout`**，按最新备份 `TX_TOP_HW_wocp_bk11242026` 整理引脚。 - SPI 外围：SCLK、MOSI、MISO、RSTB。 - 共 **54 个 PAD**；核心预留 **500×400 µm**，外框 **780×740 µm**。 - PAD 外围 **LVS 通过、ERC=0**；DRC 尚余 ESD 钳位宽度和空核心区密度问题。 - 原有模块未改，未删除文件。 [查看引脚图](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/compact_work/tx_padring/tx_padring_pinmap.png) **是否允许把新草稿内的 `F_13_1`、`F_14_0` 两个 filler 实例替换为一个 ESD 钳位单元？** 外框和 PAD 数量不变，已备份。 自动审批拒绝了该实例替换，要求取得明确许可，因此这一步尚未执行。
+
+### P17 — 01a21b84-a08e-7f03-b99e-f387022ad2f5
+
+[完整对话](archive/pad-ota-digital.md#p17--01a21b84-a08e-7f03-b99e-f387022ad2f5) · 状态：completed
+
+- 用户：允许 
+
+末次答复摘要：已完成，保存在 **`USB_TX_HW/TX_PADRING_DRAFT/layout`**。 - 两个 filler 已替换为 ESD 钳位，外框和 **54 个 PAD** 不变。 - **LVS 通过、ERC=0，ESD 错误已清零。** - DRC 尚余 **10 个密度标记及 2 项工艺提示**，需在核心集成和金属填充后复查。 其他电路模块未改，未删除文件。
+
+### P18 — 01a21b91-71aa-7f42-bcc3-c8d9b0877067
+
+[完整对话](archive/pad-ota-digital.md#p18--01a21b91-71aa-7f42-bcc3-c8d9b0877067) · 状态：completed
+
+- 用户：OK现在告诉我这个这个面积四周最多能填多少PAD，能拉出去多少根线 
+
+末次答复摘要：**按当前 780×740 µm 外框、现有 PAD 和 40 µm 单排间距，四周最多排 54 个 PAD；保留当前电源地配置，可以引出 36 根独立信号线。** 四角各占用 110 µm，计算如下： | 边 | 扣除两端转角后的长度 | PAD 数量 | |---|---:|---:| | 上、下 | 每边 560 µm | 每边 14 个 | | 左、右 | 每边 520 µm | 每边 13 个 | | **合计** | | **54 个** | 按一个 PAD 接一根封装引线计算，当前分配是： - **18 根电源／地引线**：11 个电源 PAD、7 个地 PAD。 - **36 根信号线**：其中 SPI 接口及复位占 **4 根**，其余信号占 **32 根**。差分一对占两根。 - 电源地存在重复 PAD，所以这 **54 个 PAD 对应 44 个独立网络**。 **目前这 54 个位置已经全部分配，没有备用信号 PAD。** 这个容量以现有 PAD、40 µm 间距和四角结构保持不变为条件。
+
+### P19 — 01a21b96-4370-7b21-ba24-3d51769e9e48
+
+[完整对话](archive/pad-ota-digital.md#p19--01a21b96-4370-7b21-ba24-3d51769e9e48) · 状态：completed
+
+- 用户：那我现在占满所有的PAD了么，还可以多出来几个引脚 
+
+末次答复摘要：**是，现在 54 个 PAD 全部有用途，备用引脚为 0。** 其中重复的电源／地 PAD 也承担供电，不能算空闲。 保持现有 40 µm 间距，扩大外框可增加： | 外框尺寸 | PAD 总数 | 可新增引脚 | |---|---:|---:| | 当前 780×740 µm | 54 | **0** | | 820×740 µm | 56 | **2** | | 820×780 µm | 58 | **4** | 核心仍可保持 **500×400 µm**。因此，若想预留 **4 个备用信号引脚**，按现有排法把外框宽、高各增加 **40 µm** 就有位置，修改后需重新检查 DRC/LVS。
+
+### P20 — 01a21bad-25a0-7c73-afaa-86d303a79487
+
+[完整对话](archive/pad-ota-digital.md#p20--01a21bad-25a0-7c73-afaa-86d303a79487) · 状态：completed
+
+- 用户：将截图所指 clock/window 版图迁回对应原 cell，面积优化目标 50%；异步回答确认上方为 back_monitor_clk_sample，来源核查实际 OA 名为 backmonitor_clk_sample。
+- 过程纠正：旧 window COMPACT 门实现不同，必须保持原 cell 的原电路；真实双孔要求两颗独立 cut。
+- 后续过程：展开辅助层级后保留时钟 27 条/window 26 条 guard 的 ROD 关联；230 个局部引脚先固定双孔引出，22 个宏曾通过几何 DRC。
+- 最终来源交付：两份正式 `layout_LVS` 均存回原 cell 并复验，clock 11.475×10.88 µm=124.848 µm²、window 12.96×16.4 µm=212.544 µm²；LVS 正确、几何 DRC/ERC 0，各两条提示，MPP/0.15 µm/双孔核实。原电路保留，50% 面积目标未达到。
+- 撤回 M6 信号误判：查出为原有浮置电容 dummy，原 MOM PCell 金属参数保留，器件间信号仍满足 M5 以下。
+- 用户在列明对象后批准清理 6 个本次私有中间库，来源报告已清理且备份保留；旧 COMPACT 有其他改动、BM50 有父级引用，二者保留。[交付与清理报告](source-docs/138_delivery70.json)。
+
+### P21 — 01a21c85-638c-77e1-84ba-d07da9be468b
+
+[完整对话](archive/pad-ota-digital.md#p21--01a21c85-638c-77e1-84ba-d07da9be468b) · 状态：completed
+
+- 用户：清理此次 CW/BM50 辅助单元，真实电路版图直接归回对应原理图 cell，SAR ADC 直接调用 hyj 库；再次明确 MOS 接口 dummy 要重叠，最终中间实际两条。
+- 来源最终报告：18 个 CW+117 个 BM50 共 135 个单元已迁移/清理，反向引用为 0、备份核对完成，保留真实原 cell、旧 COMPACT/RPL2 和恢复文件。
+- SAR 初步 wo_bs 提名被后续确认覆盖：用户针对 `SAR_ADC_5B_POST_SIM` 选择“只替换版图实例，原理图我随后调整”。来源已换 hyj 库该 layout；父原图采样未改，父版图仍待接线/核对，不能标顶层 LVS 通过。
+- 用户补充“面积猛猛砍”；最终父草稿实测 44.86×60.595 µm，3178.56→2718.2917 µm²、缩小 14.48%，未达 50%；固定子块外框占比 95.60%。计数器宽度/接触、dummy 小缝与 COMPACT 地轨修复后对应子块 LVS/几何 DRC/ERC 通过，不能外推父级通过。[完整交付及证据](source-docs/144_delivery35.md)。
+
+### P22 — 01a21d19-a3f6-7472-9654-eb3a88a026cc
+
+[完整对话](archive/pad-ota-digital.md#p22--01a21d19-a3f6-7472-9654-eb3a88a026cc) · 状态：completed（该轮已答复；5b DRC/副本确认/编辑锁问题仍未解决）
+
+- 用户调用 `$layout`，要求绘制 `SAR_ADC4b_ch1_v2` 4b 2G，模仿先前 5b SAR，强对称、低寄生/短延时，尤其比较器路径；先比较器后逻辑，撒 dummy 电容并压紧面积，MOS 交接能留两条 dummy 就留两条。
+- 用户纠正 5b 子单元版图未同步，要求全部回写各自 cell 的 `layout_LVS`，4b 2G 同理。来源确认顶层展开/局部修改与子 cell 脱节，开始逐个更新和验证。
+- 当前 4b `StrongARM2_bk` 输入对管/尾管 6.4 µm、CDAC 固定电容倍数 125，按原图保留；比较器连线层次/长度/过孔/接入成对匹配。已标忽略的理想比较器及测试器件不绘入物理电路。
+- 来源报告 5b `StrongARM2_review/layout_LVS`、4b `StrongARM2_bk/layout_LVS` 分别 LVS/DRC/ERC 通过，另 10 个采样、位逻辑、异步时钟/共用门子单元回写且 DRC/LVS 通过。4b 首轮 CLK/公共源极短接等问题已修复后验证。
+- 后续正在拼 CDAC 和逻辑，计划把 5b 外围 dummy 的 schematic 归属放回对应 CDAC 子单元，保持总量/接法；尚无 ADC 顶层交付或寄生延时/性能验证结果。
+
+- 本次新增：5b 两版 CDAC 已分别回写 `SDAC_SW5b/layout_LVS`、`SDAC_SW5b_POST_SIM/layout_LVS` 且 DRC/LVS 通过，父级已建 layout_LVS；成对连接 LVS 通过，仍在修两处对称金属间距。4b CDAC 共质心、55 个接地 dummy、Calibre 识别 187 个电容，局部修整后完整 DRC/LVS 通过；TSPC 三级换层单孔补双孔、阱缝修复后也通过新 DRC/LVS。
+- 4b 异步时钟原图驱动强于 hyj 同名版本，计划保留原尺寸并命名 `asclk_dylogic3_CI1st_2G`。仍在完成采样/时钟和顶层集成，关键路径寄生尚未完成；不能把比较器/CDAC 局部通过当整 ADC 交付。
+
+- 本次后续：5b 两版 CDAC 拼接、两版顶层和已更新子单元均报告 DRC/LVS 通过；旧单元仅有文字 label 而缺原生端口的问题已进入补齐。4b 采样开关、异步时钟及按当前 schematic 修宽的 NAND 也已 DRC/LVS 通过。
+- 4b 顶层已写入 `SAR_ADC4b_ch1_v2/layout_LVS`，仍在布线，未完整顶层验证。左右 CDAC 镜像、比较器居中、采样就近，三条参考跨接上 M5 且局部验证通过；比较器/采样节点成对同层宽/过孔。M6 横电源避开采样开关内部 M6 电容，关键路径提取延时尚未完成。此处更新取代前面“采样/时钟尚未通过”和“5b 拼接仍有两处 DRC”的阶段状态。
+
+- 本次更新：4b/5b 等价原理图引用已归回 hyj，4b 时钟明确 `asclk_dylogic3_CI1st_2G`；5b m=12/m=9 顶层再次 DRC/LVS 通过。4b 核心/电源及数字互连补齐后，两处对称采样输出断点已修，**完整顶层 LVS 通过**；新增互连后的几何 DRC 420→46→最新 17 处，仍在修双孔包围/邻距。先前未接完时的 DRC 0 不代表当前版本。
+- 4b 候选外框约 35.74×39.48 µm；比较器输出到完成检测两支路规划约 3.65/3.625 µm、换层一致，尚非最终寄生延时验证。可调延时局部 guard 外移 0.05 µm、保持 multi-path，子单元独立 DRC/LVS 通过；4b 仍未最终交付。这覆盖前面“4b 顶层 LVS 未完成”的阶段状态。
+
+- 本次后续：4b 前一版最终 DRC/LVS 通过、ERC 0，保持约 35.74×39.48 µm；33 个有效子单元均有各自 cell 下 layout_LVS，5b 两版/子单元验证清单齐。VPP/VPN、on2/op2 顶层金属及 via 逐层镜像，988 组顶层 via 至少双孔；静态 RC 模板层次过滤仍在修正，不能当提取/延时已完成。
+- 用户新增两条消息：要求 **5b、4b SAR 参考 CP5b counter 进一步压缩，MOS 交接留两条 dummy**，未改变 SAR 为一条。新改版已经开始：4b CDAC 收紧列距后 LVS 仍通过，但双孔/连接局部 DRC 待修；采样器 guard 收紧保持 multi-path，5b 侧边开关移到 CDAC 下方还是下一步规划。前一版通过不代表新改版通过，新的最终面积及 RC 尚未给出。
+
+- 本次更新：再压缩的 4b 电容/采样器 guard 与 CDAC 层级、两版 5b CDAC 子单元均已 DRC/LVS 通过；5b 开关排为横排、保留实际两条 dummy 与完整电容 dummy 环。新 5b 顶层时钟移到逻辑两端、触发器排一行，顶层仍未完成验证。
+- **4b 旋转时钟驱动的方案违反栅极方向规则**，来源改回原朝向，先前再缩约 15% 估算撤回待修正，不能当最终面积。采样/CDAC、比较器/缓冲关键连线继续按镜像重接。
+- m=9 `SAR_ADC_5B_POST_SIM/layout` 被活跃 Virtuoso 编辑窗口锁定，来源已请求用户保存关闭；截至快照未有答复，不能把询问选项或计划写回当执行完成。4b 和另一版 5b 继续；没有新顶层最终面积/全部验证/静态 RC 结论。
+
+- 本次 4b 再压缩版已报告 **LVS、几何 DRC/ERC 通过，33.76×37.30 µm、较前版约小 10.7%**，替代前面的未完成状态。两组比较器相关顶层差分线/via 镜像，新增顶层 via 至少双孔；静态 RC 显示输出/主时钟 C 略降、关键 R 基本持平，但 VPP/VPN C 增约 2.4%–3.0%，未跑后仿。
+- 两版 5b CDAC 总成已通过，发现旧顶层 dummy/guard 修补未完整回子 cell，继续回填。展开 27 逻辑实例的操作被来源自动审批拒绝，未见用户同意；后续保留层级方案消除孔阵冲突、两个子单元重新通过，来源已明确不再需要展开，不能把原询问当已获许可。
+- 前次阶段：5b 原层级内逻辑行共用重合 guard、寄存器两端加衬底接触，集成井层、对称比较器连接和 M6/M7 电源；当时新顶层未最终验证/报面积。以下最新结果覆盖该阶段状态。
+
+- 最新 m12 信号/电源布线后 **LVS/ERC 通过，34.20×23.945 µm、约小 8.8%**，比较器关键差分线镜像一致；DRC 从约 590→70→35 降至 **9 个时钟口问题**，并未全部通过，当前版与 4b 已备份。密集控制端口采用 M3 横向引出、局部窄线及双孔外移。[m12 当前过程图](attachments/177_progress210_m12_layout.png)
+- 为保留双孔，来源拟创建 `SAR_4bit_2G_1p9m_hyj/DFCND4BWP30P140/layout_LVS` 副本，调整一处内部金属接入并仅替换 `SAR_ADC4b_ch1_5b_400M/layout` 的 **5 个实例**。自动审批以可能影响其他设计为由拒绝；来源发出确认请求，**无用户答复、尚未执行**。不是前面的 27 实例展开提议，不得混淆两者状态。
+- P22 最终仍确认 4b **33.76×37.30 µm、约小 10.7%、DRC/LVS 通过**；m=9 POST_SIM 仍被 Virtuoso 编辑锁阻挡。轮次已 completed、聊天 idle，**5b 工程未全部完成**，同步不代为答复来源确认或解除锁。S41 尾部复读没有新增/修订消息，应用 notLoaded 不改变已归档交付结论。
+
+### P23 — 01a22000-32e7-7c20-aec3-28819e713828
+
+[完整对话](archive/pad-ota-digital.md#p23--01a22000-32e7-7c20-aec3-28819e713828) · 状态：completed
+
+- 用户要求汇总两个聊天所画的、layout skill 包含的所有版图，“名字即可”；这是本次输出要求，不扩展为所有未来版图答复都只能列名字。
+- 来源助手按库列出 68 个名称：`USB_TX_HW` 32 个、`SAR_4bit_2G_1p9m_hyj` 36 个，包含初稿，同一 cell 的多次改版合并列名。名单正文完整保留在上述原始对话；没有新增附件或报告。
+- 仅汇总名称，没有新 EDA 验证、版图修改或准则纠正。P22 的 5b m12 仍余 9 个时钟口 DRC，DFCND4BWP30P140 副本及 5 个实例替换未获答复/执行，m=9 编辑锁未报解除；不能把名单理解为全部工程已完成。
+
+### P24 — 01a22075-2686-7432-b976-408b3a2604cd
+
+[完整对话](archive/pad-ota-digital.md#p24--01a22075-2686-7432-b976-408b3a2604cd) · 状态：completed
+
+- 用户提供后仿错误截图，要求处理 4b SAR 端口/Calibre 问题，并明确后续所有版图优先调用已有子版图；`INV_CLK_6X` 等用 hyj 库，`INVX64_lvt` 优先 USB_TX_HW，复用前核对当前参数/接口。
+- 报错调用 75 个端口而模块定义 48；当前原图/symbol 81，物理 PEX 48。来源诊断 DOUTA/DOUTB/Din 等测试总线及 128 条 dummy/层次导入映射告警，写入先被自动审批拒绝，**用户随后明确允许修复并验证该 4b Calibre view/专用配置**。
+- 临时视图验证后已更新正式 `SAR_ADC4b_ch1_v2/calibre`：补 33 个兼容接口而保留物理 48 个，**81/81 逐端口一致，Calibre 导入 0 warnings / 0 errors**；1,678 提取器件、50,586 R、22,548 C 及全部连接/参数保留。
+- 同库 TB `test_SAR_buffer_w_FVF_buffer_bk1017/config` 网表与 Spectre 展开通过，Spectre 仍有 11 条模型/Verilog-A/选项提示；未跑性能后仿，schematic/symbol/物理版图未改，备份保留、无删除。导入配置持久化；当前打开的 Virtuoso 需来源用户加载一次配置并在 TB 重建网表，该手动步骤尚未见完成回报。[交付说明](source-docs/180_交付说明.md)
+- 复用偏好已写入项目 AGENTS.md；没有批量替换旧实例。P24 的 4b 修复许可不批准 P22 的 5b 副本/5 实例替换，也没有解决那里的 9 个时钟口 DRC 或 m=9 编辑锁。
+
+### P25 — 01a220b4-0433-7413-bb7c-78abf3585e03
+
+[完整对话](archive/pad-ota-digital.md#p25--01a220b4-0433-7413-bb7c-78abf3585e03) · 状态：interrupted
+
+- 用户要求 4b SAR 从比较器开始压紧上下间距并增强对称性；**poly 能短就短，只有 poly→M1 接触允许单孔**，金属跨层仍双孔；沿用已有库，更新用户删除的 pin，最终只保留一个正式 calibre。
+- 来源重新核对原图/symbol 均为 **48 个端口**，P24 的 33 个兼容端口需随新提取去掉。INV_CLK_6X 已引用 hyj/layout_LVS，USB/INVX64_lvt 继续核对等效性。比较器上方两排合计下移 **0.35 µm**、poly 接触靠近栅端，临时候选开始验证；当时未覆盖正式 view。
+
+### P26 — 01a220bd-6bbd-7b62-9d9e-11293581383c
+
+[完整对话](archive/pad-ota-digital.md#p26--01a220bd-6bbd-7b62-9d9e-11293581383c) · 状态：completed（阶段答复，不是工程完成）
+
+- 仅来源助手状态答复，无新增用户消息：比较器候选压缩 0.35 µm、短 poly、金属双孔；正式 layout_LVS 未覆盖、DRC/LVS 未确认，新原图 48 端口已核对，多余视图未删。后续 P27 的通过结果取代本阶段未确认状态。
+
+### P27 — 01a220bd-f218-7ee0-82b6-c7effb082af8
+
+[完整对话](archive/pad-ota-digital.md#p27--01a220bd-f218-7ee0-82b6-c7effb082af8) · 状态：completed（下列早期未完成项已由末尾交付取代）
+
+- 用户要求继续优化到 SAR ADC TOP。来源报告比较器 **LVS/几何 DRC/ERC 通过，高度 4.75→4.40 µm、比较器面积约少 7.4%**，器件参数不变。USB_TX_HW/INVX64_lvt/layout_LVS 的器件/金属/过孔等效已核对，可切换引用。
+- 用户已明确允许在重提取并验证通过后只删除 **SAR_ADC4b_ch1_v2/calibre_portfix222**，保留备份；该精确对象已获授权但截至快照未报告删除，其他 cell 的 Calibre 不动。
+- 用户以 SAR_DYN_BITLOGIC_V3 截图强调已有完整模块直接调用；来源确认顶层 I1<1:3> 和 I82<4> 已引用 hyj 下该模块 layout_LVS，保留层级。
+- 当前集成顶层 **LVS/几何 DRC/ERC 通过**，全层级无单孔金属跨层连接，比较器 poly 接触为获准单孔。**正式 layout_LVS 回写、48 端口 Calibre 重提取、新 TB 核验及临时视图删除仍未报告完成**；P24 的旧 81/81 和 P22 的旧 RC 不能冒充新版本验证。
+
+- **P27 后续已交付**：用户再次要求完整模块都直接调用，TOP 44 个实例均为层级引用，INVX64_lvt 已绑定 USB_TX_HW；比较器及 TOP DRC/LVS/ERC 通过，比较器面积少 7.37%，TOP 外框报告不变。48 端口正式 calibre 导入零告警/零错误，1,678 器件、87,636 R、36,591 C 保留；已精确删除 calibre_portfix222 并保留备份。
+- 静态 PEX255 对 PEX167：on2/op2 C 增 2.68%/3.75%，CLKC C 降 1.13%，无性能后仿。独立提取 TB 加载 0 errors/13 warnings；**用户 config 默认仍为 schematic DUT**，后仿需选 calibre 并 Recreate，I108.I2:7 旧保存项无效。[交付与八份关联证据](source-docs/186_delivery263.md)。本结果取代 P27 前面待回写/待提取/待删除状态，但不覆盖后续 P28 新版。
+
+### P28 — 01a220de-0fca-70a2-a298-a379440c63c2
+
+[完整对话](archive/pad-ota-digital.md#p28--01a220de-0fca-70a2-a298-a379440c63c2) · 状态：completed
+
+- 用户纠正目前仅布局对称、走线不对称，并要求进一步压缩间距。来源发现正式 layout_LVS 已不在，当前 layout 是原始参考；用户明确选 **layout_work247 继续优化并恢复 layout_LVS**，不是自行覆盖当前参考版。
+- 重做 COMP_OUTP/N 扇出绕行/转层和比较器再生交叉段；比较器 **6.33×4.22 µm、较 4.40 高度版再小约 4.1%**，TOP 外框暂不变。外侧扇出逐层镜像、交叉线配平。
+- 先前阶段 TOP 通过时比较器独立尚有 **4 处 M6 标记**，被 TOP 电源金属覆盖；[过程图](attachments/187_routes280.png)。后续已在子单元补平并复验，以下最终结果取代该未完成状态。
+- **P28 最终已交付**：`top284_symmetric_routes` / `cmp284_symmetric_smooth` 正式 layout_LVS，44 个子模块继续复用，子块与 TOP 均 LVS/几何 DRC/ERC 通过，各保留两项全局工艺 warning；原始 layout/work247/schematic/symbol 哈希未变，本轮无删除。外侧限定区域的 M1–M5 镜像与再生段中心对称不代表所有 TOP 网络完全匹配。[交付报告及 10 份证据](source-docs/199_delivery291.md)、[最终图](attachments/197_routes287.png)
+- **PEX285/48 端口 calibre 已更新**：1,678 器件、87,744 R、36,629 C 完整保留；CalibreView 零告警/零错误，xRC formatter 仍有 16 warnings。相对 PEX255，COMP_OUTP/N C **+6.437%/+4.539%**、对应测量 R 变化均不足 1%；不宣称速度改善。独立 TB 加载 0 errors/13 warnings/7 notices，但 **config 默认仍为 schematic DUT**，后仿需绑定 calibre 并 Recreate；未性能后仿。
+
+## 版图SST_DRV PRE_DRV FFE,部分数字模块
+
+### S01 — 01a2077e-6076-7ee0-a847-aea6fe47254d
+
+[完整对话](archive/sst-predrv-ffe.md#s01--01a2077e-6076-7ee0-a847-aea6fe47254d) · 状态：completed
+
+- 用户： 现在跟你询问一点版图的事情，我现在要绘制高速接口的SST_DRV的版图，现在这个图是20个slicers一起画，但是我不想按照单位的slicer一样排布PMOS,NMOS和电阻，我想按我自己的理解重新对称排布P管N管，但是受操作单元限制，我只能对下面的一个单元整体操作，我要重改原理图还太麻烦（重新连20组单元）你有什么方法么 
+
+末次答复摘要：有，**不用重改原理图，也不用重新连 20 组。你需要的是“原理图保留 slice 层级，版图展开到器件层级”。** 从截图和描述看，你现在选到的是整个 slice 的版图实例，所以内部 P 管、N 管和电阻只能一起移动。展开这一层后，它们就能分别摆放，同时仍对应原理图中各自所属的 slice。 **如果现在还没正式布线，我更推荐用 Configure Physical Hierarchy 重新生成器件。** 在 **Layout XL/GXL** 中，操作思路是： 1. 新建一个试验用 layout view，以原来的 SST_DRV 原理图作为 source。 2. 打开 **`Launch → Configure Physical Hierarchy`**。 3. 在 **`Hierarchy Configuration → Instances`** 中，找到这些 slice 实例，右键 **`Set/remove force descend`**，将它们设为强制向下展开。下面若还有封装层级，按需继续展开，直到 MOS、电阻等器件一级。 4. 保存配置，再执行 **`Genera
+
+### S02 — 01a207a3-41fc-7050-bb5c-f600164eacff
+
+[完整对话](archive/sst-predrv-ffe.md#s02--01a207a3-41fc-7050-bb5c-f600164eacff) · 状态：completed
+
+- 用户： 参考这些PPT中的SST_DRV，然后针对我服务器里面的SST_GROUP,帮我map一下P管和N管还有电阻，要求对称性一定要高，最好P管单独放一堆，N管单独放一堆，然后走线一定能短尽量短，GUARD RING不用画，我打算P画一圈，N画一圈，再统一画一圈，SSH和密码在锁相环里面 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_96484ddd63ea4677ad61b91e065b8d57\",0]","question":"SST_GROUP 的输出 P- 有没有固定的引出方向？这会影响电阻阵列和公共输出金属的摆放；如果没有，我按对称阵列的中央汇出安排。","answer":"没有固定方向，中央汇出"}] </send_user_message_question_reply> 
+
+末次答复摘要：已在服务器完成 **器件 mapping 和对称摆放**，打开： **`USB_TX_HW → SST_GROUP → layout_sym_pnr`** - **上方 64 个 PMOS，下方 64 个 NMOS，中间 32 个电阻**；前驱放在中央通道，输出中央汇出。 - **80 对同类型器件严格左右镜像**，四个数据分组的横向重心一致。 - 每组数据管靠近自己的电阻，串联节点局部连接，减少后续绕线。 - 保留原理图连接和器件参数，**未画 guard ring**。 **XL 映射及参数检查无不匹配。当前完成的是摆放版，金属布线、DRC/LVS/PEX 尚未完成，因此还不能保证实际线长或寄生最优。** 原有版图保留。 参考了所给 PPT 第 90–92 页的常规 SST 结构：:codex-file-citation{path="C:/Users/admin/Desktop/存储器接口ISSCC2022_Session_28_Slide.pdf" purpose="source"} ![SST_GROUP 对称摆放](C:/Users/admin/Documents/ChatG
+
+### S03 — 01a207bc-5280-7a50-b675-027a463d53dd
+
+[完整对话](archive/sst-predrv-ffe.md#s03--01a207bc-5280-7a50-b675-027a463d53dd) · 状态：completed
+
+- 用户： OK现在帮我进阶修改一下，我还有一个groupB，然后我纠正一下你的误区，group和groupB一起组成的P+和P-才是这样的map，现在你要做两个事情，一个是单边的P+重新布局，我这个是差分的，inv按我这个样子摆，然后顺时针旋转90度，我的两个差分输出要从右边走出，第二个，把能贴在一起的管子这样贴在一起，中间的dummy只留两个，然后做下一个事情，把group和groupB结合起来放到一个layout里面，首要考虑第一个对称第二个走线短 
+
+末次答复摘要：已在服务器完成并保存，库名 **`USB_TX_HW`**： | 用途 | Cell | View | |---|---|---| | 单边 P+ | `SST_GROUPB` | `layout_compact_r270` | | 单边 P− | `SST_GROUP` | `layout_compact_r270` | | **差分组合版** | **`SST_DIFF_GROUPS`** | **`layout_diff_compact`** | 这次已按你的纠正处理： - **P+ 在上、P− 在下**，对应器件逐一镜像；顺时针旋转后，两颗 INV 在左，两个输出 pin 在右。 - 每半 P 管、N 管分别集中，电阻折成两列，压缩阵列长度。 - 相邻 MOS 已贴紧，全部 **248 处拼接中间均只保留两条 dummy**，有效 OD 没有重叠。 - 原有原理图和版图保留，组合单元新增了对应原理图。 **322 个实例、2,760 项端子映射及镜像检查全部通过，XL 源对照检查通过。** 当前完成的是摆放与映射；顶层布线、guard ring 尚未绘制，也未做 DRC/LVS
+
+### S04 — 01a207f5-3d55-7362-942e-a20f0a9332f2
+
+[完整对话](archive/sst-predrv-ffe.md#s04--01a207f5-3d55-7362-942e-a20f0a9332f2) · 状态：completed
+
+- 用户：布局再密一点，然后把能连的走线走上，在DRC允许范围之内尽量走短 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_5dd391b9f63144da8901cedf4485ea55\",0]","question":"DRC 已确认：30 nm 栅极旋转成水平会违反 PO.W.2（水平 poly 最小宽度 80 nm）。是否按 DRC 优先，保留右侧差分输出和 P/N 分区，但把 MOS、INV 调回工艺允许的方向并重新紧凑排布？","answer":"按 DRC 优先调整器件方向（推荐）"}] </send_user_message_question_reply> 
+
+末次答复摘要：已完成并保存，服务器中打开： **`USB_TX_HW / SST_DIFF_GROUPS / layout_routed_dense`** - P/N 分区、差分上下严格镜像，输出从右侧引出；MOS/INV 采用 DRC 允许的方向。 - 尺寸 **16.15 × 58.40 µm**，面积比上一版减少约 **9.75%**。 - 信号、电阻、输出及电源已布线；335 个网络检查为**零开路、零短路**。 - 完整 DRC 跑了 **2724 项**，非 warning 违规为 **0**，保留电压标记和二极管标记两条提示。 未画 guard ring；LVS、PEX、EM 尚未运行。[交付说明与检查记录](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst_route_work/交付说明.txt) ![最终实际版图](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst_route_work/output/SST_ROUTED_final_compact_review.png)
+
+### S05 — 01a20847-5dfd-7c12-bc50-5faa1ed4545b
+
+[完整对话](archive/sst-predrv-ffe.md#s05--01a20847-5dfd-7c12-bc50-5faa1ed4545b) · 状态：completed
+
+- 用户：给你一个calibre分析寄生电阻和C和CC，读取我的INVX256_lvt，calibre，提取输出节点的寄生电阻和C和CC，重点是寄生电阻，我很难读出来寄生电阻 
+
+末次答复摘要：已读取并核对 **`USB_TX_HW / INVX256_lvt / calibre`**。最关键的是：**Y 网上显示的 7095.02 Ω 是全部分段电阻的算术和，不能当作输出串联电阻。** 你的输出 Y 包含 **773 段寄生电阻**，按实际连接关系计算： | 电阻的定义 | PMOS 侧 | NMOS 侧 | |---|---:|---:| | Y 到单个漏极的等效电阻范围 | 54.064～62.564 Ω | 48.525～57.094 Ω | | 同组 128 个漏极等电位时，到 Y 的互连等效电阻 | **1.3266 Ω** | **1.2283 Ω** | 第二行保留了支路并联和共用干线，**仅代表互连电阻，不包含 MOS 的导通电阻 Ron**，所以还不能直接当作反相器的实际输出阻抗。 你可以拿这一段来理解网表： ```text mr_pp 'r "rY_1330" '("c_1755_p" "Y_1924") 45 ``` 它表示：**两个内部节点之间有一个 45 Ω 电阻**。在 `calibre` 视图查看同名实例，其 `r` 属性也是 45。 最差 P
+
+### S06 — 01a20854-6275-79a2-b9b7-9911284141a7
+
+[完整对话](archive/sst-predrv-ffe.md#s06--01a20854-6275-79a2-b9b7-9911284141a7) · 状态：completed
+
+- 用户：电阻你不要说每一个，我说想问的就是整体，整体等效到原理图我要多考虑多大的电阻还有就是输出节点到地我要模拟后仿真需要挂多大的电容 
+
+末次答复摘要：明白，**如果你要在原理图上用“一个串联 R＋一个对地 C”近似输出寄生，先用：** - **额外串联电阻：约 1.3 Ω** - **输出对地电容：约 21 fF**，用于输入、输出同时等幅反向翻转的粗估。 连接方式就是： ```text 原理图 INV 输出 ── 1.3 Ω ── Y │ 21 fF │ VSS ``` **21 fF 是有条件的等效值。** 电源固定时，你提取到的电容可合并为：对地 **7.847 fF**，输入 A—输出 Y 之间 **6.447 fF**。等幅反向翻转时，耦合电容近似按两倍计，因此： \[ C_{\mathrm{eq}}\approx7.847+2\times6.447=20.741\ \mathrm{fF} \] 这种近似取决于输入、输出边沿关系。[耦合电容近似依据](https://csg.csail.mit.edu/6.375/6_375_2006_www/handouts/lectures/L06-Physical-Design-Issues.pdf) **更推荐的手工模型是：串 1.3 Ω，Y 对地挂 7.85 fF，再在 A—Y 
+
+### S07 — 01a20862-2465-7703-a9eb-ed098b0667d1
+
+[完整对话](archive/sst-predrv-ffe.md#s07--01a20862-2465-7703-a9eb-ed098b0667d1) · 状态：completed
+
+- 用户：OK下面进行一个比较大型的工作：在你生成的SST_DIFF_GROUPS的版图中，借鉴PAM3_TAPE中NN_DRV_lvt的环形guard ring，帮我在你生成的版图中，除了反相器外的DRV的N和P分别都打上对应电源的guard ring，铺上电源线，然后反相器加上我INV256版图里面的guard ring，过掉LVS，版图布局可以再致密一点，直接在你生成的版图上基础上改，最后生成一个命名为layout_LVS的版图，总体规则不变，寄生一定要小，电源布线要致密，面积要小 
+
+末次答复摘要：已完成，服务器最终视图为 **`USB_TX_HW / SST_DIFF_GROUPS / layout_LVS`**。 - **Guard ring 与电源**：DRV 的 P 管环接 VDDQ，N 管环接 DVSS；INV 按 INV256 的体接触结构处理，接 VDD_PREDRV／DVSS，并补齐电源金属和过孔阵列。 - **布局**：保持差分镜像、P/N 分区、右侧输出。最终尺寸 **16.15 × 58.61 µm**，加环后面积比原无环版本增加约 **0.36%**。 - **验证**：LVS **CORRECT**，141 个端口、335 个网络全部匹配；DRC **0 个非提示违例**，保留原有 2 个全局提示；ERC 0 个结果。 - **寄生优化**：增加 M8 并联输出干线后，每侧公共输出互连等效电阻从 **8.65 Ω 降至 3.37 Ω，下降 61%**；汇总寄生电容每侧增加约 2.30 fF。电阻按 32 个 slice 等流计算，不含原理图电阻本体和 MOS 导通电阻。 另外修正了原 INV 版图与原理图不一致的器件规格，使用独立配套视图；原理图及原 I
+
+### S08 — 01a208c5-b03c-7f11-84b3-e79e96c686ba
+
+[完整对话](archive/sst-predrv-ffe.md#s08--01a208c5-b03c-7f11-84b3-e79e96c686ba) · 状态：completed
+
+- 用户：读取USB_TX_HW，的4bit和5bit comparator的逻辑，帮我综合出来一个能导入到virtuoso的原理图，以及版图，版图要求面积比较小，时序裕度比较宽松，一些要求去查取以往的对话，总结下来就是有2G的脉冲 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_0164b543a85a439dac94406b01e22e22\",0]","question":"这次 2 GHz 脉冲的最短高电平宽度，是否沿用此前验证用的 200 ps？周期按 500 ps；脉宽会影响触发器和半周期时序检查。","answer":"沿用 200 ps（按较窄脉冲验证）"}] </send_user_message_question_reply> 
+
+末次答复摘要：已按 **500 ps 周期、200 ps 高脉宽**完成，并安装到服务器 `USB_TX_HW`。两版均使用普通 SVT，包含 **schematic、symbol、layout_LVS**，原有单元未修改。 | 新 Cell | 完整版图尺寸 | SS 最差 setup 裕量 | |---|---:|---:| | `usb_tx_comparator_4bit` | 8.235 × 7.800 µm | 150.1 ps | | `usb_tx_comparator_5bit` | 9.045 × 8.700 µm | 171.6 ps | - 保留原逻辑和接口，没有增加流水级；全输入组合功能核验通过。 - 两版 **LVS CORRECT、ERC 0**；DRC 无几何违规，保留两条工艺规则全局提示。 - TT／SS／FF 布线后时序及 SDF 仿真全部通过，setup、hold、脉宽均满足当前约束。 时序结果基于 **每个输出 5 fF 负载、nominal RC**；尚未包含耦合串扰及完整下游系统检查。 [完整交付包](C:/Users/admin/Documents/Ch
+
+### S09 — 01a20c05-655c-7af2-978c-fddb3081e5fa
+
+[完整对话](archive/sst-predrv-ffe.md#s09--01a20c05-655c-7af2-978c-fddb3081e5fa) · 状态：completed
+
+- 用户：OK回到那个DRV的版图，学习我跟你说的PAM3_TAPE里面DRV中加dummy管子的方法（还可以看运算放大器的），你的版图再叠代一版，你自动在原理图和版图中帮我加上合适数量的dummy来保证他的匹配（失配不会过大，包括P管和N管还有电阻，都加上，然后生成一版layout_LVS2的版本，另外你的面积还可以优化，寄生电阻和电容还可以优化） 
+
+末次答复摘要：已在服务器 **`USB_TX_HW/SST_DIFF_GROUPS`** 完成并保存： - **`layout_LVS2`**：新版版图。 - **`schematic_LVS2`**：加入对应 dummy 的原理图。 - **`physConfig_LVS2`**：配套配置，全部 598 个实例已正确关联。 参考你 PAM3_TAPE 的方法，在器件行两侧和阵列端部加入 **136 个 PMOS、136 个 NMOS、4 个电阻 dummy**。P dummy 接 VDDQ，N 和电阻 dummy 接 DVSS；保持差分镜像、P/N 分区、guard ring 和右侧输出。 | 指标 | 原 `layout_LVS` | 新 `layout_LVS2` | |---|---:|---:| | 面积 | 946.55 µm² | **909.56 µm²** | | 每侧输出互连等效 R | 3.37 Ω | **2.43 Ω** | | 输出到 DVSS 的寄生 C | 约 12.94 fF | **约 11.76 fF** | | 其他节点固定时输出总 C | 20.84～20.
+
+### S10 — 01a20c3a-1b62-7db3-8d38-50f5a6bb710f
+
+[完整对话](archive/sst-predrv-ffe.md#s10--01a20c3a-1b62-7db3-8d38-50f5a6bb710f) · 状态：completed
+
+- 用户： 帮我在这个top DRV上生成一个长成这样的symbol 
+
+末次答复摘要：已在服务器生成 **`USB_TX_HW / SST_DIFF_GROUPS / symbol`**，采用你图中的三角形外观： - 输入总线在左，P+、P− 在右。 - 两路电源在上，DVSS 在下。 - 11 个端口的名称、位序和方向均与原理图核对一致。 在原理图中按 **I**，选择上述 library / cell / symbol 即可调用。 [查看符号预览](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst_symbol_work/output/SST_DIFF_GROUPS_symbol.png)
+
+### S11 — 01a20c4c-d0c3-7660-adcf-ccf8e023d397
+
+[完整对话](archive/sst-predrv-ffe.md#s11--01a20c4c-d0c3-7660-adcf-ccf8e023d397) · 状态：completed
+
+- 用户： 清理一下，只留你最近生成的LVS2原理图版图，symbol 
+
+末次答复摘要：已清理，`USB_TX_HW / SST_DIFF_GROUPS` 现在只保留： - `schematic_LVS2` - `layout_LVS2` - `symbol` 其余 8 个视图已移出库并备份。必要的 XL 配置放在 `SST_DIFF_GROUPS_support`，598 个实例关联完整，原理图和版图内容保持不变。 刷新 Library Manager 即可看到。
+
+### S12 — 01a20ca4-0467-7b41-aae1-4b58b6babedb
+
+[完整对话](archive/sst-predrv-ffe.md#s12--01a20ca4-0467-7b41-aae1-4b58b6babedb) · 状态：completed
+
+- 用户： 现在你生成的原理图没法跑仿真，我也找不到I576，帮我找下原因，这个是什么报错 
+
+末次答复摘要：查明了，**阻止仿真的是 `OSSHNL-116`，对应 `I659`。** `I659` 引用 `SST_DIFF_GROUPS`，目前只有 `schematic_LVS2`，但 ADE 的视图列表只包含默认的 `schematic`，所以无法向下生成网表。**我上次清理时漏了同步仿真设置。** 修复方法：打开对应 test 的 **Setup → Environment**，把 **Switch View List** 改成： ```text spectre cmos_sch cmos.sch schematic_LVS2 schematic veriloga ``` 保存设置，再执行 **Netlist → Recreate**。 关于 **`I576`**：日志实际提示的是它的 **`nlAction` 属性发生变化**，属于增量网表更新警告。服务器上当前保存的原理图中，确实已经没有 `I576`；这条警告来自之前的网表状态，所以你现在找不到它。`OSSHNL-514` 则是前面出错后的失败汇总。 你刚才按 Escape 停止了电脑操作，我已停止，**尚未修改 ADE 设置，也
+
+### S13 — 01a20cb3-7fea-7aa2-a88c-688d77437577
+
+[完整对话](archive/sst-predrv-ffe.md#s13--01a20cb3-7fea-7aa2-a88c-688d77437577) · 状态：completed
+
+- 用户：OK我现在提取你这个DIFF_GROUPS的时候出现了两百多个warning，帮我修正下，全选的array阵列 
+- 用户： OK设置提pex的设置我给你一个runset 
+
+末次答复摘要：已按你给的 1P9M 工艺规则完成修复，正式视图为 **`USB_TX_HW/SST_DIFF_GROUPS/calibre`**。 - **LVS：CORRECT** - **CalibreView 生成：0 warning、0 error** - 器件和寄生元件均设置为 **arrayed** - 304 个 dummy 片段全部恢复映射，寄生 R、C 完整保留。 原告警来自 dummy 被 LVS 过滤后丢失原理图对应关系；相关显示缓存也已清理。 以后在 Calibre PEX 中加载这个 runset： ```text /home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/calibre_run_dir/calibre_pex/SST_DIFF_GROUPS_LVS2_pex.runset ``` 它通过专用入口调用你提供的原始规则，并保留 dummy 映射设置。修改前的文件已备份。
+
+### S14 — 01a20d12-974a-75d3-bda6-2019a3c2887e
+
+[完整对话](archive/sst-predrv-ffe.md#s14--01a20d12-974a-75d3-bda6-2019a3c2887e) · 状态：completed
+
+- 用户：OK现在优化SST_DIFF,电源走线密度到VDDQ的电阻至少减少一倍，因为我后仿真发现这个地方有静态的IR_DROP(因为他有静态的工作电流，现在他的IRdrop相当于供电直接减掉90mV，把电源走线走密至少一倍，然后着重优化输出节点的寄生电容) 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_80b409245bdc423aa4f6aeb6f164d397\",0]","question":"你测到约 90 mV 静态压降时，VDDQ 总电流是多少、Z_PULL/Z_DOWN 开启了多少组？如果暂时没有这些数值，我先按全部驱动支路开启、按器件宽度分配电流来比较修改前后的供电电阻。","answer":"VDDQ的静态电流有8mA左右，这边开启了25组，但是你不用管这些，你就尽量把电源走线走密，电阻减少，可以参考PAM3_TAPE中的DATA RX TOP走的电源线就行"}] </send_user_
+- 用户： 
+- 用户：VDDQ的阻抗性能至少优化百分之八十，电容你尽力优化 
+- 用户：OK也不用叠代那么多版本，有一个最优秀的先拿出来我后仿真用，创建视图layout_LVS3 
+
+末次答复摘要：已生成 **`USB_TX_HW / SST_DIFF_GROUPS / layout_LVS3`**，对应的 **`calibre` 后仿真视图和 PEX runset 已更新**，采用当前最佳供电方案。 - VDDQ 等效供电电阻：**3.021 → 0.289 Ω，降低 90.4%**；单侧开启25组的组合中，最差改善 **83.3%**。 - P+/P− 输出寄生电容：**17.21 / 17.18 fF**，降低约 **4%**，面积不变。 - **LVS 通过**；DRC 保留原有两条提醒；CalibreView 生成 **0 warning、0 error**。 **顶层 VDDQ 必须接新版的 M9 主引脚，才能保证上述降阻指标。** 原 `layout_LVS2` 已保留，临时版本已清理。[交付说明](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst_power_work/release/SST_DIFF_GROUPS_layout_LVS3_README.txt)
+
+### S15 — 01a20d69-f501-7791-bfc6-f47aada22a73
+
+[完整对话](archive/sst-predrv-ffe.md#s15--01a20d69-f501-7791-bfc6-f47aada22a73) · 状态：completed
+
+- 用户： OK我现在后仿真并没有优化百分之90，反而优化的效果很小，CTLE的输出节点才往上抬了7mV，原来可是降低了37mV，首先VSS的电源也要和VDD同步优化，其次现在给我查你的走线寄生电阻的事情，寄生电阻绝对超标，SST差分的这条路径，因为黄色的电流是前仿真紫色是后仿真，降低的幅度很大，针对走线优化，走宽线，keep住寄生电容 
+- 用户：寄生电阻一定要大幅度优化，该走宽的线走宽 
+- 用户：你不用跑后仿真只管优化就行 
+- 用户：新的要求：信号线全都走M5以及一下，电源线M7竖着布线，M6横着布线，优化下布局以及寄生电阻 
+
+末次答复摘要：已完成，正式版为 **`USB_TX_HW / SST_DIFF_GROUPS / layout_LVS4`**，配套 **`calibre` 已更新**。 - 所有信号及信号 pin：**M5 及以下**。 - 电源：**M7 竖走、M6 横走**，VDDQ、DVSS 同步加强，加宽导线并增加并联过孔。 - 保留差分对称、dummy、guard ring，输出继续从右侧引出。 实际 PEX：相同24组开启条件下，完整差分互连回路由约 **23.3 Ω → 19.8 Ω，降低约15%**。输出 C+CC 约 **21.8 fF/端，比 LVS3 增加约27%**。受新层限制，VDDQ 单独电阻也高于原来使用高层金属的 LVS3，这个代价没有隐藏。 **LVS CORRECT；DRC 无新增违规，仅保留原两条全局提醒。** 提取视图及实际网表检查通过，未跑后仿真。你使用新版 `calibre` 前先 **Recreate Netlist**。 [完整交付说明及 R/C 对比](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst_path_wo
+
+### S16 — 01a20e03-5ec7-7b30-88cb-4a5dc7fc41e2
+
+[完整对话](archive/sst-predrv-ffe.md#s16--01a20e03-5ec7-7b30-88cb-4a5dc7fc41e2) · 状态：completed
+
+- 用户： 1.输入从左边进来，我看你现在的输入有从右边进来的地方 2.label标签打大一点让我能看到 3.继续优化寄生电阻，能走宽的地方就走宽，尽量让电流接近前仿真同时帮我检查，每个差分路径对应的slicer他们的寄生一定要相同，如果不同要微调布局 4.读取我的PRE_DRV版图，优化设计先过DRC LVS，布局大体不要变基本处在横线的排布，但是要尽量令他进入DRV的线短，且四条FFE路径对称，新创建版图。 
+- 用户：再次重申只允许在我自己的ho'me里面写入不影响系统的文件，继续你的工作 
+
+末次答复摘要：本轮修改已落盘，**远程写入全部限定在你的 `/home/hyjiang/` 内，未修改系统或公共 PDK。** | 内容 | 最终视图 | |---|---| | DRV 版图 | `USB_TX_HW/SST_DIFF_GROUPS/layout_LVS5` | | DRV 提取视图 | `USB_TX_HW/SST_DIFF_GROUPS/calibre`，已更新 | | PRE_DRV 新版图 | `USB_TX_HW/PRE_DRV/layout_OPT_DRV` | 输入已统一左入、标签放大；信号全部在 M5 及以下，电源 M6 横走、M7 竖走。两个版图均 **LVS CORRECT**，DRC 仅剩原有两条全局提醒。旧版本已备份，临时视图已归档。 实际提取结果： - **DRV 总互连回路 R 降低约 8.3%**，未达到此前希望的 80–90%。对应 slicer 金属路径 R 最大相对差约 **0.071%**。 - 宽线的代价是 DRV 每边输出寄生 C 增加约 **4.08 fF**。 - PRE_DRV 在指定等流条件下，DVDD／DVSS 供电 R 分别降低
+
+### S17 — 01a2110d-8505-70e0-ae6d-f1d76b30b77f
+
+[完整对话](archive/sst-predrv-ffe.md#s17--01a2110d-8505-70e0-ae6d-f1d76b30b77f) · 状态：completed
+
+- 用户： 1.没必要走这么宽的信号线 2.诸如此类的电源这么打，M6走的模块电源线要穿到对应的M1的guardring上面 3.PRE_DRV输出走线不用这么宽，你要理解这里是高速数据线，你的寄生电阻小了他的寄生电容也会变大 重新修改，PRE_DRV和SST_DRV 稍微快速一点，保证PRE_DRV的四条路径的寄生尽量一定 
+
+末次答复摘要：已修改并保存，仍使用： - `PRE_DRV/layout_OPT_DRV` - `SST_DIFF_GROUPS/layout_LVS5`，对应 `calibre` 已更新。 **PRE_DRV 输出改为单层 M5、宽 0.26–0.30 µm**，去掉长段双层宽线；SST 数据线收窄至约 0.20–0.26 µm。M6 电源已覆盖对应 M1 guard ring，并补齐跨层接入。 实际 PEX 结果： - PRE 的 8 个输出电容降低 **9.3%–26.2%**。 - 四对 SD/SDB 的电容差为 **6.11%、4.52%、3.77%、2.31%**，最坏值从 21.38% 明显改善。 - 收窄后 PRE 长输出金属 R 增至约 **21–24 Ω**，这是降低电容的代价。四条 FFE 因原有尺寸及路径长度不同，完整寄生尚未完全相等。 两版均 **LVS CORRECT**，完整 DRC 仅原有两条提醒。未跑后仿真，所有远程写入都在你的 home 内。 [查看新版 PRE 布局](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ss
+
+### S18 — 01a21135-c702-7902-8399-41cf16c07386
+
+[完整对话](archive/sst-predrv-ffe.md#s18--01a21135-c702-7902-8399-41cf16c07386) · 状态：completed
+
+- 用户：OK现在针对DRV，先不用修改版图各个差分slicer之间的寄生是否匹配，如果不匹配的话能差多少 
+
+末次答复摘要：**同编号 slicer 的 P+/P− 两半匹配较好，但不同编号的 slicer 之间，还没有做到等寄生。** 我读取了刚交付的 `layout_LVS5` 最终 PEX，没有修改版图。 同编号的 P+/P− 配对，最坏差异为： | 项目 | 最大绝对差 | 最大相对差 | |---|---:|---:| | P 管支路互连 R | 约 0.088 Ω | 0.065% | | N 管支路互连 R | 约 0.071 Ω | 0.049% | | P 管串联中间节点 C | 0.0076 fF | 0.58% | | N 管串联中间节点 C | 0.0086 fF | 0.61% | | 电阻前 `TST_MIDDLE` 节点 C | 0.0365 fF | 1.34% | **如果比较阵列里不同编号的 slicer，差异明显更大：** | 项目 | 不同 slicer 的范围 | 最大跨度 | |---|---:|---:| | P 支路互连 R | 133.42–146.29 Ω | **12.87 Ω，约 9.2%** | | N 支路互连 R | 132.93–150.99 
+
+### S19 — 01a2113b-ce68-7a73-8ee4-3dcd80eb4644
+
+[完整对话](archive/sst-predrv-ffe.md#s19--01a2113b-ce68-7a73-8ee4-3dcd80eb4644) · 状态：completed
+
+- 用户：OK现在修改版图，把不同编号的寄生也尽量改匹配一些，不仅一个编号的+-匹配，不同的也要匹配，要补充dummy管子或者电阻随时补充 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_3cc12395124a479b8c320c19c1d67e61\",0]","question":"请保存并关闭 Virtuoso 中的 `USB_TX_HW/SST_DIFF_GROUPS/layout_LVS5` 编辑窗口，然后告诉我已关闭。该窗口持有 OpenAccess 编辑锁，释放后才能安全写入这版已准备好的修改。","answer":"另起一版LVS6"}] </send_user_message_question_reply> 
+
+末次答复摘要：已完成 **`USB_TX_HW/SST_DIFF_GROUPS/layout_LVS6`**，后仿真请绑定对应的 **`calibre_LVS6`**。 相对 LVS5，本轮跨编号匹配结果： | 指标 | 改善 | |---|---:| | P 支路互连电阻最大值与最小值之差 | 缩小约 **46%** | | N 支路互连电阻最大值与最小值之差 | 缩小约 **60%** | | MIDDLE 节点电容差值范围 | 缩小 **35.3%** | | MIDDLE 平均电容 | 降低 **4.2%** | 这些是**匹配程度的改善**；支路平均寄生电阻下降约 1%。输出总电容增加约 **2.7–2.8%**。控制栅充电路径仍有约 25–28% 的跨编号电阻离散范围，尚未达到所有路径完全一致。 **LVS 正确；2724 项 DRC 检查无新增几何违规，保留原有两条工艺提示。** 提取视图与实际 Spectre 网表已核对，未跑后仿真。现有 dummy 保留，LVS5、原理图和 symbol 未改。 [详细结果](C:/Users/admin/Documents/ChatGPT/ADC
+
+### S20 — 01a21187-795a-7b40-b7fb-18d933272095
+
+[完整对话](archive/sst-predrv-ffe.md#s20--01a21187-795a-7b40-b7fb-18d933272095) · 状态：completed
+
+- 用户： 1.现在你的电源线一封我的P+P-出不来，现在你给我把这里跳到M9走出来一段，我后面这里要接到PAD上面，所以跳到M9问题不大 2.学习CHIPLET_HD里面DATA_TX_TOP和DATA_RX_TOP，查看库里面的4_tap_FFE_FIR，我这个是FFE逻辑，一定和PRE_DRV一样要控制四条路径的寄生和延时尽量一致和小，然后考虑下这三个模块连接到一起再修改FFE，布局参考不要大改，过掉DRC和LVS 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_c35a99c989264ab2bd62b88088fb0327\",0]","question":"`CHIPLET_HD` 里找到了 `DATA_RX_TOP`，发送端实际有 `DATA_TX`、`DATA_TX_W_PRBS`、`TX_ALL_TOP`，没有名为 `DATA_TX_TOP` 的单元。我先沿这些发送端单元的层次查看；你指的是其中哪个？","answer":"TX_ALL_TOP"}] </send_user_message_question_reply> 
+
+末次答复摘要：已完成，参考的是你确认的 **TX_ALL_TOP** 和 **DATA_RX_TOP**。新视图都在 `USB_TX_HW`： | 单元 | 版图 | 提取视图 | |---|---|---| | SST_DIFF_GROUPS | `layout_LVS7` | `calibre_LVS7` | | 4_tap_FFE_FIR | `layout_OPT_CHAIN` | `calibre_OPT_CHAIN` | - **DRV**：P+/P− 已通过 M9 向右引出，方便接 PAD。每侧新增约 **1.034 Ω、1.2–1.3 fF**，原 slicer 输出电阻的离散保持。 - **FFE**：保留原有 55 个实例及排布，修复断接，并按 PRE_DRV 输入位置匹配四路出口。提取的四路互连电阻差异 **≤0.12%**，输出电容约 **2.089–2.236 fF**，差异 **6.85%**。时钟电容仍有残差，不能据此认定完整 tap 延时一致。 - 两个单元均 **LVS 通过、DRC 几何违规为 0**，保留两条原有全局提醒；实际仿真网表也已核验。 三模块连接规划及
+
+### S21 — 01a211ed-24df-7fc1-b089-4c7b3e819922
+
+[完整对话](archive/sst-predrv-ffe.md#s21--01a211ed-24df-7fc1-b089-4c7b3e819922) · 状态：completed
+
+- 用户：1.FFE 铺电源，把我瞎连出来的电源删了，就是右侧左侧竖着的DVDD和VSS，按照之前的方式多铺电源，再优化寄生 2.整个TXmap一下，读取我的TX_TOP备份十一月后的版本，帮我map一下布局，可以基于现在已有的版图，包括参考的版图，ADC就有大致参考的版图，虽然和原理图不太一样。 
+
+末次答复摘要：已保存到 `USB_TX_HW`： - **`4_tap_FFE_FIR/layout_POWER`**：删除两侧旧电源分配线，改为 M6 横向、M7 纵向网格，多点下接。LVS 正确，DRC 无几何违规，剩两条原有全局提醒。提取视图为 **`calibre_POWER`**。 - **`TX_TOP_HW_wocp_bk11242026/layout_MAP`**：已完成整个 TX 的布局规划，包含 550 个实际宏和 50 个明确预留框，FFE→PRE_DRV→SST_DRV 紧凑排列。 相同提取边界下，FFE **DVDD 电阻降低 43.1%，VSS 降低 44.5%**。输出 C0+CC 为 **2.50–2.60 fF**，仍比原版增加约 14–23%，这部分代价已记录。 ADC、CML 不一致的参考区域已标明；**整 TX 尚未完成布线及 DRC/LVS**。未跑后仿真，服务器写入均在你的 home。 [查看实际布局预览、坐标表和详细结果](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst9_work/delivery/de
+
+### S22 — 01a21241-f0b8-7273-af9e-fdacc0901757
+
+[完整对话](archive/sst-predrv-ffe.md#s22--01a21241-f0b8-7273-af9e-fdacc0901757) · 状态：completed
+
+- 用户：FFE电源还可以走的更密集，M6的孔还能更多，再优化一下 
+
+末次答复摘要：已更新 `USB_TX_HW/4_tap_FFE_FIR/layout_POWER`，对应提取视图 `calibre_POWER` 也已更新。 - 新增 **94 组 M1→M6 完整过孔连接**，M5/M6 切孔数量 **420→762，增加81%**。 - 相比上一版，提取的 **DVDD/VSS 等效走线电阻分别降低6.14% / 6.26%**。 - 输出平均寄生电容增加 **0.24%**；四路电容离散由 **4.00%→5.45%**，略有增加。 - **LVS通过，DRC无几何违规**，保留两条原有全局提醒；实际建网表检查通过。未跑瞬态后仿真。 [查看布局与提取对比报告](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst10_work/delivery/report.html)
+
+### S23 — 01a21264-024b-7c60-a436-42470ae77996
+
+[完整对话](archive/sst-predrv-ffe.md#s23--01a21264-024b-7c60-a436-42470ae77996) · 状态：completed
+
+- 用户： 1.按照我的OTA_NOISE_CC的要求，看里面的guard ring ，尽量把guard ring排成一个整体 2.尽量减少这种空出来的或者阻抗不连续点，尤其尤其是DRV的输出线 3.过孔不要单独出现，至少打两个以上 PRE_DRV SST_DRV FFE FIR都要重新优化，叠代版本不要过多，要把问题都解决了 
+
+末次答复摘要：已完成，正式视图保存在 **USB_TX_HW**，本次临时视图已清理，没有继续堆叠编号版本。 | 单元 | 版图 | 对应提取视图 | |---|---|---| | PRE_DRV | `layout_OPT_DRV` | `calibre_OPT_DRV` | | SST_DIFF_GROUPS | `layout_LVS7` | `calibre_LVS7` | | 4_tap_FFE_FIR | `layout_POWER` | `calibre_POWER` | 本次修改： - 参考 OTA_NOISE_CC，把外围地环连成闭合整体，保留各电源域的独立连接。 - 修整局部空隙、窄颈和突变，尤其是 DRV 差分输出。 - 按实际金属连接检查过孔落点，**独立落点均至少两个 cut**；DRV 输出关键跳层扩大为 **8×10 阵列**。 提取对比：DRV 输出等效走线电阻 **4.54 Ω → 4.28 Ω，降低约5.8%**；输出寄生电容降低约 **0.85%～1.02%**。VDDQ、DVSS 走线电阻分别降低约 **4.58%、4.52%**。 三个模块均 **LVS 
+
+### S24 — 01a212c4-c34f-7cd3-b2c2-b957a1e560a5
+
+[完整对话](archive/sst-predrv-ffe.md#s24--01a212c4-c34f-7cd3-b2c2-b957a1e560a5) · 状态：completed
+
+- 用户： 首先你完全理解错了我的意思，退回到上一个版本，我不是让你在外边再加一圈整体的DVSS guard ring，FFE 和PRE_DRV你不用管guardring，继续优化类似这种阻抗不连续的点，给我画成方方正正的不要像这种有棱有角，然后SST DRV我是让你把类似这里的VDDQ的 guard ring打成类似INV4_lvt中的layout_LVS的那种一个整体的multi_path,修改我让你在这个聊天里面画的所有的guardring 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_21110457e6ef481a9c7744fd58bc4508\",0]","question":"是否明确授权我从你此前指定的“锁相环”聊天中读取你提供的 SSH 登录信息，仅用于本次服务器连接？自动审批拦截了旧脚本读取历史会话密码的方式，需要确认这一点；密码不会输出或写入交付文件。","answer":"授权读取并用于本次连接"}] </send_user_message_question_reply> 
+
+末次答复摘要：已按你纠正后的要求完成： - 撤回误加的外圈 DVSS guard ring，恢复 PRE_DRV、FFE 原有 guard。 - SST 原位置的 VDDQ、DVSS 环及内部 INV guard 已改为真正可整体编辑的 **ROD multipart path**。 - 规整截图中的台阶、零碎落点和输出接续处，层间过孔均至少两孔。 正式视图仍在 `USB_TX_HW`： | 模块 | 版图 | |---|---| | PRE_DRV | `layout_OPT_DRV` | | SST_DIFF_GROUPS | `layout_LVS7` | | 4_tap_FFE_FIR | `layout_POWER` | 三模块 **DRC 几何错误为 0、LVS 正确**，保留两条规则提示。对应 Calibre 视图已更新并通过网表核对，未跑后仿真。临时视图已清理，远端备份均在你的 home 内。 局部加宽节点的电容最高增加约 8.9%，具体比较已如实记录。 [版图细节预览](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst12_work/
+
+### S25 — 01a2130c-657f-7d01-ab47-c662ebfb621c
+
+[完整对话](archive/sst-predrv-ffe.md#s25--01a2130c-657f-7d01-ab47-c662ebfb621c) · 状态：interrupted
+
+- 用户：1.直接覆盖当前版本，微调，guard ring和这种地方的距离不要卡着低层金属DRC的极限0.1，给我留到0.15，环形的guard ring可以暂时不关注，重点看长条的guard ring 
+
+该轮无最终答复；请看过程更新及后续轮次。
+
+### S26 — 01a2130c-aacc-7e50-a286-15181cfd8423
+
+[完整对话](archive/sst-predrv-ffe.md#s26--01a2130c-aacc-7e50-a286-15181cfd8423) · 状态：completed
+
+- 用户： 1.直接覆盖当前版本，微调，guard ring和这种地方的距离不要卡着低层金属DRC的极限0.1，给我留到0.15，环形的guard ring可以暂时不关注，重点看长条的guard ring 
+
+末次答复摘要：已直接覆盖当前版本： - `PRE_DRV/layout_OPT_DRV` - `4_tap_FFE_FIR/layout_POWER` 共检查 **14 条长条 guard**，至邻近非相连 M1 的间距均已达到 **≥0.15 µm**。 两者 LVS 均 CORRECT，DRC 几何违规为 0，保留原有两项规则提醒。对应提取视图已更新，网表核对通过。 环形 guard 和 INV 内部短接触条本次未改；未新增版本号，服务器写入均在你的 home 内。
+
+### S27 — 01a21656-e397-7391-a83a-b44f27f12bab
+
+[完整对话](archive/sst-predrv-ffe.md#s27--01a21656-e397-7391-a83a-b44f27f12bab) · 状态：completed
+
+- 用户：OK你现在帮我计算一个事情，我的DRV提取出来的后仿真寄生参数对比前仿真而言，不考虑任何寄生的情况，寄生电阻大概增加多少，每条路径大概加了多少 
+- 用户：并联之后我的总电阻也会变少，所以他增加的电阻显得格外重要，我正在考虑要不要减少原理图的电阻与寄生相吻合（带宽），这些寄生电阻与PVT敏感么 
+
+末次答复摘要：**可以减小原理图中的电阻来补偿，但要按并联后的端口附加电阻来定，而且这些寄生对工艺和温度确实敏感。** 按最后交付的 `SST_DIFF_GROUPS/layout_LVS7` 提取文件计算，排除 MOS 本身的导通电阻和原理图已有电阻，结果如下： | 导通路径 | 单个 slicer 附加电阻 | 25 组并联后 | 32 组并联后 | |---|---:|---:|---:| | VDDQ → P+ | 132.69 Ω | **8.82 Ω** | 7.75 Ω | | P+ → DVSS | 135.36 Ω | **8.96 Ω** | 7.87 Ω | | VDDQ → P− | 132.71 Ω | **8.83 Ω** | 7.76 Ω | | P− → DVSS | 135.37 Ω | **8.95 Ω** | 7.86 Ω | 这里采用等电流近似，25 组以编号 **0～24 同向导通**为例；实际开启编号不同会有变化。因此，25 组时可以先理解为：**每侧额外约 9 Ω，完整差分电流回路额外约 17.8 Ω。** 你考虑减小设计电阻是有依据的。固定在 25 组
+
+### S28 — 01a2165e-d62e-7e20-bb83-fff0ad08dd0f
+
+[完整对话](archive/sst-predrv-ffe.md#s28--01a2165e-d62e-7e20-bb83-fff0ad08dd0f) · 状态：completed
+
+- 用户：我这些slicer并联一共一个上拉端/下拉端一共才50欧姆左右的电阻，这下会让我电阻加百分之二十的话影响也不小，换算到每个slicer的poly电阻我应该让他减少多少阻抗 
+
+末次答复摘要：**按你之前的“25 组开启”计算：每个 slicer 的 poly 合成电阻应减少约 223 Ω。** 我核对了提取网表，每个 slicer 是 **两条相同 poly 并联**，所以对应： | 调整对象 | 应减少的阻值 | |---|---:| | 一个 slicer 内，两条 poly 并联后的等效电阻 | **约 223 Ω** | | 每一条物理 poly 电阻 | **约 446 Ω** | 换算关系是： \[ \Delta R_{\text{slicer}}=25\times8.9\approx223\ \Omega \] \[ \Delta R_{\text{每条poly}}=2\times223\approx446\ \Omega \] 如果你的 **50 Ω 是单侧、25 组开启时的前仿总电阻**，那么目前后仿约为 **59 Ω**。补偿的目标是先把前仿总电阻降到约 **41 Ω**，加上约 9 Ω 互连后回到 50 Ω。 **上拉和下拉共用这组 poly，建议统一以“每条减少约 445 Ω”为参数试扫中心。** 上拉精确估算需每条减少约 441 Ω，下拉约 44
+
+### S29 — 01a21661-622e-71a2-b378-fee971dbf429
+
+[完整对话](archive/sst-predrv-ffe.md#s29--01a21661-622e-71a2-b378-fee971dbf429) · 状态：completed
+
+- 用户：啥玩意，我MOS占300欧姆，poly占了600欧姆，原理图这样，你就告诉我原理图应该一下子砍掉400欧？ 
+
+末次答复摘要：**不是，不能把你原理图的 600 Ω 直接砍掉 400 多欧。** 我上一条把物理分段电阻和原理图等效电阻的口径混在一起了，“每条减 445 Ω”的建议撤回，抱歉。 按你现在明确的数值：**每个 slicer 是 MOS 约 300 Ω＋poly 约 600 Ω。** 若仍按之前假设的 **25 组并联、端口额外增加约 8.9 Ω**，换算应该是： \[ R_{\text{poly,new}}\approx600-25\times8.9 =\boxed{377.5\ \Omega} \] 也就是 **600 Ω 减少约 223 Ω，变成约 378 Ω**，不是减少 445 Ω。 但这里还有一个需要纠正的条件：\((300+600)/25=36\ \Omega\)，与你说的总共约 50 Ω 不一致。说明开启数量或 MOS 工作点与此前假设不同。**因此连 378 Ω 也只是条件计算，不能直接定为改值；目前先保留 600 Ω。**
+
+### S30 — 01a21664-f7e8-7d71-a07b-3ef350e01791
+
+[完整对话](archive/sst-predrv-ffe.md#s30--01a21664-f7e8-7d71-a07b-3ef350e01791) · 状态：completed
+
+- 用户：OK现在帮我做一件事情，备份一个SST_DRV_POST_SIM，把这一堆slicer中原理图的poly电阻砍掉150欧姆，变到450欧姆（并联两个不够小就把poly改成并联三个），重新画版图，布局依旧不用变，电阻之间间距还可以拉近减少些面积，过DRC LVS 
+- 用户：一会生成完了后把中间态都给我清理干净了 
+
+末次答复摘要：已完成，使用 **`USB_TX_HW/SST_DRV_POST_SIM`**： - 保留 `schematic`、`symbol`、`layout`、`calibre` 四个视图，原版未改动。 - 64 个 slicer 的 poly 改为 **449.914 Ω≈450 Ω**，仍用两条并联，4 个 dummy 同步调整。 - 整体排布保留；为满足 DRC，两侧各外移 **0.15 µm**，总宽增加 0.30 µm。 - **LVS：CORRECT；DRC：0 条几何违规**，保留两条全局规则提醒。 - 前、后仿网表校验通过，已修正提取视图中重复计算并联倍数的问题。 **本次中间态已清理干净**，只保留最终设计及必要子单元、原版备份和验证资料。未运行波形后仿真。 [交付说明](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/sst_post_work/final/交付说明.txt)
+
+### S31 — 01a2169d-c2d2-7e21-9892-1f6da3bc1a72
+
+[完整对话](archive/sst-predrv-ffe.md#s31--01a2169d-c2d2-7e21-9892-1f6da3bc1a72) · 状态：completed
+
+- 用户： 这个模块帮我布局连线版图下，核心就是电阻一定要匹配，电阻反馈那里寄生电阻一定要小，整体必须对称，dummy电阻你可以自己撒，要什么样的撒什么样的，新建一个原理图搞这个 
+- 用户： 理想元件踢走，换成这俩 
+
+末次答复摘要：已完成，新单元：**`USB_TX_HW/VGA_FOR_ALL_PVT_5b_MATCH`**，包含 `schematic / symbol / layout / calibre`。 - 理想 R、C 已删除，换成图中的 `rupolym_m`、`cfmom_2t`，沿用参数：约 **800 kΩ、16.245 pF（m=16）**。 - 增益电阻采用 **64 个统一单元共中心排列**，补充 **40 个 dummy 电阻**。 - **DRC 几何违规为 0，LVS 通过**；保留两条规则提示。 - `calibre` 已通过网表核对，未跑瞬态仿真。 - 原版保留，中间态已清理。 [查看版图与电阻排列](</C:/Users/admin/Documents/ChatGPT/ADC_based补偿/vga_match_work/release/layout_preview.png>)
+
+### S32 — 01a21780-293e-7983-b7fe-a6eeebea055a
+
+[完整对话](archive/sst-predrv-ffe.md#s32--01a21780-293e-7983-b7fe-a6eeebea055a) · 状态：completed
+
+- 用户：OK优化一下面积间距，有些电阻和传输门之间空隙太大了，至少优化一半面积 
+
+末次答复摘要：已更新 `USB_TX_HW/VGA_FOR_ALL_PVT_5b_MATCH/layout`。 - **面积从 9000.34 降至 4492.88 µm²，缩小 50.08%**。 - 电阻与传输门靠近排布，保留共同质心和 dummy。 - **DRC 几何违规为 0、LVS 正确**；剩两条工艺提醒。`calibre` 已更新并核对网表。 - 旧版已备份，中间态已清理，只保留标准四个视图。 反馈接入与互连电阻：12 档下降，4 档增加约 5–24 Ω，包含端部和接触电阻。 [版图预览](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/vga_compact_work/release_final/layout_preview.png) · [寄生对比](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/vga_compact_work/release_final/feedback_comparison.json)
+
+### S33 — 01a217bf-bfc6-7783-898c-0bb74ed8a5ac
+
+[完整对话](archive/sst-predrv-ffe.md#s33--01a217bf-bfc6-7783-898c-0bb74ed8a5ac) · 状态：completed
+
+- 用户： 还能小，再降低百分之二十五的面积，这里压缩后可以把电容和电阻对称的插入 
+- 用户： 再提醒你一下，dummy可以用不着撒上去一整个400K的，一共才800K,把其中串联的模块拆开撒上去就可以，这个800K电阻用不着很高的失配性能尝试面积能不能优化百分之三十到四十 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_9a38c61dea234c9b9a946b6bf059eb76\",0]","question":"工艺核查确认：电容的 50 nm 线宽/间距、poly 电阻的 400 nm 宽度已到该器件允许下限。现有电容本体约占 2617 µm²，缩小 30%–40% 后总面积仅剩 2696–3145 µm²；仅拆开 800 kΩ 电阻、消除空隙很难达到。你更优先保留现有总 R/C，还是允许另改电容方案以追求面积目标？","answer":"RC总值保持一样，探寻最小面积实现方案，然后如果可以的话告诉我让我批准另建立一
+
+末次答复摘要：核查完了：**保持总 R、C 不变，目前没有找到能再缩小 30%–40% 的可靠方案，但还可以继续压缩排布。** 当前面积约 **4493 µm²**，其中电容本体约 **2617 µm²**；全部完整 PCell 的边界面积合计约 **4007 µm²**。这不是绝对面积下限，但说明剩余空隙已经有限。 建议下一版这样做： - **800 kΩ 支路**：把现有 30 个串联单元拆成 **6 组、每组 5 个**，分布填入空隙，总阻值保持约 **800.021 kΩ**，不额外放整块 400 kΩ dummy。 - **电容**：保持现有 16 个单元、总计 **16.24496 pF**。改成长条或大块，估算只能节省几十 µm²，收益很小。 - 保留 OTA 居中及关键反馈电阻的匹配结构，重新安排小电阻组、传输门和电容间的空间。 **先以 4300 µm² 以内作为尝试目标，约再缩小 4.3%，继续向下优化。** 这是实施目标，尚未完成布线、DRC/LVS，不能当成已验证面积。 当前正式版本未改，临时测试单元已清理。按你要求先确认：**是否批准新建 `USB_TX_HW/VGA_FO
+
+### S34 — 01a217d9-9639-78f0-9ac9-5236e178cfb1
+
+[完整对话](archive/sst-predrv-ffe.md#s34--01a217d9-9639-78f0-9ac9-5236e178cfb1) · 状态：completed
+
+- 用户：批准，可以减少电容加大电阻试试 
+
+末次答复摘要：已完成试验版：`USB_TX_HW/VGA_FOR_ALL_PVT_5b_MINAREA`，包含 `schematic / symbol / layout / calibre`，原版保留。 | 项目 | 原版 | 新版 | |---|---:|---:| | 电容 | 16.245 pF | **8.122 pF** | | 偏置电阻 | 800 kΩ | **1.60 MΩ** | | 面积 | 4492.88 µm² | **3768.58 µm²** | 面积减少 **16.1%**，未达到此前 30%–40% 的目标。关键反馈电阻值和共心阵列保留。 **LVS 正确；DRC 几何违规为 0，保留两条工艺提示。** 提取视图已通过 Spectre 网表生成及寄生参数一致性核验，可用于后仿。 标称 RC 乘积保持不变；尚未运行性能仿真，完整带宽、噪声及漏电造成的偏置变化仍需比较。 [布局预览](<C:/Users/admin/Documents/ChatGPT/ADC_based补偿/vga_minarea_work/release_final/placement.png>) · 
+
+### S35 — 01a21840-6498-71c1-baff-9e3bbb933971
+
+[完整对话](archive/sst-predrv-ffe.md#s35--01a21840-6498-71c1-baff-9e3bbb933971) · 状态：completed
+
+- 用户： 现在帮我画两个个模块，要求跟你画的OTA那个聊天差不多，拼接处尽量减少面积密集排布，一定以减少面积为主，1.这个2.这个，（标注的地方）以面积优先，寄生大一点无所谓，别大太多，这里是低速路径，有些数字模块综合好了可以直接拿进来，但是还是一样，优化面积信号左入右边出，label打的大一点 
+- 用户：<send_user_message_question_reply> [{"questionItemId":"[\"request_user_input_async\",\"call_65dac71042a5487ca9978a07336248ae\",0]","question":"第一张图的箭头靠近 CP_idea_3b_counter，但灰色选中的是 CP_idea_5b_counter。第一个模块要画哪一个？第二个我识别为 testwindow_switch。","answer":"CP_idea_5b_counter（灰色选中行）"}] </send_user_message_question_reply> 
+
+末次答复摘要：已在 `USB_TX_HW` 新建两个单元，均有 `schematic / symbol / layout_LVS`，原单元未改。 | 单元 | 尺寸 | 面积 | |---|---:|---:| | CP_idea_5b_counter_COMPACT | 42.39 × 28.40 µm | 1203.88 µm² | | testwindow_switch_COMPACT | 12.15 × 8.80 µm | 106.92 µm² | 均已完成左入右出、放大标签、M6 横向/M7 纵向供电。**LVS 均通过，几何 DRC 为 0**，各保留两项工艺提示。 **CP 的原图接线疑点尚未修改**：两路 START 无驱动，SAMPLE_CLK 与 NAND 输出并接。当前版保持原连接，功能修正仍待你确认。 [交付说明](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/cp_window_work/delivery/交付说明.txt)
+
+### S36 — 01a218b9-db35-70f3-9628-11e6b7c85716
+
+[完整对话](archive/sst-predrv-ffe.md#s36--01a218b9-db35-70f3-9628-11e6b7c85716) · 状态：completed
+
+- 用户： 优化面积，CP那个面积太大至少优化一半实在优化吧不了就探寻原理图解决方案 
+- 用户： 删掉文件前一定问我，只准删掉中间态和前一个状态，绝对不允许碰其他电路 
+
+末次答复摘要：记住了：**删除前先列出具体对象，等你确认；只限本任务中间态和前一版本，其他电路绝不动。** 本次没有删除任何文件、cell 或 view。 CP 独立候选版已完成： - 面积 **1203.876 → 587.992 µm²，缩小 51.16%**。 - LVS **CORRECT**，几何 DRC **0**，保留两项工艺提醒。 - 采用触发器和 QEC 反相器标准化；时序、QEC 再生尚未验证，原版接线疑点仍保留。 原版未替换，待你确认是否正式采用该方案。[查看面积与版图对比](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/cp_area_work/area_review.png)
+
+### S37 — 01a21ad7-2210-7540-b3cd-dec988c659ef
+
+[完整对话](archive/sst-predrv-ffe.md#s37--01a21ad7-2210-7540-b3cd-dec988c659ef) · 状态：completed
+
+- 用户：面积看看还能不能缩小，然后那个已经有的版图看一看back monitor 5blvt那个版本生成一个版图初稿，面积一定要尽量小，所用子模块全都生成一组备份 
+
+末次答复摘要：已生成独立初稿： `BM5_USB_TX_HW/back_monitor_5bit_adc_lvt_replica_line/layout_DRAFT` - **196 × 48 µm**，176 个实例，左入右出，标签已放大。 - **249 个可用子模块、1493 个文件已备份**；原文件校验未变，没有删除任何内容。 - CP 暂未找到更小的可行排布，最小已验证候选仍为 **588 µm²**。初稿暂用保留原实现的 1204 µm² 版本，等待你确认替换。 这是**未布线的布局初稿**；ADC、延时和 CDAC 的缺失引用及接口仍需补齐，未宣称顶层 DRC/LVS 通过。[查看布局](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/back_monitor_work/draft_floorplan.png) · [备份与交付说明](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/back_monitor_work/delivery_notes.txt) 自动审批拒绝了修改共享 `cds.lib` 的
+
+### S38 — 01a21b1d-6fbf-7a50-8303-e86bb17cc7f7
+
+[完整对话](archive/sst-predrv-ffe.md#s38--01a21b1d-6fbf-7a50-8303-e86bb17cc7f7) · 状态：completed
+
+- 用户：面积太大至少砍掉百分之五十，那个replicaline2画一下 我看看多大面积，过掉DRC LVS 
+
+末次答复摘要：已放到 **`USB_TX_HW`**： - **`back_monitor_5bit_adc_lvt_replica_line/layout_DRAFT50`**：48 × 67 µm，**3216 µm²，缩小 65.8%**。这是布局初稿，顶层尚未布线、未过 DRC/LVS，旧子模块仍有缺失引用。 - **`replica_line2/layout_LVS`**：16.2 × 15.1 µm，**244.62 µm²**。已连线，**LVS 通过、几何 DRC 零违规**，保留两条工艺提示。 子模块已按 `BM50_*`、`RPL2_*` 成组备份；原有电路未改，未删除文件。 ![replica_line2 版图](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/replica_line_work/replica_line2_layout.png)
+
+### S39 — 01a21b8b-a3b1-7bd0-9920-36a9ae26529a
+
+[完整对话](archive/sst-predrv-ffe.md#s39--01a21b8b-a3b1-7bd0-9920-36a9ae26529a) · 状态：completed
+
+- 用户：counter 直接归属原 cell、绑定 schematic；共用 guard、接口尽量两根 dummy，面积目标原为缩小 70%。
+- 用户后续选择：保持现有电路，接受实际压缩极限；不得替换 20 个 DFF、QEC 或原始比较器。
+- 清理纠正顺序：先要求保留两个库，后明确改为整体删除 USB_CW_CP_PHYS 与 USB_CW_COMPACT_PHYS；VIA 使用处就地生成，不另存专用库。较新用户消息覆盖旧解释。
+- 来源助手已报告：两个库及注册项删除完成，真实依赖保存、VIA 内嵌、图形和引用核验通过；同步本身不执行这些历史操作。
+- 过程纠正：曾提前宣称 DRC 清零，随后在完整报告发现 VIA2 包围错误并撤回，修复后重新验证。
+- 最终来源交付：`USB_TX_HW/CP_idea_5b_counter/layout`，关联原 schematic，原电路保持；面积 752.6 µm²、约缩小 37.5%，LVS CORRECT、几何 DRC 0、两条工艺提示，保存版与验证版几何一致。过程 723 µm²/37.7% 被最终结果取代。后续 S40 是新的压缩任务，不代表此交付版即为最新最终结果。
+
+### S40 — 01a21c08-2a13-7e81-8ea9-8f18fe9fa888
+
+[完整对话](archive/sst-predrv-ffe.md#s40--01a21c08-2a13-7e81-8ea9-8f18fe9fa888) · 状态：completed；以下过程限制由末尾交付更新，guard 旧间距限制仍单列
+
+- 用户：边缘仍不够致密，两个 dummy 准则，圈出阵列间 guard 希望共用；以本版为基础再压缩至少 20%。
+- 用户明确纠正：“不只是两个dummy对齐，是指的是两个mos交接时中间只留两个dummy，有两个dummy重叠起来”。两边边缘 dummy 应重叠共用，按最终实际 poly 数量核对。
+- 来源助手承认之前只在阵列内部共用 guard，阵列间仍保留独立边界与较宽通道；当前按 752.6 µm² 基准尝试约 602.1 µm² 以下，DFF 2.60→2.08 µm 节距仍需验证，先收进 Q/CLK 引线。
+- 后续已核对 164 处接口 dummy 重叠为实际两条；提取确认 MOS/电容数与原图一致、未增有效器件，共用 VDD/VSS guard 已接对应电源。早期约 570 µm² 规划调整为预计约 597 µm²（约缩小 20.7%），底部标准单元区增加一行给双孔接入，仍非最终面积。
+- 较早阶段：LVS 受局部短接阻挡。M1 小引脚改用局部 M1 短引出再上 M2，为仍需 M1 接出的 51 个单元两侧留空间，DFF Q/CLK 已找到双孔位置并在核对局部 DRC；没有该轮最终面积、完整 DRC/LVS 或交付结论。
+- 后续助手询问 22 个单元/24 个窄 M1 引脚的条形 via 例外；用户没有批准，而是要求查看库内 NAND 窄孔并附图。来源实际查到 `NANDX8_lvt`，2×1 独立方孔、0.05 µm cut、0.08 µm 间距、M1/M2 横向包围 0/纵向 0.03 µm。窄孔方案已进入整块核查，仍需处理接入、M1 拐角/M2 最小面积等问题，原版未宣称覆盖。
+- 前次进度：收窄外伸 M1 包围，双孔连续抬到 M3；77 类窄引脚有候选、37 类有效栅几何一致，25 个自绘 M1 接口中 23 个已局部 DRC 通过。整块 LVS 仍报供电节点不一致，排查共享 guard 后源极漏接；旧辅助引用曾使导出失败，计划内嵌留存几何，尚无最终交付。
+- 来源前次记录完整提取 SPICE 下载被自动审批拒绝，继续使用本地几何/LVS 报告；本知识同步没有执行该下载或要求额外授权。
+- 本次进度：共享电源条调整留下 17 个 NAND、1 个 NOR 的 70 段源极漏接，已补；DFF 左 Q 碰右内部节点改 M4 局部跨接后通过局部金属 DRC。剩下两个窄引脚也通过局部 DRC，阵列 514 个端口及器件数对应；共享电源条后续已全部接入顶层 VDD/VSS。
+- 保存候选外框 26.325×22.7 µm，约 597.5775 µm²、较 752.6 µm² 缩小 20.6%；3235 个新增层间落点至少双独立方孔，取代较早 3174 的阶段计数。新 guard 最小 0.155 µm，但旧 passive delay 两处 0.11 µm 保留，未获用户豁免，不能称全层次符合用户间距要求。
+- 来源已报告 Calibre 器件数量/参数一致；最后短接移开后正重跑完整 DRC/LVS。12 条几何违规+2 条提示等是中间报告，当前无最终通过/覆盖正式 layout 的结论。
+- 最终来源交付：已覆盖 `USB_TX_HW/CP_idea_5b_counter/layout`，**752.625→597.578 µm²，缩小 20.60%**；164 处实际双列 dummy、10 条共享 MPP、新走线双独立方孔。最终 LVS 通过、几何 DRC 0+两条提示，备份保留、schematic/symbol 未变、回库几何一致。此更新取代前述未通过/未覆盖的阶段状态；没有后仿或旧 passive delay 两处 0.11 µm 已整改的声明。
+
+### S41 — 01a21d54-0e28-7492-a0c5-97999a06a36f
+
+[完整对话](archive/sst-predrv-ffe.md#s41--01a21d54-0e28-7492-a0c5-97999a06a36f) · 状态：completed；以下过程状态以末尾最终交付为准
+
+- 用户：学习最新 counter 紧凑布局，压缩 `testwindow_switch` 与 `backmonitor_clk_sample`，各至少 50%，中间可只留一个 poly。本次一条要求限这两块，不自动覆盖 SAR/其他模块的两条准则。
+- 正式 `layout_LVS` 基线分别约 212.54、124.85 µm²；保持原电路，QEC 以实际六个反相器展开，按器件高度分紧凑行、共用 guard。
+- 单条 dummy 试片内部初检无错，外缘缺第二条报错，正采用内部一条/外缘两条并扩展检查不同门/尺寸/阈值边界。两块紧凑阵列已报告几何 DRC 通过，原 delay 独立几何 DRC 通过；新 guard–异网 M1 最小 0.165 µm。
+- 当前反相器输入局部双孔接入仍挤邻网，正在处理后布线；未有全模块 LVS、最终面积或正式覆盖，减半仍是目标/估算。
+- 本次用户明确：“inv版图和原理图不同更换版图”，保持原 schematic。时钟块参考 INVX4 的 N/P 总宽 400/560 nm 改为原图 420/540 nm，同时调整变化的接触孔及邻线。
+- `backmonitor_clk_sample/layout_LVS` **已写回并重跑 DRC/LVS 通过**，schematic/symbol 未改；约 **49.41 µm²，较 124.85 µm² 缩小 60.4%**。此结果取代该块前面的未验证/未交付状态。
+- 271 个信号/控制引脚有双孔接入，阵列与 delay 局部几何 DRC 通过仍不足以保证自动路由无单孔：后续发现拥挤处会回退，已限制双独立 cut。window 候选约 10.5×10.0 µm，接口/delay 电源及密集输入还在修布线；左侧边界由 M4 转接改为 M5 水平引入、固定引脚顺序，仍无该块完整 LVS/正式回写结论。
+- 收尾经验：M6 对齐共用 guard 后定点下接；输入端口移入逻辑阵列高度，减少穿越电容区。信号短路清除后仍发现两条 VSS 条带和电容辅助电源端未接，补双孔后完整复验。
+- **最终交付已完成**：两者写回 `USB_TX_HW` 原 cell 的 `layout_LVS`；window **105.30 µm²、减少 50.46%**，clock **49.41 µm²、减少 60.42%**。两者 LVS 通过、几何 DRC 0，各保留两条提示；共用条形 guard、可合并处一列 dummy、新增过孔至少双孔。原图未改、旧版备份保留、未删除文件；本条取代前面未覆盖/未验证状态，没有性能后仿声明。
+
+
+### S42 — 01a220d5-671d-7de3-b5a7-2c19f69fd9e6
+
+[完整对话](archive/sst-predrv-ffe.md#s42--01a220d5-671d-7de3-b5a7-2c19f69fd9e6) · 状态：completed
+
+- 用户要求恢复 Calibre 最初设置，以后不再手改；对象 testwindow_switch/calibre_LVS7。来源诊断 91,940 条 warning 主要是 LE-104223/ELI-00103 导入许可状态提示，另有通用 runset 错用 OTA keep_dummy.rcx、默认名 calibre_LVS7 的残留。
+- 已恢复原工艺 calibre.rcx、通用默认 calibre、器件/寄生 Arrayed 并保存启动配置；专用文件/备份保留，现有原图、版图和 calibre_LVS7 未改。同份 PEX 原生导入 **0 warning/0 error，37 端口、22,548 总元件及连接/RC 一致**。
+- 用户未选择暂停 VNC，而是明确要求后台同步当时三个已打开的 Virtuoso。来源校验 Cadence 通信入口，避开仿真子进程，最终 **三个主会话均已后台加载、独立回读确认**，无需重启或手动改参数。这里是来源已完成记录，知识同步未操作 GUI/会话。
+
+### S43 — 01a22154-7c3c-76b1-ab93-d0a379913527
+
+[完整对话](archive/sst-predrv-ffe.md#s43--01a22154-7c3c-76b1-ab93-d0a379913527) · 状态：completed；先前阶段状态以后续最终交付为准
+
+- 用户已改 counter 原图，要求只局部重画并提参、**不改大布局**；另要求 clock sample 上下 guard 间距 **0.15–0.20 µm** 并提参。[counter 标注](attachments/210_codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png)、[guard 标注](attachments/211_codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png)
+- 来源核对 counter 一条延时链删 4 级 INVX2、pair_pulse 路径增 10 级，净增 6 级，计划利用右侧空位、只重连受影响链，不改变主体排布；本版完整验证/提参/交付尚无完成结论。
+- clock 外侧 M1 间距约 0.305 µm，初拟内收 0.15 µm 因注入层边界冲突撤回；改为内收 0.12 µm、目标约 0.185 µm，内部已有 0.16–0.17 µm 间距保持。新候选 LVS 通过、几何 DRC 0、两项工艺提示保留，正在 RC 提取，最终正式交付仍未报告。
+- **最终已交付**：counter `layout/calibre`、clock `layout_LVS/calibre` 写回 USB_TX_HW，LVS 正确、几何 DRC 0、各保留两项工艺提示，R/C/CC 提取完成。counter 278 个原有组件及端口位置、26.325×22.700 µm 外框不变；clock 外侧 guard 各内收 0.12 µm，最近异网 M1 间距 **0.185 µm**，外框保持，未宣称整体面积缩小。
+- 自动路由两处单孔/一处条形孔及同网窄缝已修，双独立 cut 复查后再次提取。counter 的 **20 条 FDI3034 导入提示仍保留、0 error**；查到 XI241 下 12 个 MOS 的 40/60 nm 长度被默认为 30 nm，已按提取网表修正。counter 150,072/clock 8,974 个导入总实例无缺失额外，检查的参数及全部寄生 R/C 数值一致；clock 导入零告警/零错误。
+- 正式 calibre 与验证视图的属性/端点一致，正式版图与验证版逐层 XOR 为零；本次 schematic/symbol 未改，备份保留，无删除、未瞬态后仿。[交付证据](source-docs/212_RESULT.txt)。本结果取代本轮上面的待提取/待交付状态。
+
+### S44 — 01a225fc-1a7e-7a53-80c8-9108d4e507c9
+
+[完整对话](archive/sst-predrv-ffe.md#s44--01a225fc-1a7e-7a53-80c8-9108d4e507c9) · 状态：completed；早期排查以后续接口核对为准
+
+- 用户提供[错误截图](attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png)，询问如何修改。Spectre **SFE-45**：`input.scs:5460` 的 `I79` 调用 `back_monitor_5bit_adc_lvt_replica_line` 只有 **76 个端子**，定义需要**至少 77 个**；层级展开时失败，截图结尾 1 error/46 warnings/0 notices。
+- 来源正在核对相关视图/网表，历史该模块为 76 端口；“原图新增 pin，而 symbol/父级调用/绑定仍旧”仅为待核实方向。尚无具体缺失端口或修复完成结论，不沿用其他 cell 的端口修复方案或 S43 子块交付作为父级验证。
+- **S44 最终读取确认**：当前 schematic、symbol、Spectre termOrder 都有 77 端口，新增名为 **COUTER_RESET**；父级 `ADC_BASED_CP_WO_MSB_EARLY_16DECODER/schematic` 的 I79 已接到 RESET。无需重画 symbol 或手改一致的 CDF；来源建议 Check and Save、完整 Recreate，必要时保存后重开会话。旧网表/缓存是优先排查方向，未有用户重建后的验证回报。
+
+### S45 — 01a2261a-731c-73e1-b31e-d4f1ca160aa1
+
+[完整对话](archive/sst-predrv-ffe.md#s45--01a2261a-731c-73e1-b31e-d4f1ca160aa1) · 状态：completed
+
+- 用户要求修复 TEST_BACK_monitor/adexl 网表失败，并追加 TEST_TX_RX_ALL_TOP_lvt 蒙特卡洛问题。[BACK 截图](attachments/214_codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png)、[MC 截图](attachments/215_codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png)。实际日志根因分别为 **OSSHNL-109** 和四组并联理想源 **rigid-branch loop**，不是沿用 S44 端子数量诊断。
+- counter calibre 在 S43 参数修正后连接检查状态过期；与验证视图逐项核对 150,072 个实例后更新状态，再次核对参数/端点未变，12 个长度修正与寄生数据保持。BACK 三个角网表生成、模型/层级展开和拓扑检查均 **0 errors/21 warnings/12 notices**，未完整瞬态。
+- 用户已保存关闭有编辑锁的 schematic3，来源备份后比较全部 CDF 参数/端点，停用等效重复源 **V19、V171、V172、V91**，分别保留 **V173、V97、V214、V42**，180 个原图实例均保留，激励设置未改。MC **单个 mismatch 采样点 DC+1 ps 瞬态**完成，**0 errors/40 warnings/36 notices**；完整 30 ns/全部样本/良率未验证，SOA/S 参数等 warning 保留。
+- 正式 ADE 设置/统计模型未改，来源指示原 ADE 重新 Run，未记录用户完整重跑结果；备份保留，无删除。[修复主报告](source-docs/216_RESULT.txt)、[连接状态](source-docs/217_repair_status.txt)、[重复源核对](source-docs/218_mc_source_fix.txt)、[验证摘要](source-docs/219_validation_summary.json)。同步未运行这些修复/仿真。
+
+### S46 — 01a2267b-f6b7-7d13-9736-6d10a4bc0b29
+
+[完整对话](archive/sst-predrv-ffe.md#s46--01a2267b-f6b7-7d13-9736-6d10a4bc0b29) · 状态：completed；此前待核实状态由最终答复更新
+
+- 用户要求定位蒙卡失配贡献对应 MOS，并标注贡献度。[截图](attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png)可见完整实例路径及百分比。来源称核对 IC6.1.8 帮助后，给出选中行 → Highlight on Schematic/H，高亮相应层次实例；双击数值为下钻。
+- `/I7/I281/M206` 15%、`/I7/I311/I801/M8` 10%、`/I7/I282/M215` 8%。来源解释为所选输出方差的估计贡献，不是器件自身失配；R²=N.A. 时估计质量仍需核实。
+- 临时文字标注按完整实例路径/输出指标映射仅为方案，没有实施或证明原生百分比注释功能；不能给共享子单元固定同一百分比。已完成的是指导，没有实际高亮/标注或完整 MC 验证报告。
+
+### S47 — 01a22691-52d8-7302-b189-7121f57c8a31
+
+[完整对话](archive/sst-predrv-ffe.md#s47--01a22691-52d8-7302-b189-7121f57c8a31) · 状态：completed；单次选角操作已答复，持久自动默认未配置
+
+- 用户询问 ADE XL 多角仿真后默认只打印一个角的值。[截图](attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png)三角 40tt900m、-20tt855m、105tt945m 下均显示 canceled，不能作为成功仿真证据。
+- 来源建议从指定角的具体结果格右键进入 Print 或 Direct Plot → Main Form，再选原理图器件/节点；保留其他角的仿真。不要把 Test/Output 层操作与具体角的数据格混同。
+- 来源检查 IC6.1.8 普通设置后未确认每次自动固定一角的开关；一次选中不等于持久默认。自动单角脚本只是选项，未编写/设置；用户尚未说明是 MOS 工作点还是自动波形，没有新工程变更或验证。
+
+### S48 — 01a22729-c206-7313-a465-b695df7a7717
+
+[完整对话](archive/sst-predrv-ffe.md#s48--01a22729-c206-7313-a465-b695df7a7717) · 状态：completed；早期阶段状态以下述最终交付为准，未瞬态后仿
+
+- 用户报告 -20tt855m 后仿 A_greater/B_greater 同时为高导致计数问题，已再次改原图；要求比较器恢复独立小模块、过 DRC/LVS 供单独仿真，两个观察点加 label，优化关键寄生。[pair_pulse 标注](attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png)、[D 输入标注](attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png)。故障原因不能直接归为寄生。
+- 来源识别 `USB_TX_HW/5_bits_comparator` 原仅 schematic/symbol，无独立 layout；新时钟链加 INVX4→INVX8→INVX16、末端两级 INVX32。旧 INVX32/layout 管宽不符，按当前原图修版图，不改原图迁就旧实现。
+- I31/D、I28/D 已在原图分别命名 **A_GREATER_D、B_GREATER_D**，Check and Save/新顶层网表导出已报告；不代表提取节点观测或波形已验证。
+- 旧 PEX 的 pair_pulse 对地约 0.48 fF、耦合约 5.73 fF；B 输入额外驱动生成 A 判决的 NOR，功能负载并不相等。来源优先缩短/减少并行走线、减布线附加差异，未补电容做数值平衡。
+- 新候选将接收反相器靠近驱动端、判决逻辑靠近输出触发器，同时处理 CLK/CLKB 接入与局部 DRC。独立层级恢复仍在进行，正式旧版保留；没有最终 DRC/LVS/PEX、性能后仿或故障修复结论。
+- 后续：INVX32 P/N 管宽已在本次器件副本修正，公共单元未改；部分 NOR/NAND 源极接共用电源条、延时单元四个 VDD 控制栅已补。来源报告阵列内部 LVS、局部几何 DRC（仍两条规则提示）及比较器器件块边界检查通过，范围不含完整顶层/供电验证。
+- 反相器链横移 **0.13 µm** 后补齐输入双孔、原 M1 冲突消除；上层布线冲突降到个位数，仍在处理。正式旧版未覆盖，独立比较器层级交付、新 PEX/寄生对比及两个提取观察节点仍是待完成项，不宣称 A/B 重叠故障解决。
+- **最终已交付**：USB_TX_HW 两模块正式 layout/calibre，counter I2570 恢复独立 5_bits_comparator 层级；两者 LVS CORRECT、几何 DRC 0、各两条 deck 提示，正式与验证版几何一致。比较器 18,235/counter 146,851 总实例（含 RC）的模型/参数/端点核对通过，counter 12 个 MOS 导入长度修正为原有 40/60 nm。
+- 比较器 Calibre 导入零告警/零错误；counter 保留 20 条 FDI3034、xRC 工艺提示仍在。两正式 calibre 的 **Spectre 网表生成**均 0 error/0 warning，阶段不能混同。
+- I31/D、I28/D 分别 A_GREATER_D/B_GREATER_D；独立比较器提取保留同名，counter 平坦提取中为 **XI2570_A_GREATER_D、XI2570_B_GREATER_D**。nominal Cg＋ΣCc 分别 **pair_pulse 6.2181→0.93993 fF（-84.88%）、A 2.3924→1.5858（-33.72%）、B 6.2433→2.5752（-58.75%）**；pair_pulse 同端点等效寄生 R 降约 21%–28%，含 poly/接触/布线，不含 Ron。
+- 旧版备份保留，正式交付取代前述未覆盖状态；**尚未跑瞬态，不能称 -20tt855m 双高故障解决**。静态 C 口径非 Miller/内在 C，不再外挂到完整 PEX。[完整验证与口径](source-docs/224_交付与寄生对比.txt)。
+
+### S49 — 01a22bb0-efe9-79d3-9569-2fd5ea0ef516
+
+[完整对话](archive/sst-predrv-ffe.md#s49--01a22bb0-efe9-79d3-9569-2fd5ea0ef516) · 状态：inProgress；子块检查与局部 ECO 已报告，完整四路整合未验证
+
+- 用户再次小改 counter 原图，要求重新版图；新差异未列出，不沿用 S48 验证作为新版本通过。
+- 用户已大致 map 好 **4_tap_FIR_quater_rate_lvt_w_cp_bk0923**，要求完成 DRC/LVS；明确反复强调**四路径对称、失配尽量小**，未给出量化预算。
+- 来源计划核对新原图和既有布局，以用户 map 为基础比较四路径器件、层次、长度及过孔后验证。尚无实际变更/DRC/LVS/PEX 或失配结果，不将计划提升为已完成。
+- **用户新增明确要求**：直接调用已有 **4_tap_FFE_FIR**，不要另画核心，考虑其与 PRE_DRV、DRV 相接。完整目标仍含 CP/时钟/控制外围，四路径对称、低失配要求保持。
+- counter 差异：两控制支路各加 4 级 INVX4、脉冲链删 4 级 INVX2；新阵列局部几何通过，计划保留 348 条旧网络、重接 14 条，未有新版完整 LVS/PEX。
+- 电容组“缺失应补”的早期判断已被 **用户原图 nlAction=ignore** 的核对取代，保持排除；不补放，也不将排除扩成通用豁免。现有 **4_tap_FFE_FIR/layout_POWER** 独立 LVS/几何 DRC 通过、两条全局提示保留；部分端口定义旧名与物理网络标签不一致，须在层级接入前处理。
+- **PI_8bit_ulvt/layout** 的 8P/8N 源极供电、DVDD/DVSS 端口和工艺包围问题修复后，来源报告 PI、FFE 核心及 INV/NAND/TG/QEC 均独立 LVS/几何 DRC 通过。开始用统一顺序/间距组合四路，并对齐 SD 输出与 PRE_DRV 四输入；没有全父级验证、提取、失配测量或交付结果。

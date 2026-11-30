@@ -1,0 +1,38 @@
+{
+  "CW_DELAY_SVT": {
+    "original": [
+      "USB_TX_HW",
+      "delay_passive_100p_gjy",
+      "schematic"
+    ],
+    "differences": [],
+    "terminals_equal": true
+  },
+  "CW_DELAY_ULVT": {
+    "original": [
+      "USB_TX_HW",
+      "delay_passive_ulvt_pvt",
+      "schematic"
+    ],
+    "differences": [],
+    "terminals_equal": true
+  },
+  "CW_QEC_INVX4": {
+    "original": [
+      "PAM3_TAPE",
+      "INVX4",
+      "schematic"
+    ],
+    "differences": [],
+    "terminals_equal": true
+  },
+  "CW_TGX4_lvt": {
+    "original": [
+      "PAM3_TAPE",
+      "TGX4_lvt",
+      "schematic"
+    ],
+    "differences": [],
+    "terminals_equal": true
+  }
+}
