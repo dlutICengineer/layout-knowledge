@@ -1,0 +1,26 @@
+FFE/FIR 紧凑版交付核对
+
+USB_TX_HW/4_tap_FIR_quater_rate_lvt_w_cp_bk0923/layout2_lvs
+原 layout 已恢复；本次交付为 layout2_lvs。
+继续层级调用 USB_TX_HW/4_tap_FFE_FIR/layout_POWER；未改其几何。
+共用 guard ring：18 条真实 ROD multipart path，仅合并同电位、兼容阱区。
+80 处新增 MOS 拼接均只有 2 列实际 dummy；长条 guard 到无关 M1 最小 0.155 µm。
+外框 56.97 × 12.925 µm，面积 736.33725 µm²。相比上一版我生成的 83.97 × 33 µm 缩小 73.427%。
+Calibre LVS：CORRECT；几何 DRC：0。仍有工艺提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1, DIODMY_L:WARNING
+四路 14 组局部关键连接的线长/层次/过孔数量对齐；新画金属层间落点无单 cut。
+
+提取寄生对比（同一旧版基线；R 为单网互连等效电阻，不含 MOS Ron；C=Cg+ΣCc）：
+INPUT: 平均 R 371.98 -> 269.21 Ω；C 6.783 -> 4.416 fF。
+CK3_BUFF: 平均 R 278.34 -> 178.39 Ω；C 6.657 -> 3.850 fF。
+CKB3_BUFF: 平均 R 278.00 -> 175.72 Ω；C 6.402 -> 4.041 fF。
+SD: 平均 R 75.76 -> 67.76 Ω；C 2.848 -> 2.983 fF。
+CK3_BUFF<0..3>: R = 174.05, 189.53, 175.19, 174.78 Ω；极差/均值 8.67%。
+CKB3_BUFF<0..3>: R = 177.39, 175.38, 174.72, 175.38 Ω；极差/均值 1.52%。
+
+限制：全路径寄生并非完全相同；未跑瞬态、PVT/Monte Carlo 或证明端到端时延/失配指标。
+SD 四路平均总互连电容增加约 4.8%，其他上述关键组平均 R/C 均下降。
+QEC_lvtx8/layout2_lvs 是父级共用 guard 的配套子视图，不能作为独立带 guard 的版图使用。
+已有 calibre 提取视图未覆盖；本次新 R/C/CC 原始提取文件：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/ffe_compact_20261130/trim8pv/pex/4_tap_FIR_quater_rate_lvt_w_cp_bk0923.pex.netlist
+公开交付视图只使用正式电路层级，无新增 VIA 辅助单元引用。
+无删除操作；恢复和覆盖前备份保存在服务器本任务目录。

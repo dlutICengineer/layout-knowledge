@@ -1,1002 +1,2350 @@
 {
-  "export_date": "2026-11-30",
+  "export_date": "2026-12-01 06:54:57",
   "timezone": "Asia/Shanghai",
+  "visibility": "public",
+  "source_success_run": "layout_knowledge_sync_20261130T181115Z",
+  "source_success_at": "2026-11-30T18:16:03.880371+00:00",
   "sources": [
     {
       "name": "pad-ota-digital",
-      "messages": 628,
-      "turns": 28
+      "messages": 678,
+      "turns": 36
     },
     {
       "name": "sst-predrv-ffe",
-      "messages": 735,
-      "turns": 49
+      "messages": 812,
+      "turns": 51
     }
   ],
   "files": [
     {
-      "path": "skills/layout/agents/openai.yaml",
-      "sha256": "e598e241a49cfb40ee2cf3d33b0e3df50b0356aeffc8e04907109999b33c1c2f"
-    },
-    {
       "path": "skills/layout/LICENSE",
-      "sha256": "c46e0c20d4c2c5a3d0527c3f5a878a4bd1a63bc9c670e73eb92e9d6ee2097694"
-    },
-    {
-      "path": "skills/layout/references/high-speed.md",
-      "sha256": "8bed9f4a31491bc4354b0b1f2f74ede639f6fb81ef24b9c278e21d7eea62b813"
-    },
-    {
-      "path": "skills/layout/references/sources.md",
-      "sha256": "340a4566ad42c8b79cc8148182ab60d30926234ee6e037ae12520ad08d708521"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/archive/manifest.json",
-      "sha256": "0eb8087bf0c7385e3980ebec3d2c4133933ad26b45370db5485ec11c5a304bc8"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital-artifacts.json",
-      "sha256": "f704ff55e4e7703a8f91441eaac3717931f8d211bd457d01bb74bf7970abdecb"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.jsonl",
-      "sha256": "e05e11d706a9198bd100091098fc28a012f9028e8d169d9714c86c2de5bbe04b"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.md",
-      "sha256": "bb3de526f91e2797dd62362b7001cb691bc6571fcc7afa4dc15ced269f6487ec"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe-artifacts.json",
-      "sha256": "2eaa171bbb81c1bc9fa2d713bdd1cd856f20a9a842d6732d0bf7f4a06d858957"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.jsonl",
-      "sha256": "59ccae0d7d7c2ec849417f57775b7fb4cc5c2d2369781042e3d872ab0b5d47da"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.md",
-      "sha256": "aeb4a5ff06207c99387f4c5774f5cd3009fa7dd009f1202e14a17935800241f2"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/artifact-catalog.md",
-      "sha256": "4360d9f1022b8a141df15c4b82c8adec0762d41564909978ccf205cfafe9cfc8"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/artifact-manifest.json",
-      "sha256": "87ef8533d3a27a3694254e4253e814ed4f7c404406394b9ae751cf58396295b1"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/design-ledger.md",
-      "sha256": "0007c25f7b8a855edf2db6effb3a1c4da2edbd2cb231ce339f51a486d0f29589"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/INDEX.md",
-      "sha256": "51494f83e1dcde4af5608e7e13a2d9a529a0796853e32c3c856f7eb9a215a91f"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/lessons.md",
-      "sha256": "10ac4b62698cdd5cf45e7b597bbf3772dc157043335952e24f97656e27416823"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/001_history_lessons.txt",
-      "sha256": "601582aec8316f115e579addc6ca914399c4d71d89fd4ce3fd189e3a481fff80"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/002_lessons_ota.txt",
-      "sha256": "61a1949156c4c4b406e83c87d1bd0082149168e07f91fa999c962aad8dab5508"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/003_miller_layout_lessons.txt",
-      "sha256": "abee18a6ca2c95cee1e93bd3d8d8fca14d864126aa81bf55bdf35ac3dabc58a6"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/004_power_lessons.txt",
-      "sha256": "7ff3cdbf18764dc92ac6e02c63686a69cbb3817ace91926d613a8e8be24e5df8"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/005_power_layout_lessons.txt",
-      "sha256": "8179d2e9e02faa137929df0f99f989ab3a7d55d47e218110c4d63682beab2341"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/006_DRC_WORKFLOW.txt",
-      "sha256": "1a0fbe5ff8a5c48c0d38dc0c3bb7d18dd704227c895d9c804adaf5af33d125a1"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/007_PV_WORKFLOW.txt",
-      "sha256": "844b3dfa8a2bec392ae100b630c382a53649440477fec19952c65faa4e61e80e"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/008_SST_DIFF_GROUPS_PEX_FIX_README.txt",
-      "sha256": "8f9de02227c73c4a50d2680831c74d2bc4e8a8bc3524e89faad3d37eaef6f40f"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/009_README.txt",
-      "sha256": "99b4dae67c8be31cd8f85ecc361bb6acbee8f7f80c3945163c53002c14660ca2"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/010_README.txt",
-      "sha256": "8750814f9ef09deac3dedde88cdc10c49e8949e4f2b57f5b3544631a75596d34"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/011_README.txt",
-      "sha256": "93b22e6697c6cecde9bf5fa68a47ed21469a32ab823f1b088ef5fd4cf455754d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/012_WORKFLOW.txt",
-      "sha256": "8073a1c2e61c56d0ed214f08714fa2e37368bc1ef3cdfa308a25b558bebf192d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/013_PV_WORKFLOW.txt",
-      "sha256": "02f3083d7f41d0023e8272e3cc3c9fefc13e292abcd574e6a19194950442a25b"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/014_tx_padring_handoff.json",
-      "sha256": "33f54f08f58794bb7c43fd1047f1ea8067d60a2f3147f93db06ae182082bf911"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/015_current_task_state.json",
-      "sha256": "33f54f08f58794bb7c43fd1047f1ea8067d60a2f3147f93db06ae182082bf911"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/016_tx_pad_assignment.csv",
-      "sha256": "0bdfdca484c68b42bf5bed6503fb6e1a130f6c953896c161f362e2113d02ab65"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/017_current_task_state.json",
-      "sha256": "e6ea022abc70c8aad3cced28e8bb6f1e01236e45b5ed6c836a45709d56bb5045"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/018_final_delivery_receipt.json",
-      "sha256": "69380025e288c0434f07a5c0de4a3c8018acb6cad0ea661568768c88163033c5"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/019_RESULT_MPP.txt",
-      "sha256": "913e6c07483e37be230ce54a0096f02af12c07dbf10eb3825441364d5a335e13"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/020_交付说明.txt",
-      "sha256": "470995d4cc9cf2c3394b6f5ce76b94bd4c0b526d697693a98649b27d6ab206f8"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/021_design_record.json",
-      "sha256": "4d23d9c193ad22620e4992c50bc2c92b5d5317f2fcdd97c6841f7248142deb48"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/022_netlist_validation.json",
-      "sha256": "53009a93944edbbe4e130759f6ae53df6f9fb7a691564d47ba8951474108f8ed"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/024_OTA_NOISE_CC_版图交付.txt",
-      "sha256": "3dac26edd2647d6466dd8da5647900253c551c0a3a871abd8027bf001b082378"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/026_miller3_delivery.txt",
-      "sha256": "af95826611291e1c9535293f3d8b9adb2cd858c2cd5654eb156e869b1aca3ae5"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/028_power2_static_report.txt",
-      "sha256": "2b3a94418b9d6ecb32dc271c94d1088275029d85949531739e47b5d6e19d50c2"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/031_power3_static_report.txt",
-      "sha256": "2dde02cd410321b11a852caf9a4f317089d454530925a92cf703ae6bc6b8a1f7"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/032_final_ota_validation.json",
-      "sha256": "8cc41ad6461d95276e500ba2baff86d88c2f82bdc07e581a7f4843d55a64aac3"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/033_final_tspc_validation.json",
-      "sha256": "406ef2511af73749247e804971a3f3c696e8e9c26e6adadac97a8323d3d73d66"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/036_final_compact_validation.json",
-      "sha256": "57895a45332643b11ce2ee7f484d1a6be7de8e92c53f3fd20bc9712fec41f80a"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/038_FINAL_RVIA_VALIDATION.json",
-      "sha256": "5b99ea7b2c552760976619416fb4498faa051e97150d111adf73e4b081c06131"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/040_CLEANUP_RESULT.json",
-      "sha256": "79e6677036fe11ad3ac92b6530cfe66d26eab19f465a9abb79e80fd9b5636642"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/055_device_mapping.csv",
-      "sha256": "d0118ac62105ff275d964aad4a08ce2bc1c6a5ace45d8715e2cd959d8d147951"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/061_交付说明.txt",
-      "sha256": "07f061f2ba47d858844001b6dcc8abcca0221106053ae54cf12e124e9a3ca71b"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/063_Y_resistor_segments.csv",
-      "sha256": "672606a85e9bfb2a39697ab70b5aedbcb0dbaef2efbdcd120dece9a4a0e22bb4"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/064_Y_to_each_drain_resistance.csv",
-      "sha256": "7176172515c85924b5f1d626207591167a38144f8a4531318f20be8648906747"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/065_INVX256_lvt_Y寄生分析.txt",
-      "sha256": "71f634d3b3c1740cd9f5d7e6d6da7cedb6c308032f1a6aa1cacce493188552c7"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/066_layout_LVS_delivery.txt",
-      "sha256": "cd7e157351292b13c171b4fab325e74db3b99d63aceea83748ec482dd647866a"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/069_README_使用与验证.txt",
-      "sha256": "036a20dea67b1ebe2c5b137e5576698554394d3e2348d30d4e3eb4e749efa59d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/078_SST_DIFF_GROUPS_layout_LVS3_README.txt",
-      "sha256": "c1fb7202ec17432fa8975b1c7d212bb7022d207769d0af86eda4040fcde6ddb7"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/083_SST_DIFF_GROUPS_LVS4_交付说明.txt",
-      "sha256": "70a1cdc65412c001e6642ab55adb4ca8acb2473a224c128b92803e23512db400"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/085_交付说明_20261125.txt",
-      "sha256": "d97cec62d853762492d50f747176502aadc7594156e57a0dec07f7a0ee00453c"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/089_本轮修改说明.txt",
-      "sha256": "d1c35ed44b97c637d30833006918dac7796277e079bbaa36c258d011e4355bde"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/090_final_metrics.txt",
-      "sha256": "ca7a20dc13b7c38cf05d1250bd45a4be2a36b043bc1a17ce4e7a33499eab8454"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/091_all_64_slicers.csv",
-      "sha256": "fa455d95dcaeac6118080500f6ec4fba77a1f607fcb1ef1207b18b0cadcbf860"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/093_delivery.html",
-      "sha256": "ef9d0839c1e1a2b0efd503266a5312b63313bdb7b377949337653600d03c4706"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/094_delivery.html",
-      "sha256": "6f10527661d3feaf0fcc07d37bc4eb1967f523156d3ead3ac060bb00fb6bbbb1"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/095_report.html",
-      "sha256": "326efba5ee1cc2e7f06ff5250d455cfa05c615cf8067b2cf494b76cee932556a"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/099_交付说明.txt",
-      "sha256": "9a6d6ed7ed322182107658ac9964c3bd5800f76a4f1e7005c1b9cabad8055b62"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/105_交付说明.txt",
-      "sha256": "11cb99f1c837489531312783618f1fe96e8f02d628a9ff17681cabdae1a20683"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/107_计算说明.txt",
-      "sha256": "fbec8e03918ffe49321eae0218034c03c1f32d0dc95c4068ba3bb65affe18315"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/108_per_slicer.txt",
-      "sha256": "a6935b5e6b9216152a1aab5f5c3502984b21cae780af5c5ad61fe5f2eddcf334"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/113_feedback_comparison.json",
-      "sha256": "e3039c386e1fd54da095aa8895d065d3b3080b69b89fb216877a0290a9ca1e2a"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/117_交付说明.txt",
-      "sha256": "615837f09d9622456a29c1ad8f258cdae3eb71f9a7cb8da3f7c2d4a7e3b92063"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/120_交付说明.txt",
-      "sha256": "f7fa32bc363d87a1c596407ae8844ef6a2156d233565a66a045e9eda47fce6a5"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/125_delivery_notes.txt",
-      "sha256": "594f600e94e2573bd8c199ad7c9c5f81947965dc10e1505831a6da39adb1e349"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/138_delivery70.json",
-      "sha256": "a377da66088f8521168780e2ef4b608b9d773301d81d73b425fcdbc4f51ff7d0"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/144_delivery35.md",
-      "sha256": "3c0af187df83a80f91532977a66c3f0dfb115355336f96df6978ab10f4fe5ed5"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/145_ch32_counter_counter_validation.json",
-      "sha256": "e99ec573c416b0ebcf7389a0f7e7620b947d911246469e8e2effb8e85fd44c74"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/146_ch32_compact_counter_validation.json",
-      "sha256": "180e3e1cf8f974cd229c190eb7c4f8a0221c5a0a1ccdba245a643d62db8bbce2"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/147_ch32_compact_window_validation.json",
-      "sha256": "66df597c5630b347be2a8bffb184e94f19dbbd00be01c45c8487de1333db283d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/148_ch11_delays_svt_validation.json",
-      "sha256": "0691e1a40e56271809bd977d6a5d5ebe497dd9c7d9eb5e176a3da9c949782276"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/149_ch11_delays_ulvt_validation.json",
-      "sha256": "8d44121e8d822f495f3d1031558d49e562979c8ab238413593eb7a045ee36cc2"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/150_wc71_delivered_clock_validation.json",
-      "sha256": "b615c81e0a48fd73189507855a95b0e676163a1e1d6b2f11c835dcb50ee774e7"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/151_wc71_delivered_window_validation.json",
-      "sha256": "62f1a0f44adf38dd2b39e3baf4d5799badfd95e68f7c46566d1ecb7fbac286b7"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/152_final_audit35.json",
-      "sha256": "b1a55b260c538eb42c1f35d764ae2a9a2b5164b080a12d7fc6c51a565804d2b7"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/153_cleanup_result28.json",
-      "sha256": "c26bad576c9d43aeff5c453e23a5e786af714b954a7bc0c9d49cf907fe801770"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/154_parent_audit33.json",
-      "sha256": "28b6ab9360ff85c35f56d340cb02f216e2147bfcd0b7f4952e1e9043e02fa44f"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/155_alias_equivalence04.json",
-      "sha256": "fd13b542b3364f69cb2e128c83c3989a402f400ec8e9af17b4f20bf20059931d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/156_geometry_equivalence07.json",
-      "sha256": "23ed8a512ab0a11b918b8e1eb38a84ae48f1720b0bceb7e6968c05e13612c7b9"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/157_parent_geometry_equivalence11.json",
-      "sha256": "a629ddf194498574f396c0fbb231c933700a87617402367d6f500a50f32e32bf"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/158_dummy_audit29.json",
-      "sha256": "d2c83e23bc8ab6a752cfffa5934784940ad6f288d3239552f17b48a0ca669512"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/159_packing_search34.json",
-      "sha256": "5b77796040a62fc8ea97924896d6c3e917f7524917d60d3201e115deb18d6c1b"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/180_交付说明.md",
-      "sha256": "d3db1cc026226f8263a5b6eeac08c121455c62329040fa9478ba673a056f852a"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/186_delivery263.md",
-      "sha256": "6360a38acc73c77d6b67ad2b658290208f8ffb9d0b825f5892d65ff4f2b848e0"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/189_audit255.json",
-      "sha256": "758284bf5221e0841f194ffc4bc817de15ba46b7eb8af8c0c88844677dc30d03"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/190_hierarchy262.txt",
-      "sha256": "b9b499f5944c2c83ccf5a0853160791c0a490f60fad1278cde6299aa1e96e79d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/191_rc255_comparison.json",
-      "sha256": "6d24ef87404871bac195549b20ddc3cc96786cd397f329ae8e197ef3d7c43f15"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/192_final263.json",
-      "sha256": "d19ac2b1dfc335c1d75621af04478073b3bed5d2788debe8e0600a9b0fa47a27"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/193_audit256.json",
-      "sha256": "f16b91a2de213315400be974e673a73b507b5f9cce190f9781b6185182ed3047"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/194_interface259.json",
-      "sha256": "4654e13a473fb2e262e439d319b7f1ffc2c4ce1327835f771fda95c1734346c6"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/195_elaboration259.log",
-      "sha256": "8c467551d2d9dff301fa25f2a40781606f3cb1baed286e99edd1c99e7036fcd1"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/196_cleanup262.txt",
-      "sha256": "b4a9604c12244b636906fa3587db1df73d4ec4e72783342a9c374ada0d2711bf"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/199_delivery291.md",
-      "sha256": "982668b6dd98b4cdc314c962b6fe26376ac9bc09227ed64f73a62091c04dca16"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/200_audit287.json",
-      "sha256": "10c5bac0485702dba8583700688307535114ecc24283f95c48a62215beaae94d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/201_audit287b.json",
-      "sha256": "550af05ddf5aaafb94102e0e7241d419c0d96bba2fdf497c96ded5c028c11930"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/202_audit287c.json",
-      "sha256": "59d34933a9f31a3c75aa9175c2eb9bc9712ff41263a1376bba4c700c1a525310"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/203_hierarchy287.txt",
-      "sha256": "348889fdf0dfea4d4daf734d35f189f568c85b96a0497f3d9d4133d6e8757b62"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/204_rc285_comparison.json",
-      "sha256": "1b967947a82a7ace346228ada4e14e3c20ff4bedf667a50e92d1d9fc1431b09b"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/205_pv291.json",
-      "sha256": "080f9375b82bc3b070e6b6c8a11013d7e62d41b6de7ee5c78a00a237b7d6c4d3"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/206_final291.json",
-      "sha256": "c8a55404467af73f8e388215ae6929d002c2b22792a62b3affab9c82d699a8ea"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/207_audit286.json",
-      "sha256": "6be2cb7427d5890f1dbacaf610a0e8571e0ca17a3ac7068412604630158e0ade"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/208_interface289.json",
-      "sha256": "1152b908f0e3746b4f28c75527473b00cb878a8ddd363624f8eb449c31348e66"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/209_elaboration289.log",
-      "sha256": "1851f33c9cd91698a9155dbadcdac6d71ca0fa54a818738d2443d276fae3a114"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/212_RESULT.txt",
-      "sha256": "a376e7135864fc8116c21c6e9d5ac137f9fd07488bb694460ac9334c79c3c22d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/216_RESULT.txt",
-      "sha256": "bbc77e132704ff4fd3ff70e0ac10985f51105e73e548f6dd656b6861b7181513"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/217_repair_status.txt",
-      "sha256": "6245b108432a009d16f8ce74e5cf031e1df55e7d61884b5280040f68f6f1de18"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/218_mc_source_fix.txt",
-      "sha256": "8883060d6fac5f95f9cca9902b7691deb40c396729237915b7cfbde0def8a515"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/219_validation_summary.json",
-      "sha256": "3882138d5529b05b0672e8ab44fe7dd57741bfd014c0963d84d2cb8f5f7fd606"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/source-docs/224_交付与寄生对比.txt",
-      "sha256": "b3011dc0f4a9b842c67b4bbfcae9f928db10f86301c8930a6dae287ee4a370cc"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/sync-log.jsonl",
-      "sha256": "6b53a24d2b86a0159beea3b7e3456daa741d908a8dafb4433e4286104ebee110"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/sync-state.json",
-      "sha256": "37341797e6c7a15c1bbdd0f5adc16c954c8fec735f496c75e0000cb3ba0c85ff"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/turn-index.md",
-      "sha256": "62eae9ee4a3e68ea6079bb861091ffd21a6a91eccb798d16893813e2166b746d"
-    },
-    {
-      "path": "skills/layout/references/user-knowledge/user-rules.md",
-      "sha256": "c28b75f8c3b2a18460781e82531172f377c6f183ba974f4856a1ca197a140ef1"
+      "sha256": "f41dcfa34359ef3c129ffb9d729b57393589c457a0538e4d2a0bf2112f2fda81",
+      "git_blob_sha": "611aee28ff8feb1549589115fd09190413c223b4"
     },
     {
       "path": "skills/layout/SKILL.md",
-      "sha256": "b639abe3c0c133b4babfa7ed3ca0539c0240a29d33c2643a5daa304101a915ce"
+      "sha256": "7887b8c5da7dc14eef279ec9cc8526d3cd74a716cf0a1fd7e87cb8e728ccff70",
+      "git_blob_sha": "faa26c861f9b893fc37a7c99048f0a819da71dc9"
+    },
+    {
+      "path": "skills/layout/agents/openai.yaml",
+      "sha256": "8f8ee8d84e304f2c0a6f8eb9da7de3910e610b344eb5e1f15f52e1fc5bd4604b",
+      "git_blob_sha": "999f3327e0ce9fcebab4c0166b461315ed16ba15"
+    },
+    {
+      "path": "skills/layout/references/high-speed.md",
+      "sha256": "8030ea96f8e0e68468bf28c8c102bc8ae8092dafacb2e61bf80a31034a3b4b09",
+      "git_blob_sha": "70936019944180850fdc415b5234ef26c8bb735e"
+    },
+    {
+      "path": "skills/layout/references/sources.md",
+      "sha256": "3acadd1b110013491e83ded71c36ad9703ece6fe2eecf91d938679dc4587f854",
+      "git_blob_sha": "21aad5722cfc029d7803baaee9bb30e88f2e0314"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/INDEX.md",
+      "sha256": "ab374876df41ab686f7f54de81da12a3312057903e22c6a4488e4bad40071724",
+      "git_blob_sha": "01813cc200a59ef5413525ee4ef385a7fc004841"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/manifest.json",
+      "sha256": "2eba5829b773b3d60debf96a19b6de819f9d0aed5294c22287a4ea137cb2dbaf",
+      "git_blob_sha": "c7af8284fd0f85940a032a4fa5871af53f872071"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital-artifacts.json",
+      "sha256": "55dac0c68f8c18290fa682930c48f1e5caf42b928f6efc45dcdbe035a4d16474",
+      "git_blob_sha": "16dd05ae89da7344d07bb5cc65861111f2f4e321"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.jsonl",
+      "sha256": "0a915d51af3211262d1b5f7d6d7a3a46d5c7e609eea2983f73405a1cd399fe97",
+      "git_blob_sha": "0413eaa6fd6bff9c7a71791cb6e4b5054c525bd4"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.md",
+      "sha256": "c0be09be9598fe7e4ca9cdaab02f8ea2b397c500540ebe4f68602911a6d0c68e",
+      "git_blob_sha": "24962fc51d488ec231070d65ff987610f257fdbb"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/redactions.jsonl",
+      "sha256": "6c3bc219cc3144d1fc1ef6b76504a97850d661e433bbab9dc3dac6309aec23d0",
+      "git_blob_sha": "a4e5671e3abbe7bd5ea3bb0b2959cfc46187792e"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe-artifacts.json",
+      "sha256": "6be65991b72ffd591404df3a8f794aa5054e4cd19a8830734e5f2d8112a5c7d9",
+      "git_blob_sha": "bfc64fd19b2aeeedf05672f7066f10f6d075bec4"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.jsonl",
+      "sha256": "298412231d2193da66ceb55079bf38a6e39b2b3d77fb59158188b73ecc17359a",
+      "git_blob_sha": "c2177b3d5acccf2e702d39f3697841b675b8a6b4"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.md",
+      "sha256": "2b4a64555c5e18adb56b99e75e139c6905cd87d62df350aea124ac9cd2701c1b",
+      "git_blob_sha": "9344ace74d674669f3659ddf30a514ec88d5cb5b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/artifact-catalog.md",
+      "sha256": "c9bdf26568f040a30a266654e4a2b2403b769fac16132c4ea724d9d69001c448",
+      "git_blob_sha": "e19608be1c4faa822d7dac02f14359fa18e4bf4a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/artifact-manifest.json",
+      "sha256": "57774f3292e4657f367bf5dc464d08e1558765dd7d64a2d1f4bdbe7783b89d56",
+      "git_blob_sha": "f868a969ebf67ef4b0d8934defeaf03ae1204102"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/daily-audits/2026-11-30-first.json",
+      "sha256": "82b53e0e9d2a1eeeed028a02135067140f826f98794cb9956368db3fe7ce0e39",
+      "git_blob_sha": "815505fedbe077c3b630a640971d2d10a5052245"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/design-ledger.md",
+      "sha256": "01738f186c1435ccff6edc8da72ccf0a4ae76ebcdd70fce42567487ac9d1467a",
+      "git_blob_sha": "81e42de35490a1e085cdb3c66afb32a256c97d6e"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/lessons.md",
+      "sha256": "cc3bb8ae1523ad9905d58cf98643ccf0b526266d234af64c425ff6051cc0d020",
+      "git_blob_sha": "485ac69cb0d2acb60e706a9a7a3d1ba87dc53d2b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/001_history_lessons.txt",
+      "sha256": "545cf4fbe020b912f4f9ff2ade2b09764cbab0bf74b1884f9ec496b11ef5a6e0",
+      "git_blob_sha": "f92e22d6d40db806e11c8faba8691f180bbf029c"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/002_lessons_ota.txt",
+      "sha256": "05cff2822332c654fff2ec2978b94df26fff573a129399d622d8023154497942",
+      "git_blob_sha": "44c5819b125e87471279292eea818746d81d305d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/003_miller_layout_lessons.txt",
+      "sha256": "b131d6042adb1a217c08a58dba3c5e1e24e36cc70ee942c13c4b88151c7f7e3a",
+      "git_blob_sha": "332c823f62c429897440ad1c8298be37593fbb9b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/004_power_lessons.txt",
+      "sha256": "14f26f6571b26a2b3b2430b3ac89247dda82682717f5711609b69a09a66971f8",
+      "git_blob_sha": "b487091917bc0733cf8ab756b848fe696188086b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/005_power_layout_lessons.txt",
+      "sha256": "3df1884b7e8b635153e02c7eebddbf2213794eabe94da539cb580325aac683a5",
+      "git_blob_sha": "c44c57fc02990ea8d112fef28d5f9eceff75c792"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/006_DRC_WORKFLOW.txt",
+      "sha256": "d330ee780d658708b2bc04c7919df10c846a5beb14fc642ab07abd0ca10b41eb",
+      "git_blob_sha": "70abf041286165f1ca9e94575d852e83fd7a8ed2"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/007_PV_WORKFLOW.txt",
+      "sha256": "7da06a5f34d666b705c31a4a57e8996a8f67f9a4c70e9924e645fdb74b00b97b",
+      "git_blob_sha": "ea3ea4dc1e56d4cc6d1ecbf94b3f54d8a9046346"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/008_SST_DIFF_GROUPS_PEX_FIX_README.txt",
+      "sha256": "f66065f206eb5a7cd4192118eff81c04a8d1c50805ac2430497a78ec39999eeb",
+      "git_blob_sha": "b1f5aedb8b14a9d4f03ec15d81ca53b6f3757e76"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/009_README.txt",
+      "sha256": "2a4d1b28bc367508dbb5d0257ab8e8ef7390cfb81f3a86b718d683009ff9bc51",
+      "git_blob_sha": "91af164ed27544c3d274cd3fe7892d26c5e0034b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/010_README.txt",
+      "sha256": "4ad25b0d1429a9603d0cd48c46cd290c30a5df056dc63e6b7939893d9889ffe8",
+      "git_blob_sha": "d33316430dd685a61992b3a701062dc8894000c1"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/011_README.txt",
+      "sha256": "0633e37b859f96ea7cb41212a87b1f48f060211b052c3a853cae82d23a4c54b1",
+      "git_blob_sha": "f7257bf6089db457fecb3705575c675a6a3e076f"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/012_WORKFLOW.txt",
+      "sha256": "82e072ec3dbe60ecb939d73752817949e33ced5a2f51f2f202c38ba191c931bb",
+      "git_blob_sha": "359c8b87076d1465999357f5b87accffa6676254"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/013_PV_WORKFLOW.txt",
+      "sha256": "cda3f5a2d4e1ca34588b9c280822ff11fdf63fe64bf480fe38e76b1ea40a1adc",
+      "git_blob_sha": "a249fced202c6416d1283d8e4a3e16ae063e5979"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/014_tx_padring_handoff.json",
+      "sha256": "cbfb22234ff26898bc1e63907f82ec718afd7e0e26c97bf09fd3f6766a706f88",
+      "git_blob_sha": "840d85117d4b8d0397b5b7e6fdcb5d134a872a98"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/015_current_task_state.json",
+      "sha256": "cbfb22234ff26898bc1e63907f82ec718afd7e0e26c97bf09fd3f6766a706f88",
+      "git_blob_sha": "840d85117d4b8d0397b5b7e6fdcb5d134a872a98"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/016_tx_pad_assignment.csv",
+      "sha256": "b81e856ea625e52d6ad33d3188e1338aa85e95766ce5e1168c88f06acac3b474",
+      "git_blob_sha": "37aebed0e298df6e20ba8db9aeba748b618243c8"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/017_current_task_state.json",
+      "sha256": "36a6749330b4b2b6d7fc553e25a2dc70550a8e4492dc21601de93a4bc21a5b2c",
+      "git_blob_sha": "c37178a742a67b6422f5bad8e493ce10bdf95375"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/018_final_delivery_receipt.json",
+      "sha256": "ebdfe267d24b9dc70af2df361f5de0dfe9bd462bd00d0a301db3af1800906f05",
+      "git_blob_sha": "3f9a7d6e863e9d60fb7a3bb1e5fae056fd361b2f"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/019_RESULT_MPP.txt",
+      "sha256": "d342f0c244cdf47132347abe48190d7e9205c0adb26ed6a1729686eae0ab91ac",
+      "git_blob_sha": "e1cfe74e625b40b7f0409b3a02cb5ec2b11fb263"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/020_交付说明.txt",
+      "sha256": "e1b98dbb5df6c27457ecf2c790b351d123cbbc3afb35ec823377bd7db34af45b",
+      "git_blob_sha": "c936a9221cf4d08e220e64e51c42fc4bd96b7866"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/021_design_record.json",
+      "sha256": "e78e4548fe59a57644d001abd1fb09c4fe5da9f8026292b233497374bbd5620d",
+      "git_blob_sha": "25e1a328e981290da70ac18d894a318dae015def"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/022_netlist_validation.json",
+      "sha256": "1f0edccf3126bd9bf1fd5bf28b5aef3b2fd3cb0568e96dc35eb4bb437cf09bd4",
+      "git_blob_sha": "d2bef0e83d6240bf4c7c2a21579c096f8fafb5db"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/024_OTA_NOISE_CC_版图交付.txt",
+      "sha256": "54248927f8d4127baf0c0606baf71df823fc5dfbdefc0b482657e5ec573f92c2",
+      "git_blob_sha": "a6fec0ab0d063ede68e10e841eef23f5f179b5f0"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/026_miller3_delivery.txt",
+      "sha256": "1a90c0ae40fe7420c156aec3670646233b207b45874b648993b94b523d048c28",
+      "git_blob_sha": "ccb25a6718723cf2b759233b7c5912ca3045f4be"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/028_power2_static_report.txt",
+      "sha256": "b878ec88b368441bd957b4c13aa855509d2ae32fc3ba886a161ddfcf67d9adcf",
+      "git_blob_sha": "9cb928e83847e50709e495ccb3797a74c838df6f"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/031_power3_static_report.txt",
+      "sha256": "649b281cf434b1e4092586785fab356aa3f851413b0114c25f09fd430192769a",
+      "git_blob_sha": "a3d55b79a5ef4be0ee11c972884354d1421d3174"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/032_final_ota_validation.json",
+      "sha256": "97973882131d8ba2686ad077348ff4dfa487bfa5afd100e846cab865053e7b16",
+      "git_blob_sha": "6b8c0a7029750bc35ee2111b72f705a862ec55de"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/033_final_tspc_validation.json",
+      "sha256": "9f232f1dbe94cdb24a2447077c28dfd33811b142d820d190b87cdf256fe3ac88",
+      "git_blob_sha": "4899c2b307648385f478c1ca2eafd5543e3c429d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/036_final_compact_validation.json",
+      "sha256": "83a087c3f603cb3487a10c7f7939973aad9f3f595992ac626b3220a27750dbf1",
+      "git_blob_sha": "428918971890357d59528c7b66574ba440ee2cfe"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/038_FINAL_RVIA_VALIDATION.json",
+      "sha256": "21561d2253d40cb45fcd5a7f53b359f4fc1dbdee8f7acbb4dd708276f3e6afbb",
+      "git_blob_sha": "6a77c08d5a9571163a4e0da1fcb97cd415abced8"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/040_CLEANUP_RESULT.json",
+      "sha256": "72476557be573115b11af8d68f29c3de8744aea9f32155642b850a64ee5f4495",
+      "git_blob_sha": "922dfbf635240e53bf61cb1a83d5865250748d50"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/055_device_mapping.csv",
+      "sha256": "f4ee4c9c8d69a177232a185c5d78b3d2b6e5103e0dff726340b37f8d2651ccca",
+      "git_blob_sha": "e86c14fd55a8d787ad1980743c2f39808f7e78e6"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/061_交付说明.txt",
+      "sha256": "2ce3a34bcd4ef105aae76005d4da359957f369118611f5c61867aeae9a7e6aa3",
+      "git_blob_sha": "91e5e5892228caa7abe30e3d7eb225ce83475cb2"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/063_Y_resistor_segments.csv",
+      "sha256": "31ed566e34e591ecca56476457745b9009c596c6850157694a3e6e13585b82ff",
+      "git_blob_sha": "f8e553abadc7ecdefd70ac4894d32077952e6532"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/064_Y_to_each_drain_resistance.csv",
+      "sha256": "cd5d22caf61077c9e5923c082de9c0ac70c0bd51b36e089ed87d5590dabd9ab3",
+      "git_blob_sha": "8d30af995a8a18e396e54ab7a88ccb0bdb80aeb0"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/065_INVX256_lvt_Y寄生分析.txt",
+      "sha256": "2f09af36defb62b4e152bae485d499a6085fdb9b31974475748129076370fb44",
+      "git_blob_sha": "c8de705ff3c5fda05c62fc558efb0e0cb0f19084"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/066_layout_LVS_delivery.txt",
+      "sha256": "3dca73b3b5e0f99dacd1ba960f8511e12c3a37f64416513f55abcfe5973eefac",
+      "git_blob_sha": "08d1254be5c12bc37dd61072c71050920f3603b3"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/069_README_使用与验证.txt",
+      "sha256": "0e753a352c065a70c823511a3509e6253d6913a7946e96e34fcd5230b548fc6d",
+      "git_blob_sha": "cde34d117cb5fd1c7b546b33fa34dc3a6947af52"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/078_SST_DIFF_GROUPS_layout_LVS3_README.txt",
+      "sha256": "3f1d7f2048682cb53ad8fa63a8b3b6716be7df245eb72d05993a69b590a98562",
+      "git_blob_sha": "ae3a13d9ab06a2999ef142972e867161ed4e0ee7"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/083_SST_DIFF_GROUPS_LVS4_交付说明.txt",
+      "sha256": "9cf089c45e8b3d958ef7d1ed6034d4f951d0a652e5611d73ac5e62950a7fc160",
+      "git_blob_sha": "69f91b80beddcfe5a216134c50e29f5e43f53251"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/085_交付说明_20261125.txt",
+      "sha256": "861189ca5a3fc1e6ba2d6d4cd2b5f315fcd5f4318eef9614a0d867e296f4abe7",
+      "git_blob_sha": "842b3841c38fd21f4c5dbbada0a1fb6a3439d98a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/089_本轮修改说明.txt",
+      "sha256": "00af5a8fc557aad00a3b0c83e805a3cb54ed12e38bc1fc902ad05159ce782a33",
+      "git_blob_sha": "ca0d99acae0b0c172f5b95eeb34f903cebab1793"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/090_final_metrics.txt",
+      "sha256": "42f8bd0572fc4a94f37666eb513ac9837b4b7626c50947392d2085dc3b2a987b",
+      "git_blob_sha": "0bfcc3564850df23deead3bac6acfc8726caba33"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/091_all_64_slicers.csv",
+      "sha256": "243c9020b671e526b980e327bee9c442657e9516792728c552b135549f3e7433",
+      "git_blob_sha": "1ce94bd45dfc48ae91d997a9f2f720774956297e"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/093_delivery.html",
+      "sha256": "5c307b52ba12a11662456a277854bd49b1e1793f561380dbcde0be0fa4fdb878",
+      "git_blob_sha": "ce0aa97d15df830a5bf8aa58a7891fc1e57e722b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/094_delivery.html",
+      "sha256": "de2ea0bacb5bee002bb50ecdfef7eabd4b019a64ce3bbfc821855482da311260",
+      "git_blob_sha": "c942ceaac423b8e17ee3d39d05e5e6e9168ff3f8"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/095_report.html",
+      "sha256": "ffb9a620434a7cadaf407410b853c83e7952de97abe4aa489ec72385810bd9b2",
+      "git_blob_sha": "98b0de57cb9587456c222e3e96e3ca3a0ccb370d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/099_交付说明.txt",
+      "sha256": "0ae97b4cec52337a67d1bbeecf8bde3796f2b806d3b07f2ddc4c7279adf59e8a",
+      "git_blob_sha": "14dbef8f54c6d837505dc4bab9550b44ff56cc2c"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/105_交付说明.txt",
+      "sha256": "3b9742cc9f269c6b0cc9d11c64c10e6efe7e7b0c93d66276686b0456f699df51",
+      "git_blob_sha": "ad924f1cb1c6da4fea6044b58017e8f9f0410e2d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/107_计算说明.txt",
+      "sha256": "7918213483087411c034fccbc258884d4ecb3f19ef81bc6b4a35884ce709e856",
+      "git_blob_sha": "118198da9040ed7546a9c4ca403f4e09cb546c31"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/108_per_slicer.txt",
+      "sha256": "8805a3511c296e2ca6461e9f8daf3faa46e8e92c9a3340e6c46c2edb0dda6ee0",
+      "git_blob_sha": "e6de9dfe1080fcf5edcaf51f6412853d8ceacba0"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/113_feedback_comparison.json",
+      "sha256": "9ec4ac70d589fa6183c749cbe846cbf2bdd45bc8a9fd3e2036dbb3e756c71e44",
+      "git_blob_sha": "e32d38e6f94597e79425add352c66ee05f18175b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/117_交付说明.txt",
+      "sha256": "2ff2e12e26a3952e386e99dba7084fc37e6a1e2169d56c013bb4ffaf7a24927b",
+      "git_blob_sha": "c082118245bcf3e179e766d5557f381309adcd77"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/120_交付说明.txt",
+      "sha256": "bc4357dddc650ab307de3e3e45adf78277151b76b73781170210541da7d2f732",
+      "git_blob_sha": "bff419a00e620938b9ffb725ca6d4e3abb62bbd1"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/125_delivery_notes.txt",
+      "sha256": "1daa0323e60e47b6e25bce35e2ffc9ee648ef4d9ba14b5d269b9d91c3bc2a1bf",
+      "git_blob_sha": "bd93afc06889fafa8ad2f460f26ce6154d8ef928"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/138_delivery70.json",
+      "sha256": "3479028e2f813371ffe621201458b14f76a59f083fa9e05882abff4a0001ffe0",
+      "git_blob_sha": "f9f8122bbd0d3c305da10fcb726595fa11694807"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/144_delivery35.md",
+      "sha256": "8d509d2f30fd8cacbf6fccfd9f1b3776699f686ee7723f7d5ddeb75049060d1b",
+      "git_blob_sha": "ea16c7623319634689d8558d268b5eac404affac"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/145_ch32_counter_counter_validation.json",
+      "sha256": "a08b80560a23446787c6c4e089e47220ee0357bda291cde67a9854c3080adebb",
+      "git_blob_sha": "3b82dadf57bb76fb87a61e511e7b187a231e1093"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/146_ch32_compact_counter_validation.json",
+      "sha256": "87746d783516a3b662386e68490ffaa27e5b10e8e656c92750b6253186c52c4a",
+      "git_blob_sha": "04e5d73520518392ded91901821896b094566a95"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/147_ch32_compact_window_validation.json",
+      "sha256": "1fb49453da1645107346b3a1a69d91693a9a4ab9b263f2870a12c102473a60ce",
+      "git_blob_sha": "9042d1227432b3ae98c2a1954d28e1560cc1aed4"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/148_ch11_delays_svt_validation.json",
+      "sha256": "b8b4560d0a3317d4f8d81817cc92ec062ef0b2413b405a2af6d32f17c8805142",
+      "git_blob_sha": "f53fd70d156169f05b74ec4a33030d2e84bb6c58"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/149_ch11_delays_ulvt_validation.json",
+      "sha256": "4b06b70f93b10eaacf8e5cd3dc61291ae3488bdb452257749572bf07fba0acad",
+      "git_blob_sha": "0ee74ae1332853801ceb70049344fd0dea6710a3"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/150_wc71_delivered_clock_validation.json",
+      "sha256": "f8ad2dbb5fc10cacf0094c30debc2501cc077f371c7f30fb3126baa66d19101d",
+      "git_blob_sha": "3dea29a5a7f6bd5ac49b2b2a99be5fcc628ef21a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/151_wc71_delivered_window_validation.json",
+      "sha256": "c8872219cc546d4810f6e1abb35e8b62f49f4bdd2b5cbaeb9d3badfc32656eeb",
+      "git_blob_sha": "e3003ce6a65d319cd482de6c78cbdae4922cf140"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/152_final_audit35.json",
+      "sha256": "123fdd4e3d91e6ca96c219fadb18fc3ad60d6755a571060fc94a71024f2ce12e",
+      "git_blob_sha": "7a2efc444081e694684206f925ce2c50294e9020"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/153_cleanup_result28.json",
+      "sha256": "7b12d667c4d07576eb056e8ecc57d3e8092d7e2fed0f823670373f935d43091f",
+      "git_blob_sha": "c971e9aa6f5b0b7e29a13e4400e776443b4cba6d"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/154_parent_audit33.json",
+      "sha256": "4d468f995ceeb97fc5164ec697f8d5dafc46abb48b2b04b8492a003f2bf2b7eb",
+      "git_blob_sha": "499d6e26dc752d9c6daaf9be24aea448c254ef70"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/155_alias_equivalence04.json",
+      "sha256": "fd20b167dfc7da6e878d573e3e39c63a610ee2789f3f0c8ae0f3ff1ad4bbe13b",
+      "git_blob_sha": "1bd698368e3c3a50e571e266b8c6dd0457055849"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/156_geometry_equivalence07.json",
+      "sha256": "b36f7679db102f476fa2f3c32801ac5987065c213d5e07518871925abc4d0373",
+      "git_blob_sha": "360e496eb986ebdbb251422a45b491d2f78b262b"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/157_parent_geometry_equivalence11.json",
+      "sha256": "39c1f07a4e97ef5cc6508324bc5862127b4434b65034d30506fbc82b363bbe05",
+      "git_blob_sha": "2a041489c9fe93bc83eae64539a0cc3aad5db22c"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/158_dummy_audit29.json",
+      "sha256": "6771f94c46c7d26a8229a5065bf798c3b2f55b134a5baebbdb03f657ffe2130a",
+      "git_blob_sha": "0e1f7b511dcd1727abc64e778e228e54a41831b0"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/159_packing_search34.json",
+      "sha256": "4f957289434ccd42bf1444e4004b927b0377df87d5e90493017332d3e4c5080d",
+      "git_blob_sha": "64c09e4f76cfc4f2b3f1d07d7d4b72864adec250"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/180_交付说明.md",
+      "sha256": "a1dfe7f51f8a4fa38d576cb29ceb1bdb2489a54c981872f79d19c3f29bcfad4e",
+      "git_blob_sha": "9be3c71bf139b9d5596208ac287cf08c002b846a"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/186_delivery263.md",
+      "sha256": "9e800c2360080c8c05507a86304780147efe2aa30411e4861eb2ab8052106d79",
+      "git_blob_sha": "37e37c693a0641a4c11e61103cdc929fc4d2e443"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/189_audit255.json",
+      "sha256": "34eb54892c697c00c44e30c7dc18cc67082cba988c44afddc16ffce3790363b9",
+      "git_blob_sha": "30631370cd447968f0ad5c549c34ce138e5fe145"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/190_hierarchy262.txt",
+      "sha256": "ae1c93ce7c77f68ca869b35fa37bdfcf58cf0927e325d65d33dc51764e3bc724",
+      "git_blob_sha": "2d358ed4f702b03756d6ec5e8f47fb45d462d314"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/191_rc255_comparison.json",
+      "sha256": "fae6f6501483ff614c80cd9d4cd13f1bbccd01b5c39cbd122f574df328eccf4d",
+      "git_blob_sha": "65f8bd6143b1f702ffcb9788f81f2eb2aff11158"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/192_final263.json",
+      "sha256": "e824c76602c288889f923305c8b1040f6e9417ab8392ca5cb21f7cde94cde7c8",
+      "git_blob_sha": "f5672d8a1e714880a904a8a8e69ede9148688672"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/193_audit256.json",
+      "sha256": "0e94a5d87fcd5390f68eeba9b516001d2fbd4573cb4184282de354e1c390eb1b",
+      "git_blob_sha": "81b509b831809defd5b1b969392412a614648167"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/194_interface259.json",
+      "sha256": "5c12dcac9bc5679f039badc4b2a02137a1fb5546d7aa91d64b7b5c3d208fa7cd",
+      "git_blob_sha": "6a15954cca5688900999aeec0ad151ea8498b283"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/195_elaboration259.log",
+      "sha256": "3fa540e9506e3923520b93f463b502c750c4b0310ffae9a92990eb02f2ce5cb2",
+      "git_blob_sha": "50ad39dd250f3ad365c7bbcc378199a535db9fe5"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/196_cleanup262.txt",
+      "sha256": "43340fb777fc24c4d7373d37dbffaa9477f4540834bd25ce71913b983d48557e",
+      "git_blob_sha": "07f8f377bac7a122d89bce117a3d7e05c088bc09"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/199_delivery291.md",
+      "sha256": "fdfa324a5119ccf21f7c38dd1bc7b1e68a45c5148df3c1d6975b83bd0478d803",
+      "git_blob_sha": "2f65bdd65bb56efd934d9217ff58d3e52e729abb"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/200_audit287.json",
+      "sha256": "7abe3ad9e66ff603be5a9445f494de5028f193f737032d58ab6fc6db33ecdeb4",
+      "git_blob_sha": "32e1f5db17afcf072cc5feb645972d8b32f36547"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/201_audit287b.json",
+      "sha256": "c40458996ae3082a4771ac67523cc8a4bd9258fec73388f4eb086311fbe03c42",
+      "git_blob_sha": "ca17e78da052662196203ef576356620cbf4dd68"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/202_audit287c.json",
+      "sha256": "3e6e92ccbd7177ca8a616348f169ad0f84a29f74e16f8195dfc6b6ba6a716069",
+      "git_blob_sha": "9327b2bbee216bdc6a66e99f54ccc5b3b77c3593"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/203_hierarchy287.txt",
+      "sha256": "17df9ce11e2d168cb6bc2e7696893c1d077de38c35a03426c9eef38d5c8be91e",
+      "git_blob_sha": "4ac652eb111af4a4a71fe5b5fa72e5284c2860f9"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/204_rc285_comparison.json",
+      "sha256": "518fdc190ac8573115d28f396c98b8acb24a4adfd263c2dd64d565c78e9b9bd4",
+      "git_blob_sha": "f9bd48f52dae7ae4bd1d52a552f425cdb047a9ce"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/205_pv291.json",
+      "sha256": "14a0a4d49fde274e78f287f868a726d8a8ec8323836242b5ffdbbe72542d9956",
+      "git_blob_sha": "8adaf69fd037178f1dbd2ddedec43204b9ed2e7c"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/206_final291.json",
+      "sha256": "31ce07f548da5f89c502ec8f42a7ad4ac043ef29468610c7e6f75f426267bb78",
+      "git_blob_sha": "35d4a23cfec62ca62f87d52175c23535999c080f"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/207_audit286.json",
+      "sha256": "2f5c9af3500fe5d5707aad4dba22cff263d44b4da9118304223ebecb35afb178",
+      "git_blob_sha": "4e3fa215858e347478a73713e50c24247bcdc6ea"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/208_interface289.json",
+      "sha256": "b81dea8d0431b5547e11e87af884c74fa73d5531f647c3d2c28f06e287854b39",
+      "git_blob_sha": "3eaa4873f0689c8e5affadff4f57f1be85890566"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/209_elaboration289.log",
+      "sha256": "013db78d0a66833b61e6e86a27c0a6e2f75e3391fac72b14612f6b27243a0ee8",
+      "git_blob_sha": "91b1b49e9c0cfb8a783ba50ef14101d65e3b91f4"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/212_RESULT.txt",
+      "sha256": "cf2a87986550fed64244b03a86cac7ec814985d0716b61d7752b482a912d2964",
+      "git_blob_sha": "4ecaea6f218899a403f72d0875d1812bfc943929"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/216_RESULT.txt",
+      "sha256": "58ec49a7004e561ad009b323daf3921942153af7508ee7b111bb5fc33a9f2a05",
+      "git_blob_sha": "811710dc15f83fec229e5e43c5cd137a3e3cfbcb"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/217_repair_status.txt",
+      "sha256": "32880b926caeaab272e0ceb8743ef0b59246eec84cdf34f630ed390f8efd58eb",
+      "git_blob_sha": "8c695c5f7c724b203b80473881c1721066b06945"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/218_mc_source_fix.txt",
+      "sha256": "33f2a09e6c150c9b421391393125964b80a5cb879e2e1d7fd2a245c2be5807b4",
+      "git_blob_sha": "079c6915f25e3d4f284b20a134ea12ff8a45a670"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/219_validation_summary.json",
+      "sha256": "f2aa908237ca9015857226a02e42f51981d511b6c9f39d37287bd2bd848d782f",
+      "git_blob_sha": "b23650368d7db37eae36c4a837c4c42e50bca429"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/224_交付与寄生对比.txt",
+      "sha256": "a924fdc2ea4d173580e6d2561302c2a141cfb773279a803fca5d059b2b43b4df",
+      "git_blob_sha": "3a294ef2da8111d442204e2b57a7b580c73ab821"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/230_交付与四路寄生核对.txt",
+      "sha256": "2bf4bb84d593ac8293c617ee930cff1937432713716a15ab2bbe1043abc024ce",
+      "git_blob_sha": "ef22f5dcb9a3b706ea2923afa4e1147acfaf3830"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/235_RESULT.txt",
+      "sha256": "048baa86b3bf933f8a977be059a51095c2b81fb06f7b3c807a412b7a69f33412",
+      "git_blob_sha": "02e57be8f7ba3498fe3474a3883db1d6cfa36d30"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/241_fvf_delivery.json",
+      "sha256": "2c50e9dd215585e62f602951a9c65046c753ba04eec7fd3c2ffc80accbbbf43f",
+      "git_blob_sha": "a3a4afaacc7bf792d11273ff6d4ac278aa3f5b31"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/243_RESULT.txt",
+      "sha256": "50e34126578a25ba5682bdebd85b64e66bad03a8e9a81346c6afc61fab4bd98d",
+      "git_blob_sha": "c3dee32b2ba8d4057c00786db5fe9c553ff04d00"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/244_RESULT.json",
+      "sha256": "5ad4aea5e09659d20f2d88bed1d79e18a9422fb8260fd1e4d41b6508133269b8",
+      "git_blob_sha": "7766f17329f499533db2c4bf11889d8cff6383a8"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/247_RESULT.txt",
+      "sha256": "65c4780957b8d246abf6a513a1d94c0e5de086861ca748066c7484a41bb87e3b",
+      "git_blob_sha": "501b648c018a89dc66fe6233d0aec4c2ea515124"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/source-docs/248_RESULT.json",
+      "sha256": "037b34af721f2edf55a249023954b6595f7e3f15827382f0c9136fd0a06a67c7",
+      "git_blob_sha": "fb36d6acc196329a51bad9ccf416b8b77585d695"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/sync-log.jsonl",
+      "sha256": "71763100442b796d9750c15f71adcede7a48af5c47c20af0341a6b1ccd5680a6",
+      "git_blob_sha": "63e9813c0a1021f94d89ce21213a07ddb7a5c8ea"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/sync-state.json",
+      "sha256": "b3e5d184f7ab8494fefd146a24adc3433ab551bcfd624980c8401fb11b4b2077",
+      "git_blob_sha": "3776a0deb11a1107893077d8f29a7b43d4170da0"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/turn-index.md",
+      "sha256": "a06d26ada809c58c331ebb0c81926dfb836dac85c85dc91f40dfecf1c7bfe877",
+      "git_blob_sha": "4e97e0a5998c776ac528ae27cebb48fd62b4c745"
+    },
+    {
+      "path": "skills/layout/references/user-knowledge/user-rules.md",
+      "sha256": "904eb34286192b3a87426610be985599048a701e57d0be5a9ad08bdd2c278655",
+      "git_blob_sha": "9c111da1df26b9ef4c3f91a0091bf25929fe7496"
     }
   ],
   "excluded_attachments": [
     {
       "path": "references/user-knowledge/attachments/023_sym3.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/025_miller3.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/027_power2.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/029_codex-clipboard-808c0c3d-1b91-4bbe-be52-b0ab77842f21.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/030_power3.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/034_codex-clipboard-04837a95-d81c-4e1f-87d5-864b4df15ad4.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/035_codex-clipboard-295d4f90-28b9-4f51-a482-b5a007ba89b0.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/037_codex-clipboard-54307df9-5925-4a6f-b844-f5df11b07d58.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/039_codex-clipboard-d62f30d7-6bc3-4356-9dae-5b1b6839c92f.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/041_codex-clipboard-8bdf4224-6051-4f40-86cd-455d62215a62.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/042_codex-clipboard-ca412178-c597-4a7f-88af-9190cf071a8c.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/043_codex-clipboard-0da8738c-f068-48d5-a511-eede5392fd3c.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/044_codex-clipboard-4291174c-b9da-4b04-8bd0-2ad63d2a2f9c.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/045_codex-clipboard-9144a7bd-bf64-4e94-b03f-ee4cb71cba5f.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/046_codex-clipboard-c081b707-bcb5-4bf3-a4d0-2a77ab46e70d.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/047_codex-clipboard-d01726cf-b3e3-4e34-ba8d-8393fa66a711.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/048_tx_padring_frame_preview.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/049_tx_padring_pinmap.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/050_codex-clipboard-ce64010c-f0b2-4528-b274-1c00a13044b1.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/051_codex-clipboard-e3ee939d-202b-43f5-9bd8-fa1cc34b317d.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/052_存储器接口ISSCC2022_Session_28_Slide.pdf",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/053_SST_GROUP_geometry.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/054_SST_GROUP_geometry_detail.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/056_codex-clipboard-b024b06b-60f0-40b7-a27c-977c23a9ba22.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/057_codex-clipboard-6f4dd0ec-771a-4f55-93a8-76dbd664ed67.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/058_SST_DIFF_geometry.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/059_SST_DIFF_dummy_interface.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/060_SST_DIFF_preview.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/062_SST_ROUTED_final_compact_review.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/067_SST_DIFF_GROUPS_layout_LVS_review.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/070_layout_LVS2_stage14_review.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/072_codex-clipboard-37a255db-738f-46b4-b113-00a31c986bc2.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/073_SST_DIFF_GROUPS_symbol.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/074_codex-clipboard-b419e7c7-83f4-46c1-b283-b6d484e0ac6b.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/075_codex-clipboard-d132b528-44a6-4bcf-a576-44410a6a5f9e.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/076_codex-clipboard-411a5305-dc9f-4897-b2f8-ad16fb1adaf0.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/077_codex-clipboard-b3854be2-1866-4712-9f68-00dabafb6022.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/079_codex-clipboard-acfeed7e-5203-4bb9-9765-61bfb58af7e5.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/080_codex-clipboard-b1e66a47-9062-497f-9b6a-1639191cd4c3.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/081_codex-clipboard-3e5d7081-171b-47fd-91d0-d79c5159794e.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/082_codex-clipboard-7709ad86-27d4-45cb-ba57-e4319eb367cc.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/084_codex-clipboard-b0c91a97-14e6-4999-aa1b-c5fc57a7b573.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/086_native_overview.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/087_codex-clipboard-f2fda1f6-6ce4-467b-bf85-30b69bec0675.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/088_native_overview.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/092_codex-clipboard-74619609-e94d-4c43-8ba6-5d434ff34ec0.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/096_codex-clipboard-b562ddf9-af26-4860-9428-bc5e5d4d076c.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/097_codex-clipboard-68d0dc97-1499-4449-b52d-38aae05bfeff.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/098_codex-clipboard-9ce5b865-0ae9-4290-8054-969c25488577.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/100_codex-clipboard-c4175ebe-8a5c-410f-b83a-5f35fcbb06a6.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/101_codex-clipboard-68c1033d-6495-4220-be8c-2bea843dccd2.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/102_codex-clipboard-f01e03e2-755e-41d8-beb3-702e841ee688.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/103_codex-clipboard-af5d8e91-2668-4cae-8c07-5b85da1163af.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/104_drv_signal_details.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/106_codex-clipboard-ff5d03ca-fd81-4bcb-b645-c93588234b75.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/109_codex-clipboard-8b25cf61-4b6f-415a-94d7-ae6cbb6ba562.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/110_codex-clipboard-371d9e0d-97cf-41bf-8b36-143c79b65d7a.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/111_layout_preview.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/112_layout_preview.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/114_codex-clipboard-e7424010-3d33-4af1-b3ab-96a02b499ef5.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/115_codex-clipboard-fbbf980a-1e74-4f4d-b5f8-9a8789153056.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/116_placement.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/118_codex-clipboard-77028bd9-5cc1-4c55-940f-725f563ff9f8.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/119_codex-clipboard-d5b6ea28-3c41-4d73-8edd-2ab970c79ea0.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/121_codex-clipboard-f876b422-2dea-4cc0-9c39-af966b47e6fd.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/122_codex-clipboard-cf9b64b1-e80b-4913-9117-91a5cbe4f7bb.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/123_area_review.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/124_draft_floorplan.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/126_replica_line2_layout.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/127_codex-clipboard-6898a6e0-9174-4e53-a3d6-347f0bbb68db.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/128_codex-clipboard-5f469954-b1a9-413b-8986-3a69e2c4d0ef.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/129_codex-clipboard-6c3f9d9a-e517-4eb2-8efa-820d4fc53fd1.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/130_codex-clipboard-21deaee0-cb2c-4714-a84f-d1ac51e659af.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/131_codex-clipboard-e0b0ea1d-b06e-41e2-8f43-73910a15ea7f.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/132_right_edge.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/133_layout_review.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/134_codex-clipboard-7c914edf-fd02-45d3-8e1e-c70eacc62043.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/135_codex-clipboard-8b00a77a-8476-49ed-9633-0c6deb7cd984.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/136_backmonitor_clk_sample_delivered70.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/137_testwindow_switch_delivered70.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/139_codex-clipboard-d58704b7-3ca9-426d-88fe-2e02dab899fa.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/140_two_dummy_abutment.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/141_packing16.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/142_remaining_pins.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/143_codex-clipboard-f88ed3d2-1623-49ab-9381-4124ad425f4f.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/160_cmp10.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/161_dff_edge.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/162_access_regions.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/163_layout_review.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/164_codex-clipboard-656e8db1-c665-464e-a8d0-e60b5418bb11.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/165_top70_floorplan.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/166_layout.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/167_vt86.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/168_detail98.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/169_layout.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/170_final107_layout.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/171_final107_comparator_path.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/172_compact110_counter_layout.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/173_compact110_SAR_ADC4b_ch1_5b_400M.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/174_top124_floorplan.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/175_top5b131_m12_floorplan.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/176_top166_conflict.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/177_progress210_m12_layout.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/178_codex-clipboard-f3b88493-5f92-4e3d-af3c-54a62be39ce9.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/179_codex-clipboard-55c9b0c9-e43d-4f76-9b52-21e301e4bc82.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/181_codex-clipboard-867a89a8-e898-4f4e-9103-a8c19feb07ee.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/182_codex-clipboard-1819974a-c5d7-431f-959a-83beceb843c7.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/183_codex-clipboard-5e2c7878-43db-4148-ac03-6134cecf794f.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/184_cmp252.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/185_top252.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/187_routes280.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/188_codex-clipboard-370be684-779c-41f8-90cd-e7be3b3b9f3b.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/197_routes287.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/198_cmp284.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/210_codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/211_codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/214_codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/215_codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
     },
     {
       "path": "references/user-knowledge/attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png",
-      "reason": "Binary attachment: retained locally, not reviewed for upload"
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/225_codex-clipboard-eb60a7cd-9cd4-4f74-8d07-39f16980094b.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/226_codex-clipboard-63ee7047-24db-47a4-82f0-3693bbc7adc7.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/227_counter_access.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/228_layout_core.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/229_layout_balanced.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/231_codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/232_codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/233_compact_overview.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/234_layout2_lvs.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/236_codex-clipboard-f7ff73fa-eab4-428c-b032-bb6b290c8c1c.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/237_codex-clipboard-56e52e56-7c1a-48c5-9da5-ddd2ffd258a2.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/238_codex-clipboard-ef62d1cc-dc4b-436a-89e3-e6d94fcf69b5.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/239_fvf23_layout.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/240_fvf25_layout.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/242_layout_preview.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/245_layout_preview.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/246_layout_preview.png",
+      "reason": "Binary/non-text attachment retained locally"
     }
   ],
-  "redactions": {
-    "private_key": 0,
-    "github_token": 0,
-    "api_key": 0,
-    "aws_key": 0,
-    "credential_url": 0,
-    "credential_assignment": 0,
-    "ssh_password_arg": 0
+  "redactions": {},
+  "conflicts": [],
+  "remote_only_preserved": [],
+  "source_missing_retained": [],
+  "validation": {
+    "json_jsonl": "PASS",
+    "secret_scan": "PASS",
+    "relative_links_checked": 539,
+    "documented_unavailable_links": [
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/023_sym3.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/025_miller3.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/027_power2.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/029_codex-clipboard-808c0c3d-1b91-4bbe-be52-b0ab77842f21.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/030_power3.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/034_codex-clipboard-04837a95-d81c-4e1f-87d5-864b4df15ad4.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/035_codex-clipboard-295d4f90-28b9-4f51-a482-b5a007ba89b0.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/037_codex-clipboard-54307df9-5925-4a6f-b844-f5df11b07d58.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/039_codex-clipboard-d62f30d7-6bc3-4356-9dae-5b1b6839c92f.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/041_codex-clipboard-8bdf4224-6051-4f40-86cd-455d62215a62.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/042_codex-clipboard-ca412178-c597-4a7f-88af-9190cf071a8c.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/043_codex-clipboard-0da8738c-f068-48d5-a511-eede5392fd3c.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/044_codex-clipboard-4291174c-b9da-4b04-8bd0-2ad63d2a2f9c.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/045_codex-clipboard-9144a7bd-bf64-4e94-b03f-ee4cb71cba5f.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/046_codex-clipboard-c081b707-bcb5-4bf3-a4d0-2a77ab46e70d.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/047_codex-clipboard-d01726cf-b3e3-4e34-ba8d-8393fa66a711.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/048_tx_padring_frame_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/049_tx_padring_pinmap.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/050_codex-clipboard-ce64010c-f0b2-4528-b274-1c00a13044b1.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/051_codex-clipboard-e3ee939d-202b-43f5-9bd8-fa1cc34b317d.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/052_存储器接口ISSCC2022_Session_28_Slide.pdf",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/053_SST_GROUP_geometry.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/054_SST_GROUP_geometry_detail.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/056_codex-clipboard-b024b06b-60f0-40b7-a27c-977c23a9ba22.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/057_codex-clipboard-6f4dd0ec-771a-4f55-93a8-76dbd664ed67.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/058_SST_DIFF_geometry.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/059_SST_DIFF_dummy_interface.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/060_SST_DIFF_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/062_SST_ROUTED_final_compact_review.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/067_SST_DIFF_GROUPS_layout_LVS_review.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/070_layout_LVS2_stage14_review.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/072_codex-clipboard-37a255db-738f-46b4-b113-00a31c986bc2.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/073_SST_DIFF_GROUPS_symbol.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/074_codex-clipboard-b419e7c7-83f4-46c1-b283-b6d484e0ac6b.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/075_codex-clipboard-d132b528-44a6-4bcf-a576-44410a6a5f9e.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/076_codex-clipboard-411a5305-dc9f-4897-b2f8-ad16fb1adaf0.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/077_codex-clipboard-b3854be2-1866-4712-9f68-00dabafb6022.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/079_codex-clipboard-acfeed7e-5203-4bb9-9765-61bfb58af7e5.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/080_codex-clipboard-b1e66a47-9062-497f-9b6a-1639191cd4c3.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/081_codex-clipboard-3e5d7081-171b-47fd-91d0-d79c5159794e.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/082_codex-clipboard-7709ad86-27d4-45cb-ba57-e4319eb367cc.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/084_codex-clipboard-b0c91a97-14e6-4999-aa1b-c5fc57a7b573.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/086_native_overview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/087_codex-clipboard-f2fda1f6-6ce4-467b-bf85-30b69bec0675.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/088_native_overview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/092_codex-clipboard-74619609-e94d-4c43-8ba6-5d434ff34ec0.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/096_codex-clipboard-b562ddf9-af26-4860-9428-bc5e5d4d076c.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/097_codex-clipboard-68d0dc97-1499-4449-b52d-38aae05bfeff.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/098_codex-clipboard-9ce5b865-0ae9-4290-8054-969c25488577.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/100_codex-clipboard-c4175ebe-8a5c-410f-b83a-5f35fcbb06a6.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/101_codex-clipboard-68c1033d-6495-4220-be8c-2bea843dccd2.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/102_codex-clipboard-f01e03e2-755e-41d8-beb3-702e841ee688.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/103_codex-clipboard-af5d8e91-2668-4cae-8c07-5b85da1163af.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/104_drv_signal_details.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/106_codex-clipboard-ff5d03ca-fd81-4bcb-b645-c93588234b75.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/109_codex-clipboard-8b25cf61-4b6f-415a-94d7-ae6cbb6ba562.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/110_codex-clipboard-371d9e0d-97cf-41bf-8b36-143c79b65d7a.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/111_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/112_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/114_codex-clipboard-e7424010-3d33-4af1-b3ab-96a02b499ef5.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/115_codex-clipboard-fbbf980a-1e74-4f4d-b5f8-9a8789153056.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/116_placement.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/118_codex-clipboard-77028bd9-5cc1-4c55-940f-725f563ff9f8.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/119_codex-clipboard-d5b6ea28-3c41-4d73-8edd-2ab970c79ea0.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/121_codex-clipboard-f876b422-2dea-4cc0-9c39-af966b47e6fd.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/122_codex-clipboard-cf9b64b1-e80b-4913-9117-91a5cbe4f7bb.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/123_area_review.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/124_draft_floorplan.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/126_replica_line2_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/127_codex-clipboard-6898a6e0-9174-4e53-a3d6-347f0bbb68db.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/128_codex-clipboard-5f469954-b1a9-413b-8986-3a69e2c4d0ef.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/129_codex-clipboard-6c3f9d9a-e517-4eb2-8efa-820d4fc53fd1.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/130_codex-clipboard-21deaee0-cb2c-4714-a84f-d1ac51e659af.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/131_codex-clipboard-e0b0ea1d-b06e-41e2-8f43-73910a15ea7f.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/132_right_edge.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/133_layout_review.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/134_codex-clipboard-7c914edf-fd02-45d3-8e1e-c70eacc62043.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/135_codex-clipboard-8b00a77a-8476-49ed-9633-0c6deb7cd984.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/136_backmonitor_clk_sample_delivered70.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/137_testwindow_switch_delivered70.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/139_codex-clipboard-d58704b7-3ca9-426d-88fe-2e02dab899fa.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/140_two_dummy_abutment.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/141_packing16.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/142_remaining_pins.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/143_codex-clipboard-f88ed3d2-1623-49ab-9381-4124ad425f4f.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/160_cmp10.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/161_dff_edge.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/162_access_regions.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/163_layout_review.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/164_codex-clipboard-656e8db1-c665-464e-a8d0-e60b5418bb11.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/165_top70_floorplan.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/166_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/167_vt86.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/168_detail98.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/169_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/170_final107_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/171_final107_comparator_path.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/172_compact110_counter_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/173_compact110_SAR_ADC4b_ch1_5b_400M.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/174_top124_floorplan.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/175_top5b131_m12_floorplan.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/176_top166_conflict.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/177_progress210_m12_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/178_codex-clipboard-f3b88493-5f92-4e3d-af3c-54a62be39ce9.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/179_codex-clipboard-55c9b0c9-e43d-4f76-9b52-21e301e4bc82.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/181_codex-clipboard-867a89a8-e898-4f4e-9103-a8c19feb07ee.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/182_codex-clipboard-1819974a-c5d7-431f-959a-83beceb843c7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/183_codex-clipboard-5e2c7878-43db-4148-ac03-6134cecf794f.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/184_cmp252.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/185_top252.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/187_routes280.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/188_codex-clipboard-370be684-779c-41f8-90cd-e7be3b3b9f3b.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/197_routes287.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/198_cmp284.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/210_codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/211_codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/214_codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/215_codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/225_codex-clipboard-eb60a7cd-9cd4-4f74-8d07-39f16980094b.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/226_codex-clipboard-63ee7047-24db-47a4-82f0-3693bbc7adc7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/227_counter_access.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/228_layout_core.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/229_layout_balanced.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/231_codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/232_codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/233_compact_overview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/234_layout2_lvs.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/236_codex-clipboard-f7ff73fa-eab4-428c-b032-bb6b290c8c1c.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/237_codex-clipboard-56e52e56-7c1a-48c5-9da5-ddd2ffd258a2.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/238_codex-clipboard-ef62d1cc-dc4b-436a-89e3-e6d94fcf69b5.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/239_fvf23_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/240_fvf25_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/242_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/245_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
+        "target": "attachments/246_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/165_top70_floorplan.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/168_detail98.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/167_vt86.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/170_final107_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/171_final107_comparator_path.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/172_compact110_counter_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/175_top5b131_m12_floorplan.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/174_top124_floorplan.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/176_top166_conflict.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/177_progress210_m12_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/178_codex-clipboard-f3b88493-5f92-4e3d-af3c-54a62be39ce9.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/179_codex-clipboard-55c9b0c9-e43d-4f76-9b52-21e301e4bc82.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/181_codex-clipboard-867a89a8-e898-4f4e-9103-a8c19feb07ee.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/182_codex-clipboard-1819974a-c5d7-431f-959a-83beceb843c7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/183_codex-clipboard-5e2c7878-43db-4148-ac03-6134cecf794f.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/184_cmp252.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/185_top252.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/187_routes280.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/197_routes287.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/198_cmp284.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/225_codex-clipboard-eb60a7cd-9cd4-4f74-8d07-39f16980094b.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/226_codex-clipboard-63ee7047-24db-47a4-82f0-3693bbc7adc7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/238_codex-clipboard-ef62d1cc-dc4b-436a-89e3-e6d94fcf69b5.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/239_fvf23_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/240_fvf25_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/163_layout_review.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/162_access_regions.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/161_dff_edge.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/164_codex-clipboard-656e8db1-c665-464e-a8d0-e60b5418bb11.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/166_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/169_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/188_codex-clipboard-370be684-779c-41f8-90cd-e7be3b3b9f3b.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/210_codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/211_codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/214_codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/215_codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/228_layout_core.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/229_layout_balanced.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/231_codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/232_codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/233_compact_overview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/234_layout2_lvs.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/236_codex-clipboard-f7ff73fa-eab4-428c-b032-bb6b290c8c1c.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/237_codex-clipboard-56e52e56-7c1a-48c5-9da5-ddd2ffd258a2.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/242_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/245_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/design-ledger.md",
+        "target": "attachments/246_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/INDEX.md",
+        "target": "attachments/240_fvf25_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/INDEX.md",
+        "target": "attachments/246_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/INDEX.md",
+        "target": "attachments/234_layout2_lvs.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/INDEX.md",
+        "target": "attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/INDEX.md",
+        "target": "attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/INDEX.md",
+        "target": "attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/source-docs/199_delivery291.md",
+        "target": "../attachments/197_routes287.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/177_progress210_m12_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/187_routes280.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/197_routes287.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/238_codex-clipboard-ef62d1cc-dc4b-436a-89e3-e6d94fcf69b5.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/240_fvf25_layout.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/210_codex-clipboard-3895844e-2ca1-41a2-b07e-be9594165a65.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/211_codex-clipboard-e21f6326-fc95-4c20-906a-5ccdd5e184a4.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/213_codex-clipboard-ae0170b6-7d43-49ec-a919-2b44db42d016.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/214_codex-clipboard-dd301871-ba2a-4332-85bf-3e4d0af8e2fe.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/215_codex-clipboard-756c1032-cf18-4d3f-b7cc-b4caedf816b4.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/220_codex-clipboard-2a66ff0f-84f8-499a-9a59-494c852cf8f6.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/221_codex-clipboard-59420cd3-62a7-42f8-b74f-08d49d08b547.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/228_layout_core.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/229_layout_balanced.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/231_codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/232_codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/234_layout2_lvs.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/236_codex-clipboard-f7ff73fa-eab4-428c-b032-bb6b290c8c1c.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/237_codex-clipboard-56e52e56-7c1a-48c5-9da5-ddd2ffd258a2.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/242_layout_preview.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/turn-index.md",
+        "target": "attachments/246_layout_preview.png",
+        "reason": "excluded_attachment"
+      }
+    ]
   },
-  "scope": "Existing skill snapshot; not live chat sync; binary attachments excluded; automatic scan is not a guarantee of zero sensitive data"
+  "scope": "Successful local text snapshot; public repository; external contributions retained; no deletion or force push"
 }

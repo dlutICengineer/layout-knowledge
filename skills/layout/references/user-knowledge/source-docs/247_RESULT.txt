@@ -1,0 +1,18 @@
+USB_TX_HW / TX_FFE_PRE_DRV_SST
+正式视图：schematic、symbol、layout_LVS、calibre。
+拼接来源：bk0923/layout2_lvs -> PRE_DRV/layout_OPT_DRV -> SST_DIFF_GROUPS/layout_TX_CHAIN。
+原来的 bk0923/layout、PRE_DRV/layout_OPT_DRV、SST_DIFF_GROUPS/layout_LVS7 未修改。新 DRV 依赖视图仅补齐当前原理图 U_PLUS/C0、U_MINUS/C0：70 指，指长 1 um，上下镜像接入。
+单元总外框（含边界及 M9 输出伸出）116.240 x 61.250 um，面积 7119.700 um^2。外框仍偏长方形（约 1.90:1），方形目标尚未充分满足。
+采用短线串接以控制弱输出节点寄生：FFE->PRE 新增连接长 1.415~3.160 um。信号新连线 M4/M5，电源 M6 横、M7 竖，P+/P- 保留右侧 M9。全部新金属层间落点至少 2 独立 cut。
+保留原生 3 块层级；SST 原生 598 实例加 2 个原理图已有电容。未生成公共 VIA 辅助 cell。
+最终公开视图重新导出验证：DRC 几何错误 0；2 条工艺全局提醒；LVS CORRECT；公开版/验证版所有 GDS 图形层 XOR=0。Calibre 导入 0 warning / 0 error。
+PRE->DRV 每编号 SD_OUT / SDB_OUT 的静态等效寄生 R（欧）和 Cg+CC（fF）：
+0: R 155.474 / 155.562，差 0.056%（局部加宽前 11.704%）；C 21.631 / 24.020，差 10.467%。
+1: R 64.140 / 63.168，差 1.526%（局部加宽前 4.969%）；C 21.113 / 21.611，差 2.334%。
+2: R 139.646 / 139.794，差 0.106%（局部加宽前 1.810%）；C 23.250 / 23.249，差 0.008%。
+3: R 117.562 / 117.477，差 0.072%（局部加宽前 14.971%）；C 24.159 / 24.319，差 0.659%。
+R 使用同一静态网络折算：驱动端全部 drain 等势，接收端全部 gate 等势。包含端点接入/栅电阻，但不包含 MOS 导通电阻；不是瞬态延时。C 为其他节点固定时的 Cg+CC，不等于任意开关状态的有效电容。
+第 1 路原图末级 INVX128，其余为 INVX64，且各 FFE 路负载不同；未改变参数，不能声称四路完整电路 R/C 完全一致。第 0 路的成对 C 仍有约 10% 差异。
+xRC 原流程有 45 条 deck/映射/密度等提示（0 error），其中密度窗口缺失时采用名义金属厚度；Calibre 视图导入的 0 warning 不代表 xRC 日志没有提示。未改系统、PDK 或全局 Calibre 设置；未做瞬态后仿真、PVT、Monte Carlo 或 fill 后签核。
+所有服务器写入均在 /home/hyjiang；未删除任何文件、旧视图或其他电路。
+验证目录：ffe_chain_20261130/chain6_pv；公开复核：ffe_chain_20261130/delivery_chain_pv。

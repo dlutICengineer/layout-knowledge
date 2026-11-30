@@ -1,0 +1,166 @@
+{
+  "cell_view": "SAR_4bit_2G_1p9m_hyj/FVF_BUFFER/layout_LVS",
+  "size_um": [
+    34.3,
+    13.25
+  ],
+  "area_um2": 454.475,
+  "lvs": "CORRECT",
+  "geometric_drc": 0,
+  "erc": 0,
+  "drc_global_notices": [
+    {
+      "rule": "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1",
+      "count": 1
+    },
+    {
+      "rule": "DIODMY_L:WARNING",
+      "count": 1
+    }
+  ],
+  "physical_verification_run": "fvf25_fvf",
+  "final_native_snapshot": "fvf26",
+  "metadata_only_final_update_geometry_identical": true,
+  "pex_or_postlayout_simulation": "not_run",
+  "audit": {
+    "view": [
+      "SAR_4bit_2G_1p9m_hyj",
+      "FVF_BUFFER",
+      "layout_LVS"
+    ],
+    "bbox": [
+      [
+        -17.15,
+        -5.65
+      ],
+      [
+        17.15,
+        7.6
+      ]
+    ],
+    "top_counts": [
+      13,
+      4616,
+      1033
+    ],
+    "metal_via_arrays": 607,
+    "single_cut_metal_vias": [],
+    "signal_routes_above_M5": [],
+    "mirror": [
+      {
+        "nets": [
+          "VINP",
+          "VINN"
+        ],
+        "metal_mirror_area_error_um2": {
+          "M1": 0.0,
+          "M2": 0.0,
+          "M3": 0.0
+        },
+        "via_mirror_equal": true
+      },
+      {
+        "nets": [
+          "VOSP",
+          "VOSN"
+        ],
+        "metal_mirror_area_error_um2": {
+          "M1": 0.0,
+          "M2": 0.0,
+          "M3": 0.0
+        },
+        "via_mirror_equal": true
+      },
+      {
+        "nets": [
+          "VOUTP",
+          "VOUTN"
+        ],
+        "metal_mirror_area_error_um2": {
+          "M1": 0.0,
+          "M2": 0.0,
+          "M5": 0.0,
+          "M4": 0.0,
+          "M3": 0.0
+        },
+        "via_mirror_equal": true
+      },
+      {
+        "nets": [
+          "net102",
+          "D"
+        ],
+        "metal_mirror_area_error_um2": {
+          "M1": 0.0,
+          "M2": 0.0,
+          "M3": 0.0
+        },
+        "via_mirror_equal": true
+      }
+    ],
+    "dummy": [
+      {
+        "devices": [
+          "M12",
+          "M14"
+        ],
+        "shared_dummy_columns": 2
+      },
+      {
+        "devices": [
+          "M11",
+          "M15"
+        ],
+        "shared_dummy_columns": 2
+      }
+    ],
+    "guard_clearance": [
+      {
+        "guard_net": "VOUTN",
+        "net_from_rod_master": true,
+        "min_foreign_M1_spacing_um": 0.155
+      },
+      {
+        "guard_net": "VOUTP",
+        "net_from_rod_master": true,
+        "min_foreign_M1_spacing_um": 0.155
+      },
+      {
+        "guard_net": "VDD",
+        "net_from_rod_master": false,
+        "min_foreign_M1_spacing_um": 0.195
+      },
+      {
+        "guard_net": "GND",
+        "net_from_rod_master": false,
+        "min_foreign_M1_spacing_um": 0.345
+      }
+    ]
+  },
+  "integrity": {
+    "original_file_hash_matches": {
+      "data.dm": true,
+      "schematic/sch.oa": true,
+      "schematic/master.tag": true,
+      "schematic/thumbnail_128x128.png": true,
+      "schematic/data.dm": true,
+      "layout/layout.oa": true,
+      "layout/master.tag": true,
+      "layout/thumbnail_128x128.png": true,
+      "layout/data.dm": true,
+      "symbol/master.tag": true,
+      "symbol/thumbnail_128x128.png": true,
+      "symbol/symbol.oa": true
+    },
+    "changed_original_files": [],
+    "final_layout_sha256": "1bdf4d5716356736e88b42c05b9829358aa7afaf4b952b952b710acf57a586dd",
+    "backup": "/home/hyjiang/compact_digital_20261125/sar4b2g_work/fvf_20261130/final26.tar.gz",
+    "views": [
+      "layout",
+      "layout_LVS",
+      "schematic",
+      "symbol"
+    ]
+  },
+  "preview": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\compact_work\\sar4b2g_work\\fvf25_layout.png"
+}

@@ -1,0 +1,15 @@
+USB_TX_HW / 4_tap_FIR_quater_rate_lvt_w_cp_bk0923
+正式版图：layout2_lvs；对应提参：calibre2_lvs。原 layout 已保留。
+当前面积 576.906 um^2（57.375 x 10.055 um），相对上一版 736.337 um^2 减少 21.65%。未达到再减 75%。
+137 处实际两列 dummy 拼接；21 条共享 ROD multipart guard；到无关 M1 间距至少 0.15 um。
+DRC 几何错误 0，仅 2 条工艺全局提醒；LVS CORRECT；提参导入 0 warning / 0 error。
+原生层级：顶层 97 实例；4_tap_FFE_FIR 55 实例；QEC 6 实例。未增加 VIA 辅助 cell。
+输出 SD<0..3> 的等效寄生 R / Cg+CC（同一种静态折算方法）：
+SD<0>: R 68.69 -> 59.28 ohm; C 2.902 -> 2.520 fF
+SD<1>: R 68.48 -> 55.71 ohm; C 2.972 -> 1.833 fF
+SD<2>: R 67.65 -> 44.16 ohm; C 3.076 -> 1.020 fF
+SD<3>: R 66.22 -> 32.06 ohm; C 2.981 -> 0.715 fF
+局部 16 组四路连接采用同一模板镜像；并不代表所有端到端路径的寄生完全相同。
+INPUT 及部分时钟分配节点 R/C 比上一版上升；完整对比见 RESULT.json，后续拼接仍需结合接口优化。
+所有改写位于 /home/hyjiang；没有删除其他电路/文件，没有修改系统或 PDK 设置，没有运行瞬态后仿真。
+备份：ffe_chain_20261130/delivery_bk0923/before_install.tar.gz；验证：ffe_chain_20261130/native4_pv。

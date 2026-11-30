@@ -1,0 +1,299 @@
+{
+  "public_cell": "USB_TX_HW/TX_FFE_PRE_DRV_SST",
+  "views": [
+    "schematic",
+    "symbol",
+    "layout_LVS",
+    "calibre"
+  ],
+  "dependency": "USB_TX_HW/SST_DIFF_GROUPS/layout_TX_CHAIN",
+  "area": {
+    "all_layers_xor_um2": {
+      "3/0": 0,
+      "6/0": 0,
+      "6/7": 0,
+      "12/0": 0,
+      "13/0": 0,
+      "17/0": 0,
+      "17/7": 0,
+      "25/0": 0,
+      "26/0": 0,
+      "29/0": 0,
+      "30/0": 0,
+      "31/0": 0,
+      "32/0": 0,
+      "33/0": 0,
+      "34/0": 0,
+      "35/0": 0,
+      "36/0": 0,
+      "37/0": 0,
+      "38/40": 0,
+      "39/60": 0,
+      "51/0": 0,
+      "52/0": 0,
+      "53/0": 0,
+      "54/0": 0,
+      "55/0": 0,
+      "56/0": 0,
+      "57/40": 0,
+      "58/60": 0,
+      "75/0": 0,
+      "115/1": 0,
+      "117/2": 0,
+      "131/0": 0,
+      "132/0": 0,
+      "133/0": 0,
+      "134/0": 0,
+      "135/0": 0,
+      "136/0": 0,
+      "137/0": 0,
+      "139/0": 0,
+      "150/1": 0,
+      "150/2": 0,
+      "150/3": 0,
+      "150/4": 0,
+      "150/5": 0,
+      "150/6": 0,
+      "150/7": 0,
+      "151/0": 0,
+      "152/0": 0,
+      "155/1": 0,
+      "155/2": 0,
+      "155/3": 0,
+      "155/4": 0,
+      "155/5": 0,
+      "155/6": 0,
+      "155/7": 0,
+      "155/27": 0,
+      "155/100": 0,
+      "205/6": 0
+    },
+    "physical_bbox": [
+      0.0,
+      -30.5,
+      116.24000000000001,
+      30.5
+    ],
+    "area_um2": 7119.700000000001,
+    "cell_bbox": [
+      0.0,
+      -30.625,
+      116.24000000000001,
+      30.625
+    ],
+    "area_basis": "cell bounding box including boundary/marker extents and M9 outputs"
+  },
+  "validation": {
+    "DRC_geometric_errors": 0,
+    "DRC_global_reminders": [
+      "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1",
+      "DIODMY_L:WARNING"
+    ],
+    "LVS": "CORRECT",
+    "calibre_import_warnings": 0,
+    "calibre_import_errors": 0,
+    "transient_simulation": "not run"
+  },
+  "pairs": [
+    {
+      "phase": 0,
+      "R_SD_ohm": 155.47445318920967,
+      "R_SDB_ohm": 155.56177583367887,
+      "R_pair_spread_pct": 0.05614950048971349,
+      "R_old_pair_spread_pct": 11.70370036446232,
+      "C_SD_fF": 21.63092,
+      "C_SDB_fF": 24.02007,
+      "C_pair_spread_pct": 10.467023825770266
+    },
+    {
+      "phase": 1,
+      "R_SD_ohm": 64.13958784384918,
+      "R_SDB_ohm": 63.167939083377924,
+      "R_pair_spread_pct": 1.526459250169372,
+      "R_old_pair_spread_pct": 4.968745708236483,
+      "C_SD_fF": 21.11269,
+      "C_SDB_fF": 21.61136,
+      "C_pair_spread_pct": 2.334376071556889
+    },
+    {
+      "phase": 2,
+      "R_SD_ohm": 139.64597009059685,
+      "R_SDB_ohm": 139.79411324561278,
+      "R_pair_spread_pct": 0.10602856486962244,
+      "R_old_pair_spread_pct": 1.8095823879125372,
+      "C_SD_fF": 23.25049,
+      "C_SDB_fF": 23.24854,
+      "C_pair_spread_pct": 0.008387271734489018
+    },
+    {
+      "phase": 3,
+      "R_SD_ohm": 117.56198735663838,
+      "R_SDB_ohm": 117.47730989528553,
+      "R_pair_spread_pct": 0.07205387553732628,
+      "R_old_pair_spread_pct": 14.971434402934715,
+      "C_SD_fF": 24.15938,
+      "C_SDB_fF": 24.31917,
+      "C_pair_spread_pct": 0.65921938671846
+    }
+  ],
+  "rc": {
+    "SD<0>": {
+      "Cg_fF": 0.40280499999999997,
+      "CC_fF": 3.65698,
+      "Ctotal_fF": 4.059785,
+      "R_lumped_ohm": 150.87201132013627,
+      "terminal_count": 24
+    },
+    "SD<1>": {
+      "Cg_fF": 0.421246,
+      "CC_fF": 3.01744,
+      "Ctotal_fF": 3.4386859999999997,
+      "R_lumped_ohm": 147.65954568314322,
+      "terminal_count": 24
+    },
+    "SD<2>": {
+      "Cg_fF": 0.277499,
+      "CC_fF": 2.19061,
+      "Ctotal_fF": 2.468109,
+      "R_lumped_ohm": 123.54999918346367,
+      "terminal_count": 24
+    },
+    "SD<3>": {
+      "Cg_fF": 0.246294,
+      "CC_fF": 1.84139,
+      "Ctotal_fF": 2.0876840000000003,
+      "R_lumped_ohm": 118.8750027519344,
+      "terminal_count": 24
+    },
+    "SD_OUT<0>": {
+      "Cg_fF": 1.76132,
+      "CC_fF": 19.869600000000002,
+      "Ctotal_fF": 21.63092,
+      "R_lumped_ohm": 155.47445318920967,
+      "terminal_count": 80
+    },
+    "SD_OUT<1>": {
+      "Cg_fF": 2.64339,
+      "CC_fF": 18.4693,
+      "Ctotal_fF": 21.11269,
+      "R_lumped_ohm": 64.13958784384918,
+      "terminal_count": 320
+    },
+    "SD_OUT<2>": {
+      "Cg_fF": 1.70439,
+      "CC_fF": 21.5461,
+      "Ctotal_fF": 23.25049,
+      "R_lumped_ohm": 139.64597009059685,
+      "terminal_count": 96
+    },
+    "SD_OUT<3>": {
+      "Cg_fF": 2.0028799999999998,
+      "CC_fF": 22.1565,
+      "Ctotal_fF": 24.15938,
+      "R_lumped_ohm": 117.56198735663838,
+      "terminal_count": 96
+    },
+    "SDB_OUT<0>": {
+      "Cg_fF": 2.06527,
+      "CC_fF": 21.954800000000002,
+      "Ctotal_fF": 24.02007,
+      "R_lumped_ohm": 155.56177583367887,
+      "terminal_count": 80
+    },
+    "SDB_OUT<1>": {
+      "Cg_fF": 2.57156,
+      "CC_fF": 19.039800000000003,
+      "Ctotal_fF": 21.61136,
+      "R_lumped_ohm": 63.167939083377924,
+      "terminal_count": 320
+    },
+    "SDB_OUT<2>": {
+      "Cg_fF": 1.39764,
+      "CC_fF": 21.8509,
+      "Ctotal_fF": 23.24854,
+      "R_lumped_ohm": 139.79411324561278,
+      "terminal_count": 96
+    },
+    "SDB_OUT<3>": {
+      "Cg_fF": 1.71927,
+      "CC_fF": 22.599899999999998,
+      "Ctotal_fF": 24.31917,
+      "R_lumped_ohm": 117.47730989528553,
+      "terminal_count": 96
+    },
+    "IN<0>": {
+      "Cg_fF": 0.992532,
+      "CC_fF": 3.63409,
+      "Ctotal_fF": 4.626622,
+      "R_lumped_ohm": 291.94911956671433,
+      "terminal_count": 8
+    },
+    "IN<1>": {
+      "Cg_fF": 0.8982120000000001,
+      "CC_fF": 5.5275799999999995,
+      "Ctotal_fF": 6.4257919999999995,
+      "R_lumped_ohm": 317.1750336663698,
+      "terminal_count": 8
+    },
+    "IN<2>": {
+      "Cg_fF": 0.560511,
+      "CC_fF": 5.07864,
+      "Ctotal_fF": 5.639151,
+      "R_lumped_ohm": 302.0932178667036,
+      "terminal_count": 8
+    },
+    "IN<3>": {
+      "Cg_fF": 0.362739,
+      "CC_fF": 5.154039999999999,
+      "Ctotal_fF": 5.516779,
+      "R_lumped_ohm": 280.8385257664138,
+      "terminal_count": 8
+    },
+    "CK<0>": {
+      "Cg_fF": 0.190639,
+      "CC_fF": 1.7798800000000001,
+      "Ctotal_fF": 1.9705190000000001,
+      "R_lumped_ohm": 75.40689575738563,
+      "terminal_count": 16
+    },
+    "CK<1>": {
+      "Cg_fF": 0.16956700000000002,
+      "CC_fF": 1.5319699999999998,
+      "Ctotal_fF": 1.701537,
+      "R_lumped_ohm": 99.49627897162814,
+      "terminal_count": 16
+    },
+    "CK<2>": {
+      "Cg_fF": 0.324497,
+      "CC_fF": 1.9694399999999999,
+      "Ctotal_fF": 2.293937,
+      "R_lumped_ohm": 88.67804752583083,
+      "terminal_count": 16
+    },
+    "CK<3>": {
+      "Cg_fF": 0.364124,
+      "CC_fF": 2.24551,
+      "Ctotal_fF": 2.6096340000000002,
+      "R_lumped_ohm": 98.60466577654803,
+      "terminal_count": 16
+    },
+    "P+": {
+      "Cg_fF": 6.10786,
+      "CC_fF": 21.7622,
+      "Ctotal_fF": 27.87006
+    },
+    "P-": {
+      "Cg_fF": 6.12604,
+      "CC_fF": 21.803900000000002,
+      "Ctotal_fF": 27.92994
+    }
+  },
+  "method": "R: static parasitic resistor network, all driving drain terminals shorted, all receiving gate terminals shorted. Excludes MOS on-resistance. C=Cg+CC, other nodes held fixed; not effective switching capacitance or transient delay.",
+  "limits": [
+    "Layout bbox remains elongated, aspect about 1.9; compact square goal not fully met.",
+    "PRE phase 1 uses INVX128 while phases 0/2/3 use INVX64; functional device parameters unchanged. Full 4-phase circuit R/C are not equal.",
+    "Phase 0 paired capacitance remains about 10% unequal.",
+    "xRC uses nominal metal thickness because density windows are not supplied by the unchanged foundry run flow; not fill-aware or PVT signoff.",
+    "32 QEC/QECB scalar ports are passthrough/unconnected in the current source; preserved and matched by LVS."
+  ]
+}

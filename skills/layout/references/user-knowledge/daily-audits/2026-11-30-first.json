@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_daily_key_rule_audit",
+  "runId": "layout_daily_audit_20261130T122121Z",
+  "auditedAt": "2026-11-30T20:24:05.126792+08:00",
+  "sourceHosts": [
+    "local"
+  ],
+  "sourceThreadIds": [
+    "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
+    "01a2077e-5ce5-7f50-8899-b627c4a8c4bf"
+  ],
+  "archiveCoverage": {
+    "P": 35,
+    "S": 49,
+    "note": "Hourly archive and sync-state.json unchanged by this audit. Live S turn has no assigned archive label here."
+  },
+  "liveEvidence": {
+    "capturedAt": "2026-11-30T12:21:53.683Z",
+    "hostId": "local",
+    "threadId": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
+    "sourceUpdatedAt": 1796041251,
+    "turnId": "01a22c5e-def7-7183-b7ad-2a87a83f5379",
+    "turnStatus": "inProgress",
+    "completeTurnItemPage": true,
+    "userMessages": [
+      {
+        "type": "userMessage",
+        "id": "01a22c5e-e576-7322-a442-653fe8816d6f",
+        "content": [
+          {
+            "type": "text",
+            "text": "\n# Files mentioned by the user:\n\n## codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png: C:/Users/admin/AppData/Local/Temp/codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png\nImage attachment: true\n\n## codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png: C:/Users/admin/AppData/Local/Temp/codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:\n1.首先回复我原来的布局\n2.其次把你生成的另外建一个layout2_lvs,首先你的面积简直太大了，走线简直依托，看我的layout skill里面的走线以及布局需要，N和P间距之间只留两个dummy，还有你这里的冗余走线简直太多了，尽量走短线，实在走不短就加宽点，这里可是超级敏感的节点，还有这俩的布局凭什么不能贴到一起\n\n"
+          },
+          {
+            "type": "localImage",
+            "path": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png"
+          },
+          {
+            "type": "localImage",
+            "path": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png"
+          }
+        ]
+      },
+      {
+        "type": "userMessage",
+        "id": "01a22c61-a4ef-7e81-a7d8-2864b3fc772c",
+        "content": [
+          {
+            "type": "text",
+            "text": "还有看我的FFE FIR里面，guard ring 能共用就共用\n"
+          }
+        ]
+      }
+    ],
+    "note": "Daily audit evidence only; does not advance hourly archive watermarks. User messages only, tool commands and source actions excluded."
+  },
+  "checks": [
+    {
+      "key": "guard_share",
+      "rule": "同电位且阱/工艺允许；包含跨阵列重复边界",
+      "location": "user-rules.md: Guard ring / MPP",
+      "archiveTurns": [
+        "P07",
+        "P13",
+        "S39",
+        "S40"
+      ],
+      "userMessageIds": [
+        "01a2123c-78d3-7e53-99ca-fe62162e1f1c",
+        "01a21640-3801-7bf2-890a-db54393ca248",
+        "01a21b8b-a429-7c42-9a1b-858042a3f781",
+        "01a21c08-2ab9-74d0-8989-9c5778d2f866"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "domain_isolation",
+      "rule": "不同供电域不为面积强接；属电气/工艺约束，不将助手措辞冒充用户原句",
+      "location": "user-rules.md: Guard ring / MPP",
+      "archiveTurns": [
+        "S40"
+      ],
+      "userMessageIds": [
+        "01a21c08-2ab9-74d0-8989-9c5778d2f866"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "guard_m1",
+      "rule": "长条 guard 到非相连 M1 至少 0.15 µm；旧 passive delay 0.11 µm 非用户豁免",
+      "location": "user-rules.md: Guard ring / MPP",
+      "archiveTurns": [
+        "P12",
+        "S25",
+        "S26",
+        "S40"
+      ],
+      "userMessageIds": [
+        "01a21308-f53e-72e2-a20d-b881d466207a",
+        "01a2130c-66b7-7983-bb84-1317fc6906f5",
+        "01a2130c-ab4e-79f2-9967-1d88d7c9c7b1"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "clock_local",
+      "rule": "backmonitor_clk_sample 本次上下 0.15–0.20 µm 目标；非全局上限",
+      "location": "user-rules.md: Guard ring / MPP",
+      "archiveTurns": [
+        "S43"
+      ],
+      "userMessageIds": [
+        "01a22154-7db8-7031-ac78-5919e43ebe25"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "two_dummy",
+      "rule": "两侧重叠共用后实际两条，不是两组共四条；SAR 仍两条",
+      "location": "user-rules.md: 器件、dummy 与紧凑拼接",
+      "archiveTurns": [
+        "S40",
+        "P21",
+        "P22"
+      ],
+      "userMessageIds": [
+        "01a21c1b-a976-7023-88d3-2c34d64e16d0",
+        "01a21c85-6531-7893-bc36-17cc900a9d17",
+        "01a21d19-a4d8-7772-8afa-6f592aa9eff2",
+        "01a21e05-2276-7481-908e-062b63b1af0c"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "one_poly_local",
+      "rule": "S41 clock/window 一条 poly 仅局部新要求，不推广 SAR",
+      "location": "user-rules.md: 器件、dummy 与紧凑拼接",
+      "archiveTurns": [
+        "S41",
+        "P22"
+      ],
+      "userMessageIds": [
+        "01a21d54-0ead-7de3-b986-7d6df3c212e0",
+        "01a21e05-2276-7481-908e-062b63b1af0c"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "mpp",
+      "rule": "参照 INVX4_lvt/layout_LVS 的真实整体可编辑 ROD MPP；非 figure group 或额外外圈",
+      "location": "user-rules.md: Guard ring / MPP",
+      "archiveTurns": [
+        "P09",
+        "S24"
+      ],
+      "userMessageIds": [
+        "01a212d1-0589-73c3-84b7-94629ec60c86",
+        "01a212c4-c452-7f43-8801-30d2fef5b63a"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "double_cut",
+      "rule": "金属层间每独立落点至少两颗独立 cut；仅 poly→M1 单孔例外",
+      "location": "user-rules.md: 信号与电源",
+      "archiveTurns": [
+        "P08",
+        "S23",
+        "S40",
+        "P25"
+      ],
+      "userMessageIds": [
+        "01a2129e-9a9a-7d32-8b6b-435e3d2fb74f",
+        "01a21264-02d1-71b3-b42a-e50b1f0727eb",
+        "01a21cbb-7238-7300-9601-0dc2c1e14646",
+        "01a220b4-04f1-7fb3-9286-8d6f263b6df0"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "short_poly",
+      "rule": "短 poly；近栅端接触/金属完成长接线是落实方式，保持 PCell 合法",
+      "location": "user-rules.md: 信号与电源",
+      "archiveTurns": [
+        "P25"
+      ],
+      "userMessageIds": [
+        "01a220b4-04f1-7fb3-9286-8d6f263b6df0"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "symmetry",
+      "rule": "器件环境及真实走线、层次、转弯、过孔/接入对称",
+      "location": "user-rules.md: 优先级和目标",
+      "archiveTurns": [
+        "P13",
+        "P28",
+        "S49"
+      ],
+      "userMessageIds": [
+        "01a21640-3801-7bf2-890a-db54393ca248",
+        "01a220de-109f-71e0-9215-4d882169d0d3",
+        "01a22bb1-0487-7bf0-807e-6f2f0c986db8"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "reuse",
+      "rule": "已有完整模块优先层级复用，核对当前原图、参数和接口",
+      "location": "user-rules.md: 器件、dummy 与紧凑拼接；工程边界和版本",
+      "archiveTurns": [
+        "P24",
+        "P27",
+        "S49"
+      ],
+      "userMessageIds": [
+        "01a22075-270d-7a03-90c7-ca09c7a00396",
+        "01a220c6-4613-7233-a2f7-46d732b2fb03",
+        "01a220cb-81be-7211-a66e-5ac123f64609",
+        "01a22bb8-6c2c-7882-9354-711a0f004ace"
+      ],
+      "result": "present"
+    },
+    {
+      "key": "schematic_parameters",
+      "rule": "当前原图/接口优先，保护器件参数，不为旧版图改原图",
+      "location": "user-rules.md: 器件、dummy 与紧凑拼接；工程边界和版本",
+      "archiveTurns": [
+        "S39",
+        "S41",
+        "P25",
+        "S43",
+        "S49"
+      ],
+      "userMessageIds": [
+        "01a21ba8-cddd-7501-8300-32bfbc805d2a",
+        "01a21d9e-473b-7932-8a09-296c3dfbbb26",
+        "01a220b4-04f1-7fb3-9286-8d6f263b6df0",
+        "01a22154-7db8-7031-ac78-5919e43ebe25",
+        "01a22bb1-0487-7bf0-807e-6f2f0c986db8"
+      ],
+      "result": "present"
+    }
+  ],
+  "changes": [
+    "补充新一轮 FFE/FIR 两条 dummy、短敏感连接及局部加宽要求",
+    "更新 S24 不处理 FFE guard 的历史范围，纳入最新 FFE/FIR 共用要求",
+    "记录恢复原布局/另存 layout2_lvs 的新版本范围，不宣称执行完成",
+    "补齐 P27 全部直接调用原句的消息 ID；增加 guard 主题定位"
+  ],
+  "boundaries": [
+    "No server, circuit, layout, schematic or PDK actions",
+    "No messages sent to source chats",
+    "No third engineering chat read",
+    "No automation or hourly watermarks changed",
+    "No layout verification claim"
+  ],
+  "workingDirectory": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\layout_daily_audit_20261130T122121Z"
+}

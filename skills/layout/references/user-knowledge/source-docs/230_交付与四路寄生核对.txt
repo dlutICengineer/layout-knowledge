@@ -1,0 +1,45 @@
+2026-11-30 counter 与四路 FIR/FFE 交付记录
+
+正式视图均在 USB_TX_HW 原电路 cell 下：
+CP_idea_5b_counter/layout、calibre
+4_tap_FIR_quater_rate_lvt_w_cp_bk0923/layout、calibre
+4_tap_FFE_FIR/layout_POWER：复用现有核心，仅修正原 OA 时钟端口元数据；合并后的实际几何与修改前完全一致。
+PI_8bit_ulvt/layout_LVS：补全与当前原理图一致的子模块，保留原 layout。
+
+counter：按再次修改的原理图更新 8 个 INVX4、移除对应旧 4 个 INVX2，主体布局不变。I2570 保持独立 5_bits_comparator 层级。
+FFE：97 个原生层级实例、127 个标量端口，未新造替代 FFE 核心。四路外围重复布局，14 组对应局部连线等长、等过孔；末级 CK3/CKB3 统一 M4/M5、0.08um、每网 6 个双 cut 落点，几何长度最大差 0.01um。新画信号不超过 M5，主电源 M6 横向/M7 纵向。
+FFE 实际几何外框：(0.000,0.000)–(83.970,33.000) um。
+
+验证：两顶层均 LVS CORRECT，几何 DRC 0；各保留 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING 两项工艺提示。
+FFE CalibreView 导入 0 warning/0 error；xRC formatter 16 warnings/0 errors，保留原 deck 提示，未屏蔽。counter 导入有 20 条 FDI3034，12 个 MOS 长度默认映射已经纠正，并逐器件核对。
+FFE 提取 91,720 个实例、214,648 项数值参数；counter 提取 147,770 个实例、314,263 项数值参数；参数与连接均无缺失、多余或不一致。正式保存导出的几何与验证版逐层 XOR 一致。两块正式 calibre 均通过 Spectre 重新生成网表检查。
+未运行瞬态、PVT 性能、蒙卡或完整 FFE→PRE_DRV→DRV 链路后仿；未改通用 Calibre 设置、系统/PDK 或删除其他电路。
+
+典型角静态寄生核对（0/1/2/3 顺序）：
+R 是驱动端各漏端短接、负载端各栅端短接后求电阻网络等效值；外部输入为端口到短接负载，SD 为短接驱动漏端到输出端口。包含连线、过孔及端子接入寄生，不包含 MOS Ron，也不是逐段电阻求和或传播延时。
+C=Cg+ΣCc，为其他网络接地的静态口径，不包含本征 MOS 电容，不等于实际开关情况下的有效负载。
+SD: R(ohm)=75.87, 76.31, 76.64, 74.21; 离散(max-min)/mean=3.20%; C(fF)=2.744, 2.818, 2.816, 3.013
+INPUT: R(ohm)=374.05, 367.31, 375.54, 371.01; 离散(max-min)/mean=2.21%; C(fF)=6.484, 6.182, 7.613, 6.854
+CK: R(ohm)=125.23, 103.43, 105.33, 167.81; 离散(max-min)/mean=51.32%; C(fF)=3.552, 2.484, 4.025, 3.915
+CK_BUFF: R(ohm)=105.43, 102.10, 99.94, 104.44; 离散(max-min)/mean=5.33%; C(fF)=6.422, 6.863, 6.766, 6.838
+CKB_BUFF: R(ohm)=111.24, 102.69, 114.28, 107.12; 离散(max-min)/mean=10.65%; C(fF)=7.823, 6.915, 6.901, 6.764
+CK1_BUFF: R(ohm)=108.86, 103.81, 106.40, 115.92; 离散(max-min)/mean=11.13%; C(fF)=5.964, 5.330, 5.876, 6.922
+CKB1_BUFF: R(ohm)=108.99, 103.12, 105.56, 109.30; 离散(max-min)/mean=5.79%; C(fF)=6.525, 5.182, 6.326, 5.937
+CK2_BUFF: R(ohm)=113.86, 108.40, 107.15, 106.88; 离散(max-min)/mean=6.40%; C(fF)=6.351, 6.421, 6.289, 6.083
+CKB2_BUFF: R(ohm)=110.50, 109.47, 110.97, 111.93; 离散(max-min)/mean=2.22%; C(fF)=6.382, 5.246, 5.687, 5.694
+CK3_BUFF: R(ohm)=280.34, 276.71, 278.60, 277.73; 离散(max-min)/mean=1.30%; C(fF)=6.570, 6.656, 6.608, 6.795
+CKB3_BUFF: R(ohm)=281.10, 278.42, 275.94, 276.53; 离散(max-min)/mean=1.85%; C(fF)=6.583, 6.406, 6.566, 6.053
+
+匹配取舍：相对本次内部短线候选，末级 CK3/CKB3 的 R 离散改善到 1.30%/1.85%，其平均 C 增加约 20.3%/18.9%；SD 平均 C 降低约 3.3%。该短线候选不是用户此前正式交付版，不能把此数字当作旧版到新版全链路改善。
+外部 CK<0:3> 的跨行分支仍有 R/C 差异，不能把末级约 2% 的匹配扩大到全部网络或全链路等延时。相同器件和局部路由也不能证明蒙卡失配为零。
+
+接口衔接：四个 SD 输出放在右边 M5，x=83.5um，y 分别为 18.555、17.890、15.345、14.625um。PRE_DRV/layout_OPT_DRV 同向平移 y=37.145um 后，对应输入 y 全部重合，可四段等长水平短线对接。示例 PRE x 原点=85.322um 时，四段水平桥线均为 2.672um。此为接口规划，尚未创建三模块连接顶层。DRV 的 SD/SDB 相位上下排列不同，必须按网络名对应，不按物理行号硬接。
+
+服务器证据与回退备份：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/cp_ffe_update_20261130/
+  counter_native_pv/：counter DRC/LVS/PEX
+  ffe_balanced_native_pv/：FFE 最终原生版 DRC/LVS/PEX
+  delivery/counter_before_install.tar.gz
+  delivery/ffe_before_install.tar.gz
+  delivery/：正式复制核对、网表检查、几何一致性和提取参数/连接审计
+所有本次服务器写入均在用户 /home/hyjiang/ 下；中间态未擅自删除。

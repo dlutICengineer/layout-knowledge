@@ -228,5 +228,29 @@
 | 222 | S48 | [codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png](attachments/222_codex-clipboard-3970ab34-744f-4be7-9115-fde89e9ec93b.png) | copied |
 | 223 | S48 | [codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png](attachments/223_codex-clipboard-d4675bd4-4ddb-4d29-9263-604ad87120d7.png) | copied |
 | 224 | S48 | [交付与寄生对比.txt](source-docs/224_交付与寄生对比.txt) | copied |
+| 225 | P32 | [codex-clipboard-eb60a7cd-9cd4-4f74-8d07-39f16980094b.png](attachments/225_codex-clipboard-eb60a7cd-9cd4-4f74-8d07-39f16980094b.png) | copied |
+| 226 | P33 | [codex-clipboard-63ee7047-24db-47a4-82f0-3693bbc7adc7.png](attachments/226_codex-clipboard-63ee7047-24db-47a4-82f0-3693bbc7adc7.png) | copied |
+| 227 | S49 | [counter_access.png](attachments/227_counter_access.png) | copied |
+| 228 | S49 | [layout_core.png](attachments/228_layout_core.png) | copied |
+| 229 | S49 | [layout_balanced.png](attachments/229_layout_balanced.png) | copied |
+| 230 | S49 | [交付与四路寄生核对.txt](source-docs/230_交付与四路寄生核对.txt) | copied |
+| 231 | S50 | [codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png](attachments/231_codex-clipboard-f7f0fed7-1016-4e08-aa10-a7183ebb9ed7.png) | copied |
+| 232 | S50 | [codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png](attachments/232_codex-clipboard-0663c793-c921-4e89-8857-ac80a0b30990.png) | copied |
+| 233 | S50 | [compact_overview.png](attachments/233_compact_overview.png) | copied |
+| 234 | S50 | [layout2_lvs.png](attachments/234_layout2_lvs.png) | copied |
+| 235 | S50 | [RESULT.txt](source-docs/235_RESULT.txt) | copied |
+| 236 | S51 | [codex-clipboard-f7ff73fa-eab4-428c-b032-bb6b290c8c1c.png](attachments/236_codex-clipboard-f7ff73fa-eab4-428c-b032-bb6b290c8c1c.png) | copied |
+| 237 | S51 | [codex-clipboard-56e52e56-7c1a-48c5-9da5-ddd2ffd258a2.png](attachments/237_codex-clipboard-56e52e56-7c1a-48c5-9da5-ddd2ffd258a2.png) | copied |
+| 238 | P36 | [codex-clipboard-ef62d1cc-dc4b-436a-89e3-e6d94fcf69b5.png](attachments/238_codex-clipboard-ef62d1cc-dc4b-436a-89e3-e6d94fcf69b5.png) | copied |
+| 239 | P36 | [fvf23_layout.png](attachments/239_fvf23_layout.png) | copied |
+| 240 | P36 | [fvf25_layout.png](attachments/240_fvf25_layout.png) | copied |
+| 241 | P36 | [fvf_delivery.json](source-docs/241_fvf_delivery.json) | copied |
+| 242 | S51 | [layout_preview.png](attachments/242_layout_preview.png) | copied |
+| 243 | S51 | [RESULT.txt](source-docs/243_RESULT.txt) | copied |
+| 244 | S51 | [RESULT.json](source-docs/244_RESULT.json) | copied |
+| 245 | S51 | [layout_preview.png](attachments/245_layout_preview.png) | copied |
+| 246 | S51 | [layout_preview.png](attachments/246_layout_preview.png) | copied |
+| 247 | S51 | [RESULT.txt](source-docs/247_RESULT.txt) | copied |
+| 248 | S51 | [RESULT.json](source-docs/248_RESULT.json) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。
