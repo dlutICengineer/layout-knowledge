@@ -1,0 +1,72 @@
+2026-12-01：SST main 节点 L<1> / L<4> 引出
+
+库：USB_TX_HW
+正式视图：
+  SST_DIFF_GROUPS/schematic、symbol、layout_LVS7、calibre_LVS7
+  SST_DIFF_GROUPS/layout_TX_CHAIN 同步新增两个物理 pin。
+  SST_DRV_POST_SIM/schematic、symbol、layout、calibre
+
+接口：
+  使用原有实际网络名 L<1>、L<4>，均为输出观察端口。
+  U_PLUS 的 I497/Y → L<1>；U_MINUS 的 I486/Y → L<4>。
+  各自保持 INVX192_ulvt 驱动 main 的 22 个 slicer 的原连接。
+  同步四个子单元 schematic/symbol：SST_GROUP、SST_GROUPB、
+  SST_DRV_POST_SIM_GRP_M、SST_DRV_POST_SIM_GRP_P。
+  顶层端口从 141 个标量增加到 143 个；schematic/symbol 总线口从 11 项到 13 项。
+
+物理 pin：
+  在已连接的 M5 金属上设 pin，无额外长引线、无新增层间跳转。
+  SST_DIFF_GROUPS：中心 (-12, +14.7)、(-12, -14.7) µm。
+  SST_DRV_POST_SIM：中心 (-5.5, +14.495)、(-5.5, -14.495) µm。
+  每个 pin 为 0.30 × 0.08 µm，并核对完全位于对应 main 网的现有 M5 上。
+
+当前原图一致性：
+  SST_DIFF_GROUPS 原图已有两只 C0，旧 layout_LVS7 缺少它们；
+  复用已有完整 layout_TX_CHAIN 更新 layout_LVS7，再进行本次验证。
+  两只电容均保持 w/s=50 nm、nr=70、lr=1 µm、M1–M7、m=1。
+  SST_DRV_POST_SIM 原图无这两只电容，未添加。
+  两个顶层各 289 个原实例的 master、位置、方向、属性和原连接保持；仅新增两个 pin 实例。
+  子单元加 pin 前后，原实例完整属性和端点快照比较一致。
+
+本次验证：
+  六个相关 schematic 的 Check and Save：0 error、0 warning。
+  两块均独立重新导出 GDS/CDL，LVS CORRECT，143/143 ports，ERC 0。
+  几何 DRC 0；每块保留两项工艺全局提示：
+    IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1
+    DIODMY_L:WARNING
+  两块重新执行 Calibre xRC RCC 提取；提取所用 LVS 均 CORRECT。
+  xRC PDB 阶段各 45 warnings / 0 errors，FMT 阶段各 16 warnings / 0 errors。
+  提示包括工艺规则兼容项、缺少 density window 而采用 nominal thickness、参考地命名提示。
+  未改 foundry deck，未将这些提示隐去或声称 fill 后签核通过。
+  CalibreView 导入各 0 warnings / 0 errors。
+  临时与正式视图独立 Spectre createNetlist 均各 0 errors / 0 warnings（未运行电路仿真）。
+  正式视图复制后，已刷新连接检查状态，并在独立进程回读确认状态有效。
+
+逐项网表核对：
+  SST_DIFF_GROUPS：83,684 个寄生 R，42,381 个寄生 C，1,842 个物理器件。
+  SST_DRV_POST_SIM：78,456 个寄生 R，41,196 个寄生 C，1,840 个物理器件。
+  提取文件与实际 Spectre 网表的全部 R/C 端点和值一致，物理器件型号、端点与尺寸参数一致。
+  电阻均为 136 条物理条带，逐条 multi=1、m=1。
+  SST_DIFF_GROUPS 电阻条带 W/L=0.4/0.72 µm；POST_SIM 为 0.475/0.63 µm。
+  lpe 是提取/回标元数据，PDK 的 Spectre 网表不输出此项；记录于审计文件的省略项列表。
+  已验证的临时提取视图复制回正式名称；逐实例比较全部属性和端点一致。
+
+清理：
+  旧正式 Calibre 内容已由本次结果覆盖。
+  本次两个 calibre_L1L4_check 临时视图已删除。
+  SST_DIFF_GROUPS 仅保留 calibre_LVS7；SST_DRV_POST_SIM 仅保留 calibre。
+  其他 cell 的 Calibre、其他版图视图未清理。
+
+备份（服务器）：
+  /home/hyjiang/compact_digital_20261125/sar4b2g_work/sst_l1l4_20261201/before01.tar.gz
+  /home/hyjiang/compact_digital_20261125/sar4b2g_work/sst_l1l4_20261201/children03.tar.gz
+  before01.json / children03.json 保存原始文件哈希；替换前核对旧 Calibre 未偏离备份。
+
+主要证据（本目录及相邻目录）：
+  publish07.txt、final08.txt
+  pex_diff/netlist_final_validation.json、pex_post/netlist_final_validation.json
+  pex_diff/calview.log、pex_post/calview.log
+  ../../pv/server/sstl1_04diff_diff/ 与 ../../pv/server/sstl1_04post_post/ 的 DRC/LVS/ERC 报告。
+
+没有运行瞬态/AC/PVT/Monte Carlo 后仿；不据此宣称波形或性能改善。
+使用包含旧端口缓存的 ADE/config 时，刷新 symbol/绑定并 Recreate 网表。

@@ -1,0 +1,75 @@
+2026-12-01：紧凑版候选、验证与正式写回清单
+状态：私有候选已完成；自动审批拒绝公共视图覆盖，正式写回尚未执行。
+
+一、面积（完整 GDS cell 外框）
+bk0923: 30.105 × 14.145 = 425.835225 µm²；旧版 576.905625 µm²；减少 26.186%。
+TX_FFE_PRE_DRV_SST: 54.840 × 61.250 = 3358.950000 µm²；旧版 7119.700000 µm²；减少 52.822%。
+
+二、实际拼接与验证
+bk0923：149 处实际两列 dummy；PRE_DRV：22 处实际两列 dummy。
+同电位、工艺兼容的 guard 共用真实 ROD MPP；跨模块上下边界共用连续 CVSS guard。
+bk 长条 guard 到非相连 M1 最小 0.150 µm；PRE/拼接边界最小 0.155 µm。
+完整 M1→M9 金属过孔：41458 颗方孔、10759 处独立上下金属重叠落点；单孔落点 0，非方孔 0。
+独立 bk0923 和完整拼接均本轮 LVS CORRECT、几何 DRC 0、ERC 0。
+保留工艺全局 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。
+两份 RCC 已重新提取，CalibreView 导入均 0 warning / 0 error。xRC 工艺/密度窗口提示保留，不能称 fill 后签核。
+未运行瞬态、PVT 或 Monte Carlo 后仿。
+
+三、PRE→DRV 成对寄生（本轮 typical 提取）
+路径 | SD R(Ω) | SDB R(Ω) | R差/均值 | SD C(fF) | SDB C(fF) | C差/均值
+0 | 147.395 | 147.429 | 0.023% | 19.148 | 19.272 | 0.646%
+1 | 64.609 | 64.947 | 0.521% | 19.736 | 19.581 | 0.791%
+2 | 115.939 | 116.311 | 0.320% | 20.646 | 20.204 | 2.162%
+3 | 112.177 | 112.546 | 0.329% | 21.466 | 21.603 | 0.637%
+R 是驱动漏端集合到负载栅端集合的电阻网络等效值，包含分布互连/接入，未把所有分段 R 相加；不包含 MOS 导通电阻。
+C 是 Cg+ΣCc，作为其他节点交流静止时的静态负载比较；实际动态耦合与时延需后仿。
+原图各相位负载及驱动尺寸不同（含第 1 路 INVX128，其余部分 INVX64），不能把成对匹配说成四路整体延时完全相同。
+
+四、必须保留的性能取舍：FFE→PRE 的 SD<k> 等效 R 高于旧版
+路径 | 旧R(Ω) → 新R(Ω) | 变化 | 旧C(fF) → 新C(fF)
+0 | 150.872 → 206.591 | +36.9% | 4.060 → 3.476
+1 | 147.660 → 208.459 | +41.2% | 3.439 → 3.615
+2 | 123.550 → 199.686 | +61.6% | 2.468 → 3.855
+3 | 118.875 → 241.509 | +103.2% | 2.088 → 4.177
+因此本版达到面积目标，并改善 PRE→DRV 成对寄生及电容；不能声称全链寄生都降低或时序已经通过。
+
+五、正式写回清单（尚未执行；库均 USB_TX_HW）
+覆盖 PI_8bit_ulvt/layout_BK0923
+覆盖 NANDX8_lvt_USB/layout_BK0923
+覆盖 QEC_lvtx8/layout_BK0923
+覆盖 4_tap_FFE_FIR/layout_BK0923
+覆盖 4_tap_FIR_quater_rate_lvt_w_cp_bk0923/layout2_lvs
+新增 TGX16_lvt/layout_TX_CHAIN
+新增 4_tap_FFE_FIR/layout_TX_CHAIN
+新增 4_tap_FIR_quater_rate_lvt_w_cp_bk0923/layout_TX_CHAIN
+新增 PRE_DRV/layout_TX_CHAIN
+新增 TX_CHAIN_INV192_ORIG/symbol
+新增 TX_CHAIN_INV192_ORIG/schematic
+新增 TX_CHAIN_INV192_ORIG/layout
+新增 TX_CHAIN_SST_M_ORIG/symbol
+新增 TX_CHAIN_SST_M_ORIG/schematic
+新增 TX_CHAIN_SST_P_ORIG/symbol
+新增 TX_CHAIN_SST_P_ORIG/schematic
+新增 TX_CHAIN_SST_ORIG/symbol
+新增 TX_CHAIN_SST_ORIG/schematic
+新增 TX_CHAIN_SST_ORIG/layout
+覆盖 TX_FFE_PRE_DRV_SST/schematic
+覆盖 TX_FFE_PRE_DRV_SST/layout_LVS
+覆盖 4_tap_FIR_quater_rate_lvt_w_cp_bk0923/calibre2_lvs
+覆盖 TX_FFE_PRE_DRV_SST/calibre
+四个 TX_CHAIN_*_ORIG cell 是拼接所用的原版 SST/192 ULVT 电路快照，用于固定原版依赖；并非 VIA 辅助 cell。
+layout_TX_CHAIN 为本拼接上下文视图，边界 guard 由父级共用，不能抽离当作独立带完整 guard 的模块使用。
+正式拼接 schematic 的 I659 将绑定 TX_CHAIN_SST_ORIG；功能参数、原有 258 标量端口保持。
+原 SST_DIFF_GROUPS、SST_DRV_POST_SIM、SST_GROUP、SST_GROUPB、INVX192_ulvt 不在覆盖清单内。
+不删除任何 cell、view 或文件；已有锁不得绕过。
+
+六、候选位置（服务器，现可查看）
+USB_CP_DENSE_PRIVATE/4_tap_FIR_quater_rate_lvt_w_cp_bk0923/native_fold3
+USB_CP_DENSE_PRIVATE/4_tap_FIR_quater_rate_lvt_w_cp_bk0923/calibre_tight1201_final
+USB_CP_DENSE_PRIVATE/TX_FFE_PRE_DRV_SST/tight_chain12
+USB_CP_DENSE_PRIVATE/TX_FFE_PRE_DRV_SST/calibre_tight1201_final12
+
+七、写回后计划（待授权）
+先备份覆盖清单，再复制同一验证候选，刷新原理图绑定及提取连接状态；重新导出检查逐层 XOR=0、正式网表和 LVS/DRC。
+计划备份路径：/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/ffe_tight_20261201/delivery/before_install.tar.gz
+该写回备份尚未执行；当前基线备份保存在同任务 baseline/before.tar.gz。

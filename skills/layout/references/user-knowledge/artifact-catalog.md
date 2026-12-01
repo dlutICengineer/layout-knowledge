@@ -252,5 +252,25 @@
 | 246 | S51 | [layout_preview.png](attachments/246_layout_preview.png) | copied |
 | 247 | S51 | [RESULT.txt](source-docs/247_RESULT.txt) | copied |
 | 248 | S51 | [RESULT.json](source-docs/248_RESULT.json) | copied |
+| 249 | P38 | [codex-clipboard-fb1fe5cb-fa21-4a16-b17b-28c01e24418c.png](attachments/249_codex-clipboard-fb1fe5cb-fa21-4a16-b17b-28c01e24418c.png) | copied |
+| 250 | P38 | [codex-clipboard-a2061734-916a-4de8-8b0d-207ec4cb5f21.png](attachments/250_codex-clipboard-a2061734-916a-4de8-8b0d-207ec4cb5f21.png) | copied |
+| 251 | P38 | [fvf31_layout.png](attachments/251_fvf31_layout.png) | copied |
+| 252 | S53 | [codex-clipboard-757d95c6-fd9c-4e80-a694-4ddea2f2f26d.png](attachments/252_codex-clipboard-757d95c6-fd9c-4e80-a694-4ddea2f2f26d.png) | copied |
+| 253 | S53 | [layout_preview.png](attachments/253_layout_preview.png) | copied |
+| 254 | P38 | [fvf40_layout.png](attachments/254_fvf40_layout.png) | copied |
+| 255 | P39 | [codex-clipboard-4e2fcd45-4fbc-4039-9351-c73679daa4e3.png](attachments/255_codex-clipboard-4e2fcd45-4fbc-4039-9351-c73679daa4e3.png) | copied |
+| 256 | P39 | [fvf52_layout.png](attachments/256_fvf52_layout.png) | copied |
+| 257 | P39 | [fvf55_layout.png](attachments/257_fvf55_layout.png) | copied |
+| 258 | P41 | [RESULT.txt](source-docs/258_RESULT.txt) | copied |
+| 259 | P43 | [codex-clipboard-cef54769-1ca2-406d-aafe-4a0e56e6fed9.png](attachments/259_codex-clipboard-cef54769-1ca2-406d-aafe-4a0e56e6fed9.png) | copied |
+| 260 | S53 | [layout_preview.png](attachments/260_layout_preview.png) | copied |
+| 261 | P43 | [inv256_15.png](attachments/261_inv256_15.png) | copied |
+| 262 | P43 | [RESULT.txt](source-docs/262_RESULT.txt) | copied |
+| 263 | S53 | [layout_preview.png](attachments/263_layout_preview.png) | copied |
+| 264 | S53 | [交付与写回清单.txt](source-docs/264_交付与写回清单.txt) | copied |
+| 265 | S54 | [layout_preview.png](attachments/265_layout_preview.png) | copied |
+| 266 | P44 | [inv256_20.png](attachments/266_inv256_20.png) | copied |
+| 267 | P44 | [FURTHER_RC_RESULT.txt](source-docs/267_FURTHER_RC_RESULT.txt) | copied |
+| 268 | S54 | [layout_preview.png](attachments/268_layout_preview.png) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。

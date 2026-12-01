@@ -340,6 +340,69 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 - 最终fvf26仅元数据更新、几何与fvf25验证一致，原schematic/symbol/layout哈希保持。**PEX和后仿均not_run**。[完整验证](source-docs/241_fvf_delivery.json)、[最终图](attachments/240_fvf25_layout.png)。不声称寄生/性能达标。
 - 完整17条消息、15项产物引用、3页轮内补读；本次新增9条助手消息、2图和1报告，无新用户准则。
 
+### P37 — 01a22f1e-9266-77a0-b188-968490c8a34c
+
+[完整对话](archive/pad-ota-digital.md#p37--01a22f1e-9266-77a0-b188-968490c8a34c) · 状态：completed；维护提醒的助手确认
+
+- 1条助手final_answer，无可见userMessage/附件/产物引用；触发元数据为codex_app.send_message_to_thread。
+- 助手确认下次版图操作前重读三份准则，局部例外不推广、历史验证不代替当前验证。这是维护回执，不是新增人工教学、规则修改、工程授权或已经执行的新验证。
+- P36完整尾部已复读且正文/产物引用保持；本轮归档不代做来源工程任务，也不向任何聊天发送消息。
+
+### P38 — 01a22fea-0c0d-7160-b37e-614ecbe40bf7
+
+[完整对话](archive/pad-ota-digital.md#p38--01a22fea-0c0d-7160-b37e-614ecbe40bf7) · 状态：completed；历史压缩版已交付，后被P39纠正取代
+
+- 用户明确整个bbox至少减75%，器件也压紧、guard可阶梯、下方对称。454.475 µm²基线对应≤113.61875；当前输入有源区87＋电容48.21 µm²已超目标，不授权改参数。[当时图](attachments/249_codex-clipboard-fb1fe5cb-fa21-4a16-b17b-28c01e24418c.png)、[guard示意](attachments/250_codex-clipboard-a2061734-916a-4de8-8b0d-207ec4cb5f21.png)。
+- [fvf31竖向初稿](attachments/251_fvf31_layout.png)因栅方向改上下镜像/M6横M7竖；收敛金属/过孔后正式layout_LVS为294.65 µm²、少35.17%，阶梯整体MPP、独立源体阱/原参数/两dummy保持，双孔、guard最小0.175 µm。[历史fvf40](attachments/254_fvf40_layout.png)。
+- 最终LVS正确、几何DRC/ERC0，两提示，明确未PEX/后仿，75%未达。输入上下分离被P39否定；当前布局与面积见P39，不继承本版guard值。本轮16消息（3用户13助手）、7引用（5文件2图像）、2页补读，本次补1图。
+
+### P39 — 01a2301c-1dba-7152-bfbf-e219cb980909
+
+[完整对话](archive/pad-ota-digital.md#p39--01a2301c-1dba-7152-bfbf-e219cb980909) · 状态：completed；恢复左右相邻输入对管，当前FVF交付
+
+- 用户纠正勿大改布局、输入对管勿离太远，按[原布局参考](attachments/255_codex-clipboard-4e2fcd45-4fbc-4039-9351-c73679daa4e3.png)恢复左右同排/电容在上/小管靠中轴，明确dummy自行加原理图。独立源体阱保持，隔离仍合法。
+- MD_P/MD_N已同步schematic，原功能器件参数/连接不变；四组输入/调零/输出/反馈金属与过孔镜像，局部短接/via/dummy边界/接地已修。[阶段图](attachments/256_fvf52_layout.png)。
+- 正式FVF_BUFFER/layout_LVS已更新，[最终图](attachments/257_fvf55_layout.png)35.50×12.05 µm=427.775 µm²，较最初少5.9%、75%未达。LVS正确、几何DRC/ERC0、两提示，未给本轮PEX或性能结果。本轮8消息（1用户7助手）、8引用（6文件2图像）、1页补读，3张唯一新图。
+
+### P40 — 01a23030-b804-7d02-b4ee-e561437745ca
+
+[完整对话](archive/pad-ota-digital.md#p40--01a23030-b804-7d02-b4ee-e561437745ca) · 状态：completed；来源仅删除FVF两中间版
+
+- 用户要求删除中间态、留最终；来源核对备份后仅删layout_compact31/layout_pair51，优化版保留layout_LVS；原layout/schematic/symbol/备份清理前后未变，其他模块未动。此许可不扩展为常设清理权限，同步未执行删除。
+- 本轮4消息（1用户3助手）、2文件引用，无补读/新图；schematic未变是相对清理前，P39新增dummy仍保留。
+
+### P41 — 01a2303f-97d4-77d3-a3a5-735fef0349d7
+
+[完整对话](archive/pad-ota-digital.md#p41--01a2303f-97d4-77d3-a3a5-735fef0349d7) · 状态：completed；两SST模块main观察端口与正式提取已交付
+
+- 用户L1＋后补L4已引出，真实 **L<1>/L<4>**，U_PLUS I497/Y与U_MINUS I486/Y，各INVX192_ulvt驱动main22slicer原接法保留。两顶层schematic/symbol及四子单元同步，标量口141→143、总线列项11→13；现有M5设0.30×0.08 µm观察pin，无新增长线/转层。
+- DIFF正式 **layout_LVS7/calibre_LVS7**，复用TX_CHAIN补原图两C0并同步TX_CHAIN pin；POST正式 **layout/calibre**，原图无两电容所以未添加。原功能实例参数/连接保持，逐层/保存后对应详见[本版报告](source-docs/258_RESULT.txt)。
+- 六schematic Check and Save零告警/错误；两块独立LVS CORRECT、143/143、ERC0、几何DRC0，各两工艺提示。RCC提取PDB各45/FMT各16 warnings、0 errors，nominal thickness等提示保留；Calibre导入和临时/正式Spectre网表均0告警/错误，全部R/C端点和值与物理参数核对一致。
+- 复制正式view后过期连接检查状态已刷新并独立回读。旧正式提取替换，仅本次两calibre_L1L4_check临时view删、备份保留；未性能后仿，ADE旧端口缓存需刷新/Recreate。本轮13消息（2用户11助手）、22文件引用、1页补读，新存1报告；S53合入另行验证。
+
+### P42 — 01a23083-a614-7cf3-9f93-b9c88b9748be
+
+[完整对话](archive/pad-ota-digital.md#p42--01a23083-a614-7cf3-9f93-b9c88b9748be) · 状态：interrupted；用户未写完的main RC请求
+
+- 拼接用原版、L1/L4边沿慢/负载大、以节点RC常数小为目标，正文止于“然后把INV192_ulvt”。只有1用户消息，无产物/轮内分页；不是读取截断，不补写内容或标为工程完成。完整后续要求与范围纠正见P43。
+
+### P43 — 01a23085-1168-73b0-8a85-e9a6d4ca89c5
+
+[完整对话](archive/pad-ota-digital.md#p43--01a23085-1168-73b0-8a85-e9a6d4ca89c5) · 状态：completed；独立inv256已交付，CC未低于原192
+
+- 用户将两SST覆盖范围收窄为 **SST_DRV_POST_SIM_inv256**，原两SST/INV192保留；[原L4波形](attachments/259_codex-clipboard-cef54769-1ca2-406d-aafe-4a0e56e6fed9.png)近30 ps/50 ps周期仅用户观察。N/P宽4/3、26.88/34.56 µm/L30 nm、4×32指已落实。
+- 用户新增教学：补M6横向DVSS，信号加宽同时拉开信号间距、主要降CC且不套电源线；来源已写准则，本同步保留补出处。[INV图](attachments/261_inv256_15.png)4条0.32 µm M6 VSS到DVSS，最终main M4宽0.16 µm/data2间隙0.125 µm、另一侧0.085，早期双侧0.135未通过。
+- schematic/symbol/layout/calibre已保存，独立INV/TOP LVS/ERC/几何DRC通过，两工艺提示；143端口/全部器件及80585R、41496C网表核对通过，CalibreView/网表生成0告警错误，xRC PDB45/FMT16提示保留。原文件哈希不变、不删他模块。
+- [typical完整对比](source-docs/262_RESULT.txt)：L4 R28.1091→25.5421 Ω（−9.13%），CC55.7531→59.8416 fF（+7.33%），总C58.2114→61.9789 fF；L1CC+7.76%。同尺寸256相比布线C下降，但均值布线矩改善/最大值变差，输入附加C也增，未后仿、不称30 ps已修。28消息（7用户21助手）、31引用（30文件1图像）、4页补读；AI模型设置消息不当PDK变更。
+
+### P44 — 01a230eb-ce04-70e3-83fe-1ed74192f83e
+
+[完整对话](archive/pad-ota-digital.md#p44--01a230eb-ce04-70e3-83fe-1ed74192f83e) · 状态：completed；中心汇流候选无净改善，已恢复17版
+
+- 用户要求继续降CC并说明恶化项；保持独立inv256/256尺寸。分区确定L4较192约3.77 fF额外总C中3.75来自INV内部，转向中心输出汇流。
+- 候选20独立INV/TOP LVS/几何DRC/ERC通过，全耦合PEX却显示L4 CC59.8416→59.8824 fF、R25.5421→29.2761 Ω（+14.619%）、最大布线矩2.0170→2.1371 ps。避控制线公共串联段≈2.8664 Ω解释约77%新增R。已拒绝候选20、恢复17版并精确几何/器件/端口核对与INV/TOP复验；正式calibre从未被20覆盖且哈希保持。原256前级附加布线C较192增10.28%–11.55%仍在，无瞬态/眼图/PVT。[报告](source-docs/267_FURTHER_RC_RESULT.txt)、[弃用候选20图](attachments/266_inv256_20.png)。
+- 14消息（2用户12助手）、7引用（6文件1图像）、2页补读；本次新增8助手消息、1图/1报告。试验完成不等于继续降CC成功。
+
 ## 版图SST_DRV PRE_DRV FFE,部分数字模块
 
 ### S01 — 01a2077e-6076-7ee0-a847-aea6fe47254d
@@ -833,3 +896,30 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 - PRE→DRV每编号正负R成对差0.056%/1.526%/0.106%/0.072%，相对本轮加宽前候选改善；C差10.467%/2.334%/0.008%/0.659%。原图phase1为INVX128、其余INVX64及FFE负载差保留，不能称跨路完整电路匹配。R不含MOS导通R，C为其他节点固定的Cg＋ΣCc，非瞬态时延。
 - xRC45条提示、0 error，缺密度窗口使用名义金属厚度；视图导入无warning不等于整个提取无提示。未瞬态/PVT/Monte Carlo/fill后签核；32个QEC/QECB标量端口按来源直通/未连接保留并LVS匹配。75%及方形目标仍未充分达成，completed不代表全部指标达标。
 - 完整37条消息（2用户、35助手）、80项产物引用（77文件修改、3图像）、8页轮内补读；本次新增9条助手消息、20项引用、2图及2报告，无新用户教学/维护摘要。
+
+### S52 — 01a22f1e-12c4-7721-8bc8-aafa9b6b04ea
+
+[完整对话](archive/sst-predrv-ffe.md#s52--01a22f1e-12c4-7721-8bc8-aafa9b6b04ea) · 状态：completed；维护提醒的助手确认
+
+- 1条助手final_answer，无可见userMessage/附件/产物引用；触发元数据为codex_app.send_message_to_thread。
+- 助手确认下次操作前重读三份准则，并明确本提醒不触发重画或重复验证；不把该回执当成新增人工教学、工程授权或已完成新的检查。
+- S51完整尾部已复读且保持不变，既有交付的面积/匹配差距和提取限制继续按原版本记录；此次不重复提炼规则或触发通知循环。
+
+### S53 — 01a22fde-dde9-79b1-82e1-694b630c5872
+
+[完整对话](archive/sst-predrv-ffe.md#s53--01a22fde-dde9-79b1-82e1-694b630c5872) · 状态：completed；私有候选完成，正式未覆盖，S54要求先降寄生
+
+- 用户子块再减25%/链再减50%、[跨接口两dummy](attachments/252_codex-clipboard-757d95c6-fd9c-4e80-a694-4ddea2f2f26d.png)。最终bk30.105×14.145=425.835225 µm²（−26.186%），链54.84×61.25=3358.95（−52.822%）；149/22两dummy，bk guard0.150、PRE/拼接0.155 µm，10759落点/41458方孔、无单孔/非方孔。
+- 独立bk/整链LVS/DRC/ERC通过（两提示）、RCC与导入通过，冻结原192/SST依赖不混inv256，未后仿。[早期dense1](attachments/253_layout_preview.png)、[chain9](attachments/260_layout_preview.png)、[最终私有chain12](attachments/263_layout_preview.png)。
+- [最终报告/未执行清单](source-docs/264_交付与写回清单.txt)给PRE→DRV R差/均值0.023/0.521/0.320/0.329%、C差0.646/0.791/2.162/0.637%；FFE→PRE四SD R却增36.9/41.2/61.6/103.2%，后3路C也增，不能称全链优化。
+- 来源自动审批拒绝9覆盖/14新增view及I659绑定TX_CHAIN_SST_ORIG，正式库未动；4冻结功能cell非VIA辅助，父级258标量口、TX_CHAIN上下文view依赖父guard。写回备份仅计划，S54后来明确不准写回；不要将completed误作已安装或在同步重发批准请求。34消息（1用户33助手）、130引用（126文件4图像）、10页补读，本次新增1图/1报告。
+
+### S54 — 01a230bc-691f-7491-a283-9ce8a74350e5
+
+[完整对话](archive/sst-predrv-ffe.md#s54--01a230bc-691f-7491-a283-9ce8a74350e5) · 状态：inProgress；私有降寄生进展，最新RCC待完成，禁止写回仍有效
+
+- 用户“不准写回”、寄生第一、面积可大，PRE→DRV更近、信号加宽且增距。来源发现FFE→PRE CC约八成，0.05 µm细线/边界折返/多转层；按器件/内部/跨模块分区重布，原电路保持。
+- PRE右移2.4 µm初试造成3条控制线进入DRV MOM区域；移动量调整和台阶/via/间距修复后，首轮原生私有候选LVS/几何DRC通过、两提示，PRE22两dummy/guard0.155 µm。候选0.18 µm宽/0.16间隔及12条线长都是阶段几何，不是通用规则。[初布图](attachments/265_layout_preview.png)、[lowrc_native5_fix2图](attachments/268_layout_preview.png)。
+- 初轮相对S53紧凑候选FFE→PRE等效R约降23%–35%、信号CC约降14%–20%，第1组正反R差约11 Ω；直接接入后阶段差约2.1 Ω。最新四路FFE直接接入版LVS/几何DRC0（两提示），**最新RCC正在运行**，无完整新结果/正式写回；不拼接不同阶段数值为最终签核，不等于较原公开版全指标更优。
+- 23消息（3用户20助手，含2条AI模型设置消息）、42引用（40文件2图像）、4页补读；本次新增8助手消息及1阶段图，无新用户教学。AI运行偏好不作PDK规则。
+
