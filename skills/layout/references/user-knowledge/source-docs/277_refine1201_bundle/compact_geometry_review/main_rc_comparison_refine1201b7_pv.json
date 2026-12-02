@@ -1,0 +1,571 @@
+{
+  "baseline": {
+    "source": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ffe_tight_work\\lowrc_widen2_pv\\pex.netlist",
+    "sha256": "fa4b6ae4cfc9174e46f08192cac107395ee8ded5995803f387d9b7722862731e",
+    "nets": {
+      "XI659/XU_PLUS/L<1>": {
+        "driver_drain_count": 192,
+        "load_gate_count": 176,
+        "C0_terminal": "XI659/XU_PLUS/XC0_minus",
+        "driver_finger_groups": {
+          "XI659/XU_PLUS/XI497/MM2": 96,
+          "XI659/XU_PLUS/XI497/MM3": 96
+        },
+        "gate_slicer_groups": {
+          "XI659/XU_PLUS/XI498<2>": 8,
+          "XI659/XU_PLUS/XI498<15>": 8,
+          "XI659/XU_PLUS/XI498<8>": 8,
+          "XI659/XU_PLUS/XI498<3>": 8,
+          "XI659/XU_PLUS/XI498<0>": 8,
+          "XI659/XU_PLUS/XI498<11>": 8,
+          "XI659/XU_PLUS/XI498<9>": 8,
+          "XI659/XU_PLUS/XI498<13>": 8,
+          "XI659/XU_PLUS/XI498<17>": 8,
+          "XI659/XU_PLUS/XI498<4>": 8,
+          "XI659/XU_PLUS/XI498<10>": 8,
+          "XI659/XU_PLUS/XI498<16>": 8,
+          "XI659/XU_PLUS/XI498<1>": 8,
+          "XI659/XU_PLUS/XI498<19>": 8,
+          "XI659/XU_PLUS/XI498<6>": 8,
+          "XI659/XU_PLUS/XI498<18>": 8,
+          "XI659/XU_PLUS/XI498<5>": 8,
+          "XI659/XU_PLUS/XI498<14>": 8,
+          "XI659/XU_PLUS/XI498<7>": 8,
+          "XI659/XU_PLUS/XI498<12>": 8,
+          "XI659/XU_PLUS/XI495<0>": 8,
+          "XI659/XU_PLUS/XI495<1>": 8
+        },
+        "R_drain_set_to_gate_set_ohm": 24.925933835096036,
+        "R_drain_set_to_C0_terminal_ohm": 35.69462611157472,
+        "Cg_fF": 3.68807,
+        "CC_fF": 96.7424,
+        "Ctotal_fF": 100.43047,
+        "capacitor_summed_fF": 100.43049960999957,
+        "capacitance_categories": {
+          "ground_fF": 3.688069200000002,
+          "supply_coupling_fF": 54.309788399999555,
+          "signal_coupling_fF": 42.43264201000001
+        },
+        "intra_net_cap_fF": 0.0,
+        "passive_parasitic_moment_ps": {
+          "gate_min": 0.8822412676071766,
+          "gate_mean": 1.1767554503776145,
+          "gate_max": 2.1711511162812993,
+          "C0_terminal": 1.6854684755760352
+        },
+        "top_couplings_fF": [
+          [
+            "CVSS",
+            47.69013239999955
+          ],
+          [
+            "VDD_PREDRV",
+            5.821961900000006
+          ],
+          [
+            "SDB_OUT<1>",
+            4.666977400000008
+          ],
+          [
+            "gnd!",
+            3.688069200000002
+          ],
+          [
+            "SDB_OUT<2>",
+            2.7198559000000007
+          ],
+          [
+            "SDB_OUT<0>",
+            2.455564
+          ],
+          [
+            "XI659/XU_PLUS/XI498<10>/TST_MIDDLE",
+            0.8643685
+          ],
+          [
+            "VDDQ",
+            0.7976940999999999
+          ],
+          [
+            "XI659/XU_PLUS/XI498<9>/TST_MIDDLE",
+            0.6779549000000002
+          ],
+          [
+            "XI659/XU_PLUS/XI498<7>/TST_MIDDLE",
+            0.6638891999999998
+          ]
+        ]
+      },
+      "XI659/XU_MINUS/L<4>": {
+        "driver_drain_count": 192,
+        "load_gate_count": 176,
+        "C0_terminal": "XI659/XU_MINUS/XC0_minus",
+        "driver_finger_groups": {
+          "XI659/XU_MINUS/XI486/MM2": 96,
+          "XI659/XU_MINUS/XI486/MM3": 96
+        },
+        "gate_slicer_groups": {
+          "XI659/XU_MINUS/XI487<3>": 8,
+          "XI659/XU_MINUS/XI487<14>": 8,
+          "XI659/XU_MINUS/XI487<13>": 8,
+          "XI659/XU_MINUS/XI487<7>": 8,
+          "XI659/XU_MINUS/XI487<11>": 8,
+          "XI659/XU_MINUS/XI487<6>": 8,
+          "XI659/XU_MINUS/XI487<0>": 8,
+          "XI659/XU_MINUS/XI487<15>": 8,
+          "XI659/XU_MINUS/XI487<18>": 8,
+          "XI659/XU_MINUS/XI487<9>": 8,
+          "XI659/XU_MINUS/XI487<12>": 8,
+          "XI659/XU_MINUS/XI487<8>": 8,
+          "XI659/XU_MINUS/XI487<1>": 8,
+          "XI659/XU_MINUS/XI487<5>": 8,
+          "XI659/XU_MINUS/XI487<2>": 8,
+          "XI659/XU_MINUS/XI487<19>": 8,
+          "XI659/XU_MINUS/XI487<4>": 8,
+          "XI659/XU_MINUS/XI487<17>": 8,
+          "XI659/XU_MINUS/XI487<16>": 8,
+          "XI659/XU_MINUS/XI487<10>": 8,
+          "XI659/XU_MINUS/XI485<1>": 8,
+          "XI659/XU_MINUS/XI485<0>": 8
+        },
+        "R_drain_set_to_gate_set_ohm": 24.91981964057339,
+        "R_drain_set_to_C0_terminal_ohm": 35.69462611144368,
+        "Cg_fF": 3.5796499999999996,
+        "CC_fF": 96.9837,
+        "Ctotal_fF": 100.56335,
+        "capacitor_summed_fF": 100.56337923999945,
+        "capacitance_categories": {
+          "ground_fF": 3.5796489,
+          "supply_coupling_fF": 54.28907879999944,
+          "signal_coupling_fF": 42.69465154000001
+        },
+        "intra_net_cap_fF": 0.0,
+        "passive_parasitic_moment_ps": {
+          "gate_min": 0.8862351055305737,
+          "gate_mean": 1.1832165698471315,
+          "gate_max": 2.1626166458682694,
+          "C0_terminal": 1.6709067057122162
+        },
+        "top_couplings_fF": [
+          [
+            "CVSS",
+            47.68492249999943
+          ],
+          [
+            "VDD_PREDRV",
+            5.8035090000000045
+          ],
+          [
+            "SD_OUT<1>",
+            4.770395200000008
+          ],
+          [
+            "gnd!",
+            3.5796489
+          ],
+          [
+            "SD_OUT<2>",
+            2.832926500000001
+          ],
+          [
+            "SD_OUT<0>",
+            2.4647159999999992
+          ],
+          [
+            "XI659/XU_MINUS/XI487<10>/TST_MIDDLE",
+            0.8644829
+          ],
+          [
+            "VDDQ",
+            0.8006472999999998
+          ],
+          [
+            "XI659/XU_MINUS/XI487<9>/TST_MIDDLE",
+            0.6788716000000001
+          ],
+          [
+            "XI659/XU_MINUS/XI487<7>/TST_MIDDLE",
+            0.6636244999999998
+          ]
+        ]
+      }
+    },
+    "C0_devices": {
+      "XI659/XU_MINUS/XC0": {
+        "model": "cfmom_2t",
+        "terminals": [
+          "XI659/XU_MINUS/XC0_plus",
+          "XI659/XU_MINUS/XC0_minus"
+        ],
+        "raw_device_line": "mr_pi \"cfmom_2t\" \"XI659/XU_MINUS/XC0\" `( \"XI659/XU_MINUS/XC0_plus\" \"XI659/XU_MINUS/XC0_minus\") `( (\"w\" 5e-08) (\"s\" 5e-08) (\"nr\" 70) (\"lr\" 1e-06) (\"stm\" 1) (\"spm\" 7) (\"lpe\" 3)) `(33.89 -18)",
+        "terminal_original_nets": [
+          "CVSS",
+          "XI659/XU_MINUS/L<4>"
+        ]
+      },
+      "XI659/XU_PLUS/XC0": {
+        "model": "cfmom_2t",
+        "terminals": [
+          "XI659/XU_PLUS/XC0_plus",
+          "XI659/XU_PLUS/XC0_minus"
+        ],
+        "raw_device_line": "mr_pi \"cfmom_2t\" \"XI659/XU_PLUS/XC0\" `( \"XI659/XU_PLUS/XC0_plus\" \"XI659/XU_PLUS/XC0_minus\") `( (\"w\" 5e-08) (\"s\" 5e-08) (\"nr\" 70) (\"lr\" 1e-06) (\"stm\" 1) (\"spm\" 7) (\"lpe\" 3)) `(33.89 18)",
+        "terminal_original_nets": [
+          "CVSS",
+          "XI659/XU_PLUS/L<1>"
+        ]
+      }
+    }
+  },
+  "candidate": {
+    "source": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\ffe_tight_work\\refine1201b7_pv\\pex.netlist",
+    "sha256": "cb75f9db7eec32baebdc0220b0184cf5f59ffce250832e089c87e90f5cc65e32",
+    "nets": {
+      "XI659/XU_PLUS/L<1>": {
+        "driver_drain_count": 192,
+        "load_gate_count": 176,
+        "C0_terminal": "XI659/XU_PLUS/XC0_minus",
+        "driver_finger_groups": {
+          "XI659/XU_PLUS/XI497/MM2": 96,
+          "XI659/XU_PLUS/XI497/MM3": 96
+        },
+        "gate_slicer_groups": {
+          "XI659/XU_PLUS/XI498<2>": 8,
+          "XI659/XU_PLUS/XI498<15>": 8,
+          "XI659/XU_PLUS/XI498<8>": 8,
+          "XI659/XU_PLUS/XI498<3>": 8,
+          "XI659/XU_PLUS/XI498<0>": 8,
+          "XI659/XU_PLUS/XI498<11>": 8,
+          "XI659/XU_PLUS/XI498<9>": 8,
+          "XI659/XU_PLUS/XI498<13>": 8,
+          "XI659/XU_PLUS/XI498<17>": 8,
+          "XI659/XU_PLUS/XI498<4>": 8,
+          "XI659/XU_PLUS/XI498<10>": 8,
+          "XI659/XU_PLUS/XI498<16>": 8,
+          "XI659/XU_PLUS/XI498<1>": 8,
+          "XI659/XU_PLUS/XI498<19>": 8,
+          "XI659/XU_PLUS/XI498<6>": 8,
+          "XI659/XU_PLUS/XI498<18>": 8,
+          "XI659/XU_PLUS/XI498<5>": 8,
+          "XI659/XU_PLUS/XI498<14>": 8,
+          "XI659/XU_PLUS/XI498<7>": 8,
+          "XI659/XU_PLUS/XI498<12>": 8,
+          "XI659/XU_PLUS/XI495<0>": 8,
+          "XI659/XU_PLUS/XI495<1>": 8
+        },
+        "R_drain_set_to_gate_set_ohm": 24.92593383508895,
+        "R_drain_set_to_C0_terminal_ohm": 35.64931111079518,
+        "Cg_fF": 3.44715,
+        "CC_fF": 96.30369999999999,
+        "Ctotal_fF": 99.75084999999999,
+        "capacitor_summed_fF": 99.75089312999955,
+        "capacitance_categories": {
+          "ground_fF": 3.447153,
+          "supply_coupling_fF": 54.00812699999955,
+          "signal_coupling_fF": 42.295613130000014
+        },
+        "intra_net_cap_fF": 0.0,
+        "passive_parasitic_moment_ps": {
+          "gate_min": 0.8777133097528247,
+          "gate_mean": 1.1612586633644695,
+          "gate_max": 2.1031527195484894,
+          "C0_terminal": 1.7065038144499434
+        },
+        "top_couplings_fF": [
+          [
+            "CVSS",
+            47.52038969999954
+          ],
+          [
+            "VDD_PREDRV",
+            5.6676449000000035
+          ],
+          [
+            "SDB_OUT<1>",
+            4.5427610000000085
+          ],
+          [
+            "gnd!",
+            3.447153
+          ],
+          [
+            "SDB_OUT<2>",
+            2.7462366
+          ],
+          [
+            "SDB_OUT<0>",
+            2.4391923
+          ],
+          [
+            "XI659/XU_PLUS/XI498<10>/TST_MIDDLE",
+            0.8631140000000002
+          ],
+          [
+            "VDDQ",
+            0.8200923999999999
+          ],
+          [
+            "XI659/XU_PLUS/XI498<9>/TST_MIDDLE",
+            0.6771587000000001
+          ],
+          [
+            "XI659/XU_PLUS/XI498<7>/TST_MIDDLE",
+            0.6623185000000001
+          ]
+        ]
+      },
+      "XI659/XU_MINUS/L<4>": {
+        "driver_drain_count": 192,
+        "load_gate_count": 176,
+        "C0_terminal": "XI659/XU_MINUS/XC0_minus",
+        "driver_finger_groups": {
+          "XI659/XU_MINUS/XI486/MM2": 96,
+          "XI659/XU_MINUS/XI486/MM3": 96
+        },
+        "gate_slicer_groups": {
+          "XI659/XU_MINUS/XI487<3>": 8,
+          "XI659/XU_MINUS/XI487<14>": 8,
+          "XI659/XU_MINUS/XI487<13>": 8,
+          "XI659/XU_MINUS/XI487<7>": 8,
+          "XI659/XU_MINUS/XI487<11>": 8,
+          "XI659/XU_MINUS/XI487<6>": 8,
+          "XI659/XU_MINUS/XI487<0>": 8,
+          "XI659/XU_MINUS/XI487<15>": 8,
+          "XI659/XU_MINUS/XI487<18>": 8,
+          "XI659/XU_MINUS/XI487<9>": 8,
+          "XI659/XU_MINUS/XI487<12>": 8,
+          "XI659/XU_MINUS/XI487<8>": 8,
+          "XI659/XU_MINUS/XI487<1>": 8,
+          "XI659/XU_MINUS/XI487<5>": 8,
+          "XI659/XU_MINUS/XI487<2>": 8,
+          "XI659/XU_MINUS/XI487<19>": 8,
+          "XI659/XU_MINUS/XI487<4>": 8,
+          "XI659/XU_MINUS/XI487<17>": 8,
+          "XI659/XU_MINUS/XI487<16>": 8,
+          "XI659/XU_MINUS/XI487<10>": 8,
+          "XI659/XU_MINUS/XI485<1>": 8,
+          "XI659/XU_MINUS/XI485<0>": 8
+        },
+        "R_drain_set_to_gate_set_ohm": 24.919819640569624,
+        "R_drain_set_to_C0_terminal_ohm": 35.64931111166065,
+        "Cg_fF": 3.23929,
+        "CC_fF": 96.5573,
+        "Ctotal_fF": 99.79659,
+        "capacitor_summed_fF": 99.79659725999939,
+        "capacitance_categories": {
+          "ground_fF": 3.2392858999999996,
+          "supply_coupling_fF": 54.06662759999937,
+          "signal_coupling_fF": 42.49068376000001
+        },
+        "intra_net_cap_fF": 0.0,
+        "passive_parasitic_moment_ps": {
+          "gate_min": 0.8858167897755849,
+          "gate_mean": 1.1660128435764354,
+          "gate_max": 2.052690163691315,
+          "C0_terminal": 1.6926786578586692
+        },
+        "top_couplings_fF": [
+          [
+            "CVSS",
+            47.54807249999937
+          ],
+          [
+            "VDD_PREDRV",
+            5.667881700000008
+          ],
+          [
+            "SD_OUT<1>",
+            4.602571700000005
+          ],
+          [
+            "gnd!",
+            3.2392858999999996
+          ],
+          [
+            "SD_OUT<2>",
+            2.7565352999999995
+          ],
+          [
+            "SD_OUT<0>",
+            2.4388140999999997
+          ],
+          [
+            "XI659/XU_MINUS/XI487<10>/TST_MIDDLE",
+            0.8624375000000001
+          ],
+          [
+            "VDDQ",
+            0.8203773
+          ],
+          [
+            "XI659/XU_MINUS/XI487<9>/TST_MIDDLE",
+            0.6785836000000001
+          ],
+          [
+            "XI659/XU_MINUS/XI487<19>/TST_MIDDLE",
+            0.6629963000000002
+          ]
+        ]
+      }
+    },
+    "C0_devices": {
+      "XI659/XU_MINUS/XC0": {
+        "model": "cfmom_2t",
+        "terminals": [
+          "XI659/XU_MINUS/XC0_plus",
+          "XI659/XU_MINUS/XC0_minus"
+        ],
+        "raw_device_line": "mr_pi \"cfmom_2t\" \"XI659/XU_MINUS/XC0\" `( \"XI659/XU_MINUS/XC0_plus\" \"XI659/XU_MINUS/XC0_minus\") `( (\"w\" 5e-08) (\"s\" 5e-08) (\"nr\" 70) (\"lr\" 1e-06) (\"stm\" 1) (\"spm\" 7) (\"lpe\" 3)) `(32.89 -18)",
+        "terminal_original_nets": [
+          "CVSS",
+          "XI659/XU_MINUS/L<4>"
+        ]
+      },
+      "XI659/XU_PLUS/XC0": {
+        "model": "cfmom_2t",
+        "terminals": [
+          "XI659/XU_PLUS/XC0_plus",
+          "XI659/XU_PLUS/XC0_minus"
+        ],
+        "raw_device_line": "mr_pi \"cfmom_2t\" \"XI659/XU_PLUS/XC0\" `( \"XI659/XU_PLUS/XC0_plus\" \"XI659/XU_PLUS/XC0_minus\") `( (\"w\" 5e-08) (\"s\" 5e-08) (\"nr\" 70) (\"lr\" 1e-06) (\"stm\" 1) (\"spm\" 7) (\"lpe\" 3)) `(32.89 18)",
+        "terminal_original_nets": [
+          "CVSS",
+          "XI659/XU_PLUS/L<1>"
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "XI659/XU_PLUS/L<1>": {
+      "R_drain_set_to_gate_set_ohm": {
+        "before": 24.925933835096036,
+        "after": 24.92593383508895,
+        "delta_percent": -2.8421709430404007e-11
+      },
+      "R_drain_set_to_C0_terminal_ohm": {
+        "before": 35.69462611157472,
+        "after": 35.64931111079518,
+        "delta_percent": -0.12695188524427525
+      },
+      "Cg_fF": {
+        "before": 3.68807,
+        "after": 3.44715,
+        "delta_percent": -6.532413972619821
+      },
+      "CC_fF": {
+        "before": 96.7424,
+        "after": 96.30369999999999,
+        "delta_percent": -0.45347231410427513
+      },
+      "Ctotal_fF": {
+        "before": 100.43047,
+        "after": 99.75084999999999,
+        "delta_percent": -0.6767069794655134
+      },
+      "ground_fF": {
+        "before": 3.688069200000002,
+        "after": 3.447153,
+        "delta_percent": -6.532312354659764
+      },
+      "supply_coupling_fF": {
+        "before": 54.309788399999555,
+        "after": 54.00812699999955,
+        "delta_percent": -0.5554457288219017
+      },
+      "signal_coupling_fF": {
+        "before": 42.43264201000001,
+        "after": 42.295613130000014,
+        "delta_percent": -0.3229327081912592
+      },
+      "parasitic_moment_gate_min_ps": {
+        "before": 0.8822412676071766,
+        "after": 0.8777133097528247,
+        "delta_percent": -0.5132335133939847
+      },
+      "parasitic_moment_gate_mean_ps": {
+        "before": 1.1767554503776145,
+        "after": 1.1612586633644695,
+        "delta_percent": -1.3169080294611946
+      },
+      "parasitic_moment_gate_max_ps": {
+        "before": 2.1711511162812993,
+        "after": 2.1031527195484894,
+        "delta_percent": -3.131905293136672
+      },
+      "parasitic_moment_C0_terminal_ps": {
+        "before": 1.6854684755760352,
+        "after": 1.7065038144499434,
+        "delta_percent": 1.2480410745575599
+      }
+    },
+    "XI659/XU_MINUS/L<4>": {
+      "R_drain_set_to_gate_set_ohm": {
+        "before": 24.91981964057339,
+        "after": 24.919819640569624,
+        "delta_percent": -1.511013536514838e-11
+      },
+      "R_drain_set_to_C0_terminal_ohm": {
+        "before": 35.69462611144368,
+        "after": 35.64931111166065,
+        "delta_percent": -0.12695188245298583
+      },
+      "Cg_fF": {
+        "before": 3.5796499999999996,
+        "after": 3.23929,
+        "delta_percent": -9.50819214168982
+      },
+      "CC_fF": {
+        "before": 96.9837,
+        "after": 96.5573,
+        "delta_percent": -0.4396615101300516
+      },
+      "Ctotal_fF": {
+        "before": 100.56335,
+        "after": 99.79659,
+        "delta_percent": -0.7624646553640146
+      },
+      "ground_fF": {
+        "before": 3.5796489,
+        "after": 3.2392858999999996,
+        "delta_percent": -9.508278870589804
+      },
+      "supply_coupling_fF": {
+        "before": 54.28907879999944,
+        "after": 54.06662759999937,
+        "delta_percent": -0.40975313067951324
+      },
+      "signal_coupling_fF": {
+        "before": 42.69465154000001,
+        "after": 42.49068376000001,
+        "delta_percent": -0.4777361394059043
+      },
+      "parasitic_moment_gate_min_ps": {
+        "before": 0.8862351055305737,
+        "after": 0.8858167897755849,
+        "delta_percent": -0.04720144263957726
+      },
+      "parasitic_moment_gate_mean_ps": {
+        "before": 1.1832165698471315,
+        "after": 1.1660128435764354,
+        "delta_percent": -1.453979491930102
+      },
+      "parasitic_moment_gate_max_ps": {
+        "before": 2.1626166458682694,
+        "after": 2.052690163691315,
+        "delta_percent": -5.083031354029933
+      },
+      "parasitic_moment_C0_terminal_ps": {
+        "before": 1.6709067057122162,
+        "after": 1.6926786578586692,
+        "delta_percent": 1.3030022605105884
+      }
+    }
+  },
+  "definitions": {
+    "R": "Resistance-only network. INV192 output drain terminals constrained to one source equipotential; all 176 gate terminals constrained to one load equipotential. Neither MOS on-resistance nor poly functional resistance is included. This collective resistance is not a delay metric.",
+    "R_C0": "Resistance from ideal-short INV192 drain set to the actual C0_minus terminal, with gate branches floating in DC. C0 compact-model capacitance is intentionally excluded from parasitic C statistics.",
+    "C": "Cg plus all externally coupled capacitors, separated into ground/supply/signal. External nets treated as stationary for the first-moment calculation; no Miller or switching activity assumption.",
+    "moment": "First moment of passive parasitic-only RC network (all INV192 drain nodes ideal-grounded for linear solve); excludes MOS intrinsic gate capacitance and intentional C0 compact model, so not a simulated propagation delay or a full loaded RC constant.",
+    "attribution": "Before/after comparison does not isolate the C0 route change from the whole-SST translation; improvements/worsening cannot be uniquely attributed without a controlled candidate."
+  }
+}

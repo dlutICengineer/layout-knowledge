@@ -1,0 +1,560 @@
+{
+  "stage": "refine1201b",
+  "pre_dummy_joints": [
+    {
+      "left": "I426",
+      "right": "I427",
+      "columns": [
+        24.685,
+        24.815
+      ],
+      "count": 2
+    },
+    {
+      "left": "I427",
+      "right": "I560",
+      "columns": [
+        27.025,
+        27.155
+      ],
+      "count": 2
+    },
+    {
+      "left": "I560",
+      "right": "I425",
+      "columns": [
+        27.805,
+        27.935
+      ],
+      "count": 2
+    },
+    {
+      "left": "I566",
+      "right": "I540",
+      "columns": [
+        25.985,
+        26.115
+      ],
+      "count": 2
+    },
+    {
+      "left": "I539",
+      "right": "I541",
+      "columns": [
+        25.985,
+        26.115
+      ],
+      "count": 2
+    },
+    {
+      "left": "I429",
+      "right": "I416",
+      "columns": [
+        20.265,
+        20.395
+      ],
+      "count": 2
+    },
+    {
+      "left": "I416",
+      "right": "I415",
+      "columns": [
+        24.685,
+        24.815
+      ],
+      "count": 2
+    },
+    {
+      "left": "I415",
+      "right": "I0",
+      "columns": [
+        27.025,
+        27.155
+      ],
+      "count": 2
+    },
+    {
+      "left": "I0",
+      "right": "I417",
+      "columns": [
+        27.805,
+        27.935
+      ],
+      "count": 2
+    },
+    {
+      "left": "I419",
+      "right": "I418",
+      "columns": [
+        21.825,
+        21.955
+      ],
+      "count": 2
+    },
+    {
+      "left": "I565",
+      "right": "I420",
+      "columns": [
+        21.825,
+        21.955
+      ],
+      "count": 2
+    },
+    {
+      "left": "I410",
+      "right": "I558",
+      "columns": [
+        24.165,
+        24.295
+      ],
+      "count": 2
+    },
+    {
+      "left": "I558",
+      "right": "I409",
+      "columns": [
+        24.685,
+        24.815
+      ],
+      "count": 2
+    },
+    {
+      "left": "I409",
+      "right": "I559",
+      "columns": [
+        27.025,
+        27.155
+      ],
+      "count": 2
+    },
+    {
+      "left": "I559",
+      "right": "I1247",
+      "columns": [
+        27.805,
+        27.935
+      ],
+      "count": 2
+    },
+    {
+      "left": "I408",
+      "right": "I537",
+      "columns": [
+        25.985,
+        26.115
+      ],
+      "count": 2
+    },
+    {
+      "left": "I538",
+      "right": "I536",
+      "columns": [
+        25.985,
+        26.115
+      ],
+      "count": 2
+    },
+    {
+      "left": "I527",
+      "right": "I528",
+      "columns": [
+        24.165,
+        24.295
+      ],
+      "count": 2
+    },
+    {
+      "left": "I528",
+      "right": "I1",
+      "columns": [
+        26.505,
+        26.635
+      ],
+      "count": 2
+    },
+    {
+      "left": "I1",
+      "right": "I529",
+      "columns": [
+        27.805,
+        27.935
+      ],
+      "count": 2
+    },
+    {
+      "left": "I542",
+      "right": "I543",
+      "columns": [
+        25.985,
+        26.115
+      ],
+      "count": 2
+    },
+    {
+      "left": "I567",
+      "right": "I544",
+      "columns": [
+        25.985,
+        26.115
+      ],
+      "count": 2
+    }
+  ],
+  "guard_spacing": [
+    {
+      "name": "pre_0.300",
+      "x": [
+        24.55,
+        30.55
+      ],
+      "y": -20.52,
+      "clearance_um": 0.1999999999999993,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_2.040",
+      "x": [
+        17.27,
+        30.55
+      ],
+      "y": -18.78,
+      "clearance_um": 0.22500000000000142,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_3.780",
+      "x": [
+        17.27,
+        30.55
+      ],
+      "y": -17.04,
+      "clearance_um": 0.1999999999999993,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_5.520",
+      "x": [
+        23.509999999999998,
+        30.55
+      ],
+      "y": -15.3,
+      "clearance_um": 0.22499999999999964,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_7.260",
+      "x": [
+        19.43,
+        30.55
+      ],
+      "y": -13.56,
+      "clearance_um": 0.2199999999999989,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_9.000",
+      "x": [
+        11.55,
+        30.55
+      ],
+      "y": -11.82,
+      "clearance_um": 0.2400000000000002,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_10.740",
+      "x": [
+        11.55,
+        30.55
+      ],
+      "y": -10.08,
+      "clearance_um": 0.20999999999999908,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_12.480",
+      "x": [
+        19.43,
+        30.55
+      ],
+      "y": -8.34,
+      "clearance_um": 0.22499999999999962,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_30.120",
+      "x": [
+        23.509999999999998,
+        30.55
+      ],
+      "y": 9.3,
+      "clearance_um": 0.22499999999999964,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_31.860",
+      "x": [
+        19.35,
+        30.55
+      ],
+      "y": 11.04,
+      "clearance_um": 0.17499999999999893,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_33.600",
+      "x": [
+        19.35,
+        30.55
+      ],
+      "y": 12.780000000000001,
+      "clearance_um": 0.19499999999999496,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "pre_35.340",
+      "x": [
+        23.509999999999998,
+        30.55
+      ],
+      "y": 14.520000000000003,
+      "clearance_um": 0.3500000000000032,
+      "uncovered_M1_area": 0.0
+    },
+    {
+      "name": "CHAIN_CVSS_-6.4",
+      "x": [
+        0.35,
+        30.7
+      ],
+      "y": -6.4,
+      "clearance_um": 0.17499999999999982,
+      "uncovered_M1_area": 1.2767564783189324e-17
+    },
+    {
+      "name": "CHAIN_CVSS_7.36",
+      "x": [
+        0.35,
+        30.7
+      ],
+      "y": 7.36,
+      "clearance_um": 0.1549999999999994,
+      "uncovered_M1_area": 1.2767564783189324e-17
+    }
+  ],
+  "guard_method": "Disconnected M1 components compared to actual trimmed guard envelope; all connected component metal is excluded. This is a conservative geometry-spacing check, not an independent net-aware LVS.",
+  "pre_sst_child_collisions": [
+    {
+      "layer": 31,
+      "overlap_um2": 0.0,
+      "min_spacing_um": 1.0299999999999976,
+      "bboxes": []
+    },
+    {
+      "layer": 32,
+      "overlap_um2": 0.0,
+      "min_spacing_um": 1.1599999999999966,
+      "bboxes": []
+    },
+    {
+      "layer": 33,
+      "overlap_um2": 0.0,
+      "min_spacing_um": 0.17499999999999716,
+      "bboxes": []
+    },
+    {
+      "layer": 34,
+      "overlap_um2": 0.0,
+      "min_spacing_um": 0.2049999999999983,
+      "bboxes": []
+    },
+    {
+      "layer": 35,
+      "overlap_um2": 0.0,
+      "min_spacing_um": 0.6450000000000031,
+      "bboxes": []
+    }
+  ],
+  "sst_changed_layers_mirror": [
+    {
+      "layer": 34,
+      "added_area": 0.3948000000000048,
+      "removed_area": 0.4323000000000027,
+      "added_mirror_xor": 0.0,
+      "removed_mirror_xor": 4.9293902293356925e-15
+    },
+    {
+      "layer": 35,
+      "added_area": 0.41180000000000483,
+      "removed_area": 0.39580000000000426,
+      "added_mirror_xor": 0.0,
+      "removed_mirror_xor": 0.0
+    },
+    {
+      "layer": 54,
+      "added_area": 0.009999999999999395,
+      "removed_area": 0.009999999999999929,
+      "added_mirror_xor": 0.0,
+      "removed_mirror_xor": 0.0
+    }
+  ],
+  "c0_native_mirror": [
+    {
+      "layer": 31,
+      "datatype": 0,
+      "mirror_xor_area": 3.309352791802667e-14
+    },
+    {
+      "layer": 32,
+      "datatype": 0,
+      "mirror_xor_area": 3.309352791802667e-14
+    },
+    {
+      "layer": 33,
+      "datatype": 0,
+      "mirror_xor_area": 3.309352791802667e-14
+    },
+    {
+      "layer": 34,
+      "datatype": 0,
+      "mirror_xor_area": 3.309352791802667e-14
+    },
+    {
+      "layer": 35,
+      "datatype": 0,
+      "mirror_xor_area": 3.309352791802667e-14
+    },
+    {
+      "layer": 36,
+      "datatype": 0,
+      "mirror_xor_area": 3.309352791802667e-14
+    },
+    {
+      "layer": 37,
+      "datatype": 0,
+      "mirror_xor_area": 3.309352791802667e-14
+    },
+    {
+      "layer": 51,
+      "datatype": 0,
+      "mirror_xor_area": 8.304468224196169e-15
+    },
+    {
+      "layer": 52,
+      "datatype": 0,
+      "mirror_xor_area": 7.416289804496044e-15
+    },
+    {
+      "layer": 53,
+      "datatype": 0,
+      "mirror_xor_area": 8.304468224196169e-15
+    },
+    {
+      "layer": 54,
+      "datatype": 0,
+      "mirror_xor_area": 7.416289804496044e-15
+    },
+    {
+      "layer": 55,
+      "datatype": 0,
+      "mirror_xor_area": 8.304468224196169e-15
+    },
+    {
+      "layer": 56,
+      "datatype": 0,
+      "mirror_xor_area": 7.416289804496044e-15
+    },
+    {
+      "layer": 150,
+      "datatype": 1,
+      "mirror_xor_area": 1.234568003383174e-14
+    },
+    {
+      "layer": 150,
+      "datatype": 2,
+      "mirror_xor_area": 1.234568003383174e-14
+    },
+    {
+      "layer": 150,
+      "datatype": 3,
+      "mirror_xor_area": 1.234568003383174e-14
+    },
+    {
+      "layer": 150,
+      "datatype": 4,
+      "mirror_xor_area": 1.234568003383174e-14
+    },
+    {
+      "layer": 150,
+      "datatype": 5,
+      "mirror_xor_area": 1.234568003383174e-14
+    },
+    {
+      "layer": 150,
+      "datatype": 6,
+      "mirror_xor_area": 1.234568003383174e-14
+    },
+    {
+      "layer": 150,
+      "datatype": 7,
+      "mirror_xor_area": 1.234568003383174e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 1,
+      "mirror_xor_area": 1.8545165403338617e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 2,
+      "mirror_xor_area": 1.8545165403338617e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 3,
+      "mirror_xor_area": 1.8545165403338617e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 4,
+      "mirror_xor_area": 1.8545165403338617e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 5,
+      "mirror_xor_area": 1.8545165403338617e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 6,
+      "mirror_xor_area": 1.8545165403338617e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 7,
+      "mirror_xor_area": 1.8545165403338617e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 27,
+      "mirror_xor_area": 1.8545165403338617e-14
+    },
+    {
+      "layer": 155,
+      "datatype": 100,
+      "mirror_xor_area": 1.8545165403338617e-14
+    }
+  ],
+  "checks": {
+    "pre_22_two_dummy_joints": true,
+    "min_guard_M1_um": 0.1549999999999994,
+    "all_guard_shapes_present": true,
+    "child_M1_M5_no_overlap": true,
+    "sst_only_M4_M5_VIA4_changed": true,
+    "c0_route_changes_mirrored": true,
+    "c0_native_geometries_mirrored": true
+  },
+  "gds_sha256": "10c2fc7941d4197c66dfee3893aca547b0d71f6a4cacb18d87100174539c91d2",
+  "validation_context": "Final two M4 width adjustments, clipped M1 overlays and symmetric direct M5 C0 access; Calibre run refine1201b7_pv is separate.",
+  "final_overlay_audit": "final_guard_overlay_audit.json"
+}

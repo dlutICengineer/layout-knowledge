@@ -272,5 +272,38 @@
 | 266 | P44 | [inv256_20.png](attachments/266_inv256_20.png) | copied |
 | 267 | P44 | [FURTHER_RC_RESULT.txt](source-docs/267_FURTHER_RC_RESULT.txt) | copied |
 | 268 | S54 | [layout_preview.png](attachments/268_layout_preview.png) | copied |
+| 269 | P45 | [codex-clipboard-6bf7f6d0-0e31-44e2-8c97-d27b95f7657f.png](attachments/269_codex-clipboard-6bf7f6d0-0e31-44e2-8c97-d27b95f7657f.png) | copied |
+| 270 | P45 | [RESULT.txt](source-docs/270_RESULT.txt) | copied |
+| 271 | S54 | [layout_preview.png](attachments/271_layout_preview.png) | copied |
+| 272 | S54, S56 | [layout_preview.png](attachments/272_layout_preview.png) | copied |
+| 273 | S54 | [RESULT.txt](source-docs/273_RESULT.txt) | copied |
+| 274 | S56 | [codex-clipboard-4685e52f-24cc-473f-ac5f-39ad5025daa1.png](attachments/274_codex-clipboard-4685e52f-24cc-473f-ac5f-39ad5025daa1.png) | copied |
+| 275 | S56 | [codex-clipboard-de2d093d-d766-4c10-b1ad-ad8030f488e7.png](attachments/275_codex-clipboard-de2d093d-d766-4c10-b1ad-ad8030f488e7.png) | copied |
+| 276 | S56 | [layout_preview.png](attachments/276_layout_preview.png) | copied |
+| 277 | S56 | [RESULT.md](source-docs/277_refine1201_bundle/refine1201_publish/RESULT.md) | copied |
+| 278 | S56 | [RESULT.md](source-docs/277_refine1201_bundle/current_schematic_delta/RESULT.md) | copied |
+| 279 | S56 | [delivery_rc_comparison.json](source-docs/277_refine1201_bundle/refine1201b7_pv/delivery_rc_comparison.json) | copied |
+| 280 | S56 | [main_rc_comparison_refine1201b7_pv.json](source-docs/277_refine1201_bundle/compact_geometry_review/main_rc_comparison_refine1201b7_pv.json) | copied |
+| 281 | S56 | [geometry_verification.json](source-docs/277_refine1201_bundle/refine1201_publish/geometry_verification.json) | copied |
+| 282 | S56 | [independent_geometry_audit.json](source-docs/277_refine1201_bundle/refine1201b/independent_geometry_audit.json) | copied |
+| 283 | P46 | [RESULT.txt](source-docs/283_RESULT.txt) | copied |
+| 284 | S57 | [codex-clipboard-db97dcef-22d7-461b-baa4-320d345de257.png](attachments/284_codex-clipboard-db97dcef-22d7-461b-baa4-320d345de257.png) | copied |
+| 285 | S57 | [codex-clipboard-fd3bdb48-623b-4e40-b085-3440fdde80a6.png](attachments/285_codex-clipboard-fd3bdb48-623b-4e40-b085-3440fdde80a6.png) | copied |
+| 286 | S57 | [RESULT.md](source-docs/286_RESULT.md) | copied |
+| 287 | S58 | [codex-clipboard-5a752e08-f0fa-44af-b73d-13e64d9f90ab.png](attachments/287_codex-clipboard-5a752e08-f0fa-44af-b73d-13e64d9f90ab.png) | copied |
+| 288 | S58 | [RESULT.md](source-docs/288_RESULT.md) | copied |
+| 289 | P47 | [codex-clipboard-ced322b6-f6fa-4d3d-9823-6b5d836aff3b.png](attachments/289_codex-clipboard-ced322b6-f6fa-4d3d-9823-6b5d836aff3b.png) | copied |
+| 290 | S59 | [codex-clipboard-6ad9dc28-3125-427d-87ac-19a663f1a106.png](attachments/290_codex-clipboard-6ad9dc28-3125-427d-87ac-19a663f1a106.png) | copied |
+| 291 | P48 | [work04_layout.png](attachments/291_work04_layout.png) | copied |
+| 292 | P48 | [work11_layout.png](attachments/292_work11_layout.png) | copied |
+| 293 | P48 | [work14_layout.png](attachments/293_work14_layout.png) | copied |
+| 294 | P48 | [RESULT_20261202.txt](source-docs/294_RESULT_20261202.txt) | copied |
+| 295 | S60 | [route01.png](attachments/295_route01.png) | copied |
+| 296 | S60 | [patch06.png](attachments/296_patch06.png) | copied |
+| 297 | S60 | [final.png](attachments/297_final.png) | copied |
+| 298 | S60 | [RESULT.txt](source-docs/298_RESULT.txt) | copied |
+| 299 | S61 | [codex-clipboard-514fd146-74b0-48aa-8747-6c73f1a76058.png](attachments/299_codex-clipboard-514fd146-74b0-48aa-8747-6c73f1a76058.png) | copied |
+| 300 | S61 | [placed5.png](attachments/300_placed5.png) | copied |
+| 301 | S61 | [final.png](attachments/301_final.png) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。

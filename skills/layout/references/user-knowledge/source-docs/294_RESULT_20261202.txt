@@ -1,0 +1,64 @@
+OTA_NOISE_CC_lvt_2 — 2026-12-02 正式交付记录
+
+正式库/cell：USB_TX_HW/OTA_NOISE_CC_lvt_2
+本次写回的正式视图：schematic、layout_OPT_RVIA
+请打开 layout_OPT_RVIA 查看本次新版；layout 是保留的旧版。
+
+1. MOS 替换
+原理图 22 个 MOS、物理版图 61 个 MOS（含物理 dummy）全部换成相应 LVT。
+原理图 MOS 尺寸、m、位置、方向、端口和连线保持；物理 MOS 位置、方向、尺寸、外框和端子位置保持。
+本次不将 MOS 的 m 改成 1；m=1 的要求仅应用于电容和电阻。
+
+2. 电容、电阻 m=1
+C1：原 21.2454 fF × 6 = 127.4724 fF。
+新单个电容 m=1，92 指、指长 2.12 um，原 M1–M7 结构，native CDF = 127.476 fF。
+由于合法 PCell 尺寸网格，新旧差值 +0.0036 fF，即 +0.00282414%；不是数学上完全相等。
+
+R0：原 1598.49 ohm / 2 = 799.245 ohm。
+现外部 m=1、PCell 内部两个原尺寸电阻段并联，等效 799.245 ohm。
+R1：原 1598.49 ohm / 8 = 199.81125 ohm。
+现外部 m=1、内部八个原尺寸电阻段并联，CDF 显示 199.811 ohm（显示舍入）。
+物理 R1 保留八段，左右各四个对称排列。原单段 W=400 nm、L=990 nm。
+
+3. 物理调整范围
+C1、R0 的几何中心均在 x=37.115 um；四对 dummy 电阻按该中轴镜像。
+原电容长侧边汇流线改为中央 net083 M5 接入及 net034 对称侧接入。
+保留 5 个真实 ROD MPP guard 结构，中央信号通道处保留 M6 电源桥及多孔连接。
+下边界向外增加 1.025 um，以保留 MOS map、器件值和合法间距。
+物理 drawing 包围框由 (25.925,-26.585)–(44.95,-7.305) um
+变为 (25.925,-27.61)–(44.975,-7.305) um。
+面积由约 366.802 um2 变为 386.81025 um2，约增加 5.45%；本次不是面积缩减交付。
+对称性核验覆盖上述新增 R/C 布置和接入，不能据此宣称整块 OTA 的所有走线完全镜像。
+
+4. 本次正式版本验证
+正式 PV 目录：/home/hyjiang/compact_digital_20261125/pv/olvt15_ota
+LVS：CORRECT。
+ERC：0。
+几何 DRC：0。保留两项 warning，各 1 条：
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1
+  DIODMY_L:WARNING
+原理图 Check & Save：(0 0)。
+独立 native 进程重新打开正式视图，实例、图形、连接及几何与已验证候选一致。
+484 个顶层金属过孔对象实际包含 6676 个 cut，每个独立对象最少 2 个 cut。
+该计数是顶层金属 via 对象审计，不表示逐一重新审计全部 foundry PCell 内部接触孔。
+
+5. PEX/后仿状态
+本次未重新提取 PEX，未更新 calibre，也未运行 GBW、相位裕度或其他性能后仿。
+原 calibre 是旧版本，不能作为此次新版的提取结果。
+未对新版 RC、GBW 或相位裕度作数值改善声明。
+
+6. 备份与修改边界
+发布前完整备份：
+/home/hyjiang/compact_digital_20261125/sar4b2g_work/ota_lvt2_20261201/prepublish15.tar.gz
+原始备份：同目录 before01.tar.gz。
+哈希核对仅 schematic/sch.oa、layout_OPT_RVIA/layout.oa 改变。
+目标 cell 的 layout、symbol、schematic_POSTSIM、calibre 均未改变。
+USB_TX_HW/OTA_NOISE_CC（不带 _lvt_2）未改变。
+没有删除视图、cell、备份或中间文件。
+
+本地证据（同目录）：
+audit14_final.json：原理图及 MOS 参数/位置、R/C 等效值、对称位置审计。
+audit16_published.json：正式文件 reopen 比对、实际 via cut 审计。
+published16.json：正式文件哈希、PV 结论、备份路径。
+work14_layout.png：最终候选的 native 几何绘图；已核对其与正式文件的几何完全一致。
+PV 报告本地目录：C:/Users/admin/Documents/ChatGPT/ADC_based补偿/compact_work/pv/server/olvt15_ota

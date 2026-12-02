@@ -6,53 +6,52 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 44,
-      "messages": 763,
+      "turns": 48,
+      "messages": 830,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796118718,
+      "captureUpdatedAt": 1796190677,
       "status": {
         "type": "idle"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-01T10:32:17.317896+00:00",
-      "activeTailTurnId": "01a230eb-ce04-70e3-83fe-1ed74192f83e",
+      "lastSyncedAt": "2026-12-02T06:49:49.636469+00:00",
+      "activeTailTurnId": "01a23525-b5bf-7fe0-b7c9-185872b89234",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a230eb-ce04-70e3-83fe-1ed74192f83e": "completed"
+        "01a23525-b5bf-7fe0-b7c9-185872b89234": "completed"
       }
     },
     {
       "key": "sst-predrv-ffe",
       "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 54,
-      "messages": 870,
+      "turns": 61,
+      "messages": 952,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796121033,
+      "captureUpdatedAt": 1796204638,
       "status": {
-        "type": "active",
-        "activeFlags": []
+        "type": "idle"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-01T10:32:17.317896+00:00",
-      "activeTailTurnId": "01a230bc-691f-7491-a283-9ce8a74350e5",
-      "activeTailStatus": "inProgress",
+      "lastSyncedAt": "2026-12-02T09:51:04.124776+00:00",
+      "activeTailTurnId": "01a2358e-1835-75d3-b72b-faa3b8011de9",
+      "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a230bc-691f-7491-a283-9ce8a74350e5": "inProgress"
+        "01a2358e-1835-75d3-b72b-faa3b8011de9": "completed"
       }
     }
   ],
-  "itemPagesFetched": 527,
+  "itemPagesFetched": 573,
   "remainingItemCursors": 0,
-  "scope": "Full visible archive from the two authorized chats through captured P44 completed and S54 active tails. P44 centered output collector candidate20 passed INV/TOP LVS/geometryDRC/ERC and coupled PEX but added common-seriesR: L4 R+14.619%,CC+0.068%,max wiring moment+5.953%; rejected and restored17 geometry/devices/ports/vias, restoreINV/TOP LVS/DRC/ERC pass. Formal calibre never overwritten, matching17 unchangedhash;no transient. Report quantifies previous256 vs192 input additional wiringC+10.28-11.55%. S54 remains private, user no-writeback applies. MOM shorts fixed; firstlowRC candidate LVS/DRC pass and preliminary vsS53 R-23to35%,signalCC-14to20%,PRE pair1 Rdiff11ohm then2.1ohm afterdirectaccess. LatestdirectFFEaccess LVS/DRC0 with2foundrywarnings, newRCC stillrunning; nofinal fullcomparison or publicinstallation. No new human teaching. Originalrules and maintenance scopes preserved.",
-  "lastSyncAt": "2026-12-01T10:32:17.317896+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261201T103002Z",
+  "scope": "P48 unchanged completed metadata-onlyskip. S61 source turn completed and formal BACKMON_CP_ADC/layout_LVS updated, source final LVS correct geometryDRC/ERC0 twofoundrynotices; finalimage37.820x29.350um1110.02um2 vs1482.91(-25.15%). User50%target741.455notmet; compressed ADC core~711 source report not wholeblock. Originalcropped schematic20functioninstancesparameters/connectionsmatch; TGactualtwo dummy, keyanalogroutesmirror,newmetalviasdouble/quad. Seven exact temporaryviews listed in assistant approvalquestion, still not deleted/no useracceptance, preservefunctionalmastersandbackup. No newPEX/perf/calibre evidence. Turncompleted not alluserobjectivesachieved.",
+  "lastSyncAt": "2026-12-02T09:51:04.124776+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261202T094911Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 1
 }

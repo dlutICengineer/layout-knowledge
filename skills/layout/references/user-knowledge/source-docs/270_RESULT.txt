@@ -1,0 +1,56 @@
+已完成 USB_TX_HW/CLK_2G_BUF 与 ADC1_CODE_DIGITAL 的时钟及触发器相关寄生优化。
+正式物理视图：CLK_2G_BUF/layout_LVS_RVIA（最终05）；ADC1_CODE_DIGITAL/layout_LVS（最终07，完整几何与本轮已提取的05精确等价，并再次通过07原生PV）。两者正式提取视图均为 calibre。
+原理图、symbol、器件参数/位置和顶层端口保持；没有运行性能后仿或修改测试平台。
+
+保留的改动：
+1. CLK_2G_BUF：内部 ck_2gb 从 M3→M4→M5→M4→M3 改为局部 M3 直连，减少4组不必要的金属转层。
+2. ADC1_CODE_DIGITAL：net96 的长窄 M3 干线改为 M5，减少转层；net95 主干增宽并远离相邻信号。
+3. 四个数据触发器均检查CLK/D/Q；DOUT_delay<4>/<3>长M5平行段间距由0.09提高至0.29um，端点双孔和pins保持。
+4. 试验中增加CC的CLK10G/输出线加宽已撤回。四组FF net6保持0.08um宽的U形拉直，经05/06隔离比较，四个节点C/R更低、FF内部最坏wire矩0.267827ps低于回退版0.284664ps，因此最终保留；不是所有FF节点相对原始基线均改善。
+
+本轮全耦合PEX静态数据（Cg、对电源CC、对信号CC、未映射导体CC分别统计）：
+clk/ck_2gb: 信号CC 0.592267 -> 0.520332 fF (-12.146%)；电源CC 0.306641 -> 0.293116 fF (-4.411%)；总附加C 1.13688 -> 1.04308 fF (-8.251%)
+  PMOS漏极等电位、接收端等权电流定义的布线R 164.651 -> 160.393 ohm (-2.587%)；最大wire第一矩 0.171969 -> 0.137985 ps (-19.762%)
+adc/net95: 信号CC 4.30283 -> 4.28157 fF (-0.494%)；电源CC 1.58251 -> 1.5345 fF (-3.034%)；总附加C 7.14979 -> 7.10388 fF (-0.642%)
+  PMOS漏极等电位、接收端等权电流定义的布线R 155.847 -> 144.243 ohm (-7.446%)；最大wire第一矩 0.808382 -> 0.737044 ps (-8.825%)
+adc/net96: 信号CC 4.47614 -> 4.24875 fF (-5.080%)；电源CC 1.90313 -> 2.16652 fF (+13.840%)；总附加C 7.1754 -> 7.2519 fF (+1.066%)
+  PMOS漏极等电位、接收端等权电流定义的布线R 181.504 -> 162.516 ohm (-10.462%)；最大wire第一矩 0.880933 -> 0.785622 ps (-10.819%)
+adc/DOUT_delay<1>: 信号CC 3.28951 -> 3.04317 fF (-7.489%)；电源CC 1.2154 -> 1.28822 fF (+5.992%)；总附加C 5.18232 -> 5.07094 fF (-2.149%)
+  PMOS漏极等电位、接收端等权电流定义的布线R 215.475 -> 214.275 ohm (-0.557%)；最大wire第一矩 0.795518 -> 0.775773 ps (-2.482%)
+adc/DOUT_delay<2>: 信号CC 3.86439 -> 3.94653 fF (+2.126%)；电源CC 0.760916 -> 0.751071 fF (-1.294%)；总附加C 5.34683 -> 5.39335 fF (+0.870%)
+  PMOS漏极等电位、接收端等权电流定义的布线R 202.359 -> 202.712 ohm (+0.174%)；最大wire第一矩 0.700575 -> 0.721323 ps (+2.962%)
+adc/DOUT_delay<3>: 信号CC 3.66815 -> 3.44832 fF (-5.993%)；电源CC 0.768819 -> 0.868621 fF (+12.981%)；总附加C 5.06617 -> 4.95094 fF (-2.274%)
+  PMOS漏极等电位、接收端等权电流定义的布线R 191.394 -> 190.221 ohm (-0.613%)；最大wire第一矩 0.609864 -> 0.595674 ps (-2.327%)
+adc/DOUT_delay<4>: 信号CC 3.9786 -> 3.80941 fF (-4.252%)；电源CC 0.563719 -> 0.559163 fF (-0.808%)；总附加C 5.19541 -> 5.03368 fF (-3.113%)
+  PMOS漏极等电位、接收端等权电流定义的布线R 200.711 -> 199.572 ohm (-0.568%)；最大wire第一矩 0.664446 -> 0.650815 ps (-2.051%)
+Q3/Q4互耦 0.676044 -> 0.406129 fF (-39.926%)
+
+代价与适用范围：net96对电源CC和总附加C有所增加，DOUT_delay<2>有耦合重新分配；clk内部ck_2g和部分FF内部节点最大wire矩有所增加。完整全网对比见history_review的clk_05_comparison和adc_05_comparison，FF隔离试验见adc_ff05_vs06_summary.json。未将所有节点描述为同时改善。
+wire第一矩是其他耦合端静止、理想驱动源条件下的静态布线指标，不含MOS本征电容/导通电阻，不是上升沿、传播延迟或完整后仿结果。未映射导体的CC独立列出，未默认归地。
+
+验证：两块本次LVS CORRECT、ERC 0、几何DRC 0。保留原deck的IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1与DIODMY_L:WARNING两项工艺提示。
+CalibreView原生导入、正式Spectre网表生成及端口/器件/全部寄生端点和值逐项核对。xRC原工艺提示保留，未做fill后签核或性能瞬态。
+实际金属过孔：CLK 321组/723颗独立cut，ADC 3630组/8388颗独立cut，均至少双cut；PO→M1为允许例外。真实ROD MPP分别3个/28个；guard与电源几何保持。
+clk: 正式网表核对PASS，物理提取器件130，R=3852，C=1787；共享数值参数核对7540项。
+adc: 正式网表核对PASS，物理提取器件2662，R=61446，C=29236；共享数值参数核对154396项。
+
+备份（服务器）：
+/home/hyjiang/compact_digital_20261125/sar4b2g_work/adcclk_rc_20261201/before01.tar.gz
+/home/hyjiang/compact_digital_20261125/sar4b2g_work/adcclk_rc_20261201/validated_before_publish05.tar.gz
+/home/hyjiang/compact_digital_20261125/sar4b2g_work/adcclk_rc_20261201/validated_before_publish07.tar.gz
+已按用户对精确清单的明确授权删除3个临时提取视图，全部备份保留；正式schematic/symbol/layout/calibre文件哈希在清理前后保持。
+
+REMOVED USB_TX_HW/CLK_2G_BUF/calibre_acp_05 BACKUP validated_before_publish05.tar.gz
+REMOVED USB_TX_HW/ADC1_CODE_DIGITAL/calibre_acp_05 BACKUP validated_before_publish07.tar.gz
+REMOVED USB_TX_HW/ADC1_CODE_DIGITAL/calibre_acp_06 BACKUP validated_before_publish07.tar.gz
+FORMAL ADC1_CODE_DIGITAL/calibre INSTANCES 93344 PORTS 49
+REMAINING ADC1_CODE_DIGITAL/calibre
+REMAINING ADC1_CODE_DIGITAL/layout_LVS
+REMAINING ADC1_CODE_DIGITAL/symbol
+REMAINING ADC1_CODE_DIGITAL/schematic
+FORMAL CLK_2G_BUF/calibre INSTANCES 5769 PORTS 6
+REMAINING CLK_2G_BUF/calibre
+REMAINING CLK_2G_BUF/layout_LVS_RVIA
+REMAINING CLK_2G_BUF/symbol
+REMAINING CLK_2G_BUF/schematic
+

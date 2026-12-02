@@ -1,0 +1,49 @@
+BACK MONITOR 电荷泵 + ADC 独立模块交付
+2026-12-02
+
+目标：USB_TX_HW/BACKMON_CP_ADC
+视图：schematic、symbol、layout_LVS
+
+从 USB_TX_HW/back_monitor_5bit_adc_lvt_replica_line/schematic 下方指定范围建立独立模块。
+包含原电荷泵、20 颗 CFMOM、延时/控制链、四个传输门、两个外置采样器及 wo_bs ADC。
+顶层原理图为 20 个原功能实例和 13 个 noConn 标记；24 个标量端口。
+原图中的 M38/nlAction=ignore 保持，不额外恢复为有效 MOS。
+父级原理图没有替换成新 symbol；任务结束时复读，所选原实例的 master、参数和引脚连接与起始快照一致。
+
+版图采用完整子模块层级复用，顶层 17 个物理层级实例。
+电荷泵放中央；两个采样器嵌入 ADC 左右既有空位，传输门成对镜像。
+实际 drawing 外框 39.650 × 37.400 µm，面积 1482.910 µm²；标签显示范围不计入此面积。
+输入端口位于左边，数据输出位于右边；电源 M6 横向、M7 纵向，顶层信号使用 M5 及以下。
+
+关键匹配核对：
+- 采样器到 ADC 的 net081/net220 新增金属逐层镜像一致；各有一处 M2→M3 和一处 M3→M4 的双 cut 转层，位置和参数镜像一致。规划中心线各 1.665 µm；接入端角部补齐保持镜像。
+- 两路前置模拟连接 net070/net010 的顶层新增 M1–M4 金属逐层镜像一致；每侧六个双 cut 转层，位置和参数镜像一致。
+- 上述为真实图形/过孔核对，不能替代提取后的 R/C/CC、延时或失配统计。没有宣称所有控制/时钟网络完全等长。
+- 本次顶层新建 346 个标准过孔：280 个双 cut，66 个四 cut，无单 cut 落点。此统计限定新增顶层过孔，不表示复用标准单元内部全部重新设计。
+
+必要的真实子电路副本（均在 USB_TX_HW，未建立 VIA 辅助 cell）：
+BACKMON_ADC5B_CORE：匹配原 wo_bs ADC 的独立物理核心，去掉旧版内置采样器，保持原 m=12 CDAC 等参数。
+BACKMON_SAMPLE_SVT：原外置采样器等效副本；主采样管保持 SVT、3 µm/30 nm，复用完整 booster。
+BACKMON_CP_CORE：原 N/P 泵管及 20 颗电容，真实可编辑 ROD MPP。
+BACKMON_NOR4_LVT：纠正原共享 NORX4_lvt 物理视图的 SVT/尺寸不符，副本按当前原图 LVT 参数实现，共享原单元未覆盖。
+BACKMON_DFCND4_PHYS：四个 ADC DFF 复用的私有物理副本；仅原接入位置局部调整，器件电路不改。
+
+最终验证证据：
+pv/top06_lvs.report：总体 LVS CORRECT，24/24 端口匹配。
+pv/top06_erc.summary：35 项 ERC 检查，0 结果。
+pv/top06_drc.results / summary：几何 DRC 0，保留两项工艺提示：
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1
+  DIODMY_L:WARNING
+LVS 同时保留并联合并 MOS 及对称匹配歧义的工具提示，未将整个报告称为零 warning。
+最终五个新原理图 Check & Save 均为 (0 0)：0 error、0 warning，见 final_check.txt。
+最后保存后的几何与通过 top06 的几何 SHA256 完全一致：
+77834066d010459a83ffb69d7cc6e2ecb38b7c5bb53b080eb19cf2ecc97a9123
+
+原工艺检查保持，未修改系统、公共 PDK、Calibre 通用设置或其他电路。
+本次未做 PEX、未创建 calibre 提取视图、未做性能后仿真。
+未删除中间态文件或其他 cell。
+
+服务器运行证据：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/bm_cp_adc_20261201/pv/top06
+最终图：top_route/final.png
+匹配核对：top_route/final_audit.json

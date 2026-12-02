@@ -403,6 +403,41 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 - 候选20独立INV/TOP LVS/几何DRC/ERC通过，全耦合PEX却显示L4 CC59.8416→59.8824 fF、R25.5421→29.2761 Ω（+14.619%）、最大布线矩2.0170→2.1371 ps。避控制线公共串联段≈2.8664 Ω解释约77%新增R。已拒绝候选20、恢复17版并精确几何/器件/端口核对与INV/TOP复验；正式calibre从未被20覆盖且哈希保持。原256前级附加布线C较192增10.28%–11.55%仍在，无瞬态/眼图/PVT。[报告](source-docs/267_FURTHER_RC_RESULT.txt)、[弃用候选20图](attachments/266_inv256_20.png)。
 - 14消息（2用户12助手）、7引用（6文件1图像）、2页补读；本次新增8助手消息、1图/1报告。试验完成不等于继续降CC成功。
 
+### P45 — 01a2312e-5932-7c30-a790-6064c348db22
+
+[完整对话](archive/pad-ota-digital.md#p45--01a2312e-5932-7c30-a790-6064c348db22) · 状态：completed；两模块时钟/FF寄生优化与正式calibre交付
+
+- 用户要求CLK_2G_BUF/ADC1_CODE_DIGITAL尤其时钟及触发器寄生优化，明确不查具体时序；联合后仿异常未证明修复。CLK/layout_LVS_RVIA及ADC/layout_LVS、calibre已更新，器件/端口/原图保持。
+- ck_2gb信号CC−12.146%，ADC两时钟R−7.446%/−10.462%，Q3/Q4互耦−39.926%；net96总C+1.066%、DOUT2和部分FF内部响应恶化。FF拉直先拟撤回，隔离比较后最终保留；ADC07与PEX05几何精确一致，6/49端口及全部RC网表核对，LVS/DRC/ERC通过，两工艺提示保留，无性能后仿。
+- 精确获准3临时calibre已删并留备份；23消息（4用户19助手）、23文件引用、3补页，1用户图/1报告。[报告](source-docs/270_RESULT.txt)、[截图](attachments/269_codex-clipboard-6bf7f6d0-0e31-44e2-8c97-d27b95f7657f.png)。
+
+### P46 — 01a23163-01b2-75f2-bff1-553a74ef16ab
+
+[完整对话](archive/pad-ota-digital.md#p46--01a23163-01b2-75f2-bff1-553a74ef16ab) · 状态：completed；新原图版三模块正式交付，5临时view清理未获准
+
+- CLK I0/I1层级复用INVX8_lvt/layout_LVS、ADC I2670–I2673复用INVX4/layout；原INVX4两view按用户明确要求修为2指N210/P270 nm、L30 nm、10 nm局部补偿，宏观布局保持，ADC第二级x0.13 µm修实际两dummy。
+- 最终仅保留CMP及ADC的I31/I28 net6各3段M4→2段；net015/net03改M5因电源C/RC恶化已撤回。ADC两net6总C−0.84%/−2.87%、信号CC−1.17%/−4.02%，但I31/net6、net03、CMP CLK矩+0.40%/+1.20%/+3.32%，最大门极R仅少约0.088 Ω至约2046.6 Ω，未证明时序修好。
+- CLK10、ADC/CMP15及INVX4/layout_LVS06 LVS/ERC/几何DRC通过，保留2工艺提示；INVX4/layout只在ADC上下文验证。三个正式calibre重提并核对6/49/20端口及全部R/C/MOS参数，旧INVX4独立calibre未提；保护33OA不变。
+- 5个acm临时view尚待精确批准而保留，不套用P45的3个acp旧许可。23消息（2用户21助手）、14文件引用、4补页，增10助手消息/9引用/1报告。[正式报告](source-docs/283_RESULT.txt)。
+
+### P47 — 01a23213-a4cd-7281-8c38-75139d674a0d
+
+[完整对话](archive/pad-ota-digital.md#p47--01a23213-a4cd-7281-8c38-75139d674a0d) · 状态：failed；准备阶段中断，后由P48请求继续，未工程交付
+
+- OTA_NOISE_CC_lvt_2全部MOS/dummy换LVT，MOS尺寸、排布和原图连线保持；R/C m1且等效值不变，同步版图/检查对称。限定新变体，不是S57原OTA。
+- 来源核到22MOS、C1单体目标127.4724 fF、两R目标799.245/199.81125 Ω；编辑锁未确认释放，R1单段合法范围不支持约199.8 Ω，PCell内部并联分段仍研究。无正式写回/DRC/LVS/PEX完成证据。
+- 8消息（2用户6助手）、4文件引用、无补页；新增1用户图。[截图](attachments/289_codex-clipboard-ced322b6-f6fa-4d3d-9823-6b5d836aff3b.png)。
+
+### P48 — 01a23525-b5bf-7fe0-b7c9-185872b89234
+
+[完整对话](archive/pad-ota-digital.md#p48--01a23525-b5bf-7fe0-b7c9-185872b89234) · 状态：completed；OTA正式schematic/layout_OPT_RVIA完成，旧calibre不适配
+
+- 22原图/61物理MOS含dummy全LVT、MOS尺寸/m/map/连线保持；R/C外部m1仅改变无源等效实现。R0两/R1八个400×990 nm原段并联，799.245/199.81125 Ω保持；C1 92指、lr2.12 µm、127.476 fF，偏差+0.0036 fF/+0.00282414%披露。
+- C/R0 x37.115 µm居中、四对dummyR镜像，5MPP/M6桥保留；底边+1.025 µm、面积366.802→386.81025 µm²（+5.45%），仅新增R/C接入对称核验，不称全OTA镜像。
+- 正式native重开与候选一致，8口LVS正确/ERC0/几何DRC0，两提示；484顶层metal via共6676cut、每对象≥2，非全部PCell内部孔审计。
+- 仅两个OA文件变化，原layout、symbol、schematic_POSTSIM、calibre及原OTA_NOISE_CC保持。未PEX/性能后仿，旧calibre不得当新版提取。
+- 13消息（1用户12助手）、13引用（9文件4图像）、1补页；本次增2助手消息/1报告，重复work14图按哈希复用。[正式报告](source-docs/294_RESULT_20261202.txt)、[最终几何图](attachments/293_work14_layout.png)。
+
 ## 版图SST_DRV PRE_DRV FFE,部分数字模块
 
 ### S01 — 01a2077e-6076-7ee0-a847-aea6fe47254d
@@ -916,10 +951,71 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 
 ### S54 — 01a230bc-691f-7491-a283-9ce8a74350e5
 
-[完整对话](archive/sst-predrv-ffe.md#s54--01a230bc-691f-7491-a283-9ce8a74350e5) · 状态：inProgress；私有降寄生进展，最新RCC待完成，禁止写回仍有效
+[完整对话](archive/sst-predrv-ffe.md#s54--01a230bc-691f-7491-a283-9ce8a74350e5) · 状态：completed；lowrc_native6私有候选完成，部分寄生仍较最初版差
 
-- 用户“不准写回”、寄生第一、面积可大，PRE→DRV更近、信号加宽且增距。来源发现FFE→PRE CC约八成，0.05 µm细线/边界折返/多转层；按器件/内部/跨模块分区重布，原电路保持。
-- PRE右移2.4 µm初试造成3条控制线进入DRV MOM区域；移动量调整和台阶/via/间距修复后，首轮原生私有候选LVS/几何DRC通过、两提示，PRE22两dummy/guard0.155 µm。候选0.18 µm宽/0.16间隔及12条线长都是阶段几何，不是通用规则。[初布图](attachments/265_layout_preview.png)、[lowrc_native5_fix2图](attachments/268_layout_preview.png)。
-- 初轮相对S53紧凑候选FFE→PRE等效R约降23%–35%、信号CC约降14%–20%，第1组正反R差约11 Ω；直接接入后阶段差约2.1 Ω。最新四路FFE直接接入版LVS/几何DRC0（两提示），**最新RCC正在运行**，无完整新结果/正式写回；不拼接不同阶段数值为最终签核，不等于较原公开版全指标更优。
-- 23消息（3用户20助手，含2条AI模型设置消息）、42引用（40文件2图像）、4页补读；本次新增8助手消息及1阶段图，无新用户教学。AI运行偏好不作PDK规则。
+- 用户寄生第一/面积可增且暂不写回；PRE初移2.4 µm造成MOM短接，最终0.8 µm，17段0.05→0.15 µm加宽并留≥0.15间距，减少升降层。12连接/初轮R及11→2.1 Ω为阶段数值，最终报告优先。
+- lowrc_native6/calibre_lowrc1201_review对冻结schematic_tight的LVS/DRC/ERC通过；258口、170267R/79732C/5570器件、导入0告警/错误，xRC45/18提示保留。41312方孔/10682落点、22两dummy、guard0.155 µm。PRE R较原版降18%–34%、成对差0.137%–0.898%；FFE较S53 R降33%–42%、信号CC降27%–29%，但SD2/3较最初R+8%/+17.36%、总C+18.16%/+63.68%、信号CC+17.85%/+55.68%。未性能后仿/全链达标，原版未覆盖。
+- 29消息（3用户26助手）、51引用（47文件4图像）、5补页；本次新增6助手消息、2图/1报告。[最终报告](source-docs/273_RESULT.txt)、[直接接入阶段图](attachments/271_layout_preview.png)、[最终图](attachments/272_layout_preview.png)。
 
+### S55 — 01a2313e-af1a-70b0-946d-b234fddc633c
+
+[完整对话](archive/sst-predrv-ffe.md#s55--01a2313e-af1a-70b0-946d-b234fddc633c) · 状态：completed；按新授权另存layout_lvs2供查看，当前公共原图LVS失败
+
+- 用户“写回为layout_lvs2我看看”。已新增USB_TX_HW/TX_FFE_PRE_DRV_SST/layout_lvs2、独立保存必要子版图，常用工程层级可解析，几何/标签一致、原视图/原理图哈希保持。
+- 当前公共原图已不同于冻结版本，重跑LVS未通过；此另存完成不等于新原图签核，也不授权改原图或执行S53旧覆盖清单。6消息（1用户5助手）、8文件引用，无补页/新附件。
+
+### S56 — 01a23152-ae0b-77a2-9aa3-dd48a8b054db
+
+[完整对话](archive/sst-predrv-ffe.md#s56--01a23152-ae0b-77a2-9aa3-dd48a8b054db) · 状态：completed；三份查看版图局部收紧交付，冻结源验证/公共原图差异分开
+
+- 10MPP及叠加M1收端91.68 µm，移除24多余低层电源塔，保留M6/M7/供电；DRV近1 µm，53.84×61.25=3297.70 µm²、再少1.82%。40836cut/10563落点全双独立cut，22两dummy，guard最小0.155 µm。两异电源阱0.82 µm接近本工艺0.8最低，未硬压/合阱。
+- 两M4短线向空侧加宽后八条PRE→DRV R降1.6%–7.4%，R差0.912/0.028/0.153/0.184%；SD_OUT2总C+0.527%、信号CC约+1.29%，C0接入布线矩+1.2%–1.3%，非全节点改善。冻结LVS/DRC/ERC通过、RCC0error/45及18warnings，保存几何标签一致；仅TOP/layout_lvs2、PRE及SST/layout_lvs2_TXCHAIN更新，原calibre未覆盖。
+- 本轮未改原图。公共相对冻结：两C0nr70→80、两理想35Ω、单侧A/Y同接net011的INVX16、对外L4悬空、父141对子143端口错配；poly电阻136/68初计数旧版已存在且规约均65，不应误修。当前公共源LVS仍未通过，不自行实物化理想电阻/删INV/回滚电容或改接口。
+- 16消息（2用户14助手）、13引用（10文件3图像）、2补页；新增10助手消息，1图/主报告及5关联证据。[交付和关联报告](source-docs/277_refine1201_bundle/refine1201_publish/RESULT.md)、[原图差异](source-docs/277_refine1201_bundle/current_schematic_delta/RESULT.md)、[预览](attachments/276_layout_preview.png)。两次同路径预览仅快照当前可读取内容。
+
+
+### S57 — 01a2319b-9808-7c73-81c6-c31aff97836a
+
+[完整对话](archive/sst-predrv-ffe.md#s57--01a2319b-9808-7c73-81c6-c31aff97836a) · 状态：completed；OTA限定按版图尺寸改原图，非新提取交付
+
+- 用户明确USB_TX_HW/OTA_NOISE_CC/schematic尺寸按layout_OPT_RVIA同步。实际改5MOS：M9/M11单指W1.4 µm/L150 nm、13/26指，总W18.2/36.4 µm；M30/M35 L170 nm、M34 L150 nm且总W8 µm/8指保持。其余17MOS已一致。
+- R/C几何及倍数已匹配，C1 32指M1–M7 m6、R0 400×990 nm m2、R1同尺寸m8保持，按实际PCell/CDF而非显示字符串。33实例非尺寸结构及位置/master保持，只有schematic/sch.oa变。
+- Check & Save0错误0警告，新auCdl对新GDS LVS CORRECT、ERC35项结果0；歧义及layer-map runtime warnings保留。未改layout/schematic_POSTSIM/symbol/calibre，未新跑DRC/PEX/性能仿真。
+- 5消息（1用户4助手）、3文件引用、无补页；2用户图/1报告。[报告](source-docs/286_RESULT.md)、[对象1](attachments/284_codex-clipboard-db97dcef-22d7-461b-baa4-320d345de257.png)、[对象2](attachments/285_codex-clipboard-fd3bdb48-623b-4e40-b085-3440fdde80a6.png)。
+
+
+### S58 — 01a231d4-cbe9-79e0-b42b-8230a3afebef
+
+[完整对话](archive/sst-predrv-ffe.md#s58--01a231d4-cbe9-79e0-b42b-8230a3afebef) · 状态：completed；两套SAR物理view已暂存USB_TX_HW，旧绑定和旧缺失master未修
+
+- 用户要求两个SAR的layout/calibre先暂移USB_TX_HW并自由命名；5b SAR_ADC4b_ch1_5b_400M的layout/calibre→ADC5B_PHYS_HOLD，4b SAR_ADC4b_ch1_v2的layout/layout_LVS/layout_sym273/layout_work247/calibre→ADC4B_PHYS_HOLD。原SAR_4bit_2G_1p9m_hyj两cell只留schematic/symbol。
+- 7view原生复制及新进程重开核对；两calibre分别67390/126051实例、56/48端口，保留全部参数/连接/metadata。源view目录移入归档保留，未删原文件；子模块原库引用保持，无新DRC/LVS/PEX/性能仿真。
+- 4b旧layout原有缺失high_speed_pipeline_sar_guixp/INV_CLK_6X/layout_V2SP仍在；test_SAR_5b/config仍绑定旧calibre，后仿前需调整，本次测试平台未改。另一个buffer测试config仍选4b schematic。
+- 7消息（1用户6助手）、6文件引用、无补页；1图/1报告。[报告](source-docs/288_RESULT.md)、[用户对象图](attachments/287_codex-clipboard-5a752e08-f0fa-44af-b73d-13e64d9f90ab.png)。
+
+
+### S59 — 01a2320f-9240-7d63-bf4e-bcbe27a13a31
+
+[完整对话](archive/sst-predrv-ffe.md#s59--01a2320f-9240-7d63-bf4e-bcbe27a13a31) · 状态：failed；BACK MONITOR下方CP/ADC独立集成准备中断，S60继续
+
+- 用户要求新原图/版图、高对称极紧凑、复用及DRC/LVS通过；来源定位CP/电容、延时INV、4TG、两外置采样CDAC与SAR_ADC4b_ch1_5b_400M_wo_bs。
+- 按有效网表检查ignore MOS与阈值差异，紧凑ADC去内部采样开关后网表对应wo_bs；外置开关旧版仍有器件不一致/缺失引用待修。无新模块交付、面积/对称审计或DRC/LVS通过证据。
+- 5消息（1用户4助手）、5文件引用、无补页；新增1图。[用户范围图](attachments/290_codex-clipboard-6ad9dc28-3125-427d-87ac-19a663f1a106.png)。
+
+### S60 — 01a23525-e2a5-7fa3-b1d4-9f6a206b19ef
+
+[完整对话](archive/sst-predrv-ffe.md#s60--01a23525-e2a5-7fa3-b1d4-9f6a206b19ef) · 状态：completed；BACKMON_CP_ADC独立模块交付，后续S61再压缩
+
+- schematic/symbol/layout_LVS完成，20功能实例＋13noConn/24口，顶层17层级实例；39.65×37.40 µm＝1482.91 µm²。原M38 ignore、CP20C、采样SVT3 µm/30 nm、CDACm12保持，原BACK MONITOR及父级symbol绑定未改。
+- 三子块及NOR独立副本通过后，顶层从供电开路/NOR参数错误/接缝DRC逐项修正。最终top06 LVS24/24、ERC35项0结果、几何DRC0；两工艺提示及LVS合并/歧义提示保留，5新原图CheckSave0/0，保存几何与通过版SHA相同。
+- net081/net220及net070/net010新增金属/via逐层镜像，采样计划中心线各1.665 µm；346新顶层via为280双cut/66四cut。不代表所有控制时钟等长或复用单元内部全审计。无PEX/calibre/性能后仿、未删中间态。
+- 最终20消息（1用户19助手）、53引用（51文件2图像）、4补页；本次增3助手消息、2图/1报告。[正式报告](source-docs/298_RESULT.txt)、[终版图](attachments/297_final.png)、[patch06阶段图](attachments/296_patch06.png)。
+
+### S61 — 01a2358e-1835-75d3-b72b-faa3b8011de9
+
+[完整对话](archive/sst-predrv-ffe.md#s61--01a2358e-1835-75d3-b72b-faa3b8011de9) · 状态：completed；压缩版写回，25.15%降幅未达50%，7临时view尚待确认
+
+- 用户要求整体从1482.91减半至≤741.455 µm²、拼接实际两共享dummy、直接截取原图连线，并清理本任务中间态。最终BACKMON_CP_ADC/layout_LVS为37.820×29.350 µm/1110.02 µm²，减少25.15%，仍未达50%；原998.62 µm²只是放置阶段，ADC核心约711 µm²也非整个模块面积。
+- 原图20功能实例参数/连接核对一致，保留原器件/连线画法；TG共用两列dummy、关键模拟新连线逐层镜像、新metal via双cut或四cut。新版顶层电源阱断点及via落点折角修完后，来源最终LVS正确/几何DRC0/ERC0、保留两工艺提示。无新增PEX/性能/calibre证据，不沿用S60旧via总数。
+- 清理问题call_6381ce72fed949cb8ec48d5fcc12d660列出BACKMON_CP_ADC的schematic_crop/crop2/crop5/crop6和layout_compact、BACKMON_ADC5B_CORE/layout_compact、BACKMON_CP_CORE/layout_seed，共7view；未见用户确认、未删。保留正式view/备份/被引用子块，不把问题当许可。
+- 最终17消息（2用户15助手）、7引用（4文件3图像）、4补页；本次增5助手消息（含清理问题）、1终版图，无新用户规则。[最终图](attachments/301_final.png)、[阶段图](attachments/300_placed5.png)、[用户要求图](attachments/299_codex-clipboard-514fd146-74b0-48aa-8747-6c73f1a76058.png)。API轮次完成不表示面积和清理要求全部完成。

@@ -1,0 +1,42 @@
+USB_TX_HW 原理图同步及数字比较器寄生优化交付
+
+正式使用：
+  CLK_2G_BUF/layout_LVS_RVIA + calibre（stage10，6个标量端口）
+  ADC1_CODE_DIGITAL/layout_LVS + calibre（stage15，49个标量端口）
+  four_bits_comparator/layout_LVS + calibre（stage15，20个标量端口）
+  INVX4/layout、layout_LVS 已直接修正为当前原理图尺寸（stage06）。
+
+本次原理图同步：
+  CLK_2G_BUF：按当前原理图增加 I0/I1，完整层级复用 USB_TX_HW/INVX8_lvt/layout_LVS；正确连接 net06→CK_2GB、net05→CK_2G。原59个MOS保留，仅按原图重命名QEC输出节点。
+  ADC1_CODE_DIGITAL：I2670–I2673 按原图 INVX2→INVX4，完整复用 USB_TX_HW/INVX4/layout。原752个其他MOS不变，宏观布局及顶层端口保持。
+  INVX4：NMOS为2指×210nm、PMOS为2指×270nm，L=30nm、m=1。两个现有view直接修复，边框保持；PMOS及局部栅连接10nm补偿、dummy桥补齐。ADC内第二级局部x调整0.13µm以保证两条共用dummy，未重排模块。
+  four_bits_comparator：当前原理图与基线一致，未改器件尺寸、逻辑或端口。
+
+寄生最终方案：
+  比较器及其ADC顶层对应区域内，I31/I28的net6各由3段M4绕线缩成2段。器件、端口、guard、电源和所有过孔相对已同步原图的基线不变。
+  net015/net03尝试换M5后，信号CC下降却增大对电源电容和RC；已全部撤回，不计作最终优化。
+
+同原理图、同提取设置、同源/接收端的静态互连结果（typical RCC）：
+  ADC顶层I31/net6：总外部C 1.368109→1.356595 fF（−0.84%）；信号CC 1.053299→1.040933 fF（−1.17%）。
+  ADC顶层I28/net6：总外部C 1.348673→1.309976 fF（−2.87%）；信号CC 1.018542→0.977552 fF（−4.02%）。
+  顶层net95/net96最大互连第一矩分别降低0.52%/0.13%。CK_2G/CK_2GB、net97/net98在本轮两FF改线前后不变。
+  代价：ADC I31/net6第一矩+0.40%（+0.000957ps），net03 +1.20%（+0.001009ps）；独立比较器CLK第一矩+3.32%（+0.011970ps）。ADC net96信号CC+0.082%，总C+0.0096%；I28/net6供电CC+1.81%。完整Cg/供电CC/信号CC/unknown CC及端点比较见 history_review/candidate15_acceptance.md。
+  最大门极路径电阻仍约2046.6Ω，本次仅减少约0.088Ω。固定器件位置下，短poly新增接触会与A_greater/RESET/电源接入及0.15µm间距冲突，因此未强行加孔或修改PCell。
+  以上第一矩不是真实传播延迟、上升时间或setup/hold，不包含MOS本征电容/Ron；未运行性能瞬态，不能声称时序异常已消除。
+
+验证：
+  CLK stage10、ADC/CMP stage15及INVX4/layout_LVS stage06：LVS CORRECT，ERC 0，几何DRC 0。仅保留原有 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING 两条工艺提醒，不称总DRC结果为0。
+  INVX4原始layout通过ADC顶层上下文验证；其自身未另建独立guard进行验证。
+  金属层间独立落点至少双cut；仅PO→M1接触允许单孔。全部新信号走线在M5及以下；新电源M6水平/M7垂直，并接至本地guard。
+  三个正式calibre均由当前版图重新提取、导入、原生Spectre出网表；端口、全部R/C连接和值、物理MOS引脚/模型/共享数值参数及全局0映射核对通过。CalibreView导入0 error/0 warning，提取阶段仍有原PDK/工具warning，CMP/ADC相对各自基线无新增。
+  CLK_2G_BUF: 4249 R / 1952 C / 146 physical MOS，6 ports。
+  ADC1_CODE_DIGITAL: 61538 R / 29274 C / 2670 physical MOS，49 ports。
+  four_bits_comparator: 9302 R / 5082 C / 334 physical MOS，20 ports。
+
+保护与边界：
+  33个受保护原OA文件哈希不变，包括当前schematic/symbol和未授权更改的依赖视图。没有改原理图、其他模块或PCell源码。
+  INVX4原有独立calibre未重提；本次两块顶层正式calibre已完整展平并核验当前INVX4器件，不依赖该旧子单元calibre。
+  备份保留于服务器 sar4b2g_work/adcclk_cmp_update_20261201/：before01.tar.gz、INVX4_before04.tar.gz、validated_before_publish10.tar.gz、validated_before_publish15.tar.gz。
+  具体哈希/视图清单：final_state15.json；最终差异：adc_update_review/final_geometry15_audit.json；共享INV及CLK审计：clk_update_review/final_inv4_clk_audit.json。
+
+临时提取视图：5 temporary views retained pending precise user approval。

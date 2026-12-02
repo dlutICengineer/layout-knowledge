@@ -1,0 +1,373 @@
+{
+  "baseline": "Published layout_lvs2 before local guard/interface refinement; lowrc_widen2 RCC",
+  "candidate": "refine1201b7_pv",
+  "networks": {
+    "SD<0>": {
+      "R_lumped_ohm": {
+        "before": 132.81538447344667,
+        "after": 132.81538447344667,
+        "delta_percent": 0.0
+      },
+      "Cg_fF": {
+        "before": 0.37551999999999996,
+        "after": 0.37551999999999996,
+        "delta_percent": 0.0
+      },
+      "CC_fF": {
+        "before": 2.4558,
+        "after": 2.45588,
+        "delta_percent": 0.0032575942666479563
+      },
+      "Ctotal_fF": {
+        "before": 2.83132,
+        "after": 2.8314,
+        "delta_percent": 0.002825537205253248
+      },
+      "signal_CC_fF": {
+        "before": 1.62448454,
+        "after": 1.62456474,
+        "delta_percent": 0.004936950646516891
+      }
+    },
+    "SD<1>": {
+      "R_lumped_ohm": {
+        "before": 137.96962401391403,
+        "after": 137.96962401391403,
+        "delta_percent": 0.0
+      },
+      "Cg_fF": {
+        "before": 0.33202000000000004,
+        "after": 0.33202000000000004,
+        "delta_percent": 0.0
+      },
+      "CC_fF": {
+        "before": 2.68058,
+        "after": 2.6811000000000003,
+        "delta_percent": 0.0193987868297274
+      },
+      "Ctotal_fF": {
+        "before": 3.0126,
+        "after": 3.0131200000000002,
+        "delta_percent": 0.017260837814525587
+      },
+      "signal_CC_fF": {
+        "before": 1.65908169,
+        "after": 1.6595973899999998,
+        "delta_percent": 0.03108346039306653
+      }
+    },
+    "SD<2>": {
+      "R_lumped_ohm": {
+        "before": 133.4311599744971,
+        "after": 133.4311599744971,
+        "delta_percent": 0.0
+      },
+      "Cg_fF": {
+        "before": 0.310496,
+        "after": 0.31069399999999997,
+        "delta_percent": 0.06376893744202139
+      },
+      "CC_fF": {
+        "before": 2.60583,
+        "after": 2.60569,
+        "delta_percent": -0.005372568433092972
+      },
+      "Ctotal_fF": {
+        "before": 2.916326,
+        "after": 2.916384,
+        "delta_percent": 0.0019888037208426468
+      },
+      "signal_CC_fF": {
+        "before": 1.59655681,
+        "after": 1.5963303100000001,
+        "delta_percent": -0.014186779861591337
+      }
+    },
+    "SD<3>": {
+      "R_lumped_ohm": {
+        "before": 139.51288011980546,
+        "after": 139.51288011980546,
+        "delta_percent": 0.0
+      },
+      "Cg_fF": {
+        "before": 0.266422,
+        "after": 0.266422,
+        "delta_percent": 0.0
+      },
+      "CC_fF": {
+        "before": 3.1508,
+        "after": 3.1508,
+        "delta_percent": 0.0
+      },
+      "Ctotal_fF": {
+        "before": 3.4172219999999998,
+        "after": 3.4172219999999998,
+        "delta_percent": 0.0
+      },
+      "signal_CC_fF": {
+        "before": 1.7003294000000002,
+        "after": 1.7003294000000002,
+        "delta_percent": 0.0
+      }
+    },
+    "SD_OUT<0>": {
+      "R_lumped_ohm": {
+        "before": 126.90222594634145,
+        "after": 124.9165959463291,
+        "delta_percent": -1.5646928059811493
+      },
+      "Cg_fF": {
+        "before": 1.02411,
+        "after": 0.887102,
+        "delta_percent": -13.378250383259626
+      },
+      "CC_fF": {
+        "before": 18.0766,
+        "after": 18.093799999999998,
+        "delta_percent": 0.09515063673477542
+      },
+      "Ctotal_fF": {
+        "before": 19.10071,
+        "after": 18.980902,
+        "delta_percent": -0.6272436993179809
+      },
+      "signal_CC_fF": {
+        "before": 12.60188665,
+        "after": 12.60014157,
+        "delta_percent": -0.013847767786423493
+      }
+    },
+    "SD_OUT<1>": {
+      "R_lumped_ohm": {
+        "before": 45.30967394796936,
+        "after": 41.99429894795256,
+        "delta_percent": -7.317146011299835
+      },
+      "Cg_fF": {
+        "before": 2.33631,
+        "after": 1.9032499999999999,
+        "delta_percent": -18.536067559527638
+      },
+      "CC_fF": {
+        "before": 17.32,
+        "after": 17.2149,
+        "delta_percent": -0.6068129330254024
+      },
+      "Ctotal_fF": {
+        "before": 19.65631,
+        "after": 19.11815,
+        "delta_percent": -2.73784855855449
+      },
+      "signal_CC_fF": {
+        "before": 9.70160021,
+        "after": 9.562421059999995,
+        "delta_percent": -1.434599931839553
+      }
+    },
+    "SD_OUT<2>": {
+      "R_lumped_ohm": {
+        "before": 91.91623508012341,
+        "after": 89.60813298013804,
+        "delta_percent": -2.5110929510694158
+      },
+      "Cg_fF": {
+        "before": 0.9158390000000001,
+        "after": 0.720968,
+        "delta_percent": -21.27786652457473
+      },
+      "CC_fF": {
+        "before": 19.581599999999998,
+        "after": 19.8844,
+        "delta_percent": 1.54634963435063
+      },
+      "Ctotal_fF": {
+        "before": 20.497439,
+        "after": 20.605368000000002,
+        "delta_percent": 0.5265487068896846
+      },
+      "signal_CC_fF": {
+        "before": 15.85924965,
+        "after": 16.06399974,
+        "delta_percent": 1.2910452544644846
+      }
+    },
+    "SD_OUT<3>": {
+      "R_lumped_ohm": {
+        "before": 90.20503862771805,
+        "after": 88.21939862769047,
+        "delta_percent": -2.201251759585676
+      },
+      "Cg_fF": {
+        "before": 0.876487,
+        "after": 0.782983,
+        "delta_percent": -10.668041853444487
+      },
+      "CC_fF": {
+        "before": 20.599,
+        "after": 20.596,
+        "delta_percent": -0.014563813777368484
+      },
+      "Ctotal_fF": {
+        "before": 21.475486999999998,
+        "after": 21.378982999999998,
+        "delta_percent": -0.4493681563542684
+      },
+      "signal_CC_fF": {
+        "before": 16.03159789,
+        "after": 16.03114511,
+        "delta_percent": -0.002824297385117802
+      }
+    },
+    "SDB_OUT<0>": {
+      "R_lumped_ohm": {
+        "before": 125.76769530075074,
+        "after": 123.78205530075103,
+        "delta_percent": -1.5788156054314384
+      },
+      "Cg_fF": {
+        "before": 1.09731,
+        "after": 0.9454239999999999,
+        "delta_percent": -13.841667350156294
+      },
+      "CC_fF": {
+        "before": 18.067800000000002,
+        "after": 18.0918,
+        "delta_percent": 0.1328329957161145
+      },
+      "Ctotal_fF": {
+        "before": 19.165110000000002,
+        "after": 19.037224,
+        "delta_percent": -0.667285499535375
+      },
+      "signal_CC_fF": {
+        "before": 12.575770610000001,
+        "after": 12.60722663,
+        "delta_percent": 0.2501319479776942
+      }
+    },
+    "SDB_OUT<1>": {
+      "R_lumped_ohm": {
+        "before": 45.37166664500766,
+        "after": 42.00586164497067,
+        "delta_percent": -7.418297031870946
+      },
+      "Cg_fF": {
+        "before": 2.29101,
+        "after": 1.8834699999999998,
+        "delta_percent": -17.788660896285926
+      },
+      "CC_fF": {
+        "before": 17.2089,
+        "after": 17.226,
+        "delta_percent": 0.09936718790857224
+      },
+      "Ctotal_fF": {
+        "before": 19.49991,
+        "after": 19.10947,
+        "delta_percent": -2.002265651482482
+      },
+      "signal_CC_fF": {
+        "before": 9.590779410000001,
+        "after": 9.524692559999993,
+        "delta_percent": -0.6890665208200031
+      }
+    },
+    "SDB_OUT<2>": {
+      "R_lumped_ohm": {
+        "before": 91.6836313179727,
+        "after": 89.74524331795499,
+        "delta_percent": -2.1142138156538426
+      },
+      "Cg_fF": {
+        "before": 0.921195,
+        "after": 0.775544,
+        "delta_percent": -15.811093199594007
+      },
+      "CC_fF": {
+        "before": 19.2129,
+        "after": 19.2455,
+        "delta_percent": 0.16967766448583443
+      },
+      "Ctotal_fF": {
+        "before": 20.134095,
+        "after": 20.021044,
+        "delta_percent": -0.5614903475919752
+      },
+      "signal_CC_fF": {
+        "before": 15.485054560000002,
+        "after": 15.518313110000001,
+        "delta_percent": 0.21477838435204344
+      }
+    },
+    "SDB_OUT<3>": {
+      "R_lumped_ohm": {
+        "before": 90.36778800580717,
+        "after": 88.38215800582306,
+        "delta_percent": -2.1972763125025385
+      },
+      "Cg_fF": {
+        "before": 0.9673630000000001,
+        "after": 0.830399,
+        "delta_percent": -14.158490659659307
+      },
+      "CC_fF": {
+        "before": 20.689,
+        "after": 20.7055,
+        "delta_percent": 0.0797525254966347
+      },
+      "Ctotal_fF": {
+        "before": 21.656363000000002,
+        "after": 21.535899,
+        "delta_percent": -0.5562522201904452
+      },
+      "signal_CC_fF": {
+        "before": 16.1150759,
+        "after": 16.13753566,
+        "delta_percent": 0.13937110901227623
+      }
+    }
+  },
+  "paired_R": {
+    "0": {
+      "before": {
+        "R_absolute_difference_ohm": 1.1345306455907007,
+        "R_difference_over_mean_percent": 0.8980337983967748
+      },
+      "after": {
+        "R_absolute_difference_ohm": 1.1345406455780704,
+        "R_difference_over_mean_percent": 0.9123818242592022
+      }
+    },
+    "1": {
+      "before": {
+        "R_absolute_difference_ohm": 0.06199269703829913,
+        "R_difference_over_mean_percent": 0.13672646794350604
+      },
+      "after": {
+        "R_absolute_difference_ohm": 0.011562697018113965,
+        "R_difference_over_mean_percent": 0.027530178362749673
+      }
+    },
+    "2": {
+      "before": {
+        "R_absolute_difference_ohm": 0.23260376215071688,
+        "R_difference_over_mean_percent": 0.25338118890170275
+      },
+      "after": {
+        "R_absolute_difference_ohm": 0.13711033781694937,
+        "R_difference_over_mean_percent": 0.15289406940303826
+      }
+    },
+    "3": {
+      "before": {
+        "R_absolute_difference_ohm": 0.16274937808911716,
+        "R_difference_over_mean_percent": 0.18025899148094862
+      },
+      "after": {
+        "R_absolute_difference_ohm": 0.16275937813259134,
+        "R_difference_over_mean_percent": 0.18432383183388615
+      }
+    }
+  },
+  "definition": "DC resistance-only solve: short all source drain terminals into one electrode and all load gates into another. Excludes MOS channel on-resistance and functional poly resistors. Ctotal=Cg+all coupling with other nodes stationary; not intrinsic gate capacitance or intentional C0."
+}
