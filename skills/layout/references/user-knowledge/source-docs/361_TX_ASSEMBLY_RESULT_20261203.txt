@@ -1,0 +1,58 @@
+本轮正式交付（2026-12-03）
+
+USB_TX_HW/PRE_DRV2/layout_LVS
+- 当前 schematic 的 33 个功能实例、18 个标量端口。
+- 10 条共享 guard 行对应横向 M6，宽 0.60 µm；9 条纵向 M7，宽 0.80 µm，其中 DVSS 5 条、DVDD 4 条。
+- 主供电 M1–M6 落点每层 8 个独立 cut；M6–M7 交点 16 个独立 cut。
+- 电源覆盖层共 5816 个 cut，含常导通 TG 控制支路。
+- 16 个信号端口从已有 M2 直接引出；电源按 M6 横向、M7 纵向组织。
+- 10 条真实 ROD MPP 共用边界。drawing 外框 21.78 × 17.70 µm，385.506 µm²。
+- pre07：LVS CORRECT，几何 DRC 0；正式写回后的全层几何差为零。
+
+FFE 已分别放回原 cell 的正式 layout_LVS
+- USB_TX_HW/4_tap_FFE_FIR/layout_LVS：56 个原生功能实例、42 端口，core03 验证。
+- USB_TX_HW/4_tap_FIR_quater_rate_lvt_w_cp_bk0923/layout_LVS：73 个原生功能实例、127 端口，ffe03 验证。
+- 两者本轮 LVS CORRECT、几何 DRC 0；完整模块保持层级复用。保留原图中 40 个本来不接有效电路的接口，不自行更改功能。
+- USB_TX_HW/NANDX16_lvt_USB/layout_LVS 已按当前尺寸补齐，原大体排布保持，nand04 验证。
+- layout_TX_CORE 为各原 cell 中仍被正式层级引用的无独立 guard 核心，不是待删工作副本；只在其共享 guard 父级上下文中验证。
+
+四模块正式拼接
+USB_TX_HW/TX_FFE_PRE_DRV_SST：schematic、symbol、layout_LVS、physConfig 已更新。
+- 4 个原生实例：FFE、PRE_DRV2、原 SST_DRV_POST_SIM/layout、slicer_en/layout。
+- drawing 外框 65.11 × 64.00 µm，4167.04 µm²。该数值包含本轮新增的 slicer_en，不将不同模块范围的旧面积直接作为同比。
+- 128 根 Z 控制线内部连接，外部为四个 AZ bias、EN_slicers<31:0> 和 ENB_slicers<31:0>，其他接口保留；总计 33 组端口、200 个标量端口。
+- 128 根 EN→DRV 的 M5 桥接局部跨度由约 3.64 µm 缩到约 0.64 µm；原有接入层转换保持，未用未测量的 RC 数字描述收益。
+- PRE 的全部 9 条 M7 干线提供顶层供电接入，顶层共 23 个电源/地 pin 图形；模块间短的电源连接不能代替芯片级多点供电。
+- 12 根模块间信号已连接，无强制 M5 I/O；新增信号布线限制在 M2–M5。原 SST 的现有 M9 输出保持。
+- 4 实例、200 端口已建立 XL 绑定，物理配置指向正式子版图。
+- 旧 CDF 的 Z 端口顺序已更新，删除四段已撤销端口的悬空短线及其附属标签；schematic 检查 (0 0)。
+
+本轮验证证据
+- top02：全顶层 2724 项原工艺检查，几何 DRC 0。
+- 保留 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING 两项工艺提示，不宣称零 warning。
+- top_supply3：在本次运行副本补充真实电源/地名字 VDD_PREDRV、VDDQ、CVSS，LVS CORRECT、35 项 ERC 结果 0，未修改公共 PDK 或物理规则。
+- top04：正式 schematic、正式 layout_LVS 和更新后的 CDF 再导出，LVS CORRECT，ERC 0；200 端口、825 个简化后网络、1462 个简化后器件匹配。
+- 正式版写回后与 top02 已验证版逐层核对，几何差面积为零。修改 CDF/悬空标注没有修改物理版图。
+- 未做本轮 PEX、性能后仿或峰值 IR/EM；没有把旧 calibre 当成本轮结果，现存正式 calibre 仍是旧提取，不能用来验证本次新接口/版图。
+
+清理
+- 用户精确批准后，CLEANUP_REVIEW_20261203.txt 中 25 个中间视图已删除。
+- 删除前重新检查编辑锁和 USB_TX_HW 版图父级引用；清理后 236 个保留文件哈希逐项一致。
+- 正式版、原 layout、正式 calibre、必要 layout_TX_CORE 及所有备份保留。
+- 原 TOP/layout_lvs2 及仍被它/其他父级使用的旧依赖不在本次删除清单。
+
+服务器备份
+/home/hyjiang/compact_digital_20261125/tx_assembly_20261203/pre_publish1/before.tar.gz
+/home/hyjiang/compact_digital_20261125/tx_assembly_20261203/ffe_publish1/before.tar.gz
+/home/hyjiang/compact_digital_20261125/tx_assembly_20261203/top_publish1/before.tar.gz
+/home/hyjiang/compact_digital_20261125/tx_assembly_20261203/top_interface3/before.tar.gz
+/home/hyjiang/compact_digital_20261125/tx_assembly_20261203/cleanup1/intermediate_backup.tar.gz
+清理备份 SHA256：b8fb56863169d6863bd3dd61cf1c2383d0c19cd4d4d931c659fbe9d131cc82c7
+
+本地证据目录
+compact_work/sar4b2g_work/tx_assembly_20261203/pre_publish1
+compact_work/sar4b2g_work/tx_assembly_20261203/top_publish1
+compact_work/sar4b2g_work/tx_assembly_20261203/top_interface3
+compact_work/sar4b2g_work/tx_assembly_20261203/pv/server/top04
+compact_work/sar4b2g_work/tx_assembly_20261203/pv/server/top02
+compact_work/sar4b2g_work/tx_assembly_20261203/cleanup2

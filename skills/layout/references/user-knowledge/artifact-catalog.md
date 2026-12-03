@@ -342,8 +342,36 @@
 | 336 | S66 | [failure_three_corners.png](attachments/336_failure_three_corners.png) | copied |
 | 337 | S66 | [RESULT_20261203.txt](source-docs/337_RESULT_20261203.txt) | copied |
 | 338 | S67 | [codex-clipboard-9326a0a2-989a-4fb3-a180-e58838e2593c.png](attachments/338_codex-clipboard-9326a0a2-989a-4fb3-a180-e58838e2593c.png) | copied |
-| 339 | S68 | [clock_detail.png](attachments/339_clock_detail.png) | copied |
+| 339 | S68, S71 | [clock_detail.png](attachments/339_clock_detail.png) | copied |
 | 340 | P68 | [sym06_layout.png](attachments/340_sym06_layout.png) | copied |
 | 341 | S68 | [RESULT_20261203.txt](source-docs/341_RESULT_20261203.txt) | copied |
+| 342 | P69 | [codex-clipboard-8feadf9c-29e8-4441-bebb-af2360b521b7.png](attachments/342_codex-clipboard-8feadf9c-29e8-4441-bebb-af2360b521b7.png) | copied |
+| 343 | P69 | [codex-clipboard-303976c2-4c88-4a18-954a-2da9b7201a17.png](attachments/343_codex-clipboard-303976c2-4c88-4a18-954a-2da9b7201a17.png) | copied |
+| 344 | P69 | [codex-clipboard-53a858dc-d495-4d2a-9855-32b490dbf247.png](attachments/344_codex-clipboard-53a858dc-d495-4d2a-9855-32b490dbf247.png) | copied |
+| 345 | P69 | [codex-clipboard-54e10175-76fe-4046-957f-11ba515eeccd.png](attachments/345_codex-clipboard-54e10175-76fe-4046-957f-11ba515eeccd.png) | copied |
+| 346 | P69 | [codex-clipboard-dd6d3bc6-6866-444b-b5f3-5525355f4663.png](attachments/346_codex-clipboard-dd6d3bc6-6866-444b-b5f3-5525355f4663.png) | copied |
+| 347 | P69 | [codex-clipboard-e9916097-a32b-4567-9f13-e4bc5dfe01f0.png](attachments/347_codex-clipboard-e9916097-a32b-4567-9f13-e4bc5dfe01f0.png) | copied |
+| 348 | S70 | [codex-clipboard-bee7a7a9-b3f3-4fc3-8c4b-b4c31e89ffaa.png](attachments/348_codex-clipboard-bee7a7a9-b3f3-4fc3-8c4b-b4c31e89ffaa.png) | copied |
+| 349 | S70 | [tt_latch_comparison.png](attachments/349_tt_latch_comparison.png) | copied |
+| 350 | S71 | [clock_detail.png](attachments/350_clock_detail.png) | copied |
+| 351 | S71 | [关键节点对照.csv](source-docs/351_关键节点对照.csv) | copied |
+| 352 | S72 | [codex-clipboard-47ca3c98-91d7-4293-9124-83e7ade40831.png](attachments/352_codex-clipboard-47ca3c98-91d7-4293-9124-83e7ade40831.png) | copied |
+| 353 | S73 | [codex-clipboard-d314e26f-84b0-4e4c-845e-1702a3aef775.png](attachments/353_codex-clipboard-d314e26f-84b0-4e4c-845e-1702a3aef775.png) | copied |
+| 354 | S75 | [codex-clipboard-36c5da3e-273f-4ce2-81ad-9b135f5f939b.png](attachments/354_codex-clipboard-36c5da3e-273f-4ce2-81ad-9b135f5f939b.png) | copied |
+| 355 | S75 | [codex-clipboard-15024d09-7384-4064-84e7-8fa7e7717dd6.png](attachments/355_codex-clipboard-15024d09-7384-4064-84e7-8fa7e7717dd6.png) | copied |
+| 356 | S75 | [decap_placement.png](attachments/356_decap_placement.png) | copied |
+| 357 | S75 | [dummy_poly_map.png](attachments/357_dummy_poly_map.png) | copied |
+| 358 | P69 | [PRE_DRV2_power.png](attachments/358_PRE_DRV2_power.png) | copied |
+| 359 | P69 | [TOP_overview.png](attachments/359_TOP_overview.png) | copied |
+| 360 | P69 | [CLEANUP_REVIEW_20261203.txt](source-docs/360_CLEANUP_REVIEW_20261203.txt) | copied |
+| 361 | P69 | [TX_ASSEMBLY_RESULT_20261203.txt](source-docs/361_TX_ASSEMBLY_RESULT_20261203.txt) | copied |
+| 362 | P70 | [codex-clipboard-24380447-89d4-4d19-aa9c-277f77cd4ffd.png](attachments/362_codex-clipboard-24380447-89d4-4d19-aa9c-277f77cd4ffd.png) | copied |
+| 363 | S76 | [codex-clipboard-7bf503c8-92b2-4ab7-a83b-587d9489de4e.png](attachments/363_codex-clipboard-7bf503c8-92b2-4ab7-a83b-587d9489de4e.png) | copied |
+| 364 | S76 | [最新蒙卡诊断.txt](source-docs/364_最新蒙卡诊断.txt) | copied |
+| 365 | S77 | [codex-clipboard-2371c11b-a8b9-4b22-9675-e253b3b52afb.png](attachments/365_codex-clipboard-2371c11b-a8b9-4b22-9675-e253b3b52afb.png) | copied |
+| 366 | S77 | [codex-clipboard-f547f39a-994e-41b1-93f4-802996e7de80.png](attachments/366_codex-clipboard-f547f39a-994e-41b1-93f4-802996e7de80.png) | copied |
+| 367 | P70 | [instance_map.png](attachments/367_instance_map.png) | copied |
+| 368 | S77 | [修复结果.txt](source-docs/368_修复结果.txt) | copied |
+| 369 | P70 | [TOP_overview.png](attachments/369_TOP_overview.png) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。

@@ -575,6 +575,24 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 - layout_SYM_WORK验证完成，301.609 µm²/−20.40%，新增两路各7.57→2.45 µm；器件/低层/电源镜像，交叉仅层等长等孔。LVS/几何DRC通过两提示，未PEX。正式layout/layout_QEC_CORE/physConfig覆盖被来源自动审批拒绝待确认，正式版未改。最终图340。
 - 10消息（1用户9助手）、15产物引用，轮内补页1。
 
+
+### P69 — 01a23b9d-5e52-78e3-ac39-c18048a99838
+
+[完整对话](archive/pad-ota-digital.md#p69--01a23b9d-5e52-78e3-ac39-c18048a99838) · 状态：completed；正式四模块交付与25项清理完成
+
+- PRE密供电/16个M2信号口、FFE各回原cell，TX_FFE_PRE_DRV_SST正式schematic/symbol/layout_LVS/physConfig：65.11×64=4167.04 µm²，4实例/200标量口XL绑定，AZ＋EN/ENB及CDF同步。子块/完整TOP本轮LVS、几何DRC0、两提示，ERC0，正式几何差0；无新calibre/PEX/性能/IR/EM。
+- 用户精确批准25项，已清且236保留文件哈希一致，正式layout_TX_CORE/旧TOP layout_lvs2依赖及备份保留；清单360是批准前状态，完成见报告361。P70后续要求整体再减半；P68独立待写回不变。
+- 56消息（11用户45助手）、101产物引用，本次8轮内补页；本次新增23消息/55引用，图358/359、报告360/361。
+
+
+### P70 — 01a23c50-2e57-7452-8e49-d442792146e0
+
+[完整对话](archive/pad-ota-digital.md#p70--01a23c50-2e57-7452-8e49-d442792146e0) · 状态：inProgress；放置约减50.1%，完整信号/正式交付未完成
+
+- 候选33.99×61.16 µm≈2078.83 µm²仅放置/供电达到目标。PRE密供电和四模块层级保持，CODE_BUFF后置。较早子模块/FFE外层及供电版本已验，不覆盖随后EN移位/局部M3电源/控制线重布。
+- 最新四电源域连通无互短，EN控制与长AZ仍冲突，完整TOP LVS/DRC/最终面积/正式写回/PEX/性能待完成；6704cut仅固定EN审计、1.80→0.54 µm仅纵向接入错位，非寄生收益。图369为signals pending放置图。
+- 72消息（4用户68助手）、197产物引用，17轮内补页；本次新增24助手/68引用/1图，0新用户规则。
+
 ## 版图SST_DRV PRE_DRV FFE,部分数字模块
 
 ### S01 — 01a2077e-6076-7ee0-a847-aea6fe47254d
@@ -1215,6 +1233,71 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 
 [完整对话](archive/sst-predrv-ffe.md#s69--01a23b25-df54-76d1-a5b6-930c56749f88) · 状态：completed
 
-- 用户请求清中间态，列ADC/layout_clock_work、calibre_clock_work及INVX2/layout_ADC_CLK，核636版图无引用并备份，待精确清单确认未删除；旧layout_ADC_CODE排除。
+- 用户请求清中间态，列ADC/layout_clock_work、calibre_clock_work及INVX2/layout_ADC_CLK，核636版图无引用并备份，当时待精确清单确认未删除；旧layout_ADC_CODE排除。后续S72已清两个ADC项，INVX2/layout_ADC_CLK仍无删除回执。
 - 4消息（1用户3助手）、2产物引用，轮内补页0。
+
+
+### S70 — 01a23b66-a0a4-7561-ab92-450c41dbb638
+
+[完整对话](archive/sst-predrv-ffe.md#s70--01a23b66-a0a4-7561-ab92-450c41dbb638) · 状态：completed
+
+- 344/345拓扑已对齐当前TG/INVX2；TT486ps双高为I31内部恢复不足，SS上游缺码另因；CLK/CLKB额外30–40ps仅建议未实施，图348/349。
+- 6消息（1用户5助手）、7产物引用，轮内补页0。
+
+
+### S71 — 01a23b7b-1521-7c70-868b-2b6e510bb98e
+
+[完整对话](archive/sst-predrv-ffe.md#s71--01a23b7b-1521-7c70-868b-2b6e510bb98e) · 状态：completed
+
+- 当前ADC每相再增2INVX2+2TGX4，正式layout_LVS/calibre交付；798实例/49口绑定、54真实网络标签及CSV351、2818物理器件/全RC核验，几何DRC0/两提示，未新瞬态。两时钟C约+1.9/+1.6%、等效R各+3Ω。
+- 13消息（1用户12助手）、19产物引用，轮内补页1。
+
+
+### S72 — 01a23ba7-b338-7a10-9169-01e2e114aec7
+
+[完整对话](archive/sst-predrv-ffe.md#s72--01a23ba7-b338-7a10-9169-01e2e114aec7) · 状态：completed
+
+- ADC的layout_clock_work/layout_probe_work/calibre_clock_work/calibre_probe_work/physConfig_probe五项已删；正式view/备份与798绑定54标签保持。仅覆盖S69两个ADC项，INVX2/layout_ADC_CLK未见删除。
+- 5消息（1用户4助手）、3产物引用，轮内补页0。
+
+
+### S73 — 01a23bae-e70a-70b1-bcac-ab6b41ec7141
+
+[完整对话](archive/sst-predrv-ffe.md#s73--01a23bae-e70a-70b1-bcac-ab6b41ec7141) · 状态：completed
+
+- PAD普通TEXT注释操作建议，Create→Label/Manual/text-drawing，5–10µm为图示建议；无实际GUI操作或电气提取证明，图353。
+- 3消息（1用户2助手）、0产物引用，轮内补页0。
+
+
+### S74 — 01a23bb3-0027-7461-800a-ebbbdd098833
+
+[完整对话](archive/sst-predrv-ffe.md#s74--01a23bb3-0027-7461-800a-ebbbdd098833) · 状态：completed
+
+- 文字不必选已有图形，手选当前输入层、关闭Attach/不取shape层；仍有层归属，非无层对象，也非S71电气label。
+- 2消息（1用户1助手）、0产物引用，轮内补页0。
+
+
+### S75 — 01a23bc3-4843-7c62-9596-3438f06650d2
+
+[完整对话](archive/sst-predrv-ffe.md#s75--01a23bc3-4843-7c62-9596-3438f06650d2) · 状态：completed
+
+- 限定三CHIPLET库加所引用PAD_IO decap masters只读学习；完整decap/dummy专题和两图已直接写skill并保留，82views/137hashes、1SIGSEGV未读，无独立DUMMY库展开或签核。MOM/MOS、分域插空、DMEXCL/POBLK/PO填充区分见专题。
+- 13消息（3用户10助手）、4产物引用，轮内补页0。
+
+
+### S76 — 01a23c11-bf03-7d91-b27f-a22e60659995
+
+[完整对话](archive/sst-predrv-ffe.md#s76--01a23c11-bf03-7d91-b27f-a22e60659995) · 状态：completed
+
+- Interactive122/Stat_seq3固定样本诊断完成；四相高宽39.2/58.8/39.5/60.4ps，DCC_EN3高→低且ENB3低令ctle眼宽32.071→23.801ps，不能全算失配。MC0已完50点与MC1仅11点最差指标范围分开，无控制/电路改动或新仿真。报告364。
+- 9消息（1用户8助手）、2产物引用，轮内补页0。
+
+
+### S77 — 01a23c64-244d-7902-9b78-981de7230829
+
+[完整对话](archive/sst-predrv-ffe.md#s77--01a23c64-244d-7902-9b78-981de7230829) · 状态：completed；原TB端口错误修复
+
+- 旧calibre/新版接口导致I83实参194对声明130；按当前正式layout_LVS/schematic重LVS/PEX，正式calibre200标量口/305603总实例，导入0/0。原TB/config网表重建0错误0网表告警，I83/定义200端逐序匹配。
+- 原三角SS−20°C/0.855V、TT40°C/0.900V、FF105°C/0.945V各1ps启动0errors/退出0、仍各27warning，不是完整10ns或性能。物理/CDF/config/原接线/ADE等保持，未重DRC、未删view；历史失败保留，报告368。
+- 9消息（1用户8助手）、7产物引用，1轮内补页；本次新增5助手/5引用/1报告。
 

@@ -1,0 +1,46 @@
+2026-12-03 后仿真端口不一致修复
+
+目标 TB：USB_TX_HW/TEST_FFE_PREDRV_DRV_POSTSIM/adexl
+配置：TEST_FFE_PREDRV_DRV_POSTSIM/config，底层 schematic2
+故障实例：I83 -> USB_TX_HW/TX_FFE_PRE_DRV_SST/calibre
+
+根因
+旧 calibre 是 12 月 1 日版本，其接口与当前 schematic/symbol/CDF 不一致。
+当前电路加入了 slicer_en 的使能总线、AZ 输入和 L<1>/L<4> 等接口。
+混用新旧接口导致原失败网表中 I83 有 194 个节点，而子电路声明仅有 130 个。
+截图中的 scalefactor 重复警告不是此次终止原因。
+
+执行内容
+从当前正式 layout_LVS 与当前 schematic 重新导出、LVS、PEX。
+在不注册到用户主 cds.lib 的私有库中完成 calibre 导入、端口和器件检查。
+备份旧 calibre 后，覆盖 USB_TX_HW/TX_FFE_PRE_DRV_SST/calibre。
+未更改原理图接线、symbol、布局、器件参数、顶层 CDF、config 或全局 cds.lib；SHA-256 核对通过。
+未修改用户 ADE 的工艺角、模型设置或历史仿真结果；未删除电路或视图。
+
+验证
+本轮 LVS：CORRECT。
+Calibre view 导入：0 WARNING，0 ERROR。
+正式 calibre：200 个标量端口，305603 个实例。
+重新生成原 TB/config 网表：0 个网表错误、0 个网表告警。
+新网表 I83 与 TX_FFE_PRE_DRV_SST 子电路声明均为 200 个端口，逐序对应。
+使用原 Interactive.167 的模型、参数、温度，运行三个工艺角的 1 ps 启动验证：
+  SS，-20℃，VDD=0.855 V：退出码 0，Spectre 0 errors。
+  TT，40℃，VDD=0.900 V：退出码 0，Spectre 0 errors。
+  FF，105℃，VDD=0.945 V：退出码 0，Spectre 0 errors。
+验证包括模型读取、层次展开、DC 初始化及短时瞬态；不是完整 10 ns 性能仿真。
+各角仍有 27 个非致命告警，包括模型 scalefactor、未使用支路、S 参数文件 DC 外推/连续性、器件 SOA 提示。未屏蔽或修改相关设置。
+本次未改物理几何，未重新运行 DRC。
+
+后续操作
+在该 ADE 中选择 Netlist and Run 开始新一轮，不复用旧失败运行的网表。
+历史 Interactive.167 的错误记录保持原样。
+
+服务器证据与备份（均在用户 home）
+/home/hyjiang/tx_postsim_portfix_20261203/calibre_before.tar.gz
+/home/hyjiang/tx_postsim_portfix_20261203/fresh01/pex/TX_FFE_PRE_DRV_SST.lvs.report
+/home/hyjiang/tx_postsim_portfix_20261203/fresh01/pex/TX_FFE_PRE_DRV_SST.pex.netlist
+/home/hyjiang/tx_postsim_portfix_20261203/native_netlist_audit.json
+/home/hyjiang/tx_postsim_portfix_20261203/protected_after.txt
+/home/hyjiang/tx_postsim_portfix_20261203/check_corner1/spectre.out
+/home/hyjiang/tx_postsim_portfix_20261203/check_corner2/spectre.out
+/home/hyjiang/tx_postsim_portfix_20261203/check_corner3/spectre.out

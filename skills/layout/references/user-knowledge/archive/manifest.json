@@ -6,53 +6,53 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 68,
-      "messages": 959,
+      "turns": 70,
+      "messages": 1087,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796289628,
+      "captureUpdatedAt": 1796332170,
       "status": {
-        "type": "idle"
+        "type": "active",
+        "activeFlags": []
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-03T10:01:44.304739+00:00",
-      "activeTailTurnId": "01a23b08-509b-7f00-9874-12cd981edbf7",
-      "activeTailStatus": "completed",
+      "lastSyncedAt": "2026-12-03T21:12:59.948167+00:00",
+      "activeTailTurnId": "01a23c50-2e57-7452-8e49-d442792146e0",
+      "activeTailStatus": "inProgress",
       "capturedTurnStatuses": {
-        "01a23b08-509b-7f00-9874-12cd981edbf7": "completed"
+        "01a23c50-2e57-7452-8e49-d442792146e0": "inProgress"
       }
     },
     {
       "key": "sst-predrv-ffe",
       "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 69,
-      "messages": 1042,
+      "turns": 77,
+      "messages": 1102,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796288990,
+      "captureUpdatedAt": 1796311558,
       "status": {
         "type": "idle"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-03T10:01:44.304739+00:00",
-      "activeTailTurnId": "01a23b25-df54-76d1-a5b6-930c56749f88",
+      "lastSyncedAt": "2026-12-03T17:04:02.242805+00:00",
+      "activeTailTurnId": "01a23c64-244d-7902-9b78-981de7230829",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a23af8-2b46-70f0-97b6-10764175e2a1": "completed",
-        "01a23b25-df54-76d1-a5b6-930c56749f88": "completed"
+        "01a23c64-244d-7902-9b78-981de7230829": "completed"
       }
     }
   ],
-  "itemPagesFetched": 610,
+  "itemPagesFetched": 659,
   "remainingItemCursors": 0,
-  "scope": "仅归档两指定来源。18:00快照补齐P68候选完成/正式覆盖尚待确认、S68新ADC及INVX2正式交付，新增S69三临时view清理请求与精确清单待确认。无新全局准则，保留用户完全对称、层级复用和精确删除偏好，候选与正式/几何与性能分开。",
-  "lastSyncAt": "2026-12-03T10:01:44.304739+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261203T095945Z",
+  "scope": "P70 remainsinProgress. Placementandpowercandidate33.99x61.16=2078.83um2,source50.1percentreduction versus4167.04baseline, tinyheadroom; notfinalall-routeddelivery. EarlierPRE/DRV/FFEcore/ENandlaterFFEoutercandidateLVS/geometryDRC/two-cutpassed, thenTOPpowerboundariesrepaired. LatestENmovedtowardDRVnewcandidatefixeddevices/guard/powerDRCpassed,fourpowerdomainsconnectedseparately;128ZsignalsandlongAZbiasstillconflict, fullTOPLVS/DRCpending. ENfixedpart6704cuts no single/bar; limitedscope. Routertop-onlyaccessfailed,M3/M4existingaccessandM3vertical/M4horizontal/M5verticaltrial,ENlocalpowerM3freesM4withoutweakeningPREdenseM6M7. IOpinexpansioncontrolledallportsretained. ENaverageverticaloffset1.80to0.54um isgeometryestimate,notactualwirelength/PEXgain. Formalnotreplaced,noPEX/performance/EMIR;CODE_BUFFdeferred. SSTunchangedcompletedskip.",
+  "lastSyncAt": "2026-12-03T21:12:59.948167+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261203T210924Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 1
 }
