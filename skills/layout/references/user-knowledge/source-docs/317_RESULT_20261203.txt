@@ -1,0 +1,44 @@
+ADC1_CODE_DIGITAL 新增延时链版图及 Calibre 交付，2026-12-03（北京时间）
+
+正式视图：USB_TX_HW/ADC1_CODE_DIGITAL/layout_LVS、calibre。
+按本轮已保存的 schematic 实现新增 4 个 INVX4、6 个 TGX4；没有改 schematic、symbol、TB 或器件尺寸。CLK_2G_BUF 与 four_bits_comparator 的 schematic 未变，正式物理/Calibre 也未覆盖。
+已有 INVX4/TGX4 原生 layout 层级复用，按实际当前 schematic 校验 NMOS/PMOS 类型、尺寸和连接。
+两路时钟延时链为：原第一 INV → TG → 原第二 INV → TG → 新 INV → TG → 新 INV → 比较器 CLK/CLKB。TG 为常通，EN 接 DVDD_NOISE、ENB 接 DVSS；未自行交换采样时钟。
+原有 756 个实例中，754 个实例的 master、位置、方向及属性保持；只调整 I2670/I2673 以接入延时链，另增 I0–I9。
+延时单元紧密相邻放置，上下两行对应；拼接保留两列实际共享 dummy，三条原 guard 延伸为原生 ROD MPP，补 M6 横向供电及 M1–M6 四 cut 连接。已有主 M7 电源保持。
+信号接入控制在 M5 及以下；新增/变更的 114 个顶层 via 对象为 84 个双 cut、30 个四 cut。复用 INVX4/TGX4 内部金属 via 也至少双 cut；poly→M1 单孔例外保持。此审计针对本轮变更及相关复用单元，不声称重新审计全芯片。
+数据库包围框：(-0.815,-24.505)–(26.565,0.480) µm，27.380×24.985=684.0893 µm²；原为 666.474875 µm²，增加 2.6429%。
+
+本轮验证：
+- adl09_adc：LVS CORRECT；ERC 0；几何 DRC 0。保留两项原有工艺全局提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。不是完整零 warning 签核声明。
+- Calibre xRC typical、RCC 提取完成，error nets 0、xRC errors 0；formatter 保留 16 条既有设置/映射警告，包括无效设计 GND 名 gnd!、弃用映射和未使用层等。未改公共 PDK/deck。
+- CalibreView 导入 0 warning / 0 error，49 个标量端口。
+- 正式 Calibre 重开后原生 createNetlist 校验 PASS：2710 个物理 MOS、62804 个寄生 R、29962 个寄生 C，连接及值逐项匹配；gnd! 全局参考在 Spectre 中对应 0。
+- 正式 layout 重开几何/对象与通过验证的候选一致；发布前原始三个 cell 的 OA 哈希未变化，并复核 INVX4/TGX4 当前 schematic 未变化。发布后受保护源视图哈希保持。
+
+寄生取舍（07 与 09 均为本轮同一个新增延时原理图，非新旧电路性能对比）：
+07 保留 M3 反相时钟主干；09 将该长主干改为 M5，保留局部 M3 负载接入。
+外部 C 包含对参考地、供电和其他网络的提取电容，不含 MOS 本征电容。
+- net012: C_ext 7.572287 → 7.506007 fF (-0.8753%)；信号 CC 4.232527 → 4.207476 fF；供电 CC 2.442687 → 2.392581 fF。
+- net013: C_ext 7.398470 → 7.323132 fF (-1.0183%)；信号 CC 4.252175 → 4.255354 fF；供电 CC 1.750238 → 1.838683 fF。
+- CK_2G: C_ext 7.614469 → 7.691986 fF (+1.0180%)；信号 CC 4.855755 → 4.792827 fF；供电 CC 1.576488 → 1.649355 fF。
+- CK_2GB: C_ext 6.837026 → 6.873330 fF (+0.5310%)；信号 CC 4.204512 → 4.264580 fF；供电 CC 1.402901 → 1.416210 fF。
+- net012: PMOS 驱动扩散汇流至各栅/端口最坏静态路径 R 935.569724 → 935.569724 Ω；布线一阶响应矩 0.819836 → 0.815591 ps。
+- net013: PMOS 驱动扩散汇流至各栅/端口最坏静态路径 R 934.363499 → 935.997645 Ω；布线一阶响应矩 0.770536 → 0.772884 ps。
+选择 09：两路最终比较器时钟总外部 C 略降；CLKB 信号 CC 基本不变，最坏布线 R 增约 1.63 Ω，CK_2G/CK_2GB 输入侧 C 增约 0.078/0.036 fF。存在上述取舍，没有宣称所有网络 RC/CC 都下降。
+这些是静态寄生网络测量；未计入有源驱动电阻/本征电容、实际开关方向、PVT 和电源扰动，不能把一阶矩当作真实时延、上升沿或 setup/hold 裕量。没有运行本轮 SS/TT/FF 性能瞬态，A_greater/B_greater 双高问题是否消除须用新 calibre 在原 TB 重建网表后复验。
+
+备份（服务器）：
+/home/hyjiang/compact_digital_20261125/sar4b2g_work/adc_delay_20261202/before01.tar.gz
+/home/hyjiang/compact_digital_20261125/sar4b2g_work/adc_delay_20261202/validated_before_publish.tar.gz
+本地证据：
+C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\pv\server\adl09_adc
+C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\sar4b2g_work\adc_delay_20261202\pex_adc_09\formal_netlist_validation.json
+C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\sar4b2g_work\adc_delay_20261202\final_state.json
+C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\sar4b2g_work\adc_delay_20261202\geometry_audit_09.json
+C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\sar4b2g_work\adc_delay_20261202\metrics_07.json
+C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\sar4b2g_work\adc_delay_20261202\metrics_09.json
+C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\sar4b2g_work\adc_delay_20261202\whole_09.png
+C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\sar4b2g_work\adc_delay_20261202\clock_09.png
+
+用户逐项授权后，仅删除本轮临时视图 USB_TX_HW/ADC1_CODE_DIGITAL/layout_adl_work、calibre_adl_09；正式 layout_LVS/calibre、schematic、symbol 及备份保留。其他 cell 未清理。清理前逐个 OA 核对与归档内容一致，清理后正式文件哈希不变，正式视图重开正常。

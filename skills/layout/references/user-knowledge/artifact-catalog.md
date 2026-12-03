@@ -270,7 +270,7 @@
 | 264 | S53 | [交付与写回清单.txt](source-docs/264_交付与写回清单.txt) | copied |
 | 265 | S54 | [layout_preview.png](attachments/265_layout_preview.png) | copied |
 | 266 | P44 | [inv256_20.png](attachments/266_inv256_20.png) | copied |
-| 267 | P44 | [FURTHER_RC_RESULT.txt](source-docs/267_FURTHER_RC_RESULT.txt) | copied |
+| 267 | P44, P50 | [FURTHER_RC_RESULT.txt](source-docs/267_FURTHER_RC_RESULT.txt) | copied |
 | 268 | S54 | [layout_preview.png](attachments/268_layout_preview.png) | copied |
 | 269 | P45 | [codex-clipboard-6bf7f6d0-0e31-44e2-8c97-d27b95f7657f.png](attachments/269_codex-clipboard-6bf7f6d0-0e31-44e2-8c97-d27b95f7657f.png) | copied |
 | 270 | P45 | [RESULT.txt](source-docs/270_RESULT.txt) | copied |
@@ -305,5 +305,45 @@
 | 299 | S61 | [codex-clipboard-514fd146-74b0-48aa-8747-6c73f1a76058.png](attachments/299_codex-clipboard-514fd146-74b0-48aa-8747-6c73f1a76058.png) | copied |
 | 300 | S61 | [placed5.png](attachments/300_placed5.png) | copied |
 | 301 | S61 | [final.png](attachments/301_final.png) | copied |
+| 302 | S62 | [codex-clipboard-c4525091-32fc-4642-ab80-d395a6f076d4.png](attachments/302_codex-clipboard-c4525091-32fc-4642-ab80-d395a6f076d4.png) | copied |
+| 303 | P49, P51, P52 | [RESULT.txt](source-docs/303_RESULT.txt) | copied |
+| 304 | P54 | [codex-clipboard-e069673c-62dd-4313-b568-68f81b5185f0.png](attachments/304_codex-clipboard-e069673c-62dd-4313-b568-68f81b5185f0.png) | copied |
+| 305 | P54 | [codex-clipboard-3b03c9ec-968c-48e8-9295-9c2c1b7dcb2b.png](attachments/305_codex-clipboard-3b03c9ec-968c-48e8-9295-9c2c1b7dcb2b.png) | copied |
+| 306 | P55 | [codex-clipboard-8d9fb4de-156b-4433-8c9e-719e3ab927b8.png](attachments/306_codex-clipboard-8d9fb4de-156b-4433-8c9e-719e3ab927b8.png) | copied |
+| 307 | P55 | [codex-clipboard-c361fb41-29bc-460b-8206-fdf44c220007.png](attachments/307_codex-clipboard-c361fb41-29bc-460b-8206-fdf44c220007.png) | copied |
+| 308 | P55 | [three_corner_capture.png](attachments/308_three_corner_capture.png) | copied |
+| 309 | P55 | [诊断报告.md](source-docs/309_诊断报告.md) | copied |
+| 310 | P57 | [codex-clipboard-7ec603a3-252a-42d5-902d-9435bf3da6e6.png](attachments/310_codex-clipboard-7ec603a3-252a-42d5-902d-9435bf3da6e6.png) | copied |
+| 311 | S63 | [codex-clipboard-c4fb4306-6429-4d14-b90d-3bee6c929eb1.png](attachments/311_codex-clipboard-c4fb4306-6429-4d14-b90d-3bee6c929eb1.png) | copied |
+| 312 | P59 | [clock2.png](attachments/312_clock2.png) | copied |
+| 313 | P59 | [whole2.png](attachments/313_whole2.png) | copied |
+| 314 | P59 | [clock_06.png](attachments/314_clock_06.png) | copied |
+| 315 | P59 | [clock_09.png](attachments/315_clock_09.png) | copied |
+| 316 | P59, P63 | [whole_09.png](attachments/316_whole_09.png) | copied |
+| 317 | P59 | [RESULT_20261203.txt](source-docs/317_RESULT_20261203.txt) | copied |
+| 318 | P60 | [codex-clipboard-4961652a-45c6-4ecc-9277-94540f225086.png](attachments/318_codex-clipboard-4961652a-45c6-4ecc-9277-94540f225086.png) | copied |
+| 319 | P60 | [ss_sampling_code.png](attachments/319_ss_sampling_code.png) | copied |
+| 320 | P60 | [ss_eql_pulse.png](attachments/320_ss_eql_pulse.png) | copied |
+| 321 | P60 | [RESULT_20261203.txt](source-docs/321_RESULT_20261203.txt) | copied |
+| 322 | S63 | [en_sst_placement.png](attachments/322_en_sst_placement.png) | copied |
+| 323 | S63 | [RESULT_20261203.txt](source-docs/323_RESULT_20261203.txt) | copied |
+| 324 | S64 | [parent_final.png](attachments/324_parent_final.png) | copied |
+| 325 | S64 | [RESULT_20261203.md](source-docs/325_RESULT_20261203.md) | copied |
+| 326 | S65 | [codex-clipboard-df8ee549-b3ad-46dd-8eae-7e8dc637204b.png](attachments/326_codex-clipboard-df8ee549-b3ad-46dd-8eae-7e8dc637204b.png) | copied |
+| 327 | P66 | [codex-clipboard-518b2c4e-d6bb-45e8-9ad6-9b62d1ffe81f.png](attachments/327_codex-clipboard-518b2c4e-d6bb-45e8-9ad6-9b62d1ffe81f.png) | copied |
+| 328 | P66 | [codex-clipboard-969c0500-6397-4582-b150-6705a003c7d6.png](attachments/328_codex-clipboard-969c0500-6397-4582-b150-6705a003c7d6.png) | copied |
+| 329 | S65, P68 | [CLK_BUFFER_layout_overview.png](attachments/329_CLK_BUFFER_layout_overview.png) | copied |
+| 330 | S65 | [RESULT_20261203.txt](source-docs/330_RESULT_20261203.txt) | copied |
+| 331 | S66 | [codex-clipboard-6ca8c913-344d-4439-b394-e7a8ca2851f2.png](attachments/331_codex-clipboard-6ca8c913-344d-4439-b394-e7a8ca2851f2.png) | copied |
+| 332 | P66 | [duty_diagnosis.png](attachments/332_duty_diagnosis.png) | copied |
+| 333 | P66 | [RESULT_20261203.txt](source-docs/333_RESULT_20261203.txt) | copied |
+| 334 | P67 | [codex-clipboard-fb27a4f2-399c-49e1-a501-3b119426964e.png](attachments/334_codex-clipboard-fb27a4f2-399c-49e1-a501-3b119426964e.png) | copied |
+| 335 | P68 | [sym02_layout.png](attachments/335_sym02_layout.png) | copied |
+| 336 | S66 | [failure_three_corners.png](attachments/336_failure_three_corners.png) | copied |
+| 337 | S66 | [RESULT_20261203.txt](source-docs/337_RESULT_20261203.txt) | copied |
+| 338 | S67 | [codex-clipboard-9326a0a2-989a-4fb3-a180-e58838e2593c.png](attachments/338_codex-clipboard-9326a0a2-989a-4fb3-a180-e58838e2593c.png) | copied |
+| 339 | S68 | [clock_detail.png](attachments/339_clock_detail.png) | copied |
+| 340 | P68 | [sym06_layout.png](attachments/340_sym06_layout.png) | copied |
+| 341 | S68 | [RESULT_20261203.txt](source-docs/341_RESULT_20261203.txt) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。

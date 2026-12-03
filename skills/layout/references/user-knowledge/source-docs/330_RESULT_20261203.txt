@@ -1,0 +1,62 @@
+CLK_BUFFER / CMLBUFFER2 交付记录 — 2026-12-03
+
+正式入口
+USB_TX_HW/CLK_BUFFER/schematic
+USB_TX_HW/CLK_BUFFER/layout
+USB_TX_HW/CLK_BUFFER/physConfig
+USB_TX_HW/CMLBUFFER2/layout
+
+原理图改动
+仅 CLK_BUFFER 的 I64：PAM3_TAPE/CMLBUFFER/symbol → USB_TX_HW/CMLBUFFER2/symbol。
+13 个实例（含 7 个基本 pin）的位置、方向、参数、全部实例端口连接、原图图形/连线均保持。
+7 个顶层端口保持 AVDD、DVSS、VIP、VIN、BIASCML、CML_OUT、CML_OUTB。
+源原理图操作前备份位于本任务服务器目录 source_before_replace.tar.gz。
+USB 与 DATA_PREDICT 同名 INVX8_lvt 的尺寸不同，本次按各自原理图分别复用，没有混换。
+
+版图实现
+顶层 6 个功能实例保持层级复用。I64 调用 USB_TX_HW/CMLBUFFER2/layout。
+CML 的两个半边引用该 cell 的 layout_CLK_HALF；核对复制来源后固定为本地依赖。
+QEC 复用其完整模块，以 CLK_BUFFER/layout_QEC_CORE 处理本次拼接环境，内部反相器仍为层级实例。
+修复旧 CML 高层过孔引起的短接并重做 M6 横向、M7 纵向供电。没有为通过 LVS 修改原理图器件尺寸。
+用户复制的 layout3/layout_half 递归检查均无 M10；但原 layout3 的独立本轮 LVS/DRC 未通过，不能当作本次已验证版本。正式使用上面的 layout。
+数字区共享合法同电位 guard，MOS 交接采用两列实际共享 dummy；不同宽度 INV 的注入层、阱和 dummy 边界已通过本轮 DRC。
+输入从左侧、输出到右侧。物理外框（不计 label/显示框）23.800 × 15.920 µm = 378.896 µm²。
+没有原始 CLK_BUFFER 顶层 layout 可作同口径面积基线，不报告面积压缩百分比。
+
+匹配与过孔
+新增 VIP/VIN 引线各 M3 21.355 µm + M4 1.000 µm，各 4 个同型双 cut 金属 via。
+CML→QEC 两条新增 M5 主连接各 7.570 µm，层次与过孔配置一致。
+两条输出 M4 引线各 7.395 µm，过孔配置一致。
+最高金属 M7，递归 M10 图形/label/via 均为 0，缺失 master/深度截断/mosaic 未审项均为 0。
+原生递归审计：顶层 1207 个金属 via 对象，11516 个 cut，没有少于 2 cut 的金属 via 对象。
+去重几何落点审计：1178 处独立落点，11435 颗实际独立方孔，单孔落点 0；两种统计口径不同。
+PO→M1 单接触按用户允许例外单列，不算作金属层间单孔。
+
+当前正式版验证
+CLK_BUFFER/layout 对当前 CLK_BUFFER/schematic：LVS CORRECT，7/7 端口，22/22 化简后网络，41/41 化简后器件匹配。
+CMLBUFFER2/layout 对当前 CMLBUFFER2/schematic：LVS CORRECT。
+两者各执行 2724 DRC rule checks，几何违规 0；各执行 35 ERC rule checks，结果 0。
+两者各保留工艺原有两项提示，未抑制或修改规则：
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1
+  DIODMY_L:WARNING
+LVS 器件并联归并及对应 dummy 删除统计保留在原始报告中。
+原生 XL 绑定：6 实例、7 端口，190 条几何/网络签名在最终绑定前后完全一致。
+绑定后导出几何与本轮 top4 PV 的逐层几何完全一致；源原图与替换后冻结核对记录完全一致。
+Virtuoso 原生 XL 初始化仍显示 PDK LCE-2066（OD/PO derived layer 配置提示），未修改公共 PDK 或用户全局设置；连接正确性以上述 Calibre LVS 为依据。
+
+验证边界
+本轮没有 PEX、性能后仿、PVT/MC 或 EM/IR 签核，没有生成新的 calibre 提取视图。
+等长、同层、同过孔不等于提取 R/C 或延时完全一致。输入引线绕行/耦合环境和横竖段分布并非全镜像；复用 QEC 内部仍有原模块局部不对称。
+本轮未删除任何用户 cell/view 或其他电路。少量未被正式层级引用的本任务工作 view 保留，清理需精确列单确认。
+
+证据
+服务器任务目录：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/clk_buffer_20261203
+本轮 PV：pv/top4 与 pv/cmlfinal。
+本地原始报告：top4.lvs.report、top4.drc.summary、top4.erc.summary、cmlfinal 对应报告。
+绑定：final_bind.txt、finalize2.log。
+原生层级检查：final_native_audit.txt。
+原理图差异：source_final_diff_evidence.json。
+预览：../clk_reuse_audit_work/final_top4/CLK_BUFFER_layout_overview.png。
+
+独立新 Virtuoso 进程重开核查：TOP/CML 物理几何与各自已验版逐条一致；原理图与替换后冻结记录逐字节一致，physConfig 存在。

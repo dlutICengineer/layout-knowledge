@@ -1,0 +1,42 @@
+2026-12-03 INVX2 两个版图视图与 ADC 时钟链更新交付
+
+正式写入（USB_TX_HW）：
+1. INVX2/layout：从原先不符原理图的 nf=2 修正为 nf=1；N W=210 nm、P W=270 nm、L=30 nm、m=1。保留 A/Y/VDD/VSS 四个真实 pin，作为可拼接的核心版图。
+2. INVX2/layout_LVS：同步核对为同样尺寸，保留完整 guard/tap，可独立验证。
+3. ADC1_CODE_DIGITAL/layout_LVS：按用户最新已保存的 schematic 更新。I24/I25/I26/I27/I30/I31 直接层级调用 INVX2/layout；补入 I22/I23 TGX4。两条链紧凑镜像放置，新增 72 个金属过孔落点均至少两个独立 cut。原末级 I0/I2 和 net012/net013 干线位置保持。
+4. ADC1_CODE_DIGITAL/calibre：最新 R+C+CC 提取正式视图，49 个端口。
+
+原理图：本轮没有写入修改。写回前后对 ADC schematic/symbol 及 INVX4、TGX4、four_bits_comparator、CLK_2G_BUF 的 25 个既有 OA 文件做哈希保护核验；INVX2 schematic/symbol 与其修改前 tar 备份逐字节核验一致。
+
+本轮验证：
+- INVX2/layout_LVS 独立 LVS CORRECT，ERC 0；2724 项 DRC 执行完成，几何违规 0，仅 2 条工艺提醒。
+- ADC1_CODE_DIGITAL 新版层级集成 LVS CORRECT，ERC 0；2724 项 DRC 执行完成，几何违规 0，仅相同 2 条工艺提醒。
+- 两条提醒：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。未通过关闭检查或修改 PDK 规则消除提醒。
+- INVX2/layout 为拼接核心，合法性在 ADC 的共享 guard/tap 集成环境验证；不将其描述成带独立 body tap 的完整单元。
+- CalibreView 导入 0 WARNING / 0 ERROR。
+- 正式 calibre 重新 createNetlist 成功；65,869 个 R、32,016 个 C、2,794 个物理器件，全部连接、R/C 值、器件模型及参数与原始 Calibre 提取网表一致。100,679 个实例。
+- 正式 layout_LVS 与已验证候选的原生几何一致；28 个真实 ROD MPP 根对象及子结构经复制核验。
+
+寄生比较（相同典型 RC 提取配置；外部寄生 C 包括对地及对其他网络的 CC，不包含 MOS 本征 C）：
+net012：7.7412 -> 7.7569 fF（+0.203%）；信号 CC 4.6139 -> 4.5830 fF。
+net013：8.1019 -> 8.1182 fF（+0.201%）；信号 CC 5.1744 -> 5.1450 fF。
+net97：0.7635 -> 0.5797 fF（-24.07%）。
+net98：0.7900 -> 0.5857 fF（-25.86%）。
+新增 net019/net053：约 0.5998 / 0.6000 fF。
+net012/net013 的 P/N 漏端理想源到栅端等电流负载的网络等效电阻变化小于 0.1%，未宣称所有网络电阻均下降。
+由于本轮按用户原理图更换六个 INVX2 并增加两只 TG，前后拓扑/本征负载发生变化；上述电容比较不能单独证明延时或毛刺已消除。本轮没有运行瞬态/PVT 性能仿真。
+
+提取限制：沿用既有 foundry xRC 配置、R/C reduction 与 nominal metal thickness。xRC pdb 阶段 45 条、fmt 阶段 16 条现有规则/环境类 warning，两个阶段 error 均为 0；这些不等于 CalibreView 导入告警。未更改用户 Calibre 全局设置或系统/PDK 文件。
+
+证据（本目录相对路径）：
+pv05i/lvs/INVX2.lvs.report
+pv05i/drc/INVX2.drc.summary
+pv07/lvs/ADC1_CODE_DIGITAL.lvs.report
+pv07/drc/ADC1_CODE_DIGITAL.drc.summary
+pex07/formal_netlist_validation.json
+pex07/calview.log
+rc_before.json、rc_after.json、clock_detail.png、publish.txt、final_state.json
+
+服务器备份与工作记录：/home/hyjiang/adc_clock_delay_20261203
+before.tar.gz、INVX2_before.tar.gz、validated_before_publish.tar.gz 均保留。
+本轮未删除任何 cell/view 或中间文件。

@@ -1,0 +1,60 @@
+交付记录：USB_TX_HW LVT TG 尺寸、SST_POST_SIM 绑定、模拟 slicer_en
+日期：2026-12-03
+
+一、LVT TG
+已逐视图读取库内 TG 类别、命名 TG 单元及相关物理副本；N/P 单指宽统一为 210 nm / 270 nm，原图指数量与 m 保持。
+TGX4/8/16/32/64/128_lvt 的每管指数量分别为 2/4/8/16/32/64。
+TGX4_for_noise_lvt 保留四管结构：前级 N/P 各 6 指，后级 N/P 各 2 指，两个中间节点分别保留。
+BACKMON_TG32_DENSE 为 N/P 各 16 指。RPL2_TGX4_lvt_720f90 原尺寸正确，保持。
+
+实际原理图改动仅：
+  TGX4_for_noise_lvt/schematic：四管原单指 240/240 nm 改为 210/270 nm。
+  BACKMON_TG32_DENSE/schematic：原单指 N/P 200/280 nm 改为 210/270 nm。
+其余已核 TG 原理图本来符合要求。TGX128 旧物理视图仅 4 指，已按现有原图的 64 指修正，采用两个 TGX64 的层级拼接。
+noise TG 的旧物理视图仅两管，已按现有四管原图重建，并同步 layout、layout_LVS、layout_hyc1。
+TGX16/32/64 及 TGX4/layout_hyc1 中不一致的物理尺寸、接入与掩膜边界已修正。
+
+完整独立视图的本轮验证（均 LVS CORRECT、几何 DRC 0，保留两条工艺全局提示）：
+  TGX4_lvt/layout_LVS                 t4full
+  TGX8_lvt/layout_LVS                 t8full
+  TGX16_lvt/layout_LVS                tg16c
+  TGX32_lvt/layout_LVS                tg32c
+  TGX64_lvt/layout_LVS、layout         tg64c、t64base
+  TGX128_lvt/layout                   tg128c
+  TGX4_for_noise_lvt/layout_LVS        noiseb（其余两个视图由此原生复制）
+
+裸核心视图保留父级共用 guard ring 的结构，不额外加外围环：
+  TGX16_lvt/layout、layout_lvs2_TXCHAIN；TGX32_lvt/layout；TGX4_lvt/layout_hyc1；BACKMON_TG32_DENSE/layout_LVS。
+这些视图不作为带完整体接触的独立单元签核。TG16/32 裸核心单独运行仍有 LUP.6；TG4/layout_hyc1 单独运行仍有 NW.A/WEL.A/LUP.6 上下文检查，不计为独立通过。
+直接受 TG32 更新影响的 BACKMON_CP_ADC/layout_LVS 已补齐两个拼接位置的 8 个 PP/NP/VTL_N 边界并完成父级复验：LVS CORRECT、几何 DRC 0、ERC 0（backparent4）。父级器件、金属、过孔、端口和连线未改变。
+未重验库内所有其他父电路的集成 DRC/LVS，不把单元通过等同于全库顶层通过。
+
+二、SST_DRV_POST_SIM 绑定
+USB_TX_HW/SST_DRV_POST_SIM/layout 已从错误的 SST_DIFF_GROUPS 源引用改为自身 schematic，建立自身 physConfig。
+重开后核实：598/598 个实例已绑定，143/143 个端口已绑定。
+修改前后 31567 条几何/网络记录完全相同，原理图及 symbol 文件哈希未变。
+未改 SST_DIFF_GROUPS、SST_DRV_POST_SIM_inv256 或共用 INVX192_ulvt 的几何/电路。
+
+三、模拟 slicer_en 版图
+正式位置：USB_TX_HW/slicer_en/layout；原 schematic 和 symbol 未改。
+层级依赖：USB_TX_HW/TGX4_lvt/layout_EN；这是供父级共用体接触的真实 TG 物理子视图，无新增 VIA 辅助 cell/库。
+256 个 TG 实例、512 个功能 MOS，198 个标量端口；全部实例与端口已绑定原图。
+几何外框：17.52 × 64.00 µm，面积 1121.28 µm²（不含文字外伸造成的 cellView bbox）。
+三列交错布局，正负支路镜像放置；横向相邻 MOS 拼接实际两列共用 dummy。
+保留原图 AZ 电压选择、DVDD/CVSS 钳位和 EN/ENB 控制关系。
+信号 M1–M5；电源 M6 横向、M7 竖向；行内共享真实 ROD guard。
+顶层 3474 个金属 via 对象，共 7216 个 cut，每落点至少 2 个独立 cut。
+本轮 enc 验证：LVS CORRECT、几何 DRC 0、ERC 0；之后仅调整绑定及删除 6 个无 pin 的空父 bus term，物理几何与已验版完全一致。
+
+与 SST 相邻放置约定：EN 与 SST 的实例原点同置 (0,0)，128 根 Z_PULL/Z_DOWN 正负输出均与 SST 的对应引脚 Y 坐标一致。
+EN 输出在 x=-12.6 µm，SST 对应引脚中心约 x=-9.1 µm，接口连接段约 3.5 µm。
+en_sst_placement.png 是依据原生几何绘制的相邻摆放参考，虚线仅表示待接的父级连线。本次未新建 EN+SST 父级原理图/版图，未把跨模块连线写入 SST；最终父级接线后仍需集成验证。
+
+验证边界及备份
+两条保留的工艺提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。未修改正式 PDK/规则或用户 Calibre 设置。
+本轮未做 PEX、未更新 calibre 提取视图、未跑性能后仿；不能据此宣称寄生数值或模拟带宽改善。
+所有远端写入限于 /home/hyjiang；未删除任何用户文件、cell 或 view。
+远端工作/报告目录：
+/home/hyjiang/DESIGN/CADENCE/TSMC/TSMCN28_1P9M_6X1Z1U/tg_slicer_20261202
+备份：baseline_cells.tar.gz、backmon_parent_baseline.tar.gz。
+证据：readback.txt、finalmeta.txt、source_hash_audit.json、delivery_checks.json、pv/* 下本轮报告。

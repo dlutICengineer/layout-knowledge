@@ -1,0 +1,84 @@
+ADC1_CODE_DIGITAL 异常定位报告
+日期：2026-12-03（北京时间）
+
+结论
+当前后仿真确实存在 A_greater 与 B_greater 同时为高、持续约一个 500 ps 周期的功能异常，三个保存的工艺角均有。已沿真实保存波形定位到 /I2676/I2613/I31：比较逻辑产生的短脉冲经 net03 到达这个 A_greater 输出触发器，其内部存储节点没有在采样关闭前恢复，错误状态随后被保持约一拍。
+同时，用户提供的前仿真与后仿真并非同一版电路。旧前仿真仍包含 ADC 顶层 I8/I9 两个 TGX4，当前原理图和后仿真已删除。这会影响采样时序，不能将全部前后差异归因于寄生参数。
+
+1. 使用的数据和版本核对
+测试：USB_TX_HW/TEST_ADC_CP_POSTSIM。
+Interactive.342：schematic 前仿真，网表时间 2026-12-03 13:54:51。
+Interactive.343：config 后仿真，网表时间 2026-12-03 15:16:51。
+结果路径：/data/SIM/jianghaoyuan/USB_TX_HW/TEST_ADC_CP_POSTSIM/adexl/results/data/Interactive.{342,343}/{1,2,3}/DATA_PREDICT_TEST:TEST_1CHAN_TX_RX_20G:1/psf。
+点 1 = SS / -20°C / 0.855 V；点 2 = TT / 40°C / 0.900 V；点 3 = FF / 105°C / 0.945 V。
+
+当前 ADC1_CODE_DIGITAL/schematic 的原生实例/连线导出，与本日 adc_eql_update_20261203 的交付源导出逐字节一致。
+后仿真中的 ADC1_CODE_DIGITAL 子电路，经规范化后与 pex_adc_11/formal_input.scs 一致。
+后仿真中的 CLK_2G_BUF 子电路，经规范化后与 pex_clk_10/formal_input.scs 一致。
+因此本次已核对的 ADC/时钟子电路不是误用旧的正式提参结果。此核对不代表其他所有层次也逐一完成版本认证。
+
+前仿真 342 中仍有：
+I8 (DVDD_NOISE DVSS net017 net014 DVDD_NOISE DVSS) TGX4
+I9 (DVDD_NOISE DVSS net016 net015 DVDD_NOISE DVSS) TGX4
+I2 的输入为 net014，I0 的输入为 net015。
+当前原理图与后仿真 343 已无 I8/I9：I2 输入直接为 net017，I0 输入直接为 net016。
+I4/I5/I6/I7 则仍然存在。
+
+2. 出错位置及传播链
+/I2676 = ADC1_CODE_DIGITAL
+/I2676/I2613 = four_bits_comparator
+/I2676/I2613/I27 = NOR：输入 net02、eql，输出 net03
+/I2676/I2613/I31 = DFF_svtX4：D = net03，Q = A_greater
+/I2676/I2613/I28 = DFF_svtX4：D = net02，Q = B_greater
+I31 内部输入传输门为 M6/M7；存储节点为 net5、SLAVE。
+比较器采样时钟为 ADC 顶层 net012/net013。
+
+稳态关系：net03 = NOT(net02 OR eql)。net02 是 B greater 的组合结果。
+在当前出错的输入转换期间，eql 已经下降，而 net02 尚未上升；两者短暂同时为 0，于是 I27 的输出 net03 产生高脉冲。这是不同逻辑路径到达时间造成的组合冒险，不是上述稳态布尔关系错误。
+该脉冲到达 I31 的内部存储节点。虽然外部 D 后来下降，但内部 net5/SLAVE 没有及时恢复，采样门关闭后错误状态被锁住，导致 A_greater 多出约一拍，而 B_greater 已经为高。
+
+3. 量化结果
+角落                       A/B 同时为高区间       持续      D 脉冲下降到 CLK 上升
+SS -20°C 0.855 V           6.526–7.022 ns          496 ps    22.93 ps
+TT  40°C 0.900 V           7.976–8.470 ns          494 ps     4.26 ps
+FF 105°C 0.945 V           7.960–8.444 ns          484 ps    20.24 ps
+
+精细边沿：
+SS：net03 下降 6.457118 ns，CLK 上升 6.480044 ns。
+TT：net03 下降 7.939417 ns，CLK 上升 7.943672 ns。
+FF：net03 下降 7.902586 ns，CLK 上升 7.922827 ns。
+
+在上述 CLK 达到标称 VDD/2 的时刻：
+角落    net03 外部 D       I31/net5          I31/SLAVE       保存的局部 DVDD
+SS      0.07151 V          0.52955 V         0.02361 V        0.81492 V
+TT      0.33875 V          0.68323 V         0.03790 V        0.85193 V
+FF      0.13567 V          0.41881 V         0.27703 V        0.89675 V
+例如 SS 的 D 看起来已经低了，但内部 net5 仍为高、SLAVE 仍为低。这是本次不能只检查 D 外部交点的关键证据。
+FF 的 net5 曾短暂下降后重新上升，SLAVE 也没有建立可靠的高电平。
+局部 M6 的 CLK 上升与上述 net012 的上升仅差约 0.08–0.14 ps，已排除误用远端时钟观测点解释这个大差异。
+
+旧前仿真 342 对应的 D 下降到 CLK 上升时间约为 SS 71.76 ps、TT 54.50 ps、FF 62.96 ps，内部节点恢复且没有这次一拍的双高。
+但因前后电路版本不同，这些值仅解释保存结果的差异，不能用来单独计算寄生导致的时序损失。
+
+测量边界：双高区间以 2 ps 网格、标称 VDD/2 门限提取；精细局部波形按 0.25 ps 插值导出并求交点。这不是以 0.25 ps 重新跑仿真，也不是标准单元 setup/hold 的完整表征；表内时间不能直接当作已保证的 setup 裕量。
+
+4. 修正方向及优先级
+第一步必须以当前已删除 I8/I9 的同一份原理图重新生成前仿真基准，再与当前后仿真比较。仅重新打开旧结果不够。
+然后针对比较器捕获窗口处理：联看 A/AB、eql、net02、net03、I31/net5/SLAVE 和 net012/net013，检查数据稳定及内部恢复后再捕获，并检查下一次输入转换的 hold 限制。
+寄生优化应重点落在 I27 到 I31 的 D 路径、I31 输入传输门与内部节点负载、eql 与 net02 的相对到达时间、各输入及互补输入路径。需要同时考察三角，不能只让某一个 eql 节点更快。
+如果需要改采样延时，应先扫有效捕获窗口；不能直接认定“补固定若干 ps”即可覆盖所有 PVT、输入转换和负载。
+目前没有用受控仿真分别剥离布线 RC、器件版图效应及删除 TG 的贡献，因此不报告它们各自占比，也不直接恢复 TG 或修改器件尺寸。
+
+5. 本次操作范围
+读取已有 PSF、前后网表、当前原理图及版图 PAD 聊天中的本日交付记录，使用原生 Ocean 导出保存波形。
+未修改原理图、版图、模型和 ADE 设置；未删除任何文件；未新跑性能仿真或 DRC/LVS/PEX。
+16 个受保护正式文件的前后哈希核查无变化。
+
+证据文件（本报告同目录）
+failure_three_corners.png：三角局部传播链、触发器内部节点与异常输出。
+both_high_overview.png：0–10 ns 输出双高全景。
+fine_events.json：精细边沿和采样瞬间电压。
+summary.json：保存结果中的各逻辑高区间。
+identity.json：正式提参版本身份与 I8/I9 差异。
+current_source_objects.txt：当前 ADC 原理图原生导出。
+protected_check.json：正式文件未改动核对。
