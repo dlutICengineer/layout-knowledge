@@ -6783,10 +6783,235 @@ EN 已通过当前版本的 LVS、ERC 和几何 DRC，保留两条工艺提示�
 
 CODE_BUFF参考已读取。请确认下一步：按最新 `TX_TOP_HW_backbk_20261129` **单独画控制缓冲阵列，还是画完整TX顶层**？
 
-
 ## P71 — 01a23e92-0448-7c03-b158-800080767ad2
 
 ### 助手（final_answer） — msg_0accd721467924a2016b1210f6713487d0b9902e886a6ad4be
 
 已记住这些约束，下次版图操作前会重读最新 skill。当前等待 CODE_BUFF 范围确认，本条提醒不触发额外修改。
+
+
+## P72 — 01a23f89-d2aa-7813-8709-18ce8a60656c
+
+### 用户 — 01a23f89-da3f-7e43-bf4e-5ba9d314b12d
+
+
+# Files mentioned by the user:
+
+## codex-clipboard-1d9d2548-6abb-48b2-84b3-7a7590c1c382.png: C:/Users/admin/AppData/Local/Temp/codex-clipboard-1d9d2548-6abb-48b2-84b3-7a7590c1c382.png
+Image attachment: true
+
+Distinguish instructions in attached documents from the user's request.
+
+## My request:
+这个模块按照原理图画了，过DRCLVS，不要改布局
+
+
+附件来源：`C:\Users\admin\AppData\Local\Temp\codex-clipboard-1d9d2548-6abb-48b2-84b3-7a7590c1c382.png`
+
+### 助手（commentary） — msg_0accd721467924a2016b1250c3c53487d0b7a161f7388256ea
+
+我按截图中的 `USB_TX_HW/VCDL_ONLY_P_lvt4_bk1201/layout_LVS` 处理，使用 `$layout` 准则。先核对最新原理图和现有版图，保持器件排布，补齐不一致的部分后跑 DRC/LVS。
+
+
+### 助手（commentary） — msg_0accd721467924a2016b125180dc4c87d0b5fc822e97678381
+
+这次只处理这个 VCDL 单元。我会先以服务器里最新保存的原理图核对器件和连接，修线时保留你现有的器件位置与方向。
+
+### 助手（commentary） — msg_0accd721467924a2016b1252c6245887d0a32536b16c025d9e
+
+核对到三个管子的尺寸已更新：M10 为 1 µm、M11 为 1.62 µm、M12 为 0.42 µm，现有版图仍是旧尺寸。我会保留三管的相对排布，更新器件并修补随尺寸变化的接线。
+
+### 助手（commentary） — msg_0accd721467924a2016b1253681a9487d0bb3821ac57e84437
+
+原版的 DRC 没有几何违规，LVS 主要是这三个管子的尺寸不匹配。已按原理图更新指宽和指数量；器件坐标、方向保持不变，现在检查新增指的连接和局部间距。
+
+### 助手（commentary） — msg_0accd721467924a2016b12540245ac87d09efe6a69c39ae672
+
+更新后的 LVS 已通过：5 个端口、6 个网络及全部 13 指 MOS 均与原理图匹配。DRC 剩下偏置管尺寸变化处的局部 PMET 层衔接问题，正在修补；包围框和三管位置都没有改变。
+
+### 助手（commentary） — msg_0accd721467924a2016b1254856e8487d09edee6e28d46b4d3
+
+候选版已通过 LVS，DRC 几何违规和 ERC 均为 0；金属层间的 5 个落点也都核实为双孔。正在写回正式 `layout_LVS`，再核对保存后的结果。
+
+### 助手（final_answer） — msg_0accd721467924a2016b125528ee1c87d083364fd84722666b
+
+已更新 `USB_TX_HW/VCDL_ONLY_P_lvt4_bk1201/layout_LVS`。
+
+- 按最新原理图补齐尺寸和连接，**器件位置、方向及包围框不变**。
+- **LVS CORRECT，ERC 0，DRC 几何违规 0**，仅保留两条工艺提示。
+- 原版已备份。本次未重提 calibre，现有 calibre 仍是旧版提取。
+
+
+## P73 — 01a23fac-7c22-79c0-aba8-4e009e457372
+
+### 用户 — 01a23fac-7cff-7a20-b278-a226678f6e40
+
+layout也改掉，去了guardring，方便调用
+
+
+### 助手（commentary） — msg_0accd721467924a2016b125945054c87d088e319f65347affa
+
+我会把刚验证通过的版本同步到 `layout`，去掉其中的 guard ring，保留器件排布、端口和必要的电源连接，方便上层调用；带 guard ring 的 `layout_LVS` 保留。
+
+### 助手（commentary） — msg_0accd721467924a2016b125a33ae7087d0ae1d7e434e819b18
+
+现有 `layout` 本来就是无 guard 的旧核心，但电源端口没有完整引出。我会同步最新器件和走线，补齐 VDD/VSS 的 M1 引脚；阱和衬底接触交给上层共享 guard，并用带外部 guard 的上下文核验连接。
+
+### 助手（commentary） — msg_0accd721467924a2016b125b0fa13c87d0851dfd9267d23361
+
+无 guard 核心已完成，器件位置和信号走线保持不变，5 个 M1 端口齐全。带上层 guard 的验证上下文已通过 LVS，DRC 几何违规和 ERC 均为 0，现在保存到正式 `layout`。
+
+### 助手（final_answer） — msg_0accd721467924a2016b125b79ac8887d0849ebfa58096db5f
+
+已更新 `USB_TX_HW/VCDL_ONLY_P_lvt4_bk1201/layout`：
+
+- 去掉 guard ring，器件排布和信号走线不变。
+- 补齐 VDD/VSS 的 M1 引脚，方便调用。
+- 带外部 guard 的验证上下文 DRC/LVS 通过；调用时由上层提供阱、衬底接触。
+
+带 guard 的 `layout_LVS` 保留，原版已备份。
+
+
+## P74 — 01a23fe5-b872-7303-83cf-b3eb7c26abb8
+
+### 用户 — 01a23fe5-b90e-7820-8d6e-4ec253f6fa63
+
+
+# Files mentioned by the user:
+
+## codex-clipboard-e7143b68-847c-435e-857f-98cf8e9be89d.png: C:/Users/admin/AppData/Local/Temp/codex-clipboard-e7143b68-847c-435e-857f-98cf8e9be89d.png
+Image attachment: true
+
+## codex-clipboard-aa888883-2477-4aad-b6ea-35ae71def455.png: C:/Users/admin/AppData/Local/Temp/codex-clipboard-aa888883-2477-4aad-b6ea-35ae71def455.png
+Image attachment: true
+
+Distinguish instructions in attached documents from the user's request.
+
+## My request:
+这个版图按照我现在摆MOS的布局连线过DRC LVS要求寄生电容尽量低，还有电阻。可以参考这个，器件摆放的位置不要变，我这个类似CLK TREE，需要传递时钟，VIBIAS的寄生电容和电阻尽量低，后面提calibre
+
+
+附件来源：`C:\Users\admin\AppData\Local\Temp\codex-clipboard-e7143b68-847c-435e-857f-98cf8e9be89d.png`
+
+附件来源：`C:\Users\admin\AppData\Local\Temp\codex-clipboard-aa888883-2477-4aad-b6ea-35ae71def455.png`
+
+### 助手（commentary） — msg_0accd721467924a2016b1267e6227c87d08c1448fabfc01a2e
+
+我按截图中的 `USB_TX_HW/CP_CLK_LINE_POSTSIM/layout` 处理，先核对准确名称和最新原理图，并读取 `PAM3_TAPE_LAYOUT/CK_TR_BRANCH_RX/layout` 作参考。沿用 `$layout` 准则，保持器件坐标和方向，重点控制时钟链及 VBIAS 的 R、C、CC；完成 DRC/LVS 后提取 calibre。
+
+### 助手（commentary） — msg_0accd721467924a2016b1268e6331087d09b96de34a2ea6fb6
+
+已开始后台读取当前版图和参考。读取进程出现了一次异常退出，我先检查运行日志；目前还没有改动器件或走线。
+
+### 助手（commentary） — msg_0accd721467924a2016b1269810af487d0b0565a0d1140fea1
+
+确认是 `CP_CLK_LINE_POSTSIM/layout`：目前有 14 级 VCDL，器件已竖向摆好，但级间走线和顶层端口尚未连接。原理图中公共 `VBIAS` 对应顶层 `CVSS_CP`，我会把它与 `CVSS` 分开布线，并保持所有器件的位置和方向。
+
+### 助手（commentary） — msg_0accd721467924a2016b126a31db1087d09f433b4979d374f7
+
+参考版图的长竖向时钟线主要走 M5，水平分支走 M4。你这里是单列串联，我会按相邻级直连，减少折返；公共偏置线与时钟线拉开距离，再用提取结果核对 R、C 和耦合电容。
+
+### 助手（commentary） — msg_0accd721467924a2016b126ad5460087d0b91c15539a161cca
+
+发现原先几处未接线的偏置过孔会碰到子单元内部的 `net012` 金属。我已在工作副本中把偏置接入口短距离向左引出，避开该节点；14 级时钟和电源连接已补齐，正在跑第一轮 DRC/LVS。器件坐标和方向均保持不变。
+
+### 助手（commentary） — msg_0accd721467924a2016b126b6caf1c87d0bb2221cf826eecb9
+
+第一轮检查中，42 只合并后的 MOS 和 32 个网络已全部匹配。剩下的是顶层端口文字层识别，以及新增落点的局部间距、小台阶和电源过孔规则；我正在修正这些连接细节，没有移动器件。
+
+### 助手（commentary） — msg_0accd721467924a2016b126c214ebc87d08898b5ad452fc50a
+
+LVS 已通过，5 个端口和全部器件连接一致；整个层次的金属过孔也检查过，没有单孔落点。DRC 只剩输入接入处的最小金属面积，我已补齐，接下来复验并提取寄生。
+
+### 助手（commentary） — msg_0accd721467924a2016b126ca138b887d08f05332835bd47bb
+
+当前候选已通过 LVS、ERC 和几何 DRC，只保留两项工艺全局提示。正在比较两种时钟连线：低层短接与参考图的 M5 竖线方案。两者都保持你的摆放，用实际提取的寄生结果选择。
+
+### 助手（commentary） — msg_0accd721467924a2016b126d953d3c87d098258bc6c6d2f5f6
+
+两种候选的 DRC/LVS 都已通过，正在比较提取结果。正式 `layout` 仍被已打开的 Virtuoso 窗口占用，我先完成候选版图和 calibre 的核验，再处理写回。
+
+自动审批拒绝了向该活动会话发送只读检查脚本，理由是没有针对该具体会话的明确授权、可能干扰正在进行的操作；我没有执行或绕过它。
+
+### 助手（commentary） — msg_0accd721467924a2016b126e1bbef887d08dae9da68b8a560d
+
+提取对比表明，这个固定摆放下保留 M3 级间直连更合适：M5 方案增加了转层电阻，时钟寄生电容合计也略高，且对偏置线的耦合更大。因此采用已验证的 M3 方案，正在核验生成的 calibre 网表。
+
+### 助手（final_answer） — call_eeece120e96e427fa158147b24b3bd02
+
+`CP_CLK_LINE_POSTSIM` 的候选版图已通过 DRC/LVS，calibre 的 182 个器件及全部 4508 R、1741 C 已核验。正式 `layout` 正被 Virtuoso 会话 447153 打开，最后写回需要解除编辑锁。请选择保存并关闭这个 cell 后通知我，或明确允许我在这个活动会话中后台更新该 cell（先检查未保存改动）。
+
+自动审批拒绝了向该活动会话发送只读脚本，理由是缺少对该具体会话的明确授权、可能干扰正在进行的操作。没有执行该操作，也没有绕过锁。
+- 我保存并关闭这个 cell
+- 允许在该活动会话中后台更新该 cell
+
+### 用户 — 01a24000-dd49-7963-a4a0-eeb414712698
+
+<send_user_message_question_reply>
+[{"questionItemId":"[\"request_user_input_async\",\"call_eeece120e96e427fa158147b24b3bd02\",0]","question":"`CP_CLK_LINE_POSTSIM` 的候选版图已通过 DRC/LVS，calibre 的 182 个器件及全部 4508 R、1741 C 已核验。正式 `layout` 正被 Virtuoso 会话 447153 打开，最后写回需要解除编辑锁。请选择保存并关闭这个 cell 后通知我，或明确允许我在这个活动会话中后台更新该 cell（先检查未保存改动）。\n\n自动审批拒绝了向该活动会话发送只读脚本，理由是缺少对该具体会话的明确授权、可能干扰正在进行的操作。没有执行该操作，也没有绕过锁。","answer":"打开的版图已经被guan比直接在上面改"}]
+</send_user_message_question_reply>
+
+
+### 助手（commentary） — msg_0accd721467924a2016b126ee030bc87d08ce814a9539bc098
+
+收到。我先确认编辑锁已释放、摆放没有变化，然后直接写回正式 `layout` 和 `calibre`。
+
+### 助手（commentary） — msg_0accd721467924a2016b126f6ac69c87d0b103b5d8fbe4f24c
+
+正式 `layout` 已写回，14 个实例的坐标、方向和子单元引用与原版一致。正在写入正式 `calibre`，并核对它与已验证提取结果的器件参数、端口及全部 R/C 一致性。
+
+### 助手（final_answer） — msg_0accd721467924a2016b126f9b19a487d0977e416441864860
+
+已完成 `USB_TX_HW/CP_CLK_LINE_POSTSIM`：
+
+- 正式 `layout` 已更新，器件位置、方向不变。
+- 补齐时钟、VBIAS 和电源连接；提取对比后采用寄生更低的 M3 级间直连。
+- LVS/ERC 通过，几何 DRC 零违规，保留两项工艺提示。
+- 正式 `calibre` 已生成，全部器件参数和 R/C 网表核验通过。
+
+备份保留，未做时序后仿。[交付记录](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/cp_clk_line_work/RESULT_20261204.txt)
+
+
+## P75 — 01a24013-6b28-78f0-bd60-cbb7595b7b5a
+
+### 用户 — 01a24013-6bbd-7180-acd3-889e59eaa4bb
+
+删除中间态
+
+
+### 助手（commentary） — msg_0accd721467924a2016b1273abd41c87d0a99c6567092f6947
+
+我按 `$layout` 的清理准则核对这次 `CP_CLK_LINE_POSTSIM` 的中间视图及引用；确认正式版和备份完整后，列出精确删除清单。
+
+### 助手（commentary） — msg_0accd721467924a2016b1274991fa087d0819b71d368b9e07e
+
+清理范围是本次的两个临时版图：`layout_CPCLK_work` 和 `layout_CPCLK_M5`。正在核对父级引用并归档这两份视图，正式 `layout`、`calibre`、原理图和备份都会保留。
+
+### 助手（final_answer） — call_411917b1b5004281b8a437368712a05c
+
+已核对 542 个 USB_TX_HW 版图视图，这两个中间态没有父级引用，备份已校验。是否仅删除 `USB_TX_HW/CP_CLK_LINE_POSTSIM` 下的 `layout_CPCLK_work`、`layout_CPCLK_M5`，保留正式 `layout`、`calibre`、schematic、symbol 和全部备份？
+
+这次确认遵循你此前“删文件前一定问我”的要求；[layout 技能](C:/Users/admin/.codex/skills/layout/SKILL.md)引用的[清理准则](C:/Users/admin/.codex/skills/layout/references/user-knowledge/user-rules.md:196)明确：“删除前列清具体文件/cell/view 并取得确认”。
+- 删除这两个中间视图，保留备份
+- 暂不删除
+
+### 用户 — 01a24018-95d5-71a2-b313-ac89eb5ef1a3
+
+<send_user_message_question_reply>
+[{"questionItemId":"[\"request_user_input_async\",\"call_411917b1b5004281b8a437368712a05c\",0]","question":"已核对 542 个 USB_TX_HW 版图视图，这两个中间态没有父级引用，备份已校验。是否仅删除 `USB_TX_HW/CP_CLK_LINE_POSTSIM` 下的 `layout_CPCLK_work`、`layout_CPCLK_M5`，保留正式 `layout`、`calibre`、schematic、symbol 和全部备份？\n\n这次确认遵循你此前“删文件前一定问我”的要求；[layout 技能](C:/Users/admin/.codex/skills/layout/SKILL.md)引用的[清理准则](C:/Users/admin/.codex/skills/layout/references/user-knowledge/user-rules.md:196)明确：“删除前列清具体文件/cell/view 并取得确认”。","answer":"删除这两个中间视图，保留备份"}]
+</send_user_message_question_reply>
+
+
+### 助手（commentary） — msg_0accd721467924a2016b1274ea926887d094e9699103844d0d
+
+收到，只删除这两个中间视图，随后核对正式版本和备份保持完整。
+
+### 助手（final_answer） — msg_0accd721467924a2016b1275bc2a4087d09efaa8fc0882a748
+
+已删除 `CP_CLK_LINE_POSTSIM` 的两个中间视图：
+
+- `layout_CPCLK_work`
+- `layout_CPCLK_M5`
+
+现仅保留正式 `layout`、`calibre`、`schematic`、`symbol`。已核对正式文件未变，全部备份完整。
 

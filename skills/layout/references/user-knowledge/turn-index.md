@@ -599,6 +599,34 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 
 - 1条助手维护回执，承诺重读skill，等待CODE_BUFF范围确认；无新人工教学、工程修改或授权。
 
+### P72 — 01a23f89-d2aa-7813-8709-18ce8a60656c
+
+[完整对话](archive/pad-ota-digital.md#p72--01a23f89-d2aa-7813-8709-18ce8a60656c) · 状态：completed
+
+- VCDL_ONLY_P_lvt4_bk1201按新原图修尺寸，坐标/方向/框保持；正式layout_LVS的LVS/ERC/几何DRC通过两提示、5落点双cut；未新calibre。
+- 8消息（1用户7助手）、0文件/0图引用，轮内补页0。
+
+### P73 — 01a23fac-7c22-79c0-aba8-4e009e457372
+
+[完整对话](archive/pad-ota-digital.md#p73--01a23fac-7c22-79c0-aba8-4e009e457372) · 状态：completed
+
+- 同VCDL的layout更新为无guard核心、5M1端口齐全；带外部guard上下文LVS/几何DRC/ERC0，上层负责阱/衬底接触；带guard的layout_LVS保留。
+- 5消息（1用户4助手）、0文件/0图引用，轮内补页0。
+
+### P74 — 01a23fe5-b872-7303-83cf-b3eb7c26abb8
+
+[完整对话](archive/pad-ota-digital.md#p74--01a23fe5-b872-7303-83cf-b3eb7c26abb8) · 状态：completed
+
+- 固定14级CP_CLK_LINE_POSTSIM正式layout/calibre已交付；M3直连优于M5候选，CVSS_CP与CVSS独立；5口/182物理/4508R/1741C核验，LVS/ERC/几何DRC通过两提示；未时序后仿。报告382含随后P75清理回执。
+- 16消息（2用户14助手）、11文件/1图引用，轮内补页1。
+
+### P75 — 01a24013-6b28-78f0-bd60-cbb7595b7b5a
+
+[完整对话](archive/pad-ota-digital.md#p75--01a24013-6b28-78f0-bd60-cbb7595b7b5a) · 状态：completed
+
+- 用户精确确认删除layout_CPCLK_work/layout_CPCLK_M5，扫描542view无父引用；来源已删除，两份备份及正式15保护文件保持，不授权其他清理。
+- 7消息（2用户5助手）、5文件/0图引用，轮内补页0。
+
 ## 版图SST_DRV PRE_DRV FFE,部分数字模块
 
 ### S01 — 01a2077e-6076-7ee0-a847-aea6fe47254d
@@ -1316,7 +1344,15 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 
 ### S79 — 01a23f67-ed3c-7143-899c-b8cd9bd591a3
 
-[完整对话](archive/sst-predrv-ffe.md#s79--01a23f67-ed3c-7143-899c-b8cd9bd591a3) · 状态：inProgress；当前ADE会话端口同步仍待修
+[完整对话](archive/sst-predrv-ffe.md#s79--01a23f67-ed3c-7143-899c-b8cd9bd591a3) · 状态：completed
 
-- Interactive.168 SFE-45：定义需200端、I83仍传194端。来源发现缺4AZ及L<1>/L<4>、EN总线顺序旧；此前独立进程验证不覆盖已打开ADE，计划刷新当前会话再生成网表，未有成功修复/启动回执。
-- P70面积/物理/提取历史验证保持，当前会话问题另记；无新设计准则或EDA验证。3消息（1用户2助手）、1文件引用/1用户图377，无轮内补页。
+- 旧Interactive.168仍194/200来自增量缓存；用户亲自Recreate后，来源核实际Interactive.169三角200/200逐序正确、瞬态约0.8/10ns无ERROR。端口故障消除，完整性能未检查；非助手/data写入许可。
+- 8消息（2用户6助手）、4文件/0图引用，轮内补页0。
+
+### S80 — 01a23fae-dedd-7570-ab5d-004077fdab62
+
+[完整对话](archive/sst-predrv-ffe.md#s80--01a23fae-dedd-7570-ab5d-004077fdab62) · 状态：completed；私有候选已验，目标未全达，正式版未覆盖
+
+- 新教学已于前轮归档；本轮无用户新指令。layout_slew_close完整TOP LVS/ERC/几何DRC通过两提示，54656方cut/15925落点全双；200端、6340物理/211844R/112823C核验，formatter21warning，有限TT0–4ns复测0error/42warnings/22notices。
+- 八条PRE→DRV RC均降，SD互连C−61%至−77%；PRE内部C增加及SDB0/2边沿略恶化保留。SD_OUT1约17/18ps、3约13.3/14.7ps，SDB1约21.6/22.7ps，仍非全部≤12ps；部分新末级guard0.295–0.320µm未满足用户目标。FFE两处TG汇流只诊断，未改内部，正式layout_LVS/calibre/原图未覆盖。
+- 75消息（4用户71助手）、121文件/6图引用，14轮内补页；本次增12助手/16引用/2图及报告391。[本轮完整结果](source-docs/391_RESULT_20261204.txt)。

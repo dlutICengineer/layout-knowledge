@@ -381,5 +381,19 @@
 | 375 | P70 | [TOP_overview.png](attachments/375_TOP_overview.png) | copied |
 | 376 | P70 | [RESULT_20261204.txt](source-docs/376_RESULT_20261204.txt) | copied |
 | 377 | S79 | [codex-clipboard-63632afa-37bb-4a31-a023-ed241cc3edda.png](attachments/377_codex-clipboard-63632afa-37bb-4a31-a023-ed241cc3edda.png) | copied |
+| 378 | P72 | [codex-clipboard-1d9d2548-6abb-48b2-84b3-7a7590c1c382.png](attachments/378_codex-clipboard-1d9d2548-6abb-48b2-84b3-7a7590c1c382.png) | copied |
+| 379 | P74 | [codex-clipboard-e7143b68-847c-435e-857f-98cf8e9be89d.png](attachments/379_codex-clipboard-e7143b68-847c-435e-857f-98cf8e9be89d.png) | copied |
+| 380 | P74 | [codex-clipboard-aa888883-2477-4aad-b6ea-35ae71def455.png](attachments/380_codex-clipboard-aa888883-2477-4aad-b6ea-35ae71def455.png) | copied |
+| 381 | P74 | [route01_detail.png](attachments/381_route01_detail.png) | copied |
+| 382 | P74 | [RESULT_20261204.txt](source-docs/382_RESULT_20261204.txt) | copied |
+| 383 | S80 | [codex-clipboard-62b20fb4-cb34-4714-9d52-f87df31aa0c4.png](attachments/383_codex-clipboard-62b20fb4-cb34-4714-9d52-f87df31aa0c4.png) | copied |
+| 384 | S80 | [SD_OUT_routes.png](attachments/384_SD_OUT_routes.png) | copied |
+| 385 | S80 | [codex-clipboard-a365d4e8-fc76-4534-a853-5118a89ee7bc.png](attachments/385_codex-clipboard-a365d4e8-fc76-4534-a853-5118a89ee7bc.png) | copied |
+| 386 | S80 | [codex-clipboard-dbe7874a-df5b-494c-9069-24a56cbfd9bc.png](attachments/386_codex-clipboard-dbe7874a-df5b-494c-9069-24a56cbfd9bc.png) | copied |
+| 387 | S80 | [candidate_SDB_OUT.png](attachments/387_candidate_SDB_OUT.png) | copied |
+| 388 | S80 | [relocated_preview.png](attachments/388_relocated_preview.png) | copied |
+| 389 | S80 | [verified_native.png](attachments/389_verified_native.png) | copied |
+| 390 | S80 | [mux_wiring.png](attachments/390_mux_wiring.png) | copied |
+| 391 | S80 | [RESULT_20261204.txt](source-docs/391_RESULT_20261204.txt) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。

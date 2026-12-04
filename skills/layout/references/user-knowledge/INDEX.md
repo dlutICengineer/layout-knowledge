@@ -2,22 +2,28 @@
 
 导入基准：2026-11-27，Asia/Shanghai。本库是可检索的持久文件，不是模型权重训练。
 
-**2026-12-04 用户直接更新**：高速信号寄生为首要准则，低于 1G 再优先对称；INV8 等小驱动节点特别限制 C/CC。当前 TX 横向 FFE→PRE_DRV→DRV、长条 guard 局部 0.15–0.20 µm、20 Gb/s/≤12 ps 的适用范围见[优先级和目标](user-rules.md#优先级和目标)。这是当前直接指令补充，不代表下列归档计数、同步时间或工程验证已更新。
+**2026-12-04 用户直接更新**：高速信号寄生为首要准则，低于 1G 再优先对称；INV8 等小驱动节点特别限制 C/CC。当前 TX 横向 FFE→PRE_DRV→DRV、长条 guard 局部 0.15–0.20 µm、20 Gb/s/≤12 ps 的适用范围见[优先级和目标](user-rules.md#优先级和目标)。这项来源直接更新已在本轮补齐 [S80 原始教学](archive/sst-predrv-ffe.md#s80--01a23fae-dedd-7570-ab5d-004077fdab62)及归档计数；≤12 ps 仍未达标，最新私有候选已完成物理/提取及有限TT检查，正式版未覆盖。
 
 ## 来源与覆盖
 
 | 代号 | 来源聊天原名 | ID | 已导入 |
 |---|---|---|---|
-| P | 版图PAD OTA 数字模块 | 01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a | 71 轮，1130 条可见消息 |
-| S | 版图SST_DRV PRE_DRV FFE,部分数字模块 | 01a2077e-5ce5-7f50-8899-b627c4a8c4bf | 79 轮，1106 条可见消息 |
+| P | 版图PAD OTA 数字模块 | 01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a | 75 轮，1166 条可见消息 |
+| S | 版图SST_DRV PRE_DRV FFE,部分数字模块 | 01a2077e-5ce5-7f50-8899-b627c4a8c4bf | 80 轮，1186 条可见消息 |
 
-共 150 轮、264 条用户消息、1972 条助手消息。已走完所有轮次与轮内分页，未发现可见正文截断。包括用户纠正、异步回答、过程更新和最终答复。原始工具执行日志留在来源聊天，内部推理不归档。P32 的一次性设备授权码已脱敏，正文保留移除标记并附审计记录。本次自动同步覆盖 **2026-12-04约13:14（Asia/Shanghai）**读取快照，S79新增3条可见消息（1用户2助手）、1文件引用/1用户截图，无新通用准则。Interactive.168当前ADE仍生成194端I83调用，定义已200端；源定位缺4AZ＋L<1>/L<4>及旧EN端序，当前会话刷新/重网表尚在进行。P70正式面积/PEX交付历史保留，独立进程核验不证明已打开ADE同步。PAD元数据变化但P71尾轮复读内容未变，无新消息。每两小时频率、历史来源/授权、外部贡献/接收状态/每日审计及专题保留；没有EDA、服务器、GitHub或来源聊天操作。**P27 历史交付（当前物理视图位置见S58）**：44 个 TOP 实例均层级引用已有模块，比较器 6.33×4.40 µm、面积少 7.37%，48 端口 calibre 已更新、获准临时 calibre_portfix222 已删并留备份；独立提取网表加载 0 error，仍有模型/无效保存项提示，未性能后仿。报告说明 TB config 默认仍选 schematic DUT，用户做后仿前须绑定正式 calibre 并 Recreate，不能把独立验证当作 ADE 默认绑定已修好。
+共 155 轮、275 条用户消息、2077 条助手消息。已走完所有轮次与轮内分页，未发现可见正文截断。包括用户纠正、异步回答、过程更新和最终答复。原始工具执行日志留在来源聊天，内部推理不归档。P32 的一次性设备授权码已脱敏，正文保留移除标记并附审计记录。本次自动同步覆盖 **2026-12-04约23:27（Asia/Shanghai）**读取快照，S80新增12条助手消息、16条产物引用及2幅图片/1份报告；无新增用户教学，旧消息无改写、无新增缺失附件。S80以私有候选结束本轮：完整TOP LVS/ERC/几何DRC、PEX及有限TT边沿复测完成，**12 ps目标未通过，部分guard间距仍超过用户目标，正式版未覆盖**。PAD更新时间未变且尾轮已完成，跳过正文并保留检查点；notLoaded仅为观察到的应用加载状态。外部贡献、接收状态、每日审计、专题、手动同步和频率变更记录均保持；仍每4小时检查、仅失败通知。本轮没有EDA、服务器、GitHub或来源聊天操作。**P27 历史交付（当前物理视图位置见S58）**：44 个 TOP 实例均层级引用已有模块，比较器 6.33×4.40 µm、面积少 7.37%，48 端口 calibre 已更新、获准临时 calibre_portfix222 已删并留备份；独立提取网表加载 0 error，仍有模型/无效保存项提示，未性能后仿。报告说明 TB config 默认仍选 schematic DUT，用户做后仿前须绑定正式 calibre 并 Recreate，不能把独立验证当作 ADE 默认绑定已修好。
 
 **P69四模块TX历史交付与清理；较新压缩正式版见P70**：PRE_DRV2密电源/16个M2信号口、FFE分别归回layout_LVS，父TX正式schematic/symbol/layout_LVS/physConfig为65.11×64=4167.04 µm²、4实例/200标量口绑定；CDF/旧接口已同步，完整TOP LVS/ERC通过、几何DRC0、两工艺提示。批准的25中间view已删，236保留文件哈希保持；**P69当轮未PEX/calibre；S77随后已补当前正式版200口calibre和三角1 ps启动验证，仍无完整性能/峰值IR/EM**。[报告](source-docs/361_TX_ASSEMBLY_RESULT_20261203.txt)、[图](attachments/359_TOP_overview.png)。
 
-**P70面积目标已正式完成；CODE_BUFF范围待答复**：完整layout_LVS为33.99×61.16=2078.8284 µm²（−50.1126%），子模块归回各自layout_LVS，4实例/200口绑定；正式LVS/ERC0/几何DRC0、两提示。新calibre6340物理＋210229R＋113348C=329917实例，修正136展开电阻multi后全参数/RC及原TB200端口顺序通过。**AZ C下降，但SD/SD_OUT多路C/R增加；未完整性能/峰值IR/EM**。CODE_BUFFER_RX参考13组两级INV已读，最新TX TOP30位EN不能套组合32位；缓冲阵列或完整TOP尚待用户选择。[交付报告](source-docs/376_RESULT_20261204.txt)、[正式图](attachments/375_TOP_overview.png)、[P70](archive/pad-ota-digital.md#p70--01a23c50-2e57-7452-8e49-d442792146e0)。 **当前已打开ADE另有194/200端口错配，S79正在处理**，不将独立TB核验当作该会话已修复，见[S79](archive/sst-predrv-ffe.md#s79--01a23f67-ed3c-7143-899c-b8cd9bd591a3)。
+**P70面积目标已正式完成；CODE_BUFF范围待答复**：完整layout_LVS为33.99×61.16=2078.8284 µm²（−50.1126%），子模块归回各自layout_LVS，4实例/200口绑定；正式LVS/ERC0/几何DRC0、两提示。新calibre6340物理＋210229R＋113348C=329917实例，修正136展开电阻multi后全参数/RC及原TB200端口顺序通过。**AZ C下降，但SD/SD_OUT多路C/R增加；未完整性能/峰值IR/EM**。CODE_BUFFER_RX参考13组两级INV已读，最新TX TOP30位EN不能套组合32位；缓冲阵列或完整TOP尚待用户选择。[交付报告](source-docs/376_RESULT_20261204.txt)、[正式图](attachments/375_TOP_overview.png)、[P70](archive/pad-ota-digital.md#p70--01a23c50-2e57-7452-8e49-d442792146e0)。 **S79当前会话194/200端口错配随后由用户亲自Recreate消除**，来源已核实际Interactive.169三角200/200逐序正确；不是仅凭独立TB检查推断修复，见[S79](archive/sst-predrv-ffe.md#s79--01a23f67-ed3c-7143-899c-b8cd9bd591a3)。
 
-**S79当前ADE会话端口错误仍在修复**：Interactive.168子电路需200端、I83仅194端，缺4AZ及L<1>/L<4>且EN端序旧。来源计划刷新已打开会话后重网表；目前没有完成回执。此与S77旧194/130错误区分，P70物理/提取验证保留。[新错误图](attachments/377_codex-clipboard-63632afa-37bb-4a31-a023-ed241cc3edda.png)、[S79](archive/sst-predrv-ffe.md#s79--01a23f67-ed3c-7143-899c-b8cd9bd591a3)。
+**S79端口故障已消除，完整性能未检查**：旧Interactive.168的194/200错配来自增量网表缓存；用户明确“我自己重新生成，已经完成了”。来源随后检查Interactive.169三角200/200及端序/连接均正确，已进入瞬态，检查时约0.8/10 ns无ERROR。用户自己操作不构成助手获准写/data缓存。[历史错误图](attachments/377_codex-clipboard-63632afa-37bb-4a31-a023-ed241cc3edda.png)、[S79](archive/sst-predrv-ffe.md#s79--01a23f67-ed3c-7143-899c-b8cd9bd591a3)。
+
+**S80私有候选已验，12 ps及全部guard间距未达标**：`TX_FFE_PRE_DRV_SST/layout_slew_close`、`PRE_DRV2/layout_slew_close`完成TOP LVS/ERC/几何DRC（两工艺提示）、200端/6340物理器件/211844R/112823C核对及有限TT复测；正式layout_LVS/calibre和原图未覆盖。FFE→PRE互连C约降61%–77%，八条PRE→DRV的R/C均降，但PRE内部4节点C增约1.1–2.2 fF，SDB_OUT<0>/<2>边沿略恶化。SD_OUT<1>接收边沿17.003/17.970 ps、SD_OUT<3>13.303/14.744 ps、SDB_OUT<1>21.618/22.661 ps，**仍未全部≤12 ps**。部分新末级guard间距0.295–0.320 µm未满足0.15–0.20目标；FFE两处TG汇流→INV8只诊断、未重排。仅TT 0–4 ns/选定接收端，不是全PVT/码型签核。[详细结果](source-docs/391_RESULT_20261204.txt)、[物理候选图](attachments/389_verified_native.png)、[S80](archive/sst-predrv-ffe.md#s80--01a23fae-dedd-7570-ab5d-004077fdab62)。
+
+**P72/P73 VCDL固定布局修正完成**：VCDL_ONLY_P_lvt4_bk1201/layout_LVS按新原图尺寸修正且位置/方向/框保持，LVS/ERC/几何DRC通过两提示；layout为无guard核心、5个M1口，在外部guard上下文通过，父级需提供阱/衬底接触。**未新calibre，旧提取仍过时**。[P72](archive/pad-ota-digital.md#p72--01a23f89-d2aa-7813-8709-18ce8a60656c)、[P73](archive/pad-ota-digital.md#p73--01a23fac-7c22-79c0-aba8-4e009e457372)。
+
+**P74/P75 CP时钟链正式交付及清理完成**：CP_CLK_LINE_POSTSIM保留14实例坐标/方向/子引用，M3级间直连、独立CVSS_CP偏置；正式layout/calibre的5口、182物理器件＋4508R＋1741C已核验。LVS/ERC/几何DRC通过两提示，756方cut/350落点无单孔；仅M3与M5候选可比较，未时序/占空比/抖动/PVT后仿。精确确认后删除layout_CPCLK_work、layout_CPCLK_M5，正式文件/备份完整。[完整报告](source-docs/382_RESULT_20261204.txt)、[P74](archive/pad-ota-digital.md#p74--01a23fe5-b872-7303-83cf-b3eb7c26abb8)、[P75](archive/pad-ota-digital.md#p75--01a24013-6b28-78f0-bd60-cbb7595b7b5a)。
 
 **S76 MC诊断完成；S77端口错误已修复**：S76的DCC码变化与纯失配/良率边界见[原诊断](source-docs/364_最新蒙卡诊断.txt)。S77按未改变的正式原图/版图重LVS/PEX，更新calibre为200标量口/305603实例；原TB I83与定义均200端且顺序匹配，网表0错误0告警。原三角各1 ps启动0errors、各27warning，**S77当轮未完整10 ns性能、未重DRC；此旧几何启动验证不覆盖后续P70压缩版**。[修复报告](source-docs/368_修复结果.txt)、[S77](archive/sst-predrv-ffe.md#s77--01a23c64-244d-7902-9b78-981de7230829)。 P70现已另交付新calibre及正式验证，见[报告376](source-docs/376_RESULT_20261204.txt)，不要继续把S77的305603实例当当前压缩提取总数。
 
@@ -63,7 +69,7 @@
 
 **S58 SAR物理视图当前位置**：用户要求两个SAR的layout/calibre先移出原处并暂存USB_TX_HW。来源已将 **SAR_4bit_2G_1p9m_hyj/SAR_ADC4b_ch1_5b_400M → USB_TX_HW/ADC5B_PHYS_HOLD**（layout、calibre），**SAR_ADC4b_ch1_v2 → USB_TX_HW/ADC4B_PHYS_HOLD**（layout、layout_LVS、layout_sym273、layout_work247、calibre）；原两个cell只留schematic/symbol。7个目标view经原生复制、内容核对及新进程重开，源原目录移入任务归档保留，未删除。**无新DRC/LVS/PEX/性能仿真**；4b旧layout已有缺失时钟master仍保留，不能称依赖完整。**test_SAR_5b/config仍绑定旧位置calibre，后仿前需调整；本次未改测试平台**。其他子模块保持原库引用，不推广为全项目物理view迁移。[转移报告](source-docs/288_RESULT.md)、[用户指定对象图](attachments/287_codex-clipboard-5a752e08-f0fa-44af-b73d-13e64d9f90ab.png)。
 
-**P29–P35 知识库发布记录**：来源报告已创建私有 [layout-knowledge 仓库](https://github.com/dlutICengineer/layout-knowledge)，首批上传 123 个文件、当时 77 轮/1363 条消息；该数字是发布时快照。用户随后要求每半天更新，并单独创建置顶聊天；来源报告已将每 12 小时发布任务迁至“Layout 知识库 GitHub 自动同步”。本轮仅归档这些记录，没有检查或操作 GitHub/第三段聊天；聊天→技能已于2026-12-03按用户要求由每小时改为每两小时，与每12小时技能→GitHub是两个独立任务，不能据此声称实时同步。[过程与边界](design-ledger.md#p29p35知识库-github-发布及独立同步任务)。
+**P29–P35 知识库发布记录**：来源报告已创建私有 [layout-knowledge 仓库](https://github.com/dlutICengineer/layout-knowledge)，首批上传 123 个文件、当时 77 轮/1363 条消息；该数字是发布时快照。用户随后要求每半天更新，并单独创建置顶聊天；来源报告已将每 12 小时发布任务迁至“Layout 知识库 GitHub 自动同步”。本轮仅归档这些记录，没有检查或操作 GitHub/第三段聊天；聊天→技能于2026-12-03由每小时改为每两小时，2026-12-04再次减半至每4小时，与每12小时技能→GitHub是两个独立任务，不能据此声称实时同步。[过程与边界](design-ledger.md#p29p35知识库-github-发布及独立同步任务)。
 
 **P39 FVF相邻输入对管版已交付，优先采用本轮纠正**：用户要求**不要大改原布局，两个输入对管不要远离，按原图左右相邻**，并明确dummy自行加入原理图。当前 **FVF_BUFFER/layout_LVS** 恢复左右同排输入管、电容在上方、小管与四组关键走线左右镜像，独立源体阱保留；**MD_P/MD_N已同步schematic**，原功能器件参数/连接保持。面积 **35.50×12.05 µm=427.775 µm²**，比最初454.475小 **5.9%**，75%仍未达；来源报告LVS正确、ERC0、几何DRC0，两工艺提示保留，未提供本版PEX/性能结果。[用户布局参考](attachments/255_codex-clipboard-4e2fcd45-4fbc-4039-9351-c73679daa4e3.png)、[本版最终图](attachments/257_fvf55_layout.png)。**P40已清理**本次layout_compact31、layout_pair51，保留最终layout_LVS、原layout、schematic、symbol与备份；本同步只记录，未执行清理。
 
@@ -122,13 +128,17 @@
 1. [用户优先准则](user-rules.md)：每次版图任务必读，包括例外和修改权限。
 2. [错误修正与工程教训](lessons.md)：操作、验证、PEX、MPP、面积与寄生的真实教训。
 3. [模块与版本记录](design-ledger.md)：定位历史 cell/view、参数、结果和未完成项。
-4. [逐轮检索索引](turn-index.md)：覆盖 P01–P70、S01–S77，每轮指向完整来源。
+4. [逐轮检索索引](turn-index.md)：覆盖 P01–P75、S01–S80，每轮指向完整来源。
 5. [报告与附件目录](artifact-catalog.md)：相关报告快照、用户附件副本和未能复制的来源路径。
 
 ## 按主题找原始记录
 
 | 主题 | 来源轮次 |
 |---|---|
+| 高速寄生优先、低于1G对称优先、INV8低C/CC、20Gb/s与12ps | S80最新教学已入库；私有候选物理/PEX/有限TT已验，SD_OUT1约17/18ps、3约13.3/14.7ps，目标/部分guard未达；未正式写回，报告391 |
+| VCDL固定摆放修尺寸、裸核心复用及外部guard上下文 | P72/P73两view已完成、未新calibre；5M1端口齐全，父级负责阱/衬底接触 |
+| CP_CLK_LINE_POSTSIM固定14级、M3/M5比较、偏置隔离与正式calibre | P74正式layout/calibre交付，报告382；P75精确两临时view已清理，未时序后仿 |
+| 当前ADE 194/200端口缓存与用户Recreate | S79已核Interactive.169三角200/200逐序正确、约0.8/10ns无ERROR，完整性能未检查 |
 | 新TX后仿194/130端口错误与旧calibre | S77已修：正式重LVS/PEX、200口calibre/305603实例，原TB 200端逐序匹配、三角1ps启动0errors/各27warning；未完整性能/未重DRC，报告368 |
 | 最新MC样本3、DCC_EN/ENB与四相时隙/眼宽 | S76报告364，121/122固定失配但控制码不同；MC0 50点/MC1 11点及各指标最差点分开，有限眼宽非BER/良率 |
 | 数字主干横竖方向、CHIPLET TX 参考 | [实测专题](digital-routing-directions.md)：P70参考 M4/M6 横、M5 竖；当前信号 ≤M5 时采用 M4 横/M5 竖，电源 M6 横/M7 竖保持；参考学习不授予M6信号使用 |
@@ -144,7 +154,7 @@
 | FVF/input buffer、源体短接、独立阱与动态体节点 | P36/P38历史交付；P39纠正不要大改原布局、输入对管左右相邻，电容在上；MD_P/MD_N同步原图，当前layout_LVS为427.775 µm²、比原始小5.9%，LVS/ERC/几何DRC通过，75%未达；P40仅删两中间view |
 | SST_DIFF_GROUPS / SST_DRV_POST_SIM 的 main 观察端口 | P41已交付；L<1>/L<4>现有M5观察pin，143标量口/13总线列项；DIFF为layout_LVS7/calibre_LVS7，POST为layout/calibre，四子单元接口及TX_CHAIN pin同步；LVS/DRC/ERC/提参网表通过，xRC提示保留，无性能后仿 |
 | L1/L4慢边沿、INV256 ULVT独立变体及RC取舍 | P43已交付独立inv256及calibre，R降9.13%但CC仍增7.33%/7.76%，最差布线矩增加，未后仿；信号加宽须同时拉开信号间距，优先降CC且不套电源；P44试验20使R增约14.6%且CC未降，已拒绝并复验恢复17/正式calibre保持；前级布线C较192增10.28%–11.55% |
-| 知识库 GitHub 发布、12 小时同步及置顶聊天 | P29–P35；来源报告私有仓库首次发布及独立任务创建；本自动化只维护两聊天到本地技能的同步（2026-12-03起每两小时） |
+| 知识库 GitHub 发布、12 小时同步及置顶聊天 | P29–P35；来源报告私有仓库首次发布及独立任务创建；本自动化只维护两聊天到本地技能的同步（2026-12-04起每4小时） |
 | 已有子版图优先复用、指定库选择、4b Calibre/TB 端口 | P24–P28；完整模块复用；P28 PEX285/正式 48 端口 calibre 已交付，TB 默认仍为 schematic，后仿须重新绑定 |
 | 短 poly、poly→M1 单孔例外、比较器压缩与单一正式 calibre | P25–P28；P28 高度 4.22 µm 已交付，子单元 M6 已修并独立通过，新提取记录输出 C 增加 |
 | 两段聊天所画版图的名称汇总（含初稿） | P23；按库列 68 个名称，不能作为完成或签核清单 |

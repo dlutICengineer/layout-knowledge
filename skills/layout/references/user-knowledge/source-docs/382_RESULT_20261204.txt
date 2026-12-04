@@ -1,0 +1,34 @@
+CP_CLK_LINE_POSTSIM 正式交付结果（2026-12-04，北京时间）
+
+目标：USB_TX_HW/CP_CLK_LINE_POSTSIM/layout。
+验证候选原为 USB_TX_HW/CP_CLK_LINE_POSTSIM/layout_CPCLK_work，已发布到正式 layout；候选视图在用户确认后已清理。
+用户已关闭编辑窗口；正式 layout 已于本轮写回，原理图/子单元磁盘基线哈希保持。正式 14 实例、5 端口已绑定；绑定前后 663 条几何/连接记录一致。
+
+14 个 VCDL 保持原始坐标、方向及原生子单元。仅按原理图链顺序赋予对应实例名，完成顶层走线与 5 个端口。
+原理图和共享 VCDL 子单元未修改；参考 PAM3_TAPE_LAYOUT/CK_TR_BRANCH_RX 只读。
+时钟相邻级 M3 直接连接；偏置 CVSS_CP（各级 VBIAS）M5 独立干线，左侧短接避开原松散过孔与 net012 的潜在相交；电源 M6 横/M7 竖。
+
+验证 route03：2724 项完整工艺 DRC，几何违规 0；保留 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING 两项工艺全局提示。
+LVS CORRECT：5 端口、32 网络、182 指晶体管合并为 42 MOS，全部匹配。ERC 35 项/0 结果。
+全层次金属间过孔：756 个独立方孔、350 个落点，单孔 0、非方孔 0。poly→M1 接触按原 PCell/原布线保留。
+
+典型角 xRC 已完成：0 error，formatter 16 个工艺/提取提示；CalibreView 导入 0 warning/0 error。
+正式 USB_TX_HW/CP_CLK_LINE_POSTSIM/calibre 已发布并重开核验。器件、参数、端口、连接及图形与已验证私有提取视图精确一致。
+5 个端口；182 物理器件、4508 电阻、1741 电容，共 6431 实例。
+已对独立生成 Spectre 网表逐项核验所有 R/C 边及数值、物理器件类型/端序/参数，结果 PASS。没有运行瞬态或时钟性能仿真。
+
+寄生比较：保持相同器件位置，比较 M3 与 M5 级间走线候选，均已通过 DRC/LVS。
+M3 的 13 个级间网外部寄生电容合计 20.905608 fF；M5 为 21.148555 fF。该合计是逐网络负载的统计，网间互容可能被两端各计一次，不能当全电路唯一电容总和。
+CVSS_CP：Cg=6.790793 fF，电源耦合=0.730333 fF，信号 CC=1.170769 fF，合计=8.691894 fF。M5 时钟候选偏置信号 CC=2.112716 fF，因此保留 M3 方案。
+电阻统计包含器件栅端 poly 接入，不能冒充单纯金属线电阻，也不包含 MOS 沟道导通电阻。M5 候选的级间最坏点对点 R 比 M3 多 16 Ω。
+本任务原始版图未连线，没有可比较的完整原始 RC 基线；以上改善仅指两种完整候选之间。
+
+备份：/home/hyjiang/compact_digital_20261125/cp_clk_20261204/before.tar.gz
+原正式视图及全部备份保留。
+
+最终正式版图发布证据：compact_work/sar4b2g_work/cp_clk_20261204/publish_layout.log、binding.txt、formal_objects.txt。
+用户精确确认后，已用原生 ddDeleteObj 删除 layout_CPCLK_work、layout_CPCLK_M5 两个中间视图。删除前扫描 542 个 USB_TX_HW 版图视图，无父级引用、无扫描失败。
+删除后仅保留 calibre、layout、schematic、symbol；15 个受保护文件哈希未变。原备份 before.tar.gz 和中间态备份 cleanup_intermediates_20261204.tar.gz 均已校验完整。
+清理证据：compact_work/sar4b2g_work/cp_clk_20261204/cleanup_result.json、cleanup_deleted.txt、cleanup_references_at_delete.txt。
+
+最终状态：正式 layout 和 calibre 均已更新；DRC/LVS/PEX及网表一致性检查完成。未运行时钟瞬态、占空比、抖动或 PVT 性能验证。
