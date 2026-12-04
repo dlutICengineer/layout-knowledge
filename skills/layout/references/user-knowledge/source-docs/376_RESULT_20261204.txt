@@ -1,0 +1,39 @@
+USB_TX_HW/TX_FFE_PRE_DRV_SST 面积压缩交付，2026-12-04
+
+正式顶层：layout_LVS；正式提取：calibre。
+原框65.11×64=4167.04 µm²；新框33.99×61.16=2078.8284 µm²，减少50.1126%。
+这是完整连接后原生版图的包围框，不是仅放置或空白面积。
+
+以下子单元均已写回各自layout_LVS，顶层继续层级调用：
+4_tap_FFE_FIR
+4_tap_FIR_quater_rate_lvt_w_cp_bk0923
+PRE_DRV2
+slicer_en
+SST_DRV_POST_SIM
+
+当前原理图、器件参数及原INV192保持。PRE密电源保持；四电源域保持隔离。
+4个顶层实例、200标量端口重新绑定；绑定前后3223项父级几何一致。
+正式版topformal01：LVS CORRECT、ERC0、几何DRC0，保留两项原工艺全局提示。
+正式版与提取来源topnative02的245502个展开多边形及标签指纹相同。
+完整层级52840独立cuts/15801落点，无单cut金属落点，无非方形cut。
+
+完整新PEX已导入正式calibre：6340物理器件、210229寄生R、113348寄生C，共329917实例。
+逐项核对端点、模型、尺寸、倍乘及全部R/C连接和值通过。
+导入时136个已展开电阻继承multi=2，已在提取视图修正为1；未改物理版图或原理图。
+原TEST_FFE_PREDRV_DRV_POSTSIM/config重新网表：I83和定义均200端口，顺序与原连接映射一致；网表0错误0警告。正式TB中实际DUT再次全RC/物理参数比对PASS。
+会话另保留原环境消息：ADE-5014旧CoWoS_v3选择项、用户TB编辑锁提示、LCE-2066工艺连接器设置等；没有删锁/改公共PDK。
+CalibreView导入0警告0错误；xRC pdb45警告/0错误，formatter22警告/0错误，未将它们表述成全流程零警告。
+
+寄生取舍（相同原图、coupled RC静态提取，不是瞬态性能）：
+四AZ bias互连总C减少约18.1%～20.5%；L<1>/L<4>总C减少约1.5%。
+FFE→PRE的SD<0:3>总C由4.53～5.50 fF增加至8.17～10.11 fF，增加48.7%～123.1%；等端点电流诊断R增加7.1%～38.6%。
+SD_OUT四路总C增加5.4%～16.1%，诊断R增加46.3%～90.2%。SDB_OUT前三路C/R下降，第3路C增加4.0%、R增加25.6%。
+因此此版达到面积目标，不能声称全部寄生改善或高速时序已达标。R口径为显式互连网络的等端点电流等效值，非驱动Ron/实测边沿。CC包含对电源与其他导体耦合；总C不包含MOS模型内部电容。
+详细数值：../compact_work/sar4b2g_work/tx_area50c_20261204/pex01/parasitic_comparison.json
+未跑完整性能瞬态、峰值IR或EM。
+
+备份均保留在服务器本任务目录：
+/home/hyjiang/compact_digital_20261125/tx_area50c_20261204/publish02/before.tar.gz
+/home/hyjiang/compact_digital_20261125/tx_area50c_20261204/publish_bind03/before_config.tar.gz
+/home/hyjiang/compact_digital_20261125/tx_area50c_20261204/calibre_publish/calibre_before.tar.gz
+本轮没有删除任何中间view或其他电路。

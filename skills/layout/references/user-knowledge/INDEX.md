@@ -2,20 +2,24 @@
 
 导入基准：2026-11-27，Asia/Shanghai。本库是可检索的持久文件，不是模型权重训练。
 
+**2026-12-04 用户直接更新**：高速信号寄生为首要准则，低于 1G 再优先对称；INV8 等小驱动节点特别限制 C/CC。当前 TX 横向 FFE→PRE_DRV→DRV、长条 guard 局部 0.15–0.20 µm、20 Gb/s/≤12 ps 的适用范围见[优先级和目标](user-rules.md#优先级和目标)。这是当前直接指令补充，不代表下列归档计数、同步时间或工程验证已更新。
+
 ## 来源与覆盖
 
 | 代号 | 来源聊天原名 | ID | 已导入 |
 |---|---|---|---|
-| P | 版图PAD OTA 数字模块 | 01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a | 70 轮，1087 条可见消息 |
-| S | 版图SST_DRV PRE_DRV FFE,部分数字模块 | 01a2077e-5ce5-7f50-8899-b627c4a8c4bf | 77 轮，1102 条可见消息 |
+| P | 版图PAD OTA 数字模块 | 01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a | 71 轮，1130 条可见消息 |
+| S | 版图SST_DRV PRE_DRV FFE,部分数字模块 | 01a2077e-5ce5-7f50-8899-b627c4a8c4bf | 79 轮，1106 条可见消息 |
 
-共 147 轮、263 条用户消息、1926 条助手消息。已走完所有轮次与轮内分页，未发现可见正文截断。包括用户纠正、异步回答、过程更新和最终答复。原始工具执行日志留在来源聊天，内部推理不归档。P32 的一次性设备授权码已脱敏，正文保留移除标记并附审计记录。本次自动同步覆盖 **2026-12-04约05:09（Asia/Shanghai）**读取快照，P70新增24条助手消息、68产物引用、1图快照，17轮内补页读全，无新用户教学。放置/供电候选33.99×61.16 µm、约2078.83 µm²达到约50.1%压缩，但完整信号和正式交付未完成；最新四电源域检查通过，EN控制与长AZ仍冲突，CODE_BUFF后置。SST元数据与上次一致且S77尾轮完成，检查点保持。保留每两小时频率、历史来源/授权、外部贡献/接收状态/每日审计及专题；没有EDA、服务器、GitHub或来源聊天操作。**P27 历史交付（当前物理视图位置见S58）**：44 个 TOP 实例均层级引用已有模块，比较器 6.33×4.40 µm、面积少 7.37%，48 端口 calibre 已更新、获准临时 calibre_portfix222 已删并留备份；独立提取网表加载 0 error，仍有模型/无效保存项提示，未性能后仿。报告说明 TB config 默认仍选 schematic DUT，用户做后仿前须绑定正式 calibre 并 Recreate，不能把独立验证当作 ADE 默认绑定已修好。
+共 150 轮、264 条用户消息、1972 条助手消息。已走完所有轮次与轮内分页，未发现可见正文截断。包括用户纠正、异步回答、过程更新和最终答复。原始工具执行日志留在来源聊天，内部推理不归档。P32 的一次性设备授权码已脱敏，正文保留移除标记并附审计记录。本次自动同步覆盖 **2026-12-04约13:14（Asia/Shanghai）**读取快照，S79新增3条可见消息（1用户2助手）、1文件引用/1用户截图，无新通用准则。Interactive.168当前ADE仍生成194端I83调用，定义已200端；源定位缺4AZ＋L<1>/L<4>及旧EN端序，当前会话刷新/重网表尚在进行。P70正式面积/PEX交付历史保留，独立进程核验不证明已打开ADE同步。PAD元数据变化但P71尾轮复读内容未变，无新消息。每两小时频率、历史来源/授权、外部贡献/接收状态/每日审计及专题保留；没有EDA、服务器、GitHub或来源聊天操作。**P27 历史交付（当前物理视图位置见S58）**：44 个 TOP 实例均层级引用已有模块，比较器 6.33×4.40 µm、面积少 7.37%，48 端口 calibre 已更新、获准临时 calibre_portfix222 已删并留备份；独立提取网表加载 0 error，仍有模型/无效保存项提示，未性能后仿。报告说明 TB config 默认仍选 schematic DUT，用户做后仿前须绑定正式 calibre 并 Recreate，不能把独立验证当作 ADE 默认绑定已修好。
 
-**P69四模块TX正式交付与清理完成；P70继续压面积**：PRE_DRV2密电源/16个M2信号口、FFE分别归回layout_LVS，父TX正式schematic/symbol/layout_LVS/physConfig为65.11×64=4167.04 µm²、4实例/200标量口绑定；CDF/旧接口已同步，完整TOP LVS/ERC通过、几何DRC0、两工艺提示。批准的25中间view已删，236保留文件哈希保持；**P69当轮未PEX/calibre；S77随后已补当前正式版200口calibre和三角1 ps启动验证，仍无完整性能/峰值IR/EM**。[报告](source-docs/361_TX_ASSEMBLY_RESULT_20261203.txt)、[图](attachments/359_TOP_overview.png)。
+**P69四模块TX历史交付与清理；较新压缩正式版见P70**：PRE_DRV2密电源/16个M2信号口、FFE分别归回layout_LVS，父TX正式schematic/symbol/layout_LVS/physConfig为65.11×64=4167.04 µm²、4实例/200标量口绑定；CDF/旧接口已同步，完整TOP LVS/ERC通过、几何DRC0、两工艺提示。批准的25中间view已删，236保留文件哈希保持；**P69当轮未PEX/calibre；S77随后已补当前正式版200口calibre和三角1 ps启动验证，仍无完整性能/峰值IR/EM**。[报告](source-docs/361_TX_ASSEMBLY_RESULT_20261203.txt)、[图](attachments/359_TOP_overview.png)。
 
-**P70当前目标与顺序**：四模块整个bbox至少再减50%，目标≤2083.52 µm²；PRE密供电保持，CODE_BUFF后置。放置/供电候选已达33.99×61.16≈2078.83 µm²（约−50.1%），**完整信号、最终面积及正式交付仍待验证**。最新四电源域连通无互短，但EN控制/AZ仍冲突；旧子块通过不覆盖新EN移位/改路由，未新PEX/性能/IR/EM。[放置图369：signals pending](attachments/369_TOP_overview.png)、[P70](archive/pad-ota-digital.md#p70--01a23c50-2e57-7452-8e49-d442792146e0)；[方向专题](digital-routing-directions.md)仍保持信号≤M5。
+**P70面积目标已正式完成；CODE_BUFF范围待答复**：完整layout_LVS为33.99×61.16=2078.8284 µm²（−50.1126%），子模块归回各自layout_LVS，4实例/200口绑定；正式LVS/ERC0/几何DRC0、两提示。新calibre6340物理＋210229R＋113348C=329917实例，修正136展开电阻multi后全参数/RC及原TB200端口顺序通过。**AZ C下降，但SD/SD_OUT多路C/R增加；未完整性能/峰值IR/EM**。CODE_BUFFER_RX参考13组两级INV已读，最新TX TOP30位EN不能套组合32位；缓冲阵列或完整TOP尚待用户选择。[交付报告](source-docs/376_RESULT_20261204.txt)、[正式图](attachments/375_TOP_overview.png)、[P70](archive/pad-ota-digital.md#p70--01a23c50-2e57-7452-8e49-d442792146e0)。 **当前已打开ADE另有194/200端口错配，S79正在处理**，不将独立TB核验当作该会话已修复，见[S79](archive/sst-predrv-ffe.md#s79--01a23f67-ed3c-7143-899c-b8cd9bd591a3)。
 
-**S76 MC诊断完成；S77端口错误已修复**：S76的DCC码变化与纯失配/良率边界见[原诊断](source-docs/364_最新蒙卡诊断.txt)。S77按未改变的正式原图/版图重LVS/PEX，更新calibre为200标量口/305603实例；原TB I83与定义均200端且顺序匹配，网表0错误0告警。原三角各1 ps启动0errors、各27warning，**未完整10 ns性能、未重DRC，不覆盖P70新候选**。[修复报告](source-docs/368_修复结果.txt)、[S77](archive/sst-predrv-ffe.md#s77--01a23c64-244d-7902-9b78-981de7230829)。
+**S79当前ADE会话端口错误仍在修复**：Interactive.168子电路需200端、I83仅194端，缺4AZ及L<1>/L<4>且EN端序旧。来源计划刷新已打开会话后重网表；目前没有完成回执。此与S77旧194/130错误区分，P70物理/提取验证保留。[新错误图](attachments/377_codex-clipboard-63632afa-37bb-4a31-a023-ed241cc3edda.png)、[S79](archive/sst-predrv-ffe.md#s79--01a23f67-ed3c-7143-899c-b8cd9bd591a3)。
+
+**S76 MC诊断完成；S77端口错误已修复**：S76的DCC码变化与纯失配/良率边界见[原诊断](source-docs/364_最新蒙卡诊断.txt)。S77按未改变的正式原图/版图重LVS/PEX，更新calibre为200标量口/305603实例；原TB I83与定义均200端且顺序匹配，网表0错误0告警。原三角各1 ps启动0errors、各27warning，**S77当轮未完整10 ns性能、未重DRC；此旧几何启动验证不覆盖后续P70压缩版**。[修复报告](source-docs/368_修复结果.txt)、[S77](archive/sst-predrv-ffe.md#s77--01a23c64-244d-7902-9b78-981de7230829)。 P70现已另交付新calibre及正式验证，见[报告376](source-docs/376_RESULT_20261204.txt)，不要继续把S77的305603实例当当前压缩提取总数。
 
 **S70新版诊断与S71正式ADC交付**：344/345均含TG/INVX2，TT仍486 ps双高且DFF内部恢复不足，SS另有上游缺码；30–40 ps仅未验证建议。随后当前新原图每相再加2INVX2＋2TGX4，S71正式layout_LVS/calibre更新、798实例/49口绑定、54关键节点、2818物理器件/全RC核验，LVS/ERC/几何DRC通过两提示，导入0/0；未新瞬态。两时钟C约+1.9%/+1.6%、R各+3 Ω，不能称毛刺已修复。[诊断图](attachments/349_tt_latch_comparison.png)、[节点CSV](source-docs/351_关键节点对照.csv)、[S71](archive/sst-predrv-ffe.md#s71--01a23b7b-1521-7c70-868b-2b6e510bb98e)。
 
@@ -128,7 +132,7 @@
 | 新TX后仿194/130端口错误与旧calibre | S77已修：正式重LVS/PEX、200口calibre/305603实例，原TB 200端逐序匹配、三角1ps启动0errors/各27warning；未完整性能/未重DRC，报告368 |
 | 最新MC样本3、DCC_EN/ENB与四相时隙/眼宽 | S76报告364，121/122固定失配但控制码不同；MC0 50点/MC1 11点及各指标最差点分开，有限眼宽非BER/良率 |
 | 数字主干横竖方向、CHIPLET TX 参考 | [实测专题](digital-routing-directions.md)：P70参考 M4/M6 横、M5 竖；当前信号 ≤M5 时采用 M4 横/M5 竖，电源 M6 横/M7 竖保持；参考学习不授予M6信号使用 |
-| 当前四模块TX、PRE密电源/低层pin、反向共享VDD与bias | P69当前新原图、AZ＋EN/ENB及CDF已同步，子模块各回原cell；4实例/200口正式TOP验证交付，25项清理完成；P69无新calibre为当轮状态，S77已补正式200口提取；P70仅放置约减50.1%，完整信号/正式交付仍待验且新候选未覆盖 |
+| 当前四模块TX、PRE密电源/低层pin、反向共享VDD与bias | P69当前新原图、AZ＋EN/ENB及CDF已同步，子模块各回原cell；4实例/200口正式TOP验证交付，25项清理完成；P69无新calibre为当轮状态，S77已补正式200口提取；P70正式压缩−50.1126%与新calibre交付，原TB200口/全RC通过、SD类寄生恶化；报告376 |
 | ADC 54后仿节点标签、全部器件绑定、新版提取与清理 | S70新的344/345诊断；S71当前798实例/49口/54标签/2818物理器件交付，CSV351，两时钟C/R代价及未瞬态；S72五ADC临时view已删，INVX2旧项未确认 |
 | TOP去耦、插空、layout_dum/DMEXCL/POBLK/PO填充 | S75；[专门知识页](chiplet-decap-dummy.md)，三CHIPLET库＋实际引用PAD_IO decap masters只读，精确view/域/工艺区别，无当前签核 |
 | PAD普通TEXT注释及不依附图形的文字 | S73–S74 Create→Label/Manual/text-drawing建议，非后仿网络标签或已执行GUI |

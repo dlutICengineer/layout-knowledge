@@ -6,11 +6,33 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 70,
-      "messages": 1087,
+      "turns": 71,
+      "messages": 1130,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796332170,
+      "captureUpdatedAt": 1796356965,
+      "status": {
+        "type": "idle"
+      },
+      "sourceTool": "read_thread",
+      "maxOutputCharsPerItem": 20000,
+      "textTruncationDetected": false,
+      "lastSyncedAt": "2026-12-04T05:17:44.129988+00:00",
+      "activeTailTurnId": "01a23e92-0448-7c03-b158-800080767ad2",
+      "activeTailStatus": "completed",
+      "capturedTurnStatuses": {
+        "01a23e92-0448-7c03-b158-800080767ad2": "completed"
+      }
+    },
+    {
+      "key": "sst-predrv-ffe",
+      "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
+      "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
+      "turns": 79,
+      "messages": 1106,
+      "turnsComplete": true,
+      "itemsComplete": true,
+      "captureUpdatedAt": 1796361278,
       "status": {
         "type": "active",
         "activeFlags": []
@@ -18,41 +40,20 @@
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-03T21:12:59.948167+00:00",
-      "activeTailTurnId": "01a23c50-2e57-7452-8e49-d442792146e0",
+      "lastSyncedAt": "2026-12-04T05:17:44.129988+00:00",
+      "activeTailTurnId": "01a23f67-ed3c-7143-899c-b8cd9bd591a3",
       "activeTailStatus": "inProgress",
       "capturedTurnStatuses": {
-        "01a23c50-2e57-7452-8e49-d442792146e0": "inProgress"
-      }
-    },
-    {
-      "key": "sst-predrv-ffe",
-      "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
-      "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 77,
-      "messages": 1102,
-      "turnsComplete": true,
-      "itemsComplete": true,
-      "captureUpdatedAt": 1796311558,
-      "status": {
-        "type": "idle"
-      },
-      "sourceTool": "read_thread",
-      "maxOutputCharsPerItem": 20000,
-      "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-03T17:04:02.242805+00:00",
-      "activeTailTurnId": "01a23c64-244d-7902-9b78-981de7230829",
-      "activeTailStatus": "completed",
-      "capturedTurnStatuses": {
-        "01a23c64-244d-7902-9b78-981de7230829": "completed"
+        "01a23e91-b785-7062-9887-c9703b0538d1": "completed",
+        "01a23f67-ed3c-7143-899c-b8cd9bd591a3": "inProgress"
       }
     }
   ],
-  "itemPagesFetched": 659,
+  "itemPagesFetched": 708,
   "remainingItemCursors": 0,
-  "scope": "P70 remainsinProgress. Placementandpowercandidate33.99x61.16=2078.83um2,source50.1percentreduction versus4167.04baseline, tinyheadroom; notfinalall-routeddelivery. EarlierPRE/DRV/FFEcore/ENandlaterFFEoutercandidateLVS/geometryDRC/two-cutpassed, thenTOPpowerboundariesrepaired. LatestENmovedtowardDRVnewcandidatefixeddevices/guard/powerDRCpassed,fourpowerdomainsconnectedseparately;128ZsignalsandlongAZbiasstillconflict, fullTOPLVS/DRCpending. ENfixedpart6704cuts no single/bar; limitedscope. Routertop-onlyaccessfailed,M3/M4existingaccessandM3vertical/M4horizontal/M5verticaltrial,ENlocalpowerM3freesM4withoutweakeningPREdenseM6M7. IOpinexpansioncontrolledallportsretained. ENaverageverticaloffset1.80to0.54um isgeometryestimate,notactualwirelength/PEXgain. Formalnotreplaced,noPEX/performance/EMIR;CODE_BUFFdeferred. SSTunchangedcompletedskip.",
-  "lastSyncAt": "2026-12-03T21:12:59.948167+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261203T210924Z",
+  "scope": "S79 active reportedInteractive.168 SFE45 definition200terminals/I83actual194,1error7warnings screenshot; sourcefinds4AZandL1/L4missingplusstaleENbusorder. Priorindependentprocess200portchecksnotcoveralready-openADEsession; currentsessionrefresh/netlistvalidationplannednotcompleted,no currentrepairreceipt/newEDAverification. P70formalphysical/PEXdeliverypreservedbutdoesnotprovecurrentADEsessionfixed. P71unchangeddespitemetadataUpdatedAtchange;readlatestcompletedtailandfoundnonewmessages. No newglobaluserlayoutrule orsourceoperationperformed.",
+  "lastSyncAt": "2026-12-04T05:17:44.129988+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261204T051403Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 1
 }

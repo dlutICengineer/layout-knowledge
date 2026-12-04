@@ -373,5 +373,13 @@
 | 367 | P70 | [instance_map.png](attachments/367_instance_map.png) | copied |
 | 368 | S77 | [修复结果.txt](source-docs/368_修复结果.txt) | copied |
 | 369 | P70 | [TOP_overview.png](attachments/369_TOP_overview.png) | copied |
+| 370 | P70 | [TOP_overview.png](attachments/370_TOP_overview.png) | copied |
+| 371 | P70 | [neck12.png](attachments/371_neck12.png) | copied |
+| 372 | P70 | [neck34.png](attachments/372_neck34.png) | copied |
+| 373 | P70 | [neck2.png](attachments/373_neck2.png) | copied |
+| 374 | P70 | [TOP_overview.png](attachments/374_TOP_overview.png) | copied |
+| 375 | P70 | [TOP_overview.png](attachments/375_TOP_overview.png) | copied |
+| 376 | P70 | [RESULT_20261204.txt](source-docs/376_RESULT_20261204.txt) | copied |
+| 377 | S79 | [codex-clipboard-63632afa-37bb-4a31-a023-ed241cc3edda.png](attachments/377_codex-clipboard-63632afa-37bb-4a31-a023-ed241cc3edda.png) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。
