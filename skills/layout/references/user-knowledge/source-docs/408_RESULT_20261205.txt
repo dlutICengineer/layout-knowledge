@@ -1,0 +1,46 @@
+PRE_DRV3 正式交付与验证 — 2026-12-05
+正式版：USB_TX_HW/PRE_DRV3/layout_LVS；USB_TX_HW/PRE_DRV3/calibre。
+按最新指令以寄生和边沿为优先，不增加延时绕线以强行追平四路延时。
+28 个层级器件的位置、朝向、型号和参数保持；原理图与 symbol 哈希保持。
+包围框 32.155 × 12.000 µm，面积 385.860 µm²。
+
+电源与物理修改：
+移除原父级通用路由器生成的 166 个旧电源路由及相关落点图形；6 个 TG 的 12 个 EN/ENB 电源接入改为短局部低层接入和 M6 横向/M7 纵向供电。
+保留原 M6 0.60 µm / M7 0.80 µm 主网，新增 M6 0.25 µm / M7 0.40 µm 支线，并避开高速节点。
+缩短 net011/net012；仅对有空间的部分信号适度加宽。撤回增容不划算的 net089 加宽。
+所有 7 个原生 ROD MPP 保留。金属层间独立落点至少两个 cut；guard 对非连接 M1 最近约 0.17 µm。
+未发现父级 M2–M5 长度 >0.8 µm 且宽度 <0.15 µm 的电源窄线。
+
+验证：
+本版 DRC 几何错误 0，LVS CORRECT；35 项 ERC 的结果数为 0。
+DRC 仍有两项全局提醒：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING；不是无 warning 声明。
+PEX 成功，CalibreView 导入后逐项核对 R/C 数量、数值、端点及 MOS 引脚/参数通过。
+原生网表：1096 MOS，21042 R，6469 C。
+最终正式 GDS 与本次验证 GDS 逐层 Boolean 几何完全一致；XL 实例与端口重新绑定。
+PEX 保留原 deck/映射/运行配置提醒（含 gnd! 非本设计有效地网提醒），xRC error 为 0，详细见原日志。
+未做全芯片 density/fill、EM/IR、用户父级 TB 或 PVT 签核。
+
+信号局部 RC 对比（C 为提取互连 Cg+CC，不含 MOS 本征电容；R 为该直接 TG→INV/INV→INV 节点的端点均衡等效布线电阻）：
+net          R_before/after(ohm)     C_before/after(fF)
+net011       61.2693 / 58.7711    2.9025 / 2.8656
+net012       61.2255 / 58.7711    2.8222 / 2.8125
+net0109      52.9802 / 51.7951    2.8322 / 2.8185
+
+边沿诊断条件：TT / 27°C / 0.9 V，四路 2 ps 输入边沿、100 ps 周期，每个输出额外 10 fF；完整提取耦合 RC。
+独立模块同条件前后对比，不代表用户实际负载或其他 PVT 下的绝对边沿保证。
+output         rise10-90 before/after(ps)     fall90-10 before/after(ps)
+SD_OUT<0>      9.9330 / 9.9926       10.1235 / 10.2100
+SDB_OUT<0>     7.0005 / 6.9954       7.4315 / 7.4235
+SD_OUT<1>      5.9530 / 5.9452       5.9361 / 5.9127
+SDB_OUT<1>     9.4157 / 9.5171       8.5973 / 8.7149
+SD_OUT<2>      9.8121 / 9.8222       10.2017 / 10.2226
+SDB_OUT<2>     7.1176 / 7.1034       7.4144 / 7.4038
+SD_OUT<3>      6.5022 / 6.4994       7.0974 / 7.0823
+SDB_OUT<3>     9.2137 / 9.2330       9.4925 / 9.5497
+本次边沿变化范围 -0.0234 至 +0.1176 ps；局部 RC 有改善，整体边沿收益以本表为准。
+部分节点电容因电源接入和加宽略增加，并非所有 R/C 同时下降；未更改器件驱动尺寸。
+
+备份：/home/hyjiang/compact_digital_20261125/pre_drv3_pg_rc_20261205/before.tar.gz（18 个基线文件逐项哈希验证）
+本次未删除任何既有 cell/view 或备份；正式库只有一个 calibre，旧 layout_lowrc_work 保留。
+验证资料目录：C:\Users\admin\Documents\ChatGPT\ADC_based补偿\compact_work\sar4b2g_work\pre_drv3_pg_rc_20261205
+保护检查：10 个原理图/symbol/旧工作版文件哈希不变。

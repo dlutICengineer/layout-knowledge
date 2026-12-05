@@ -1,0 +1,26 @@
+2026-12-05 TEST_DRV_POSTSIM SFE-23 repair
+
+Cause: USB_TX_HW/TEST_DRV_POSTSIM/config had a cell-level Stop rule on
+SST_DIFF_GROUPS_V2 while binding the cell to calibre. I80 was emitted as an
+undefined literal 'subcircuit', with no extracted subcircuit body.
+
+Change: native hdbSetObjBindRule(... list('hdbcStopRule nil)); saved configuration.
+Only the Stop rule was removed (configuration revision 6 -> 7).
+The calibre binding remains. Schematic2, ADE state, source schematic/symbol,
+layout_LVS, and calibre hashes remain unchanged.
+
+Fresh home-only netlist: success, 0 netlisting errors and 0 netlisting warnings.
+I80 calls SST_DIFF_GROUPS_V2, with 140 actual/formal terminals.
+Extracted body: 1428 NMOS, 1428 PMOS, 136 poly resistor devices,
+69310 parasitic resistors, 34717 parasitic capacitors; 107019 instances total.
+
+Spectre read-in/elaboration check using model includes and parameters from
+Interactive.231: 0 errors, 11 warnings. Remaining warnings concern duplicate
+model scalefactor, S-parameter discontinuities, and intentionally omitted analysis.
+No transient simulation was run for this repair.
+
+Backup: /home/hyjiang/drv_sfe23_fix_20261205/fix01/config_before.tar.gz
+Audit: fix01/audit.json; fix01/protected_after.txt; readin01/spectre.out
+
+The user's /data/SIM cache was only read. In the existing ADE session refresh
+the configuration if prompted and perform Netlist -> Recreate before rerunning.

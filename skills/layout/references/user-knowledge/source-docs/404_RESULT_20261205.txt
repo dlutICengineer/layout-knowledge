@@ -1,0 +1,26 @@
+PRE_DRV3 横向版图交付 — 2026-12-05
+
+正式视图：USB_TX_HW/PRE_DRV3/layout_LVS
+关联：USB_TX_HW/PRE_DRV3/schematic；physConfig 已记录八类子单元的实际物理视图。
+
+按用户参考图重排为四条从左至右的主通路；两个外侧短分支靠近对应末级，第二路大驱动分支放在中部右侧。复用当前 USB_TX_HW 中 28 个功能实例，保留当前原理图器件及参数。
+实际图形包围框：32.155 × 12.000 µm，385.860 µm²。坐标边界 (0.200,0.000)–(32.355,12.000)。
+相邻行反向排布，使用 7 条真实可编辑 ROD MPP 共享 guard。长条 guard 主体到非相连 M1 的实测最小间距为 0.170 µm。
+M6 横向电源宽 0.600 µm，M7 纵向宽 0.800 µm；密集 M1–M6 电源落点每层 8 cuts，M6–M7 每落点 16 cuts。
+16 个信号端口都放在 M2 的自然接入位置；信号走线不超过 M5。补齐复用 TGX16_lvt 中 10 个单孔落点，补孔几何仅在 PRE_DRV3 顶层，共享子单元未修改。
+
+本次验证：
+- 当前原生导出 GDS/CDL：LVS CORRECT，18/18 标量端口、42/42 网络、1096/1096 展开器件；合并后 64/64。
+- ERC：35 项检查，0 结果。
+- DRC：2724 项检查，几何违规 0。保留 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING 两项工艺全局提示；未修改或屏蔽规则。
+- VIA1–VIA6 共 4398 个独立 cuts；按金属重叠连通区域及局部 cut 邻域检查，均未发现单孔落点。poly→M1 接触不在金属层间双孔限制内。
+- 写回后正式 GDS 与通过验证的 p06 候选逐层布尔差为 0。
+- XL 绑定：28 实例、18 标量端口，绑定前后 7041 条几何/连接记录一致；保存后 7 条 ROD MPP 保留。
+- 原 schematic、symbol、旧 layout_lowrc_work 等 11 个保护文件哈希保持；before.tar.gz 逐项核验通过。
+
+本轮未做 PEX、CalibreView 生成、瞬态、PVT、峰值 IR/EM 验证；不声明寄生数值或边沿性能改善。
+没有删除旧 view、备份或其他模块；正式交付位于上述 layout_LVS。
+
+备份：/home/hyjiang/compact_digital_20261125/pre_drv3_horizontal_20261205/before.tar.gz
+本地证据：compact_work/sar4b2g_work/pre_drv3_horizontal_20261205/pv/server/p06
+正式版图图像：compact_work/sar4b2g_work/pre_drv3_horizontal_20261205/formal_export/PRE_DRV3_horizontal.png

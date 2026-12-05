@@ -1,0 +1,30 @@
+SST_DRV_POSTSIM_V2 — 减180Ω独立版本（2026-12-05）
+
+库/单元：USB_TX_HW/SST_DRV_POSTSIM_V2
+正式视图：schematic、symbol、layout_LVS、calibre；physConfig 用于原理图/版图绑定。
+独立子层级：SST_DRV_POSTSIM_V2_SLICE、SST_DRV_POSTSIM_V2_GRP_M、SST_DRV_POSTSIM_V2_GRP_P。
+原 SST_DIFF_GROUPS_V2 及其 slicer/group 未写回。
+
+电阻修改：每个 slicer 有效 poly R 538.875Ω → 359.088Ω，实际减少179.787Ω。
+保留两支并联，每支 rupolym_m：W=590nm、L=625nm；PEX 中展开为两只单器件，m/prl/segments均为1，避免重复计算并联。
+仅四个已有末端 dummy 电阻同步尺寸，没有增加 dummy 数量。
+工艺回调给出的最小 L 为620nm；为实现该阻值须增加导电宽度，不能同时缩小电阻本体面积。
+MOS、guard ring、左侧输入布线和大布局不变；电阻仍在原右侧区域，局部接入线重新适配。
+外框保持24.21 × 62.50µm，1513.125µm²（包含M9输出引出）；本次不宣称整体面积缩小。
+
+验证：LVS CORRECT；2724项DRC检查，0项几何违规，2项规则提示。
+规则提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING；未改规则或新增豁免。
+Calibre xRC RCC提取完成；原生 calibre 导入0 warning、0 error，107769实例、140端口。
+重新读取验证：slicer A/B各5/5、group各32/32、top278/278绑定；N/P两条真实ROD MPP完整。
+正式版图重新流片导出的几何与本次DRC/LVS/PEX输入完全一致。
+
+寄生对比（typical，25°C）：
+SD1布线R诊断值20.475Ω不变；布线C+CC由41.55385fF变为41.54950fF，基本不变，不含MOS本征电容。
+P+输出布线C+CC：15.95360fF → 17.99961fF（增加2.04601fF）。
+P-输出布线C+CC：15.94754fF → 18.03669fF（增加2.08915fF）。
+输出通路布线等效寄生R约降低6.8%–7.9%（32路/22路开启、同一MOS Ron=300Ω/slicer假设）；此值不等于MOS通道电阻，也不是后仿真波形验证。
+因此这是降低电阻、接受每侧约2fF额外输出布线电容的版本，不宣称R与C同时降低。
+
+详细数据：parasitic_comparison.json、geometry_audit.json、result.json；原生验证日志保留在本任务目录。
+未运行瞬态/PVT；未承诺12ps/15ps边沿。用户TB和全局Calibre配置未改。
+原生 calibre 重新生成 Spectre 网表：107769个元件，0 error、0 warning；仅生成网表，未运行瞬态。

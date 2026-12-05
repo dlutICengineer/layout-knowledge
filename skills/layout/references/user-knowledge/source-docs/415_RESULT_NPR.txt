@@ -1,0 +1,39 @@
+SST 第二版 N-P-R 长条候选交付记录，2026-12-05
+
+打开位置：USB_TX_HW / SST_DIFF_GROUPS_V2 / layout_lowrc_work。
+当前范围仅 DRV。PRE_DRV 和整体拼接没有继续。正式原版没有覆盖。
+
+布局：沿用 SST_DRV_POST_SIM/layout_LVS 的 32 行、0.9 um 行距及编号顺序；上下两半镜像。横向改为 N、P、电阻。N/P 数据管靠近相邻管区边界，缩短共同栅的局部金属连线。电阻仍为两列交错排列。P+、P- 保持右侧 M9 引出。
+
+Dummy：保留当前原理图已有 272 个 dummy MOS 实例和 4 个 dummy 电阻实例；未增加整圈或大块 dummy。dummy MOS 主要贴阵列左右边缘及两端；电阻 dummy 仅在两端。MOS 同区的控制/数据管及边缘拼接实际为两条共享 dummy poly，已从原生导出的几何核对。
+
+Guard：N 管区一圈 DVSS，P 管区一圈 VDDQ，均为真实可整体编辑的 ROD MPP。共 2 个，ROD 完整性检查通过。没有再加外围总地环。
+
+参数：有效器件、dummy 参数、原理图连接均未修改。当前原理图 N 单指 300 nm、P 单指 325 nm，数据管 4 指、控制管 16 指；有效电阻使用当前原图的 400 nm × 635 nm、并联 2 路（CDF 538.875 ohm），没有套用旧 450 ohm 版本。
+
+验证（本次 native NPR06）：
+- Calibre LVS CORRECT。
+- ERC 35 项，结果 0。
+- DRC 2724 项，几何违规 0；保留 2 项原工艺提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。
+- 器件/主要金属层上下镜像几何一致，数值布尔差仅浮点误差。
+- 金属 via master 的独立 cut 均至少 2；M5/M6、M6/M7 电源落点采用 4 cut。
+- 重新打开后，顶层 278/278 实例、140 端口已对应；两组分别 32/32，两个 slice 排布视图各 5/5。
+- 绑定后重新导出全部几何与验证快照签名相同；保护备份中的 13 个原始 OA 文件哈希全部保持。
+
+PEX：完成 nominal 25 C 耦合 RC 网表提取，2992 个物理器件、63838 个寄生 R、32722 个寄生 C。pdb/fmt 均 0 error；分别有 44/16 条运行环境、规则兼容、校准/地参考等告警，原工艺 deck 未修改。提取采用名义金属厚度，未作芯片级 fill/密度回标。
+本次只生成并核查 RC 网表，没有覆盖正式 calibre 视图，也没有做包含 PRE_DRV 的边沿瞬态验证；不能宣称 12 ps 或 SS 15 ps 已满足。
+
+每条数据输入的显式互连 C（不含 MOS 本征栅电容）：
+相位      SD_OUT(fF)    SDB_OUT(fF)    对应差异(%)
+0         7.30586       7.31689         0.151
+1         41.09740       41.13416         0.089
+2         10.53668       10.50009         0.347
+3         11.30126       11.16326         1.221
+
+对应正/负路径在同一端点定义下的互连电阻一致。相位本来承载 2/22/4/4 组 slicer，不能把四相位的总负载强行视为相同；本次没有加无效等长绕线。
+详细电阻网络诊断见 pex01/parasitic_audit.json；其中逐栅电阻含栅接入 poly，均流端点电阻是线性网络诊断量，不是 MOS Ron，也不能代替瞬态边沿。
+
+本机证据：pv/server/npr06/{drc,lvs}、geometry_audit.json、audit01/audit.txt、final_audit.json。
+服务器工作根：/home/hyjiang/tx_v2_lowrc_20261205
+RC 网表：/home/hyjiang/tx_v2_lowrc_20261205/pex01/pex/SST_DIFF_GROUPS_V2.pex.netlist
+没有删除文件或其他电路。

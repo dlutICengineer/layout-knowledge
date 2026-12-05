@@ -635,11 +635,31 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 
 ### P77 — 01a24516-689e-7951-91a5-9d50b938c7ab
 
-[完整对话](archive/pad-ota-digital.md#p77--01a24516-689e-7951-91a5-9d50b938c7ab) · 状态：inProgress，正式写回进行中
+[完整对话](archive/pad-ota-digital.md#p77--01a24516-689e-7951-91a5-9d50b938c7ab) · 状态：completed
 
-- 用户要求CP_CLK_LINE_POSTSIM相邻纵向间距各减2.5 µm、级间M3宽0.25 µm，其余不变并重提calibre；来源按14级13间隔处理。
-- 冻结时LVS/ERC/几何DRC已通过两提示，新提取和CalibreView零导入告警/错误、器件/R/C核验通过，正在写回layout/calibre；没有最终保存回执或时序后仿结果。
-- 6消息（1用户5助手），3文件引用，1用户图；P76已完成边界保持。
+- 正式CP时钟layout/calibre更新：13间隔各减2.5 µm，总高减32.5 µm，M3宽0.25 µm；LVS/ERC/几何DRC通过两提示，提取/全部R/C核验，级间C−6.46%、信号CC+0.53%，未性能后仿。
+- 7条可见消息（1用户/6助手）。
+
+### P78 — 01a2452d-ab3d-7920-9cc3-7396ad7efdfa
+
+[完整对话](archive/pad-ota-digital.md#p78--01a2452d-ab3d-7920-9cc3-7396ad7efdfa) · 状态：completed
+
+- 新授权PRE_DRV3横向重画，正式layout_LVS为32.155×12=385.86 µm²、28实例18端、7共享MPP；LVS/ERC/几何DRC通过两提示，TG10单孔在父级补双，未PEX。详见报告404；P79随后优化并补calibre。
+- 10条可见消息（1用户/9助手）。
+
+### P79 — 01a2454d-27cc-7420-b9b1-aeb3a74afb5c
+
+[完整对话](archive/pad-ota-digital.md#p79--01a2454d-27cc-7420-b9b1-aeb3a74afb5c) · 状态：completed
+
+- 去低层窄电源绕行，最新用户寄生/驱动/上升沿优先、不强求四路等延时。正式layout_LVS/calibre已验，1096MOS/21042R/6469C；独立TT27°C0.9V10fF上升5.9452–9.9926 ps，边沿变化−0.0234至+0.1176 ps，不能称明显提速或实际DRV负载通过。报告408。
+- 21条可见消息（2用户/19助手）。
+
+### P80 — 01a245a2-cd43-7c32-bfaa-cd0146a01952
+
+[完整对话](archive/pad-ota-digital.md#p80--01a245a2-cd43-7c32-bfaa-cd0146a01952) · 状态：completed
+
+- Amp_buffer2_hyj只补M103/M104校准管及接线，34原实例坐标/方向/参数/PCell/引脚不变。8端LVS/ERC/几何DRC通过两提示，正式layout/calibre63物理5440R1194C核验，无AC/瞬态。报告412。
+- 13条可见消息（1用户/12助手）。
 
 ## 版图SST_DRV PRE_DRV FFE,部分数字模块
 
@@ -1379,9 +1399,71 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 
 ### S82 — 01a244b0-b31e-7753-9fe3-f2b99c4562ed
 
-[完整对话](archive/sst-predrv-ffe.md#s82--01a244b0-b31e-7753-9fe3-f2b99c4562ed) · 状态：inProgress，最新只做第二版DRV，DRC修整中
+[完整对话](archive/sst-predrv-ffe.md#s82--01a244b0-b31e-7753-9fe3-f2b99c4562ed) · 状态：completed
 
-- 初始第二版DRV/PRE/V2独立候选及12 ps/SS15 ps目标；PRE澄清采用最初PRE_DRV/layout。随后用户明确停止PRE及整体拼接，只保长条布局把N/P靠近，同时对称、两条共享dummy、N/P各自一圈guard、dummy勿占大面积。
-- 旧视图TGX8_lvt/layout_TX_CORE仍200/280 nm，当前原图210/270 nm；找到匹配layout直接复用。较早PRE/DRV候选通过不覆盖用户纠正后的N—P—R版；新版LVS通过、DRC仍修dummy/guard/转角，无新PEX/边沿或正式覆盖完成证据。
-- 38消息（7用户31助手），32文件/3图引用，5轮内补页；5张用户图及3张过程图。历史SSH当次授权仅归档引用文字，不读取该其他聊天/凭据，也不扩为本同步授权。
+- 长条N—P—R候选layout_lowrc_work已完成，N/P各一可编辑MPP、同区实际两条共享dummy；LVS/ERC/几何DRC通过，2992物理63838R32722C提取，未正式calibre/边沿。后续S83正式交付、S88恢复拼接，旧停止范围按时点保留。报告415。
+- 42条可见消息（7用户/35助手）。
+
+### S83 — 01a24538-6ddc-7c13-9fff-ffad8a79030c
+
+[完整对话](archive/sst-predrv-ffe.md#s83--01a24538-6ddc-7c13-9fff-ffad8a79030c) · 状态：completed
+
+- 电阻内移/供电加密及输出过孔扩大，按用户新授权正式layout_LVS/calibre。面积−6.02%，VDDQ/DVSS R−40%左右、输出8.872→5.995Ω，输入C最大+1.111%；140端2992物理69310R34717C，物理通过，未边沿。报告417。
+- 13条可见消息（2用户/11助手）。
+
+### S84 — 01a24558-da8c-7a92-a8f4-6ca07cab32f5
+
+[完整对话](archive/sst-predrv-ffe.md#s84--01a24558-da8c-7a92-a8f4-6ca07cab32f5) · 状态：completed
+
+- 取消TEST_DRV_POSTSIM/config中SST_DIFF_GROUPS_V2的Stop，保calibre绑定；用户关闭锁后保存。独立140端网表与完整R/C通过，Spectre读入0error/11warning；未瞬态，用户实际ADE仍须Recreate，未声称已执行。报告420。
+- 8条可见消息（2用户/6助手）。
+
+### S85 — 01a2456f-1357-72f3-84ac-2b2fe32463a6
+
+[完整对话](archive/sst-predrv-ffe.md#s85--01a2456f-1357-72f3-84ac-2b2fe32463a6) · 状态：completed
+
+- 先指定减阻独立层级，随后用户停止修改转SD1 main旧新比较。输入栅端R/C旧POST约28.5Ω/58.21fF，新V2约20.48Ω/41.55fF，信号管尺寸和内部INV不同；不含MOS本征C，不可抵扣输出poly180Ω。
+- 5条可见消息（2用户/3助手）。
+
+### S86 — 01a24584-d511-7140-8d2e-20229f7f53c7
+
+[完整对话](archive/sst-predrv-ffe.md#s86--01a24584-d511-7140-8d2e-20229f7f53c7) · 状态：completed
+
+- 只诊断输出阻抗补偿，180Ω约补一半至六成；22/25/32支路下输出多出的阻抗仍约4.7–5.9Ω。固定MOS Ron/名义PEX对同尺寸无布线原图估算，不含改尺寸Ron差异，无电路修改。
+- 3条可见消息（1用户/2助手）。
+
+### S87 — 01a2458d-7623-7a82-9008-394e6481af37
+
+[完整对话](archive/sst-predrv-ffe.md#s87--01a2458d-7623-7a82-9008-394e6481af37) · 状态：completed
+
+- 用户新授权独立减阻版SST_DRV_POSTSIM_V2及slicer/group新层级，布局保留。有效R538.875→359.088Ω，实际−179.787Ω，外框未缩；输出C+CC每侧增约2fF，输出布线R降约6.8–7.9%，140端107769总实例已验，无瞬态。报告419。
+- 8条可见消息（1用户/7助手）。
+
+### S88 — 01a245b3-8179-72a1-af51-0a8201fd2494
+
+[完整对话](archive/sst-predrv-ffe.md#s88--01a245b3-8179-72a1-af51-0a8201fd2494) · 状态：completed
+
+- V2拼接已有正式版/全RCC及TT/SS诊断，13/16ps未达；较新供电低R优先、密铺guard上、收回外伸条。随后用户改要求V2 dummy300/325nm及另减30Ω，再暂停询问finger；这些器件改动尚未写回。密电源候选尚未正式写回。
+- 72条可见消息（9用户/63助手）。
+
+### S89 — 01a246a0-adc6-7e10-a77c-ad9314d8bcff
+
+[完整对话](archive/sst-predrv-ffe.md#s89--01a246a0-adc6-7e10-a77c-ad9314d8bcff) · 状态：completed
+
+- 独立SST_DRV_POSTSIM_V3，功能W保持、VIN单指/控制4指、dummy获准1.2/1.3µm单指；纠正最初源助手角色颠倒和额外并联设想。LVS/几何DRC/RCC/绑定通过，140端69868总元件；main C41.55→35.69fF但R20.48→65.02Ω、面积1513→3237µm²，未瞬态，V2未覆盖。报告427。
+- 18条可见消息（4用户/14助手）。
+
+### S90 — 01a246c9-9611-7c72-899b-2f756ba55d20
+
+[完整对话](archive/sst-predrv-ffe.md#s90--01a246c9-9611-7c72-899b-2f756ba55d20) · 状态：completed
+
+- V2正式layout_LVS/calibre供电地优化已交付及绑定，TT/SS低电平51.0/46.2→6.93/6.05mV，地等效R5.47→1.04Ω。LVS/ERC/几何DRC0两提示、327711总实例197口已核；完整两角仍未全达13/16ps，未移动模块/信号线，新增耦合与模型warning保留，V3/原图/尺寸未改。报告431。
+- 17条可见消息（1用户/16助手）。
+
+### S91 — 01a24716-36f5-7a02-a29e-9db26934b31c
+
+[完整对话](archive/sst-predrv-ffe.md#s91--01a24716-36f5-7a02-a29e-9db26934b31c) · 状态：completed
+
+- 用户要求原排布供电版与PRE接口对齐版各自保留，PRE也两版不覆盖；layout_PWR2/layout-LVS2及父级calibre_PWR2/calibre_LVS2/配套绑定均完成，原版/V3保护。受检两角上升均更快但完整目标仅TT4/12、SS5/12通过；部分信号R/内部C增、低电平变差且TT启动Vgd超限，未全性能/可靠性签核。报告434。
+- 38条可见消息（2用户/36助手）。
 

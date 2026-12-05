@@ -1,0 +1,85 @@
+2026-12-06 TX V2 两种独立布局对照
+
+结论：两版已独立保留。接口对齐版在本次 TT/SS 的 12 条受检网络上升沿均快于电源版，但 TT 只有 4/12、SS 只有 5/12 满足上升沿目标及完整边沿计数；仍不是全部 13/16 ps 达标版。
+代价：接口对齐版 SDB_OUT<1> 的稳定低电平及本地 NMOS 源端电位均增大，说明局部回流还需要改善。不能仅用 PRE 全块的平均供电等效电阻下降，替代最重负载支路的实际地抬升检查。
+新增实测提示：接口对齐版 TT 在约 0.201 ns 启动时出现 CMI-2754，I83.XI7_XI340_MM5 及分指的 Vgd 超过模型 990 mV 上限，日志已显示到 995.807 mV，后续同类警告被抑制。该值不是全程峰值；尚未完成此处过冲/可靠性排查。未关闭或修改模型检查。
+TT/SS 瞬态均完成 10 ns、0 errors；电源版两角各 31 warnings，对齐版 TT 36/SS 31 warnings。完整日志及警告类别见 simulation_warnings.json。
+
+交付位置：USB_TX_HW 库。原理图、器件尺寸、原 layout_LVS/calibre 与 V3 均未覆盖。
+A 电源优化：PRE_DRV3/layout_PWR2；TX_FFE_PRE_DRV_SST_V2/layout_PWR2、calibre_PWR2；两 cell 的 physConfig_PWR2。
+B 接口对齐：PRE_DRV3/layout-LVS2；TX_FFE_PRE_DRV_SST_V2/layout-LVS2、calibre_LVS2；两 cell 的 physConfig_LVS2。
+PRE 两版都调用原有 28 个完整原子模块，父级保持 4 个模块/197 个标量端口。两版分别绑定当前 schematic。
+A 保留 PRE 排布，在父级增加 guard 上的电源/地连接及并联过孔。B 把 PRE 输出支路分到 DRV 对应上下入口，重布 PRE 内部与父级数据连接。
+PRE 外接矩形由约 32.165×12 µm 改为 32.165×36.2 µm；B 使用原父级空闲区分布支路，不以面积缩小为本轮目标。
+
+验证：两版新提取均通过 LVS/ERC，几何 DRC 0；保留 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING 两项全局工艺提示。不是完整芯片 density/EM/fill 签核。
+B 的 PRE 子级也单独通过 LVS/几何 DRC。新改高速金属过孔均至少两颗独立 cut；已检查 PRE guard 到非相连 M1 最小 0.165 µm。
+CalibreView 导入 0 warning/0 error；公开视图重新导出后逐层几何相同，native Spectre 网表逐项 MOS W/L 与全部 PEX R/C 值一致。
+测量条件：沿用 Interactive.180 的实际 TB/码型，10 ns；2–10 ns 观察；TT 40°C/0.9 V、SS −20°C/0.855 V；maxstep 0.25 ps；611 个端口/漏端/实际栅端观察点。
+阈值为标称供电的 10%–90%，表中为该网络所有实际接收栅端的最慢完整边沿；完整摆幅计数与 50% 交叉计数不同的节点另列，不能因完整边沿数值低就判定通过。
+器件角与温度有切换，但金属 RC 均为同一 nominal 提取；未包含金属 RC 工艺角、蒙卡或全部码型覆盖。
+
+实际接收栅端边沿 ps（电源版 rise/fall → 接口对齐版 rise/fall；末列为对齐版不完整节点数）：
+TT SD<0>         30.221/ 32.503 →  25.205/ 28.299  incomplete=0 rise_pass=False
+TT SD<1>         26.950/ 27.304 →  24.900/ 24.925  incomplete=0 rise_pass=False
+TT SD<2>         16.818/ 19.230 →  15.345/ 17.471  incomplete=0 rise_pass=False
+TT SD<3>         21.159/ 22.207 →  20.687/ 21.529  incomplete=0 rise_pass=False
+TT SD_OUT<0>     13.977/ 14.776 →  12.794/ 12.892  incomplete=0 rise_pass=True
+TT SD_OUT<1>     19.275/ 21.093 →  17.604/ 19.621  incomplete=0 rise_pass=False
+TT SD_OUT<2>     14.317/ 14.910 →  14.118/ 14.583  incomplete=0 rise_pass=False
+TT SD_OUT<3>     15.197/ 16.828 →  11.028/ 12.238  incomplete=0 rise_pass=True
+TT SDB_OUT<0>     9.704/ 10.418 →   9.201/ 10.097  incomplete=0 rise_pass=True
+TT SDB_OUT<1>    21.802/ 23.331 →  21.252/ 23.216  incomplete=0 rise_pass=False
+TT SDB_OUT<2>    12.613/ 13.848 →  10.503/ 11.687  incomplete=0 rise_pass=True
+TT SDB_OUT<3>    17.302/ 18.024 →  16.365/ 17.260  incomplete=0 rise_pass=False
+SS SD<0>         35.990/ 36.797 →  28.171/ 32.195  incomplete=0 rise_pass=False
+SS SD<1>         32.769/ 31.412 →  29.849/ 26.359  incomplete=16 rise_pass=False
+SS SD<2>         18.593/ 20.438 →  16.385/ 17.421  incomplete=0 rise_pass=False
+SS SD<3>         31.664/ 27.095 →  29.334/ 25.670  incomplete=16 rise_pass=False
+SS SD_OUT<0>     14.711/ 15.556 →  13.593/ 14.612  incomplete=0 rise_pass=True
+SS SD_OUT<1>     19.841/ 22.173 →  18.232/ 20.239  incomplete=0 rise_pass=False
+SS SD_OUT<2>     15.493/ 15.749 →  15.331/ 15.493  incomplete=0 rise_pass=True
+SS SD_OUT<3>     15.792/ 16.891 →  11.661/ 12.709  incomplete=0 rise_pass=True
+SS SDB_OUT<0>    11.750/ 13.399 →   9.955/ 10.452  incomplete=0 rise_pass=True
+SS SDB_OUT<1>    24.904/ 24.001 →  23.330/ 23.883  incomplete=0 rise_pass=False
+SS SDB_OUT<2>    13.473/ 14.736 →  11.011/ 12.221  incomplete=0 rise_pass=True
+SS SDB_OUT<3>    19.050/ 21.196 →  17.358/ 18.744  incomplete=0 rise_pass=False
+
+主路布线 RC（不含 MOS 本征 C/沟道 Ron；R 为相同端点等电流的网络损耗等效值，不能当实际动态驱动 Ron）：
+SD<0>        R 210.300 → 193.832 Ω；C 4.342 → 3.206 fF（含 CC）
+SD<1>        R 192.910 → 237.861 Ω；C 5.493 → 4.617 fF（含 CC）
+SD<2>        R 195.002 → 235.501 Ω；C 5.280 → 4.880 fF（含 CC）
+SD<3>        R 151.105 → 186.448 Ω；C 2.949 → 3.251 fF（含 CC）
+SD_OUT<0>    R 204.179 → 122.012 Ω；C 13.682 → 10.345 fF（含 CC）
+SD_OUT<1>    R 57.032 → 45.155 Ω；C 51.578 → 50.371 fF（含 CC）
+SD_OUT<2>    R 90.389 → 77.231 Ω；C 15.254 → 13.109 fF（含 CC）
+SD_OUT<3>    R 190.327 → 86.819 Ω；C 16.589 → 13.782 fF（含 CC）
+SDB_OUT<0>   R 144.604 → 165.341 Ω；C 12.755 → 11.063 fF（含 CC）
+SDB_OUT<1>   R 56.483 → 42.929 Ω；C 51.116 → 49.807 fF（含 CC）
+SDB_OUT<2>   R 144.393 → 91.920 Ω；C 15.582 → 13.200 fF（含 CC）
+SDB_OUT<3>   R 142.378 → 124.968 Ω；C 18.055 → 14.770 fF（含 CC）
+
+PRE 内部增加较多的布线 C：
+XI577/net092：3.352 → 7.905 fF
+XI577/net033：3.203 → 7.613 fF
+XI577/net032：3.595 → 7.306 fF
+XI577/net088：12.355 → 14.408 fF
+这反映了分布式输出支路缩短父级互连、同时加长 PRE 内部分支的取舍；不能只凭父级线长评价整个链路。
+
+供电等效电阻 Ω（同一算法按源端 MOS W 分配 1 A；是网络诊断，不是实际工作电流或 IR；B 的供电入口随 PRE 布局移动至对应 guard，端口坐标不同）：
+DVDD XI7/: 3.870 → 2.763
+DVDD XI577/: 1.320 → 1.118
+DVDD XU_EN/: 19.233 → 29.452
+CVSS XI7/: 2.805 → 1.993
+CVSS XI577/: 1.036 → 0.978
+CVSS XI659/: 2.367 → 1.914
+CVSS XU_EN/: 3.598 → 3.083
+VDDQ XI659/: 0.448 → 0.448
+
+SDB_OUT<1> 稳定低电平：同一 2.02–7.5 ns 窗口，排除跳变前后 10 ps、使用同一稳定判据。
+TT 输出中位数 6.914 → 11.422 mV；本地 NMOS 源端 5.802 → 9.974 mV
+SS 输出中位数 6.048 → 10.312 mV；本地 NMOS 源端 5.273 → 9.100 mV
+
+公开后仿请明确选择 calibre_PWR2 或 calibre_LVS2，旧 calibre 保留原版本。没有改用户 ADE 的绑定或网表缓存。
+原本 baseline PG36 的低电平已约 TT 6.933/SS 6.054 mV，本轮电源加密改善很小；此前截图约 50 mV 的恢复主要发生在更早的供电修正，不能算作本轮全部收益。
+完整数据：edge_comparison.csv、critical_rc.csv、pre_internal_capacitance.csv、rc_comparison.json；布局图 layout_comparison.png；边沿图 edge_comparison.png。

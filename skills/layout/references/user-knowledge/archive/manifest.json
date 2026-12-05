@@ -6,56 +6,56 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 77,
-      "messages": 1173,
+      "turns": 80,
+      "messages": 1218,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796456337,
+      "captureUpdatedAt": 1796467474,
       "status": {
-        "type": "active",
-        "activeFlags": []
+        "type": "idle"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-05T07:40:17.480623+00:00",
-      "activeTailTurnId": "01a24516-689e-7951-91a5-9d50b938c7ab",
-      "activeTailStatus": "inProgress",
+      "lastSyncedAt": "2026-12-05T11:39:48.172171+00:00",
+      "activeTailTurnId": "01a245a2-cd43-7c32-bfaa-cd0146a01952",
+      "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a243bd-4ffb-7cb3-b5dc-1cc2e10c6917": "completed",
-        "01a24516-689e-7951-91a5-9d50b938c7ab": "inProgress"
+        "01a24516-689e-7951-91a5-9d50b938c7ab": "completed",
+        "01a2452d-ab3d-7920-9cc3-7396ad7efdfa": "completed",
+        "01a2454d-27cc-7420-b9b1-aeb3a74afb5c": "completed",
+        "01a245a2-cd43-7c32-bfaa-cd0146a01952": "completed"
       }
     },
     {
       "key": "sst-predrv-ffe",
       "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 82,
-      "messages": 1225,
+      "turns": 91,
+      "messages": 1411,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796456321,
+      "captureUpdatedAt": 1796495638,
       "status": {
-        "type": "active",
-        "activeFlags": []
+        "type": "idle"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-05T07:40:17.480623+00:00",
-      "activeTailTurnId": "01a244b0-b31e-7753-9fe3-f2b99c4562ed",
-      "activeTailStatus": "inProgress",
+      "lastSyncedAt": "2026-12-05T19:47:14.244196+00:00",
+      "activeTailTurnId": "01a24716-36f5-7a02-a29e-9db26934b31c",
+      "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a243bd-191e-7980-be62-eea7bd8b6280": "completed",
-        "01a244b0-b31e-7753-9fe3-f2b99c4562ed": "inProgress"
+        "01a246c9-9611-7c72-899b-2f756ba55d20": "completed",
+        "01a24716-36f5-7a02-a29e-9db26934b31c": "completed"
       }
     }
   ],
-  "itemPagesFetched": 754,
+  "itemPagesFetched": 790,
   "remainingItemCursors": 0,
-  "scope": "P77 current CP clock compaction: user adjacent gaps minus2.5um/M3 signal0.25um only; source LVS/ERC/geometryDRC passed2notices, PEX/CalibreView parameters/RCchecked, formalwrite ongoing at frozen capture. S82 new V2 begins PRE/DRV/assembly and12ps SS15ps goals, then explicit latest user stops PRE and assembly and limits to secondSSTDRV preserving longstrip/mainlayout/symmetry; N/Padjacent, shared2dummy, separateN/Pguard, limiteddummyarea. CurrentrevisedNPRcandidateLVS passDRCpending, no formaloverwrite/PEX/performance proven; earliercandidatepasses nottransferable.",
-  "lastSyncAt": "2026-12-05T07:40:17.480623+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261205T073629Z",
+  "scope": "Frozen 2026-12-06 ~03:43 Asia/Shanghai: full S90 boundary and new S91, both completed and source idle. PAD unchanged content, P80 completed; runtime notLoaded only, no history reread/checkpoint advancement. Preserve source engineering/version/measurement scopes; local knowledge sync only.",
+  "lastSyncAt": "2026-12-05T19:47:14.244196+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261205T194309Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 1
 }

@@ -1,0 +1,34 @@
+USB_TX_HW/Amp_buffer2_hyj — 2026-12-05
+
+正式交付：layout、calibre。
+
+原有 34 个版图实例的坐标、朝向、尺寸、原生 PCell、实例属性和引脚几何逐项核对均未改变。
+新增 M103、M104：pch_mac，W=0.6 um，L=0.3 um，nf=1，m=1。
+M103：D=net22、G=CALN、S=net010、B=VDD。
+M104：D=net18、G=CALP、S=net010、B=VDD。
+新增管置于原有 PMOS 阱内左侧空位，未移动输入对管或其余原实例。
+新增信号接入使用 M1–M5，金属层间新增落点均至少两个 cut。
+原有 6 个整体 ROD guard ring 保留；另补外围两个隔离衬底区域的接地 tap。
+
+原版 M8/M9 过孔阵列已有工艺违规，改为局部 M6 横向电源、M7 纵向连接；VOUT_PAD 在 M5 引出。
+原理图、symbol、layout_bk 均未修改。正式库内未增加中间版图或提取视图。
+
+验证：
+- 2724 项 foundry DRC 检查，几何错误 0。
+- 保留两项说明性提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。
+- LVS CORRECT，8 个端口全部匹配。
+- ERC 错误 0。
+- 新版 calibre 保持原正式视图的 schematic 类型，名字仍为 calibre。
+- 提取 63 个物理器件（40 PMOS、20 NMOS、3 个电阻单元），5440 R、1194 C。
+- 实际 Spectre 网表与 Calibre 提取的器件、连接、参数和全部 R/C 逐项比较 PASS。
+- 正式 layout 重新导出 GDS，与通过 DRC/LVS 的候选逐层几何异或面积为 0。
+- 未运行 AC 或瞬态性能后仿真；不据此宣称性能指标提升。
+
+备份（已逐文件 SHA256 核验）：
+/home/hyjiang/compact_digital_20261125/amp_buffer2_cal_20261205/before.tar.gz
+
+本地证据：
+compact_work/sar4b2g_work/amp_buffer2_cal_20261205/verification.json
+compact_work/sar4b2g_work/amp_buffer2_cal_20261205/formal_scope_audit.json
+compact_work/sar4b2g_work/amp_buffer2_cal_20261205/pv/server/r07/
+compact_work/sar4b2g_work/amp_buffer2_cal_20261205/calibre_r09/netlist_validation.json
