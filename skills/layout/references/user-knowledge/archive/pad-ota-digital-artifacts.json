@@ -28609,5 +28609,55 @@
         }
       }
     ]
+  },
+  {
+    "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
+    "turnId": "01a24516-689e-7951-91a5-9d50b938c7ab",
+    "turnLabel": "P77",
+    "type": "fileChange",
+    "id": "exec-0732ef7b-6049-44f9-8e57-e9f1281ba43d",
+    "status": "completed",
+    "changes": [
+      {
+        "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_clk_line_work\\compact05.py",
+        "kind": {
+          "type": "add"
+        }
+      }
+    ]
+  },
+  {
+    "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
+    "turnId": "01a24516-689e-7951-91a5-9d50b938c7ab",
+    "turnLabel": "P77",
+    "type": "fileChange",
+    "id": "exec-b4efb647-5990-4c8c-8a6c-e02b54228dc5",
+    "status": "completed",
+    "changes": [
+      {
+        "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_clk_line_work\\compact05.py",
+        "kind": {
+          "type": "update",
+          "move_path": null
+        }
+      }
+    ]
+  },
+  {
+    "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
+    "turnId": "01a24516-689e-7951-91a5-9d50b938c7ab",
+    "turnLabel": "P77",
+    "type": "fileChange",
+    "id": "exec-a457fbd8-736c-495e-ab4c-cb5a6c66d2ba",
+    "status": "completed",
+    "changes": [
+      {
+        "path": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\cp_clk_line_work\\compact05.py",
+        "kind": {
+          "type": "update",
+          "move_path": null
+        }
+      }
+    ]
   }
 ]

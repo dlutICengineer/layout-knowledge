@@ -397,3 +397,7 @@
 217. 工艺DRC通过不意味着用户更严的guard目标实现。S80核心0.170–0.175 µm符合本轮0.15–0.20目标，新末级0.295–0.320 µm仍未达，必须保留限制；不能将未达范围误记成用户认可的新间距例外。[报告391](source-docs/391_RESULT_20261204.txt)
 
 218. INV8前级TG汇流已慢时，直接放大INV8会增加前级负载，不能保证接收端12 ps。S80定位net0117/net0125各4TG汇流、约5.623/5.171 fF，旧候选输入34–44 ps；当前只有诊断，无FFE内部优化结果。源端、接收端、模型电容/显式互连、TG Ron/线性网络R均须分开。[S80](archive/sst-predrv-ffe.md#s80--01a23fae-dedd-7570-ab5d-004077fdab62)、[图390](attachments/390_mux_wiring.png)
+
+219. 同一TG的不同layout view可保留不同历史尺寸，复用要核当前参数而非只看cell名称。S82的TGX8_lvt/layout_TX_CORE仍N/P200/280 nm，当前原图210/270 nm造成6项不匹配；找到匹配layout直接调用，避免无谓修改公共单元。该发现不证明所有layout_TX_CORE均错，也不授权同步修改其他父级。[S82](archive/sst-predrv-ffe.md#s82--01a244b0-b31e-7753-9fe3-f2b99c4562ed)
+
+220. N/P靠近与既有dummy合法性须一起核对。S82旧原图保留的大尺寸dummy直接插入新数据管附近，造成poly/注入违规；来源保尺寸调整位置。两条共享dummy要按实际图形核查，不能只减少计数、缩尺寸或加大片dummy填空来达表面要求。最新长条N—P—R版又在修dummy栅端/guard/转角，早期候选通过不得沿用。[S82](archive/sst-predrv-ffe.md#s82--01a244b0-b31e-7753-9fe3-f2b99c4562ed)

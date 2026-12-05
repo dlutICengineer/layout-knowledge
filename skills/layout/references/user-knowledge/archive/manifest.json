@@ -6,56 +6,56 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 75,
-      "messages": 1166,
+      "turns": 77,
+      "messages": 1173,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796371901,
+      "captureUpdatedAt": 1796456337,
       "status": {
-        "type": "idle"
+        "type": "active",
+        "activeFlags": []
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-04T11:29:57.039503+00:00",
-      "activeTailTurnId": "01a24013-6b28-78f0-bd60-cbb7595b7b5a",
-      "activeTailStatus": "completed",
+      "lastSyncedAt": "2026-12-05T07:40:17.480623+00:00",
+      "activeTailTurnId": "01a24516-689e-7951-91a5-9d50b938c7ab",
+      "activeTailStatus": "inProgress",
       "capturedTurnStatuses": {
-        "01a23e92-0448-7c03-b158-800080767ad2": "completed",
-        "01a23f89-d2aa-7813-8709-18ce8a60656c": "completed",
-        "01a23fac-7c22-79c0-aba8-4e009e457372": "completed",
-        "01a23fe5-b872-7303-83cf-b3eb7c26abb8": "completed",
-        "01a24013-6b28-78f0-bd60-cbb7595b7b5a": "completed"
+        "01a243bd-4ffb-7cb3-b5dc-1cc2e10c6917": "completed",
+        "01a24516-689e-7951-91a5-9d50b938c7ab": "inProgress"
       }
     },
     {
       "key": "sst-predrv-ffe",
       "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 80,
-      "messages": 1186,
+      "turns": 82,
+      "messages": 1225,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796386708,
+      "captureUpdatedAt": 1796456321,
       "status": {
-        "type": "idle"
+        "type": "active",
+        "activeFlags": []
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-04T15:31:29.079657+00:00",
-      "activeTailTurnId": "01a23fae-dedd-7570-ab5d-004077fdab62",
-      "activeTailStatus": "completed",
+      "lastSyncedAt": "2026-12-05T07:40:17.480623+00:00",
+      "activeTailTurnId": "01a244b0-b31e-7753-9fe3-f2b99c4562ed",
+      "activeTailStatus": "inProgress",
       "capturedTurnStatuses": {
-        "01a23fae-dedd-7570-ab5d-004077fdab62": "completed"
+        "01a243bd-191e-7980-be62-eea7bd8b6280": "completed",
+        "01a244b0-b31e-7753-9fe3-f2b99c4562ed": "inProgress"
       }
     }
   ],
-  "itemPagesFetched": 735,
+  "itemPagesFetched": 754,
   "remainingItemCursors": 0,
-  "scope": "S80 completed private layout_slew_close candidate physical verification, coupled PEX and TT0-4ns/2-4nsmeasurement. Formalviews/schematic untouched,12ps target andallguard0.15-0.20um unmet. 6340physical+211844R+112823C verified/200ports,54656squarecuts/15925landings;formatter21warnings/Spectre42warnings22notices. SDcap-61to77percent andall8PRE-DRV RC decrease,PREinternalC increases1-2fF,SD_OUT1/3edge improvements17/18 and13.3/14.7ps butSDB0/2slightlyworse;notallpathsperformanceimproved. FFE TGx4summationnet0117/net0125 intoINV8 bottleneck onlydiagnosed,notrelaid. No newhumanrules;repeatedskillacknowledgementnotreteaching. PADsameupdatedAt/completedtail skipped; runtime notLoaded observed,checkpointsunchanged.",
-  "lastSyncAt": "2026-12-04T15:31:29.079657+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261204T152741Z",
+  "scope": "P77 current CP clock compaction: user adjacent gaps minus2.5um/M3 signal0.25um only; source LVS/ERC/geometryDRC passed2notices, PEX/CalibreView parameters/RCchecked, formalwrite ongoing at frozen capture. S82 new V2 begins PRE/DRV/assembly and12ps SS15ps goals, then explicit latest user stops PRE and assembly and limits to secondSSTDRV preserving longstrip/mainlayout/symmetry; N/Padjacent, shared2dummy, separateN/Pguard, limiteddummyarea. CurrentrevisedNPRcandidateLVS passDRCpending, no formaloverwrite/PEX/performance proven; earliercandidatepasses nottransferable.",
+  "lastSyncAt": "2026-12-05T07:40:17.480623+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261205T073629Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 1
 }

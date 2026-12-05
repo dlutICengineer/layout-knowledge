@@ -627,6 +627,20 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 - 用户精确确认删除layout_CPCLK_work/layout_CPCLK_M5，扫描542view无父引用；来源已删除，两份备份及正式15保护文件保持，不授权其他清理。
 - 7消息（2用户5助手）、5文件/0图引用，轮内补页0。
 
+### P76 — 01a243bd-4ffb-7cb3-b5dc-1cc2e10c6917
+
+[完整对话](archive/pad-ota-digital.md#p76--01a243bd-4ffb-7cb3-b5dc-1cc2e10c6917) · 状态：completed
+
+- 1条助手维护回执：下次重读layout、高速寄生优先，不为等长增负载；本提醒不触发修改。清理完成是P75历史状态，没有新用户教学/工程结果/产物引用。
+
+### P77 — 01a24516-689e-7951-91a5-9d50b938c7ab
+
+[完整对话](archive/pad-ota-digital.md#p77--01a24516-689e-7951-91a5-9d50b938c7ab) · 状态：inProgress，正式写回进行中
+
+- 用户要求CP_CLK_LINE_POSTSIM相邻纵向间距各减2.5 µm、级间M3宽0.25 µm，其余不变并重提calibre；来源按14级13间隔处理。
+- 冻结时LVS/ERC/几何DRC已通过两提示，新提取和CalibreView零导入告警/错误、器件/R/C核验通过，正在写回layout/calibre；没有最终保存回执或时序后仿结果。
+- 6消息（1用户5助手），3文件引用，1用户图；P76已完成边界保持。
+
 ## 版图SST_DRV PRE_DRV FFE,部分数字模块
 
 ### S01 — 01a2077e-6076-7ee0-a847-aea6fe47254d
@@ -1356,3 +1370,18 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 - 新教学已于前轮归档；本轮无用户新指令。layout_slew_close完整TOP LVS/ERC/几何DRC通过两提示，54656方cut/15925落点全双；200端、6340物理/211844R/112823C核验，formatter21warning，有限TT0–4ns复测0error/42warnings/22notices。
 - 八条PRE→DRV RC均降，SD互连C−61%至−77%；PRE内部C增加及SDB0/2边沿略恶化保留。SD_OUT1约17/18ps、3约13.3/14.7ps，SDB1约21.6/22.7ps，仍非全部≤12ps；部分新末级guard0.295–0.320µm未满足用户目标。FFE两处TG汇流只诊断，未改内部，正式layout_LVS/calibre/原图未覆盖。
 - 75消息（4用户71助手）、121文件/6图引用，14轮内补页；本次增12助手/16引用/2图及报告391。[本轮完整结果](source-docs/391_RESULT_20261204.txt)。
+
+### S81 — 01a243bd-191e-7980-be62-eea7bd8b6280
+
+[完整对话](archive/sst-predrv-ffe.md#s81--01a243bd-191e-7980-be62-eea7bd8b6280) · 状态：completed
+
+- 1条助手维护回执：高速寄生优先、INV8严控C/CC，低于1G再优先对称；没有新用户教学/工程结果/产物引用，S80未达目标限制保持。
+
+### S82 — 01a244b0-b31e-7753-9fe3-f2b99c4562ed
+
+[完整对话](archive/sst-predrv-ffe.md#s82--01a244b0-b31e-7753-9fe3-f2b99c4562ed) · 状态：inProgress，最新只做第二版DRV，DRC修整中
+
+- 初始第二版DRV/PRE/V2独立候选及12 ps/SS15 ps目标；PRE澄清采用最初PRE_DRV/layout。随后用户明确停止PRE及整体拼接，只保长条布局把N/P靠近，同时对称、两条共享dummy、N/P各自一圈guard、dummy勿占大面积。
+- 旧视图TGX8_lvt/layout_TX_CORE仍200/280 nm，当前原图210/270 nm；找到匹配layout直接复用。较早PRE/DRV候选通过不覆盖用户纠正后的N—P—R版；新版LVS通过、DRC仍修dummy/guard/转角，无新PEX/边沿或正式覆盖完成证据。
+- 38消息（7用户31助手），32文件/3图引用，5轮内补页；5张用户图及3张过程图。历史SSH当次授权仅归档引用文字，不读取该其他聊天/凭据，也不扩为本同步授权。
+

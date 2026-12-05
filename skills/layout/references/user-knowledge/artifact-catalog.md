@@ -395,5 +395,14 @@
 | 389 | S80 | [verified_native.png](attachments/389_verified_native.png) | copied |
 | 390 | S80 | [mux_wiring.png](attachments/390_mux_wiring.png) | copied |
 | 391 | S80 | [RESULT_20261204.txt](source-docs/391_RESULT_20261204.txt) | copied |
+| 392 | P77 | [codex-clipboard-40239c84-ff6b-4229-9c32-f7deeaddb064.png](attachments/392_codex-clipboard-40239c84-ff6b-4229-9c32-f7deeaddb064.png) | copied |
+| 393 | S82 | [codex-clipboard-a2c902f4-4cb3-4781-b5b0-7eb1c7cd6f28.png](attachments/393_codex-clipboard-a2c902f4-4cb3-4781-b5b0-7eb1c7cd6f28.png) | copied |
+| 394 | S82 | [codex-clipboard-8b9ea575-5cb3-47c5-b4a7-0ad3aa9d2fb7.png](attachments/394_codex-clipboard-8b9ea575-5cb3-47c5-b4a7-0ad3aa9d2fb7.png) | copied |
+| 395 | S82 | [codex-clipboard-aece26a8-2ce4-4220-b4c1-bfc0720b4dba.png](attachments/395_codex-clipboard-aece26a8-2ce4-4220-b4c1-bfc0720b4dba.png) | copied |
+| 396 | S82 | [slice03_preview.png](attachments/396_slice03_preview.png) | copied |
+| 397 | S82 | [codex-clipboard-1f2b6062-8a02-400f-9aa6-ad8f8a90e8ce.png](attachments/397_codex-clipboard-1f2b6062-8a02-400f-9aa6-ad8f8a90e8ce.png) | copied |
+| 398 | S82 | [codex-clipboard-a884d62e-1049-449d-b92e-453557107862.png](attachments/398_codex-clipboard-a884d62e-1049-449d-b92e-453557107862.png) | copied |
+| 399 | S82 | [M1_end.png](attachments/399_M1_end.png) | copied |
+| 400 | S82 | [N_edge.png](attachments/400_N_edge.png) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。
