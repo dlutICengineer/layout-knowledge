@@ -1,0 +1,142 @@
+[
+  {
+    "corner": "tt",
+    "variant": "old",
+    "node": "I83.I7.XI311_XI796_MM0_g",
+    "rise_ps": 20.818883606910628,
+    "fall_ps": 19.801591505803852
+  },
+  {
+    "corner": "tt",
+    "variant": "new",
+    "node": "I83.I7.XI311_XI796_MM0_g",
+    "rise_ps": 39.51694951028317,
+    "fall_ps": 28.542289924557462
+  },
+  {
+    "corner": "tt",
+    "variant": "old",
+    "node": "I83.I7.XI311_XI792_MM1@2_g",
+    "rise_ps": 19.400265376481325,
+    "fall_ps": 19.280983330337282
+  },
+  {
+    "corner": "tt",
+    "variant": "new",
+    "node": "I83.I7.XI311_XI792_MM1@2_g",
+    "rise_ps": 37.951929885777496,
+    "fall_ps": 25.66225438990581
+  },
+  {
+    "corner": "tt",
+    "variant": "old",
+    "node": "I83.I577.XI1247_MM0@8_g",
+    "rise_ps": 19.798990109161085,
+    "fall_ps": 25.982501070275674
+  },
+  {
+    "corner": "tt",
+    "variant": "new",
+    "node": "I83.I577.XI1247_MM0@8_g",
+    "rise_ps": 19.569116074154877,
+    "fall_ps": 22.619236187047683
+  },
+  {
+    "corner": "tt",
+    "variant": "old",
+    "node": "I83.I577.XI19_MM0_g",
+    "rise_ps": 14.77206420611996,
+    "fall_ps": 15.971270751383127
+  },
+  {
+    "corner": "tt",
+    "variant": "new",
+    "node": "I83.I577.XI19_MM0_g",
+    "rise_ps": 13.064078929263017,
+    "fall_ps": 13.987201753949021
+  },
+  {
+    "corner": "tt",
+    "variant": "old",
+    "node": "I83.I659.XU_PLUS_XI498_17__MM2_g",
+    "rise_ps": 19.14024764014147,
+    "fall_ps": 19.804114930178617
+  },
+  {
+    "corner": "tt",
+    "variant": "new",
+    "node": "I83.I659.XU_PLUS_XI498_17__MM2_g",
+    "rise_ps": 19.13900918934804,
+    "fall_ps": 19.803867058676794
+  },
+  {
+    "corner": "ss",
+    "variant": "old",
+    "node": "I83.I7.XI311_XI796_MM0_g",
+    "rise_ps": 23.442739443106316,
+    "fall_ps": 23.106838935633952
+  },
+  {
+    "corner": "ss",
+    "variant": "new",
+    "node": "I83.I7.XI311_XI796_MM0_g",
+    "rise_ps": 36.21553480601764,
+    "fall_ps": 29.212824823470783
+  },
+  {
+    "corner": "ss",
+    "variant": "old",
+    "node": "I83.I7.XI311_XI805_MM10_g",
+    "rise_ps": 22.77049667922932,
+    "fall_ps": 20.19267609267347
+  },
+  {
+    "corner": "ss",
+    "variant": "new",
+    "node": "I83.I7.XI311_XI805_MM10_g",
+    "rise_ps": 48.595265813305815,
+    "fall_ps": 26.872719184499644
+  },
+  {
+    "corner": "ss",
+    "variant": "old",
+    "node": "I83.I577.XI1247_MM0@8_g",
+    "rise_ps": 21.68990168577354,
+    "fall_ps": 27.044327711665215
+  },
+  {
+    "corner": "ss",
+    "variant": "new",
+    "node": "I83.I577.XI1247_MM0@8_g",
+    "rise_ps": 21.382486652015743,
+    "fall_ps": 23.76904131517548
+  },
+  {
+    "corner": "ss",
+    "variant": "old",
+    "node": "I83.I577.XI19_MM0_g",
+    "rise_ps": 16.324247221612726,
+    "fall_ps": 16.72436589569456
+  },
+  {
+    "corner": "ss",
+    "variant": "new",
+    "node": "I83.I577.XI19_MM0_g",
+    "rise_ps": 13.652957445353803,
+    "fall_ps": 13.83401721544439
+  },
+  {
+    "corner": "ss",
+    "variant": "old",
+    "node": "I83.I659.XU_PLUS_XI498_16__MM2@3_g",
+    "rise_ps": 20.4153476241954,
+    "fall_ps": 20.863108885673014
+  },
+  {
+    "corner": "ss",
+    "variant": "new",
+    "node": "I83.I659.XU_PLUS_XI498_16__MM2@3_g",
+    "rise_ps": 20.415653132562422,
+    "fall_ps": 20.864147795778266
+  }
+]

@@ -6,56 +6,61 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 83,
-      "messages": 1242,
+      "turns": 87,
+      "messages": 1283,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796540146,
+      "captureUpdatedAt": 1796579731,
       "status": {
-        "type": "idle"
+        "type": "notLoaded"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-06T07:50:07.690957+00:00",
-      "activeTailTurnId": "01a24a15-8983-79a3-9a74-a61540824b56",
+      "lastSyncedAt": "2026-12-06T19:59:50.815461+00:00",
+      "activeTailTurnId": "01a24bba-19f7-7260-9c22-ce0f5480e202",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a248dd-c6b0-7aa0-94bb-3a467a0c5896": "completed",
-        "01a249ca-cc8f-7223-8ddf-287ce7d03a94": "completed",
-        "01a24a15-8983-79a3-9a74-a61540824b56": "completed"
+        "01a24b20-444d-76a3-ab10-af777bb417fb": "completed",
+        "01a24bba-19f7-7260-9c22-ce0f5480e202": "completed"
       }
     },
     {
       "key": "sst-predrv-ffe",
       "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 95,
-      "messages": 1477,
+      "turns": 104,
+      "messages": 1678,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796543312,
+      "captureUpdatedAt": 1796581520,
       "status": {
-        "type": "active",
-        "activeFlags": []
+        "type": "idle"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-06T07:50:07.690957+00:00",
-      "activeTailTurnId": "01a249fe-736b-71a1-89ae-33b054a05515",
-      "activeTailStatus": "inProgress",
+      "lastSyncedAt": "2026-12-06T19:59:50.815461+00:00",
+      "activeTailTurnId": "01a24c54-7ac2-70f3-94e6-9651858ce601",
+      "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a2495d-7ec0-7a10-86a9-74af07f13124": "completed",
-        "01a249fe-736b-71a1-89ae-33b054a05515": "inProgress"
+        "01a24a91-0291-7ef0-8243-c686490e53ff": "completed",
+        "01a24b36-708b-74c1-ae7b-e24d5ef92f05": "completed",
+        "01a24b3c-0d98-7a60-b920-6101f2ab20a3": "completed",
+        "01a24b59-a9ed-7fb0-b821-b09b2433fd8e": "completed",
+        "01a24b79-38f8-7851-a5b5-6a5887c4bda0": "completed",
+        "01a24ba6-7325-76c2-ae89-fdb16b22cadb": "completed",
+        "01a24bac-9420-7ac3-964e-7f026f96c263": "completed",
+        "01a24c3b-b094-71a2-8eb5-aed0824c6c58": "completed",
+        "01a24c54-7ac2-70f3-94e6-9651858ce601": "completed"
       }
     }
   ],
-  "itemPagesFetched": 808,
+  "itemPagesFetched": 844,
   "remainingItemCursors": 0,
-  "scope": "Frozen 2026-12-06 ~15:46 Asia/Shanghai: P81 boundary plus P82/P83 completed, S94 boundary completed plus S95 active. Full visible messages and both turn/item pagination. Preserve Bootstrap count-vs-pitch correction and later user-deleted subset validation, current TB three CVSS bondwires, scoped S94 writeback and diagnostic-only TG doubling; latest independent layout_LVS3 FFE/internal-clock work unfinished.",
-  "lastSyncAt": "2026-12-06T07:50:07.690957+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261206T074628Z",
+  "scope": "FrozenPAD1796579731notLoaded P86completedtail/P87wellERCdiscussion; SST1796581520idle S96boundary/S97-S104 completed. Full21itempages. S97eye screenshot inference correctedbyS98 actualInteractive185 waveforms. S99 independentV2_DMY329.027ohm/dummy update delivered noTOP/transient. S100 coreLVS4 delivered residualguardgap/thinbentaccess; S101explicitglobalwirewidthruleandS102guardlimit alreadymanualsaved preservedandlinked. S102 currentcompactcore/wrapper copied,postcheckscompletedS103; S103 independenthierarchicalidealconnections comparison clockdegradation. S104fourclockreroutesformalbk0923LVS4delivered,SSworst42.58ps stillfails,ERC5floating andoldM6M7remain; idealRCdiagnosisnotphysicalresult. ExistingmanualSKILL/highspeed/rules/INDEXchanges merged, schedule8hours unchanged.",
+  "lastSyncAt": "2026-12-06T19:59:50.815461+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261206T195540Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 1
 }

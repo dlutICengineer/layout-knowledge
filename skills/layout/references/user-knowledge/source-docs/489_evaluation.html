@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>4 tap FFE FIR · 紧凑与寄生评估</title>
+<style>body{font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif;background:#eef2f6;color:#17283c;max-width:1180px;margin:32px auto;padding:0 24px}h1{font-size:28px}section{background:white;padding:24px;margin:18px 0;border-radius:12px}code{background:#eef3f8;padding:3px 6px}table{border-collapse:collapse;width:100%}td,th{padding:12px;text-align:left;border-bottom:1px solid #dbe3ec}.note{border-left:5px solid #d4972e}img{width:100%;border-radius:10px}pre{white-space:pre-wrap;font:14px/1.8 system-ui}a{color:#1465a6}</style>
+<h1>4_tap_FFE_FIR：缩短汇合线，长线加宽</h1>
+<section><b>已写入：</b><code>USB_TX_HW/4_tap_FFE_FIR/layout_LVS4</code>，配套 <code>calibre_LVS4</code> / <code>physConfig_LVS4</code>。原 TOP 保持旧引用。<p>56 个完整子模块层级复用，原理图参数保持。面积 <b>−10.2%</b>；几何 DRC 0、LVS CORRECT，PEX 和原生网表生成通过。</p></section>
+<section><img src="../attachments/488_layout_comparison.png" alt="前后原生版图同尺度比较"><p>每排 guard 节距 2.2 → 2.0 µm。新外形更窄、更高，13.74 × 16.50 µm。高亮为四路 TG 汇合节点布线。</p></section>
+<section><h2>四路 TG → 输出级 INV 的互连寄生</h2><table><tr><th>对应输出</th><th>互连 C / fF</th><th>C 降幅</th><th>最差互连 R / Ω</th><th>R 降幅</th></tr><tr><td>SD&lt;0&gt;</td><td>3.776 → 2.662</td><td>−29.5%</td><td>323.8 → 280.1</td><td>−13.5%</td></tr><tr><td>SD&lt;1&gt;</td><td>3.937 → 2.763</td><td>−29.8%</td><td>229.0 → 177.1</td><td>−22.6%</td></tr><tr><td>SD&lt;2&gt;</td><td>4.277 → 2.687</td><td>−37.2%</td><td>364.9 → 280.6</td><td>−23.1%</td></tr><tr><td>SD&lt;3&gt;</td><td>3.884 → 2.652</td><td>−31.7%</td><td>229.1 → 177.1</td><td>−22.7%</td></tr></table><p>相同典型 RC、25°C。R 不含 MOS Ron；C 不含本征器件电容。独立 core 结果。</p></section>
+<section class="note"><b>明确代价：</b>时钟互连电容合计 +5.18%，并非所有网络都改善。未接入 TOP 测试，尚不能证明 15 ps 边沿目标。guard 到无关 M1 最小为 0.290 / 0.315 µm，未压到 0.15–0.20 µm。DRC 保留与基线相同的两项 foundry 提示。</section>
+<section><h2>完整记录</h2><pre>4_tap_FFE_FIR 紧凑与寄生优化 — 2026-12-06
+
+已交付 USB_TX_HW/4_tap_FFE_FIR：layout_LVS4、calibre_LVS4、physConfig_LVS4。
+只修改本 core 的布局布线。原理图电路参数、原 layout_LVS3、PRE_DRV、DRV、拼接 TOP 均保持。
+56 个已有完整子模块继续层级复用，42 个端口。实例和端口绑定已独立重新打开核查。
+
+布局：四相支路按每 tap 两行折叠，TG 输出与后级 INV 集中。原来分散的横向公共汇合线缩短。
+物理外框 27.14 × 9.30 → 13.74 × 16.50 µm，面积 252.402 → 226.710 µm²（−10.18%）。
+外形更窄、更高；每排 guard 节距 2.2 → 2.0 µm，9 条真实 ROD MPP。
+长条 guard 到无关 M1 的实测最小距离为 DVSS 0.290 µm、DVDD 0.315 µm；未压到 0.15–0.20 µm。
+M4/M5 主布线宽度至少 0.10 µm，异网间距按 0.10 µm NDR；短落点仍允许较窄的接入。
+原父级 21 处 &gt;4 µm、0.05 µm 信号长线段已消除。全层次检查未发现 &gt;4 µm 的连续直线窄段。
+两个由多个短折线串接的既有叶单元时钟 M3 接入仍保留 0.05 µm；最长直线窄段分别 2.325 / 1.605 µm。
+所有金属层间 via 落点的独立 cut 计数核查无单孔。
+
+独立 core、典型 RC、25°C 的本次提参（前后相同口径）：
+SD&lt;0&gt; 汇合节点 net0113：互连 C 3.776→2.662 fF；最差 TG→INV 互连等效 R 323.8→280.1 Ω。
+SD&lt;1&gt; 汇合节点 net0117：互连 C 3.937→2.763 fF；最差 TG→INV 互连等效 R 229.0→177.1 Ω。
+SD&lt;2&gt; 汇合节点 net0121：互连 C 4.277→2.687 fF；最差 TG→INV 互连等效 R 364.9→280.6 Ω。
+SD&lt;3&gt; 汇合节点 net0125：互连 C 3.884→2.652 fF；最差 TG→INV 互连等效 R 229.1→177.1 Ω。
+
+R 由提取的互连电阻网络约化计算，包括接触、poly 和金属电阻，不含 MOS 导通电阻。
+C 为所列网络的提取互连电容（含对地和耦合），不包含 MOS 本征电容；不是 TOP 接入后的总负载。
+这四组是每个 SD 输出级之前的 TG 汇合节点，不是把 SD 端口全部寄生简化成一个串联 R。
+
+代价与边界：32 个时钟输入网的互连 C 合计 40.916→43.037 fF（+5.18%）。
+其中 CK2_BUFF&lt;2&gt; 1.243→1.597 fF；net0149 约 0.949→1.285 fF。不是所有网络都改善。
+本轮未把新版接入 FFE/PRE_DRV/DRV TOP，也未据此宣称达到 15 ps；需要同负载瞬态仿真才能判断边沿。
+
+验证：本次 Calibre LVS CORRECT；2724 项 DRC 检查，几何违规 0。
+仍有 2 项 foundry 提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING，与基线一致。
+PEX 完成，calibre_LVS4 31813 个实例、42 个端口；原生 Spectre 网表生成 0 error、0 warning。
+交付版 GDS 全层多边形与验证版完全一致；原 core 29 个 OA/tag 文件 SHA256 未变。
+这是模块级几何与连接验证，不作为全芯片密度、封装或完整时序签核。
+
+证据：pv/server/fold05/、pex_fold05/、postcheck02/、final_metrics.json、delivery_audit.json。
+服务器备份：/home/hyjiang/ffe_short_20261206/publish/before.tar.gz。
+没有删除任何用户中间态或其他电路。
+</pre><a href="503_RESULT.txt">下载文字记录</a> · <a href="504_delivery_audit.json">交付一致性检查</a> · <a href="505_final_metrics.json">寄生数值</a></section></html>

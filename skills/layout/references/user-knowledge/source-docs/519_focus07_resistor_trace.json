@@ -1,0 +1,522 @@
+{
+  "CKB2_BUFF<0>": {
+    "drivers": [
+      "I302<0>"
+    ],
+    "endpoint": "XI311/XI805/MM5_g",
+    "R_ohm": 1020.8293576255842,
+    "max_KCL_error": 4.763610957298189e-13,
+    "largest_segments": [
+      {
+        "name": "rCKB2_BUFF<0>_951",
+        "a": "CKB2_BUFF<0>_98",
+        "b": "CKB2_BUFF<0>_107",
+        "R": 388.727,
+        "line": 21940,
+        "current_A_per_total1A": -0.9999999999999997,
+        "R_contribution_ohm": 388.7269999999997,
+        "fraction": 0.38079527895256265
+      },
+      {
+        "name": "rCKB2_BUFF<0>_996",
+        "a": "XI311/XI805/MM5_g",
+        "b": "CKB2_BUFF<0>_98",
+        "R": 349.621,
+        "line": 21985,
+        "current_A_per_total1A": -0.9999999999999997,
+        "R_contribution_ohm": 349.62099999999975,
+        "fraction": 0.3424872113917323
+      },
+      {
+        "name": "rCKB2_BUFF<0>_974",
+        "a": "c_19318_p",
+        "b": "CKB2_BUFF<0>_107",
+        "R": 133.333,
+        "line": 21963,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 133.333,
+        "fraction": 0.1306124270466988
+      },
+      {
+        "name": "rCKB2_BUFF<0>_632",
+        "a": "c_19128_p",
+        "b": "CKB2_BUFF<0>_834",
+        "R": 4.67422,
+        "line": 21621,
+        "current_A_per_total1A": -0.9999999999999981,
+        "R_contribution_ohm": 4.674219999999982,
+        "fraction": 0.004578845587740605
+      },
+      {
+        "name": "rCKB2_BUFF<0>_619",
+        "a": "CKB2_BUFF<0>_872",
+        "b": "c_19065_p",
+        "R": 4.0,
+        "line": 21608,
+        "current_A_per_total1A": -1.0000000000000036,
+        "R_contribution_ohm": 4.000000000000028,
+        "fraction": 0.0039183826073575095
+      },
+      {
+        "name": "rCKB2_BUFF<0>_811",
+        "a": "CKB2_BUFF<0>_606",
+        "b": "CKB2_BUFF<0>_882",
+        "R": 4.0,
+        "line": 21800,
+        "current_A_per_total1A": -1.0000000000000036,
+        "R_contribution_ohm": 4.000000000000028,
+        "fraction": 0.0039183826073575095
+      },
+      {
+        "name": "rCKB2_BUFF<0>_822",
+        "a": "CKB2_BUFF<0>_593",
+        "b": "c_19061_p",
+        "R": 4.0,
+        "line": 21811,
+        "current_A_per_total1A": 1.0000000000000036,
+        "R_contribution_ohm": 4.000000000000028,
+        "fraction": 0.0039183826073575095
+      },
+      {
+        "name": "rCKB2_BUFF<0>_673",
+        "a": "c_19024_p",
+        "b": "CKB2_BUFF<0>_951",
+        "R": 4.0,
+        "line": 21662,
+        "current_A_per_total1A": 1.0000000000000018,
+        "R_contribution_ohm": 4.000000000000014,
+        "fraction": 0.003918382607357496
+      },
+      {
+        "name": "rCKB2_BUFF<0>_729",
+        "a": "CKB2_BUFF<0>_728",
+        "b": "c_19203_p",
+        "R": 4.0,
+        "line": 21718,
+        "current_A_per_total1A": 1.0000000000000013,
+        "R_contribution_ohm": 4.000000000000011,
+        "fraction": 0.003918382607357492
+      },
+      {
+        "name": "rCKB2_BUFF<0>_773",
+        "a": "CKB2_BUFF<0>_668",
+        "b": "c_19126_p",
+        "R": 4.0,
+        "line": 21762,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.003918382607357482
+      },
+      {
+        "name": "rCKB2_BUFF<0>_621",
+        "a": "CKB2_BUFF<0>_856",
+        "b": "CKB2_BUFF<0>_947",
+        "R": 4.0,
+        "line": 21610,
+        "current_A_per_total1A": -0.9999999999999991,
+        "R_contribution_ohm": 3.999999999999993,
+        "fraction": 0.003918382607357475
+      },
+      {
+        "name": "rCKB2_BUFF<0>_826",
+        "a": "CKB2_BUFF<0>_587",
+        "b": "c_19025_p",
+        "R": 4.0,
+        "line": 21815,
+        "current_A_per_total1A": 0.9999999999999982,
+        "R_contribution_ohm": 3.999999999999986,
+        "fraction": 0.003918382607357468
+      }
+    ]
+  },
+  "CKB2_BUFF<2>": {
+    "drivers": [
+      "I302<2>"
+    ],
+    "endpoint": "XI311/XI815/MM5_g",
+    "R_ohm": 1000.5615121611069,
+    "max_KCL_error": 5.350699563120353e-13,
+    "largest_segments": [
+      {
+        "name": "rCKB2_BUFF<2>_674",
+        "a": "CKB2_BUFF<2>_98",
+        "b": "CKB2_BUFF<2>_107",
+        "R": 388.727,
+        "line": 24426,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 388.727,
+        "fraction": 0.3885088475573989
+      },
+      {
+        "name": "rCKB2_BUFF<2>_719",
+        "a": "XI311/XI815/MM5_g",
+        "b": "CKB2_BUFF<2>_98",
+        "R": 349.621,
+        "line": 24471,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 349.621,
+        "fraction": 0.34942479372892893
+      },
+      {
+        "name": "rCKB2_BUFF<2>_696",
+        "a": "c_22033_p",
+        "b": "CKB2_BUFF<2>_107",
+        "R": 133.333,
+        "line": 24448,
+        "current_A_per_total1A": 0.9999999999999996,
+        "R_contribution_ohm": 133.33299999999988,
+        "fraction": 0.13325817391477984
+      },
+      {
+        "name": "rCKB2_BUFF<2>_633",
+        "a": "c_22032_p",
+        "b": "CKB2_BUFF<2>_318",
+        "R": 5.70605,
+        "line": 24385,
+        "current_A_per_total1A": -1.0000000000000009,
+        "R_contribution_ohm": 5.70605000000001,
+        "fraction": 0.00570284778161769
+      },
+      {
+        "name": "rCKB2_BUFF<2>_634",
+        "a": "CKB2_BUFF<2>_310",
+        "b": "CKB2_BUFF<2>_320",
+        "R": 4.0,
+        "line": 24386,
+        "current_A_per_total1A": -1.0000000000000036,
+        "R_contribution_ohm": 4.000000000000028,
+        "fraction": 0.003997755211831456
+      },
+      {
+        "name": "rCKB2_BUFF<2>_498",
+        "a": "c_22051_p",
+        "b": "CKB2_BUFF<2>_702",
+        "R": 4.0,
+        "line": 24250,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.003997755211831429
+      },
+      {
+        "name": "rCKB2_BUFF<2>_500",
+        "a": "c_22062_p",
+        "b": "CKB2_BUFF<2>_740",
+        "R": 4.0,
+        "line": 24252,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.003997755211831429
+      },
+      {
+        "name": "rCKB2_BUFF<2>_504",
+        "a": "c_21827_p",
+        "b": "CKB2_BUFF<2>_728",
+        "R": 4.0,
+        "line": 24256,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.003997755211831429
+      },
+      {
+        "name": "rCKB2_BUFF<2>_506",
+        "a": "c_21876_p",
+        "b": "CKB2_BUFF<2>_724",
+        "R": 4.0,
+        "line": 24258,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.003997755211831429
+      },
+      {
+        "name": "rCKB2_BUFF<2>_550",
+        "a": "c_21786_n",
+        "b": "c_21800_n",
+        "R": 4.0,
+        "line": 24302,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.003997755211831429
+      },
+      {
+        "name": "rCKB2_BUFF<2>_636",
+        "a": "c_22095_p",
+        "b": "CKB2_BUFF<2>_315",
+        "R": 4.0,
+        "line": 24388,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.003997755211831429
+      },
+      {
+        "name": "rCKB2_BUFF<2>_646",
+        "a": "CKB2_BUFF<2>_291",
+        "b": "CKB2_BUFF<2>_312",
+        "R": 4.0,
+        "line": 24398,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.003997755211831429
+      }
+    ]
+  },
+  "CK1_BUFF<3>": {
+    "drivers": [
+      "I288<3>"
+    ],
+    "endpoint": "XI311/XI806/MM9_g",
+    "R_ohm": 1056.5858663252561,
+    "max_KCL_error": 1.3308769441019384e-12,
+    "largest_segments": [
+      {
+        "name": "rCK1_BUFF<3>_982",
+        "a": "CK1_BUFF<3>_132",
+        "b": "CK1_BUFF<3>_141",
+        "R": 388.727,
+        "line": 33138,
+        "current_A_per_total1A": -0.9999999999999999,
+        "R_contribution_ohm": 388.72699999999986,
+        "fraction": 0.36790857457895937
+      },
+      {
+        "name": "rCK1_BUFF<3>_1019",
+        "a": "XI311/XI806/MM9_g",
+        "b": "CK1_BUFF<3>_132",
+        "R": 349.621,
+        "line": 33175,
+        "current_A_per_total1A": -0.9999999999999997,
+        "R_contribution_ohm": 349.62099999999975,
+        "fraction": 0.3308969115931497
+      },
+      {
+        "name": "rCK1_BUFF<3>_1012",
+        "a": "c_31991_p",
+        "b": "CK1_BUFF<3>_141",
+        "R": 133.333,
+        "line": 33168,
+        "current_A_per_total1A": 0.9999999999999996,
+        "R_contribution_ohm": 133.33299999999988,
+        "fraction": 0.12619229941407817
+      },
+      {
+        "name": "rCK1_BUFF<3>_787",
+        "a": "CK1_BUFF<3>_678",
+        "b": "CK1_BUFF<3>_861",
+        "R": 4.0,
+        "line": 32943,
+        "current_A_per_total1A": 1.0000000000000036,
+        "R_contribution_ohm": 4.000000000000028,
+        "fraction": 0.0037857784468684924
+      },
+      {
+        "name": "rCK1_BUFF<3>_794",
+        "a": "CK1_BUFF<3>_660",
+        "b": "c_31660_n",
+        "R": 4.0,
+        "line": 32950,
+        "current_A_per_total1A": -1.0000000000000036,
+        "R_contribution_ohm": 4.000000000000028,
+        "fraction": 0.0037857784468684924
+      },
+      {
+        "name": "rCK1_BUFF<3>_612",
+        "a": "CK1_BUFF<3>_928",
+        "b": "CK1_BUFF<3>",
+        "R": 4.0,
+        "line": 32768,
+        "current_A_per_total1A": -1.0000000000000018,
+        "R_contribution_ohm": 4.000000000000014,
+        "fraction": 0.003785778446868479
+      },
+      {
+        "name": "rCK1_BUFF<3>_804",
+        "a": "CK1_BUFF<3>_633",
+        "b": "c_31551_n",
+        "R": 4.0,
+        "line": 32960,
+        "current_A_per_total1A": -1.0000000000000018,
+        "R_contribution_ohm": 4.000000000000014,
+        "fraction": 0.003785778446868479
+      },
+      {
+        "name": "rCK1_BUFF<3>_782",
+        "a": "CK1_BUFF<3>_688",
+        "b": "CK1_BUFF<3>_924",
+        "R": 4.0,
+        "line": 32938,
+        "current_A_per_total1A": 1.0000000000000013,
+        "R_contribution_ohm": 4.000000000000011,
+        "fraction": 0.0037857784468684754
+      },
+      {
+        "name": "rCK1_BUFF<3>_653",
+        "a": "CK1_BUFF<3>_863",
+        "b": "CK1_BUFF<3>_945",
+        "R": 4.0,
+        "line": 32809,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.0037857784468684655
+      },
+      {
+        "name": "rCK1_BUFF<3>_655",
+        "a": "c_31979_p",
+        "b": "CK1_BUFF<3>_939",
+        "R": 4.0,
+        "line": 32811,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.0037857784468684655
+      },
+      {
+        "name": "rCK1_BUFF<3>_658",
+        "a": "CK1_BUFF<3>_829",
+        "b": "c_31635_n",
+        "R": 4.0,
+        "line": 32814,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.0037857784468684655
+      },
+      {
+        "name": "rCK1_BUFF<3>_682",
+        "a": "c_31666_n",
+        "b": "CK1_BUFF<3>_943",
+        "R": 4.0,
+        "line": 32838,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.0037857784468684655
+      }
+    ]
+  },
+  "CK2_BUFF<0>": {
+    "drivers": [
+      "I294<0>"
+    ],
+    "endpoint": "XI311/XI805/MM9_g",
+    "R_ohm": 986.1683837973311,
+    "max_KCL_error": 5.328589616612701e-13,
+    "largest_segments": [
+      {
+        "name": "rCK2_BUFF<0>_691",
+        "a": "CK2_BUFF<0>_92",
+        "b": "CK2_BUFF<0>_101",
+        "R": 388.727,
+        "line": 21501,
+        "current_A_per_total1A": -1.0000000000000002,
+        "R_contribution_ohm": 388.72700000000015,
+        "fraction": 0.3941791345035535
+      },
+      {
+        "name": "rCK2_BUFF<0>_728",
+        "a": "XI311/XI805/MM9_g",
+        "b": "CK2_BUFF<0>_92",
+        "R": 349.621,
+        "line": 21538,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 349.621,
+        "fraction": 0.3545246488776618
+      },
+      {
+        "name": "rCK2_BUFF<0>_714",
+        "a": "c_18828_p",
+        "b": "CK2_BUFF<0>_101",
+        "R": 133.333,
+        "line": 21524,
+        "current_A_per_total1A": 1.0000000000000002,
+        "R_contribution_ohm": 133.33300000000006,
+        "fraction": 0.13520307707147253
+      },
+      {
+        "name": "rCK2_BUFF<0>_473",
+        "a": "CK2_BUFF<0>_657",
+        "b": "CK2_BUFF<0>_658",
+        "R": 5.48338,
+        "line": 21283,
+        "current_A_per_total1A": 0.9999999999999993,
+        "R_contribution_ohm": 5.483379999999993,
+        "fraction": 0.005560287766360689
+      },
+      {
+        "name": "rCK2_BUFF<0>_643",
+        "a": "CK2_BUFF<0>_284",
+        "b": "CK2_BUFF<0>_285",
+        "R": 4.91083,
+        "line": 21453,
+        "current_A_per_total1A": 0.999999999999998,
+        "R_contribution_ohm": 4.91082999999998,
+        "fraction": 0.004979707401580227
+      },
+      {
+        "name": "rCK2_BUFF<0>_555",
+        "a": "CK2_BUFF<0>_533",
+        "b": "c_18586_p",
+        "R": 4.0,
+        "line": 21365,
+        "current_A_per_total1A": 1.0000000000000018,
+        "R_contribution_ohm": 4.000000000000014,
+        "fraction": 0.004056102452400319
+      },
+      {
+        "name": "rCK2_BUFF<0>_529",
+        "a": "CK2_BUFF<0>_585",
+        "b": "c_18550_n",
+        "R": 4.0,
+        "line": 21339,
+        "current_A_per_total1A": -1.0000000000000009,
+        "R_contribution_ohm": 4.000000000000007,
+        "fraction": 0.004056102452400312
+      },
+      {
+        "name": "rCK2_BUFF<0>_441",
+        "a": "c_18680_p",
+        "b": "CK2_BUFF<0>",
+        "R": 4.0,
+        "line": 21251,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.004056102452400305
+      },
+      {
+        "name": "rCK2_BUFF<0>_650",
+        "a": "c_18691_p",
+        "b": "c_18682_p",
+        "R": 4.0,
+        "line": 21460,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.004056102452400305
+      },
+      {
+        "name": "rCK2_BUFF<0>_653",
+        "a": "c_18681_p",
+        "b": "c_18691_p",
+        "R": 4.0,
+        "line": 21463,
+        "current_A_per_total1A": -1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.004056102452400305
+      },
+      {
+        "name": "rCK2_BUFF<0>_656",
+        "a": "c_18665_p",
+        "b": "c_18684_p",
+        "R": 4.0,
+        "line": 21466,
+        "current_A_per_total1A": 1.0,
+        "R_contribution_ohm": 4.0,
+        "fraction": 0.004056102452400305
+      },
+      {
+        "name": "rCK2_BUFF<0>_488",
+        "a": "CK2_BUFF<0>_636",
+        "b": "CK2_BUFF<0>_754",
+        "R": 4.0,
+        "line": 21298,
+        "current_A_per_total1A": 0.9999999999999987,
+        "R_contribution_ohm": 3.9999999999999893,
+        "fraction": 0.004056102452400294
+      }
+    ]
+  }
+}

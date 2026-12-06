@@ -1,0 +1,46 @@
+FVF_BUFFER2 正式交付 — 2026-12-06
+
+目标：SAR_4bit_2G_1p9m_hyj/FVF_BUFFER2
+正式覆盖：layout_LVS、calibre（maskLayout）
+保留：FVF_BUFFER 参考、FVF_BUFFER2 的 schematic/symbol/layout，以及备份。
+
+实施内容
+- 按最新 FVF_BUFFER2 schematic 重做匹配版图：11 个 MOS PCell、1 个双段电阻，9 个端口；原图已没有参考版的两只电容。
+- 保持左右输入对管、上方负载与 bias、下方 NMOS 的布局关系和阶梯式 guard 风格，压紧同电位器件拼接及 bias 区。
+- 上方负载、上方 bias、下方 NMOS、左右主输入/校准管的五处接口均核实为两条实际 dummy。
+- VOUTP 与 VOUTN 分别接输入管的源/体，必须保留两个独立 N-well/body 环，不能合并为一个电气环。两侧环及接触已严格镜像；同电位上方负载/bias 共用 VDD 环。
+- 4 个真实可编辑的 ROD MPP guard，正式视图复开后完整性核验通过。
+- 匹配管与 VINP/VINN、VOSP/VOSN、VOUTP/VOUTN、net35/D 的顶层矩形布线和 via 位置/参数均通过镜像核验。
+- 信号采用 M5 及以下；补齐 M6 横向、M7 纵向电源及到 M1 的完整 via stack。
+- 637 个金属层间落点，共 1970 个独立 cut，单 cut 金属落点为 0；312 个 poly→M1 接触保留允许的单孔。
+
+尺寸
+实体包围框：(-9.45,-4.35) 到 (9.45,9.90) µm。
+18.90 × 14.25 = 269.325 µm²。
+相对原 FVF_BUFFER2/layout_LVS 复制版的 427.775 µm²，减少 37.0405%。
+该比较包含最新原理图的器件参数变化及电容移除，不能解释成同一电路纯布线压缩收益。
+
+当前版本验证
+- pv10：LVS CORRECT；ERC 35 项检查，结果 0。
+- 几何 DRC 无违规；原工艺 deck 仍有 IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1 和 DIODMY_L:WARNING 两条提示，未关闭规则或加 waiver。
+- PEX10：原工艺 RCC typical 提取完成。
+- CalibreView 生成：0 warning、0 error。
+- 9 个端口与当前 schematic/symbol 一致。
+- 158 个展开物理器件：104 pch_lvt_mac、10 pch_ulvt_mac、42 nch_lvt_mac、2 rupolym_m。
+- 8499 R、2161 C；与实际 Spectre createNetlist 的全部边/数值匹配。
+- 器件模型、有序端口及 9052 个共同数值参数核验通过；multi/nf/m 正确，寄生参考地映射到 global 0。
+- 正式 layout_LVS/calibre 回读后与已验证候选逐项 native identity 相同；layout 保持同一原生 PCell master，calibre 的所有器件 master 一致。
+- 写回前检查目标无编辑锁；写回前后对保护文件核对哈希。原 schematic/symbol/layout 和 FVF_BUFFER 参考未改变。
+- 未运行性能后仿、EM/IR 或全芯片集成签核；不宣称新的带宽/失调/寄生改善百分比。
+
+备份
+服务器：/home/hyjiang/fvf_buffer2_20261206/before.tgz
+本地：C:/Users/admin/Documents/ChatGPT/ADC_based补偿/fvf_buffer2_20261206/before.tgz
+备份内容逐文件 SHA256 与 before_hashes.json 核对通过。
+
+证据
+pv10_lvs.report、pv10_drc.results、pv10_erc.summary
+native_audit10.json、netlist_validation10.json、pex_audit10.json
+calview10.log、publish11.log、formal10_*、overview10.png
+服务器任务目录 /home/hyjiang/fvf_buffer2_20261206
+正式库没有新增工作中间 view；本轮私有候选与运行资料保留在任务目录，未执行删除。

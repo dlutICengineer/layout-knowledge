@@ -1544,7 +1544,7 @@ P62继续量级问答；P63用户又改一版后要求局部新版版图/提取�
 - 源定位main反相末级I420/INVX128的SS输入边沿28–32ps，前级为常导通I565/TGX32；不能只加宽末级→DRV。用户问S2D TG翻倍后，源独立以同尺寸MOS再并联一份、保持L/N:P，将N总W3.36→6.72µm、P4.32→8.64µm，含新增MOS本征C但沿用现有提取线RC。正式原图/版图尺寸没有翻倍。
 - 同2–10ns完整窗口的TT/SS对照，反相main rise/fall TT18.437/19.983→17.517/19.328ps，SS19.786/20.760→18.621/20.023ps；TG后的末级INV输入约好3–4.6ps，但最终DRV栅端仅约0.7–1.2ps收益。共享前驱的正相main最坏TT17.373→17.420、SS18.000→18.075ps略差。不能由“翻倍”推边沿减半，单独这处也未达15ps；若真改物理尺寸需重新布局提参才有最终证据。[S2D CSV447](source-docs/447_s2d_double_comparison.csv)。
 
-## S95：新layout_LVS3长条FFE与内部时钟评估仍在执行
+## S95早期快照：新layout_LVS3长条FFE与内部时钟评估；最终交付见后文
 
 - 用户先问SD0:3到PRE输入慢、提出FFE长条，随后明确生成layout_LVS3评估，再强调内部时钟也慢、重点FFE内部及与PRE拼接。保现layout-LVS2；新view的3不等于独立SST_DRV_POSTSIM_V3，未恢复该DRV分指实验或正式改TG尺寸。[S95](archive/sst-predrv-ffe.md#s95--01a249fe-736b-71a1-89ae-33b054a05515)、[用户波形448](attachments/448_codex-clipboard-b2cd91c1-2d6c-4e16-a6e1-8e811fd9a9c2.png)。
 - 旧TT SD0在FFE输出端最坏约27.4ps、到PRE约28.4ps，慢沿已在源端。四路末级INVX8，SD0再串TGX8；展开末级及其前选通支路靠PRE，同时减少内部负载，不能只拉输出pin。当前FFE出口集中一排而PRE输入已分散，按真实网络分组使四个短链靠各接入口。
@@ -1553,3 +1553,78 @@ P62继续量级问答；P63用户又改一版后要求局部新版版图/提取�
 - CKB2_BUFF<2>当前提取Cwire约11.0fF，其中CC约10.35fF，互连诊断R约259Ω，不含MOS Ron。源拟查长平行、折返和接收分叉；不能仅靠减R或外部四线短了声称内部时钟变快。
 - 最后可见消息`msg_00e14e73e070ffb1016b1513246c8087d0abf38ede93f1e6df`仍说检查FFE与PRE拼接，后续同条件新提参复测。虽四条数据连线报约2–3µm、完整FFE物理已过，拼接级仍收尾；没有新完整链路PEX/TTSS收益、正式layout_LVS3/calibre交付完成证据。S95保持inProgress，下次复读，不沿用子块通过为父级签核。
 - 本同步冻结2026-12-06约15:46，新增78可见消息/97产物引用、11图3报告CSV，11轮内补页，旧正文无修改、无缺失附件；仅归档与规则维护，无源工程执行或跨聊天通知。
+
+## P84：FVF_BUFFER2继承原布局，合法共环与隔离、供电和calibre初版完成
+
+- [P84](archive/pad-ota-digital.md#p84--01a24a6f-db2d-7a61-8584-c318874e18b6)对象SAR_4bit_2G_1p9m_hyj/FVF_BUFFER2，当前原图与FVF_BUFFER类型/尺寸不同且删去两电容。保持左右相邻输入对、上load/bias、下N及阶梯外CVSS guard；合法同电位load/bias共环，中间实际2dummy；主输入body为VOUTP/VOUTN必须分立阱。5处拼接（load/topbias/bottomN/maininput/calibration）核到实际两dummy；4个真实可编辑ROD MPP重新打开核验，非图形伪环。[初版报告454](source-docs/454_RESULT_20261206.txt)、[最终图453](attachments/453_overview10.png)。
+- 镜像器件、VINP/N、VOSP/N、VOUTP/N及net35/D顶层矩形线和via参数。信号≤M5，M6横向/M7纵向电源。637金属via落点/1970独立cut/0金属单cut；312个poly→M1单cut为已许可例外。先修镜像gate collector连通、tap间距和供电冲突后通过。
+- 18.90×14.25=269.325µm²，相较原FVF427.775少37.0405%，包括原图参数变化及两电容删除，不能归为纯版图压缩。LVS/ERC0、几何DRC0，IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1及DIODMY_L:WARNING保留。典型RCC提取Calibre导入0警告0错误；158物理器件=104pch_lvt+10pch_ulvt+42nch_lvt+2rupoly，8499R/2161C、9端口、9052共同数值参数核对，正式layout_LVS/calibre写回及原生一致性核对。此轮未动schematic/symbol/layout及参考FVF_BUFFER；P85之后明确改schematic，不能沿初版“不改原图”描述较新版。无性能/EMIR/fullchip验证。
+
+## P85：FVF_BUFFER2左右dummy与电阻对称，最新M7/M8 L150nm正式更新
+
+- [P85](archive/pad-ota-digital.md#p85--01a24af6-d9fd-70f3-a39d-0b3518d584ae)用户明确两侧dummy及原图编辑，源加22MOSdummy和2电阻dummy；各阵列左右同型同L/单指W的dummy端点接自身body，避免悬空，是本例实现。功能电阻保持两串联段、居中对称且两侧dummy；解决电阻交叉短接、dummy间距与边缘poly违规后通过。[补dummy阶段图456](attachments/456_overview06.png)不作为最新L参数的独立证据。
+- 用户又改原图，源重新读取M7/M8由120→150nm，其他功能连接/参数保持，对应dummy同步L150nm并作必要load环外移，大布局与主器件位置保持。关键输入、校准、输出、反馈镜像，金属落点双独立cut。最新正式schematic/layout_LVS/calibre已覆盖并保备份，LVS正确、几何DRC0/两提示、Calibre0警告0错误，182物理器件与全部提取R/C、9口核对通过。该版R/C总数未在可见最终消息给出，不借P84的8499/2161填充；无性能仿真结论。
+
+## P86早期快照：FVF_BUFFER2压guard候选检查通过；正式完成见后文
+
+- [P86](archive/pad-ota-digital.md#p86--01a24b20-444d-76a3-ab10-af777bb417fb)用户图指上bias两侧及中缝。来源保留器件参数、dummy相对位置、动态体隔离，先考虑上区下移0.55µm，后来当前规则校核改为0.20µm；0.55是早期方案不是最终执行量。上区VDD Nwell与输入VOUTP/N Nwell异电位，当前工艺约束≥0.8µm，不能直接拼井。
+- 候选将环至器件间空隙缩小，两侧各收0.60–0.75µm，上区整体下移0.20µm，中间Nwell实际约0.81µm，整体高度减0.45µm。源称LVS/几何DRC通过、新calibre的182器件及全部R/C一致。[候选图458](attachments/458_overview02.png)。最后消息`msg_0accd721467924a2016b154b46e61487d0b7c81431fa9bcbcc`仍“正在写回正式版”，因此无最终正式重开/一致性完成回执，P86保持inProgress。原图未改；不把候选通过当正式交付完成。
+
+## S95最终：初始长条FFE top05的layout_LVS3及calibre_LVS3交付
+
+- [S95](archive/sst-predrv-ffe.md#s95--01a249fe-736b-71a1-89ae-33b054a05515)后续完整拼接LVS正确、几何DRC0/两工艺提示、PEX完成。功能CDL相同，6956物理器件、203009R/109800C。公开calibre_LVS3重生原生Spectre的492141有效行与验证版一致，写回递归几何相同；绑定元数据曾使文件哈希变化，但功能CDL保持，层级绑定修复后核验。[报告461](source-docs/461_layout_LVS3_evaluation.html)、[几何471](source-docs/471_geometry_identity.json)、[功能472](source-docs/472_functional_identity.json)、[网表473](source-docs/473_netlist_identity.json)。
+- 交付USB_TX_HW/TX_FFE_PRE_DRV_SST_V2/layout_LVS3与calibre_LVS3、4_tap_FIR_quater_rate_lvt_w_cp_bk0923/layout_LVS3、4_tap_FFE_FIR/layout_LVS3及配套physConfig_LVS3。本阶段PRE仍layout-LVS2；原LVS2/DRV V3保留。INV→TG局部边界2dummy，但完整latch/邻接INV、相邻triplet仍保各自边缘dummy，不能称所有边界已两列。
+- 初始候选曾跑10ns，最终top05只跑4ns并测2–4ns；实际TB Interactive.180/20Gb/s，TT40°C0.900V、SS−20°C0.855V，同typicalRC、maxstep0.25ps、Spectre HPA、标称10–90%。304物理时钟探针覆盖驱动漏端/接收栅；直接可比24网，过程说32随后明确纠正为24。时钟Cwire统计和最终200.44→136.09fF（不是中途134.7），CKB2_BUFF2 C10.984→5.272fF/R259.47→122.78Ω。21时钟R下降，CK2_BUFF3/CK3_BUFF3/CKB3_BUFF3 R分别+11.9/+18.5/+9.1%，同时C下降，不能全称R改善。[RC470](source-docs/470_clock_rc_comparison.csv)。
+- 实际时钟栅最坏rise/fall TT26.70/27.93→21.18/21.09ps，SS29.11/29.23→22.44/23.35ps；仍有单网回退。[时钟468](source-docs/468_clock_edge_comparison.csv)。PRE输入SD0/1/2/3的较慢边沿TT28.00/22.35/15.47/21.17→23.48/15.51/10.94/15.50ps，SS30.09/25.88/15.49/29.00→25.11/15.60/10.71/16.60ps。[逐节点467](source-docs/467_top05_edge_comparison.csv)。
+- SD0..3互连C3.200/4.120/4.597/3.257→1.699/1.652/1.673/1.612fF，R193.83/192.02/194.65/186.45→155.03/142.56/142.42/140.55Ω；C为Cg+CC不含本征，R为同端点等流损耗诊断不含Ron；跨网C求和会重复共享耦合，仅同口径比较。[信号469](source-docs/469_top05_signal_rc.csv)。
+- 宽度较旧LVS2+10.3%，供电port旧位置保持作比较，距离增长有代价：FFE DVDD2.76→5.76Ω、CVSS1.99→2.29，PRE1.12→1.09/0.98→0.97。按每块1A以MOS源宽分配的损耗等效R，不是实际IR/EM。仍未全15ps、未全PVT/RC角/长码型签核；较新S96在此top05之上再优化，不混基线。
+
+## S96：LVS3加密供电、收紧横距并完成交付；主路1仍未达15ps
+
+- [S96](archive/sst-predrv-ffe.md#s96--01a24a91-0291-7ef0-8243-c686490e53ff)用户要求多铺电源、缩图示间距/走线，完工测SD_OUT0:3，未达标给电路方向。PRE输入组向输出靠4µm，FFE clock/data间候选缩1.1µm，输出组与DRV主要排布保持；移动PRE后修复父供电落点错位。最终报告PRE104/FFE144处guard→M6，过程169为中间统计；M6横/M7纵宽支路和双独立cut阵列，不把图形相交当有效电连接。[最终报告465](source-docs/465_layout_LVS3_refined_evaluation.html)、[图466](attachments/466_compact13_layout.png)。
+- 最初紧密时钟候选耦合增大被改进，低C修正版CK2_BUFF3约减19%是相对该紧密中间版，不是相对旧正式LVS2。强驱动局部线0.10–0.20µm，小INV8仍以C负载控制为主。PRE I429→I565 TG32约14µm/50nm的M4长支路分段加宽，net088 R42.43→34.43Ω、C14.959→15.016fF。功能MOS参数/拓扑未变。
+- 较S95top05宽119.815→115.805µm，−4.01µm/−3.35%，不是无条件面积下降3.35%。FFE DVDD R5.764→4.994Ω(−13.4%)、CVSS2.294→2.119(−7.7%)；PRE DVDD1.087→1.068、CVSS0.966→0.917；DRV CVSS1.983→1.886，EN DVDD29.437→29.337/CVSS3.159→3.060，DRV VDDQ0.448不变。仍为按MOS源宽每模块1A的等效诊断R，不是实测IR。[供电476](source-docs/476_compact13_power_compare.csv)。
+- 全576相关接收栅已保存核存在；同TT40°C0.900V/SS−20°C0.855V、typicalRC、HPA/maxstep0.25ps，4ns运行/2–4ns窗口/标称10–90%。实际DRV栅端SD_OUT0 TT11.87/11.97、SS12.42/12.80；SD_OUT1 TT15.38/17.21、SS16.19/17.84；SD_OUT2 TT13.38/13.95、SS14.16/14.76；SD_OUT3 TT10.81/11.94、SS11.50/12.39ps。只有0/2/3同时两角双沿≤15，1未达。SDB1 TT18.22/19.39、SS19.38/20.50；SDB3 SS14.98/15.74也未全达；PRE SD0 TT20.56/23.30、SS22.56/24.96仍慢。[完整逐节点474](source-docs/474_compact13_edge_compare.csv)。
+- 时钟接收最坏TT20.33/20.84、SS21.63/22.78ps，过程20.86不替代最终20.84；不完整跳变节点TT36→36、SS26→10，不能只取完整边沿认为时钟达标。主SD_OUT1 R31.80→31.79Ω/C50.573→50.899fF，SDB1 R27.17基本不变/C50.113→50.281；供电改进不等于所有信号C或边沿改善。[信号475](source-docs/475_compact13_rc_compare.csv)。
+- 内部探针rise/fall：FFE I257 INV8输入TT23.38/25.32、SS25.59/27.15，输出16.04/16.67、17.33/17.54；I1 TG8输出19.30/22.37、20.30/22.97。PRE I565 TG32输入14.90/16.84、14.87/16.55，输出23.33/27.85、25.46/30.15；I420 INV128栅24.89/28.85、27.25/31.36ps。要分清TG输入与输出，不用早期33.6ps或阶段20–21→16–17替换最终端点读数。
+- 来源自动审批最初拒绝公共写回，用户随后明确允许本版PRE_DRV3、FFE wrapper、TOP layout_LVS3/TOP calibre_LVS3及三块physConfig_LVS3。其后原图保存致hashguard暂停，OSSHNL-109需要用户Check and Save；用户完成后功能CDL相同，沿已有授权恢复，未覆盖用户schematic。写回后修层级绑定路径并核几何、提取、当前功能网表/端口/实例一致，正式交付完成。原LVS2/供电版/DRV V3保持，两工艺提示保留。该历史权限/技术阻塞已解除，不是本同步应代问/代执行事项。
+- 后续建议仅讨论：联合FFE INV8→TG8做1/1.5/2倍强度扫描；PRE TG32→INV128级间比例与末级/DRV栅扇出；FFE时钟分支缓冲靠接收端并核互补相位/重叠/占空比。未执行上述电路修改，不能当获用户认可的尺寸规则或保证15ps。没有完整最差角/RC角/长码型或可靠性签核。
+
+## P86完成与P87核查：FVF_BUFFER2压环已写回，体偏置可靠性未验
+
+[P86](archive/pad-ota-digital.md#p86--01a24b20-444d-76a3-ab10-af777bb417fb)新增最终回执已确认正式layout_LVS/calibre覆盖，原理图/参数保持；两侧收0.60–0.75µm，上区下移0.20µm、总高−0.45µm，异电位NW0.81µm；LVS正确、几何DRC0/两工艺提示，之前182器件与全RC核对仍属此版。[P87](archive/pad-ota-digital.md#p87--01a24bba-19f7-7260-9c22-ce0f5480e202)用户询问最短阱距离及源体短接ERC，源查当前低压NW.S.2为**NW边缘≥0.80µm**，不是金属guard距。M16/M20 S=B=VOUTP，M17/M21 S=B=VOUTN，两边独立Nwell且与VDD隔离；35ERC0结果、无关闭检查/waiver。npvss49检查N-tap误接地、浮阱看电源路径，不存在只因S=B就报错的统一规则。PMOS源体电压约0仍须检查大摆幅/启动漏高于体的结正偏、阱低于衬底；未做这些结电压/电流瞬态。本次只归档说明，不将ERC0当动态体安全。原DRC/ERC日志在产物清单以源路径+行号+哈希追溯，[用户图477](attachments/477_codex-clipboard-ceac2709-edb9-416f-9b45-83b1b72f48dc.png)。
+
+## S97–S98：眼图负交叉点目测被真实波形纠正
+
+[S97](archive/sst-predrv-ffe.md#s97--01a24b36-708b-74c1-ae7b-e24d5ef92f05)从截图猜下降较快/上升较慢或晚；[S98](archive/sst-predrv-ffe.md#s98--01a24b3c-0d98-7a60-b920-6101f2ab20a3)按用户要求读TEST_FFE_PREDRV_DRV_POSTSIM/Interactive.185，三角共同2–7ns、PRBS7且带封装/信道，276712器件及寄生定义匹配最新calibre_LVS3，P±器件类型/尺寸/数量一致。明确撤回“下降更快”：TT/SS/FF的差分rise/fall中位分别12.36/12.94、13.00/13.18、12.10/12.24ps，上升过零比下降晚2.61/3.47/1.34ps。CSV最坏rise/fall分别17.65/19.36、20.34/26.15、15.68/15.79ps，**中位数不可当15ps签核**。[数据482](source-docs/482_eye_measurements.csv)。
+
+TT/SS交叉约−105/−109mV；TT采样+423/−489mV、中点−33mV。PRE SD1相位偏斜TT2.72/SS4.17ps，到DRV栅约1.95/3.43ps；SDB1比互补SD1晚2.2–3.6ps。源定位FFE I311/net0117四TG汇合→I786，TT边沿31/35ps、SS34/39ps，I786上升传播延时又比下降多1.6/2.9ps；布线诊断R170–229Ω/C4.09fF耦合为主。PRE I565 TG→net095→I420的输出网C约8.65fF，I420栅TT24.8/28.6、SS27.1/31.1ps。波形证据指向上游时序与电平共同影响，码型/反射贡献尚未单变量分离；源建议先MUX/clock再S2D，而非盲目改DRV N/P或TG翻倍。[逐级480](attachments/480_chain_waveforms.png)、[FFE481](attachments/481_ffe_waveforms.png)。本轮debug未修改工程或重新给出TOP签核。
+
+## S99：独立SST_DRV_POSTSIM_V2_DMY减30Ω及dummy精简交付
+
+[S99](archive/sst-predrv-ffe.md#s99--01a24b59-a9ed-7fb0-b821-b09b2433fd8e)用户先问旧减30Ω是否只在V3，源确认两版当时都未做；用户随后明确恢复。本次原TOP直接依赖旧V2/layout_LVS，故建立独立V2_DMY及SLICE/GRP_M/GRP_P，交付schematic/symbol/layout_LVS/calibre/physConfig，不替换TOP；旧V2的35文件SHA不变、V3未动。[报告484](source-docs/484_RESULT.txt)、[完整数据521](source-docs/521_result.json)。
+每slicer有效poly359.088→329.027Ω（−30.061），2支W=L780nm并联；132物理poly提取参数m/prl/segments均1避免重复并联。MOSdummy Wfg N300/P325nm、272→264（去端部8）；电阻dummy仍4端位置、每处2并联→1，8→4。功能MOS总W/L/分指与N—P—R/编号保持，两半镜像、N/P各真实ROD环，6类拼接两dummy、12类via均双独立cut。M9输出缩2µm，含引出外框24.21×62.50→22.21×62.50，面积1513.125→1388.125µm²（−8.26%），电阻本体因减阻增宽，不能说本体更小。
+LVS正确、2724DRC几何0/两工艺提示；typicalRCC、calibre104566实例140口、导入/原生网表均0警告0错误；slice5/5、group32/32、DRV270/270绑定，发布几何同PV/PEX。[一致性524](source-docs/524_publication_audit.json)。
+SD0..3输入C7.321→7.224、41.550→40.498、10.599→10.410、11.341→11.167fF；R基本不变。P+ C17.99961→20.83490、P−18.03669→20.84362fF；输出通路布线等效R降4.47–5.10%，使用固定MOS Ron300Ω/slicer及32路/主路22路开的诊断，不是真实偏置Ron/瞬态。主22路P−上拉布线11.873→11.305Ω、下拉12.689→12.121，含poly+假定Ron总41.831→39.897/42.647→40.713Ω。未瞬态/PVT，不能宣称眼图/边沿改善。[寄生522](source-docs/522_parasitic_comparison.json)、[dummy断面525](attachments/525_NPR_junction.png)。
+
+## S100–S102：FFE核心折叠、长线硬约束及bk0923竖排紧凑
+
+[S100](archive/sst-predrv-ffe.md#s100--01a24b79-38f8-7851-a5b5-6a5887c4bda0)先只改4_tap_FFE_FIR，56完整子模块层级复用、42口、9真实MPP。首版LVS4外框27.14×9.30→13.74×16.50，面积252.402→226.710µm²（−10.18%），guard排距2.2→2.0。TG靠输出INV，4汇合net0113/117/121/125 C降29.5/29.8/37.2/31.7%，最坏R降13.5/22.6/23.1/22.7%；R含局部poly/接触不含MOS Ron、C不含本征，独立core typicalRC25°C。32clockC40.916→43.037fF（+5.18%），未瞬态/接TOP。[报告489](source-docs/489_evaluation.html)、[数值505](source-docs/505_final_metrics.json)。
+首版报告清楚保留guard到异网M1 0.290/0.315µm未达紧目标，消除21处>4µm/0.05直段但仍有两条由短折线组成的0.05叶cell时钟M3接入（最长直段2.325/1.605µm）；不能将按直段检查说成所有连续路径合规。S101随后用户明确长线按≥4µm至少0.10、越长继续加宽，拆段不能规避，已直接写skill。
+[S102](archive/sst-predrv-ffe.md#s102--01a24bac-9420-7ac3-964e-7f026f96c263)图示继续缩dummy，guard到最近异网低层金属≤0.25、与原0.15下限结合，换新版核心进bk0923竖排及共合法guard；用户先保存现layout_LVS3，再要求全面贯彻加宽。当前基准是保存后的版本。核心9条guard实测0.215–0.240，TG汇流0.14；父级最终按实际路径用0.12–0.28等分档，未给全局固定比例表。修旧无网金属残段/窄引脚/相位插值输入冲突、线端和双cut包围，核心及组合LVS/几何DRC通过两提示。
+bk0923面积895.62→599.46µm²（约−33.1%），核心再约−8.4%；32时钟旧最坏至实际栅布线R约1.08kΩ。第一候选24R下降/C约+26%；最终23R下降，时钟C233.39→228.82fF仅相对中间版下降，相对保存原版仍约+24%，不是全寄生改进。源提示LATCH_3STATE_lvt8局部栅接入主导部分大R。用户嫌核对慢要求先看，两个cell layout_LVS4/calibre_LVS4先可只读打开，S102末尾重开仍后台；**S103后续明确重开完成、绑定/全部RC/功能MOS参数一致、保护文件未变**，该后续证据补足交付，而非倒写S102当时已完。[阶段对比497](attachments/497_layout_comparison.png)。
+
+## S103：真实新旧FFE后仿对比，时钟退化而部分数据改善
+
+[S103](archive/sst-predrv-ffe.md#s103--01a24c3b-b094-71a2-8eb5-aed0824c6c58)用户明确直接跑。旧为当时保存LVS3重新typical25°C提取，新为S102 LVS4，固定当前PRE_DRV3/calibre、SST_DRV_POSTSIM_V2/calibre及slicer_en schematic，连接来自当前TOP schematic、激励Interactive.180；**模块间理想连接、没有TOP跨模块RC**。新旧×TT40°C0.900V/SS−20°C0.855V四组4ns、统计2–4ns、maxstep0.25ps、APS postlayout=hpa/耦合保留、936节点。1844MOS W/L一致，除了FFE提取子电路和结果目录其他条件相同；无公共TB/config/原图/版图变更。[报告499](source-docs/499_edge_comparison.html)、[条件511](source-docs/511_simulation_audit.json)。
+SS PRE栅SD0/1/2/3最坏rise旧21.69/14.07/9.60/16.32→新21.38/14.34/8.66/13.65ps；fall27.04/约16.10/11.29/16.73→23.77/14.89/9.85/13.83。数据多数好但SD0仍不15，SD1rise略差。主SDB_OUT1最坏TT19.80/SS20.86几乎不动，不能将主路负载瓶颈归为FFE。
+24受激可比clock中TT仅3、SS仅2路rise改善；CKB2_BUFF0 SS22.78→48.60ps、CK1_BUFF3 TT20.89→39.52ps。32网clockC+24%与退化相符但非单变量因果证明。20代表原波形独立Python复算与OCEAN差<0.002ps，同节点同绝对时刻叠图无手工相移；图注网最坏可能不来自图中该旧栅端。0error不等于0warnings：旧TT36/新TT38/旧SS26/新SS23，启动过压和S参数外推提示保留；不完整计数允许窗口边界一次差，不能忽略摆幅不足。[CSV509](source-docs/509_edge_comparison.csv)、[全部节点510](source-docs/510_all_edges.csv)、[告警507](source-docs/507_warning_summary.json)。
+
+## S104：仅bk0923四时钟重布并写回，局部改善未解决全体慢沿
+
+[S104](archive/sst-predrv-ffe.md#s104--01a24c54-7ac2-70f3-94e6-9651858ce601)用户暂不管DRV输出，只按skill优化bk0923时钟。整批重布拥堵/短路未交付，局部四网CK1_BUFF2、CK1_BUFF3、CK2_BUFF0、CKB2_BUFF0收敛。源端已慢：CKB2_BUFF0 SS INV8漏端约38.4ps、栅48.6，说明源负载及下游接入均有贡献。保持原图/尺寸/排布；27.41×21.87=599.46µm²，改线M2–M5/主干0.10/0.12/0.16，源报告完整层级≥4µm的0.05段无残留、guard0.215–0.240、双cut。**旧未改信号仍M6/M7，不能称整个模块满足≤M5或用户准则已获豁免**。[报告502](source-docs/502_clock_optimization_report.html)。
+LVS正确、几何DRC0/两工艺提示；**5项原有floating.nxwell_float ERC未清零**，本次未改阱。写回只bk0923/layout_LVS4、calibre_LVS4、physConfig_LVS4三view，73实例127口绑定，1844MOS/50175R/26359C与真实仿真源逐项相同、公开几何同PV，74保护文件核查无越界变化。[回读513](source-docs/513_release_verification.json)、[范围514](source-docs/514_protected_audit.json)。
+同理想模块间连接隔离FFE测试、typicalRC、TT/SS与2–4ns/maxstep0.25ps，1152探针覆盖32clock+32上游；TT/SS0error但40/25warnings，TT器件电压超限仍在。SS CKB2_BUFF0 rise48.60→32.82，CK2_BUFF0 rise/fall36.94/31.80→25.06/22.96，CK1_BUFF3 rise36.22→33.29；TT CK1_BUFF3 rise39.52→30.19。全32最坏riseTT39.52→36.43/SS48.60→42.58ps（新最慢CKB2_BUFF2），仍不15。回退含CK1_BUFF2 SS32.68→33.34、TT fall27.84→28.34，未改CK1_BUFF0 TT rise+约1ps。[128行对照515](source-docs/515_focus07_comparison.csv)、[仿真516](source-docs/516_focus07_simulation_audit.json)。
+CK2_BUFF0 C10.03→6.82fF、信号CC6.93→4.35；总32网C228.82→223.58fF含两端重复耦合统计，非独立总电容。CKB2_BUFF0 C9.28→9.50、R1018.00→1020.83Ω却边沿好，不能用单个总RC替代耦合对象/相位/分布及前驱波形，未分解贡献。[RC518](source-docs/518_rc_focus07.json)。
+部分约1kΩ路径中872Ω集中于接收端三段局部连接，含局部栅接入，不能全归长金属；R是驱动均匀总1A到单接收栅的诊断，不含MOS Ron。[分解519](source-docs/519_focus07_resistor_trace.json)。另将32缓冲时钟连线RC理想化而MOS不变：TT最差rise/fall7.95/7.71、SS8.22/7.76ps，仅诊断改善空间，非真实可实现版图成绩，也不证明无需改驱动；上游CKBBUFF SS仍23.8ps。
+46条代表波形独立复算与OCEAN一致，2.1–3.9ns的50%交点序列匹配、代表最大相位变化3.82ps；不替代全功能相位/占空比/全PVT/RC角/最终TOP签核。[波形复算517](source-docs/517_waveform_verification.json)。本同步只保存来源证据，不执行EDA。

@@ -454,5 +454,86 @@
 | 448 | S95 | [codex-clipboard-b2cd91c1-2d6c-4e16-a6e1-8e811fd9a9c2.png](attachments/448_codex-clipboard-b2cd91c1-2d6c-4e16-a6e1-8e811fd9a9c2.png) | copied |
 | 449 | S95 | [core_drc.png](attachments/449_core_drc.png) | copied |
 | 450 | S95 | [core06_drc.png](attachments/450_core06_drc.png) | copied |
+| 451 | P84 | [codex-clipboard-5c5f61fc-7ba7-45f2-8b08-9a4490266894.png](attachments/451_codex-clipboard-5c5f61fc-7ba7-45f2-8b08-9a4490266894.png) | copied |
+| 452 | P84 | [overview05.png](attachments/452_overview05.png) | copied |
+| 453 | P84 | [overview10.png](attachments/453_overview10.png) | copied |
+| 454 | P84 | [RESULT_20261206.txt](source-docs/454_RESULT_20261206.txt) | copied |
+| 455 | P85 | [codex-clipboard-08fff0d4-21ab-4da4-90f0-2b8c337aa8d2.png](attachments/455_codex-clipboard-08fff0d4-21ab-4da4-90f0-2b8c337aa8d2.png) | copied |
+| 456 | P85 | [overview06.png](attachments/456_overview06.png) | copied |
+| 457 | P86 | [codex-clipboard-15f294e4-1a1c-4581-91d5-a871ccd31149.png](attachments/457_codex-clipboard-15f294e4-1a1c-4581-91d5-a871ccd31149.png) | copied |
+| 458 | P86 | [overview02.png](attachments/458_overview02.png) | copied |
+| 459 | S95 | [layout_preview.png](attachments/459_layout_preview.png) | copied |
+| 460 | S95 | [layout_preview.png](attachments/460_layout_preview.png) | copied |
+| 461 | S95 | [layout_LVS3_evaluation.html](source-docs/461_layout_LVS3_evaluation.html) | copied |
+| 462 | S96 | [codex-clipboard-c3b377bd-92f6-4baa-9ed4-50ed9bdc4c8f.png](attachments/462_codex-clipboard-c3b377bd-92f6-4baa-9ed4-50ed9bdc4c8f.png) | copied |
+| 463 | S96 | [codex-clipboard-e82abced-0607-4779-92d0-daa2f1cf2c10.png](attachments/463_codex-clipboard-e82abced-0607-4779-92d0-daa2f1cf2c10.png) | copied |
+| 464 | S96 | [compact12_preview.png](attachments/464_compact12_preview.png) | copied |
+| 465 | S96 | [layout_LVS3_refined_evaluation.html](source-docs/465_layout_LVS3_refined_evaluation.html) | copied |
+| 466 | S96 | [compact13_layout.png](attachments/466_compact13_layout.png) | copied |
+| 467 | S95 | [top05_edge_comparison.csv](source-docs/467_top05_edge_comparison.csv) | copied |
+| 468 | S95 | [clock_edge_comparison.csv](source-docs/468_clock_edge_comparison.csv) | copied |
+| 469 | S95 | [top05_signal_rc.csv](source-docs/469_top05_signal_rc.csv) | copied |
+| 470 | S95 | [clock_rc_comparison.csv](source-docs/470_clock_rc_comparison.csv) | copied |
+| 471 | S95 | [geometry_identity.json](source-docs/471_geometry_identity.json) | copied |
+| 472 | S95 | [functional_identity.json](source-docs/472_functional_identity.json) | copied |
+| 473 | S95 | [netlist_identity.json](source-docs/473_netlist_identity.json) | copied |
+| 474 | S96 | [compact13_edge_compare.csv](source-docs/474_compact13_edge_compare.csv) | copied |
+| 475 | S96 | [compact13_rc_compare.csv](source-docs/475_compact13_rc_compare.csv) | copied |
+| 476 | S96 | [compact13_power_compare.csv](source-docs/476_compact13_power_compare.csv) | copied |
+| 477 | P87 | [codex-clipboard-ceac2709-edb9-416f-9b45-83b1b72f48dc.png](attachments/477_codex-clipboard-ceac2709-edb9-416f-9b45-83b1b72f48dc.png) | copied |
+| 478 | S97 | [codex-clipboard-d9dd55f0-2037-4b18-affc-7bcd2676d43d.png](attachments/478_codex-clipboard-d9dd55f0-2037-4b18-affc-7bcd2676d43d.png) | copied |
+| 479 | S98 | [eye_debug_initial.png](attachments/479_eye_debug_initial.png) | copied |
+| 480 | S98 | [chain_waveforms.png](attachments/480_chain_waveforms.png) | copied |
+| 481 | S98 | [ffe_waveforms.png](attachments/481_ffe_waveforms.png) | copied |
+| 482 | S98 | [eye_measurements.csv](source-docs/482_eye_measurements.csv) | copied |
+| 483 | S99 | [NPR_overview.png](attachments/483_NPR_overview.png) | copied |
+| 484 | S99 | [RESULT.txt](source-docs/484_RESULT.txt) | copied |
+| 485 | S100 | [codex-clipboard-7a77023b-d701-43e2-8699-3457038b9d28.png](attachments/485_codex-clipboard-7a77023b-d701-43e2-8699-3457038b9d28.png) | copied |
+| 486 | S100 | [codex-clipboard-88223b54-073c-4506-ac10-c535f044439c.png](attachments/486_codex-clipboard-88223b54-073c-4506-ac10-c535f044439c.png) | copied |
+| 487 | S100 | [core_place.png](attachments/487_core_place.png) | copied |
+| 488 | S100 | [layout_comparison.png](attachments/488_layout_comparison.png) | copied |
+| 489 | S100 | [evaluation.html](source-docs/489_evaluation.html) | copied |
+| 490 | S102 | [codex-clipboard-710e21d2-bd7f-4070-a745-b83e1bda0da9.png](attachments/490_codex-clipboard-710e21d2-bd7f-4070-a745-b83e1bda0da9.png) | copied |
+| 491 | S102 | [codex-clipboard-7671d4c8-21cf-4d66-aa2a-729628281c72.png](attachments/491_codex-clipboard-7671d4c8-21cf-4d66-aa2a-729628281c72.png) | copied |
+| 492 | S102 | [codex-clipboard-a00e2806-7d9d-47bf-84a7-f5aca651faf0.png](attachments/492_codex-clipboard-a00e2806-7d9d-47bf-84a7-f5aca651faf0.png) | copied |
+| 493 | S102 | [codex-clipboard-07b5c7d8-3288-4caa-8145-bbf189467c85.png](attachments/493_codex-clipboard-07b5c7d8-3288-4caa-8145-bbf189467c85.png) | copied |
+| 494 | S102 | [codex-clipboard-d61374d7-b19b-4c98-ab66-a9765630de9b.png](attachments/494_codex-clipboard-d61374d7-b19b-4c98-ab66-a9765630de9b.png) | copied |
+| 495 | S102 | [core04.png](attachments/495_core04.png) | copied |
+| 496 | S102 | [wrap16.png](attachments/496_wrap16.png) | copied |
+| 497 | S102, S104 | [layout_comparison.png](attachments/497_layout_comparison.png) | copied |
+| 498 | S103 | [waveform_review_ss.png](attachments/498_waveform_review_ss.png) | copied |
+| 499 | S103 | [edge_comparison.html](source-docs/499_edge_comparison.html) | copied |
+| 500 | S104 | [clock_paths_focus06.png](attachments/500_clock_paths_focus06.png) | copied |
+| 501 | S104 | [waveforms_ss.png](attachments/501_waveforms_ss.png) | copied |
+| 502 | S104 | [clock_optimization_report.html](source-docs/502_clock_optimization_report.html) | copied |
+| 503 | S100 | [RESULT.txt](source-docs/503_RESULT.txt) | copied |
+| 504 | S100 | [delivery_audit.json](source-docs/504_delivery_audit.json) | copied |
+| 505 | S100 | [final_metrics.json](source-docs/505_final_metrics.json) | copied |
+| 506 | S103 | [waveform_review_tt.png](attachments/506_waveform_review_tt.png) | copied |
+| 507 | S103 | [warning_summary.json](source-docs/507_warning_summary.json) | copied |
+| 508 | S103 | [waveform_confirmation.json](source-docs/508_waveform_confirmation.json) | copied |
+| 509 | S103 | [edge_comparison.csv](source-docs/509_edge_comparison.csv) | copied |
+| 510 | S103 | [all_edges.csv](source-docs/510_all_edges.csv) | copied |
+| 511 | S103 | [simulation_audit.json](source-docs/511_simulation_audit.json) | copied |
+| 512 | S104 | [waveforms_tt.png](attachments/512_waveforms_tt.png) | copied |
+| 513 | S104 | [release_verification.json](source-docs/513_release_verification.json) | copied |
+| 514 | S104 | [protected_audit.json](source-docs/514_protected_audit.json) | copied |
+| 515 | S104 | [focus07_comparison.csv](source-docs/515_focus07_comparison.csv) | copied |
+| 516 | S104 | [focus07_simulation_audit.json](source-docs/516_focus07_simulation_audit.json) | copied |
+| 517 | S104 | [waveform_verification.json](source-docs/517_waveform_verification.json) | copied |
+| 518 | S104 | [rc_focus07.json](source-docs/518_rc_focus07.json) | copied |
+| 519 | S104 | [focus07_resistor_trace.json](source-docs/519_focus07_resistor_trace.json) | copied |
+| 520 | S104 | [markers.json](source-docs/520_markers.json) | copied |
+| 521 | S99 | [result.json](source-docs/521_result.json) | copied |
+| 522 | S99 | [parasitic_comparison.json](source-docs/522_parasitic_comparison.json) | copied |
+| 523 | S99 | [geometry_audit.json](source-docs/523_geometry_audit.json) | copied |
+| 524 | S99 | [publication_audit.json](source-docs/524_publication_audit.json) | copied |
+| 525 | S99 | [NPR_junction.png](attachments/525_NPR_junction.png) | copied |
+| 526 | P87 | pv01_drc.results | source-only |
+| 527 | P87 | pv02_erc.summary | source-only |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。
+
+2026-12-06 本轮HTML评估报告仅改写本地资源链接，正文与数字保留；原始字节及SHA见本轮source-originals与artifact-manifest。图片、7份CSV和3份一致性JSON已归档；LVS/DRC原始工具报告仍指向原工程，未复制日志。链接改写映射附于对应artifact记录。
+
+2026-12-07本轮3份HTML只归一化本地资源链接；原始字节/哈希在本轮source-originals保留。明确引用的图片、CSV与结构化报告按哈希归档，P87 DRC/ERC与S104 LVS/ERC原始工具日志仅登记来源路径，不复制日志。

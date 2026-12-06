@@ -1,0 +1,21 @@
+{
+  "final_geometry_identical_to_verified": true,
+  "polygon_count": 26967,
+  "protected_original_files_unchanged": 29,
+  "instances_bound": 56,
+  "ports_bound": 42,
+  "editable_guard_MPP": 9,
+  "native_extracted_netlist_errors": 0,
+  "native_extracted_netlist_warnings": 0,
+  "dimensions_old_um": [
+    27.14,
+    9.299999999999999
+  ],
+  "dimensions_new_um": [
+    13.74,
+    16.5
+  ],
+  "area_old_um2": 252.402,
+  "area_new_um2": 226.71,
+  "area_reduction_percent": 10.17900016640121
+}

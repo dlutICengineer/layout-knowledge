@@ -1,0 +1,56 @@
+{
+  "old_tt": {
+    "input_sha256": "eb6c57c908cbfbd787cb12ba84e683463119883b54b855f68503c0a26e230e3a",
+    "vdd": 0.9,
+    "temp": 40,
+    "stop_ns": 4,
+    "measure_ns": [
+      2,
+      4
+    ],
+    "maxstep_ps": 0.25,
+    "probes": 936
+  },
+  "old_ss": {
+    "input_sha256": "fa4b397087f338cbbb3149bbfa2f860619cffc78cbbfc773947c4a43b5d5f93f",
+    "vdd": 0.855,
+    "temp": -20,
+    "stop_ns": 4,
+    "measure_ns": [
+      2,
+      4
+    ],
+    "maxstep_ps": 0.25,
+    "probes": 936
+  },
+  "new_tt": {
+    "input_sha256": "cd70f0712ed7ac4d0c5c07c350ddf10c8ef9029f3d6c5dd2ea369e1b5e989251",
+    "vdd": 0.9,
+    "temp": 40,
+    "stop_ns": 4,
+    "measure_ns": [
+      2,
+      4
+    ],
+    "maxstep_ps": 0.25,
+    "probes": 936
+  },
+  "new_ss": {
+    "input_sha256": "040cbb818dba2ff014bcec0167dc4ca65f37820030ff4c970ec142493daedbab",
+    "vdd": 0.855,
+    "temp": -20,
+    "stop_ns": 4,
+    "measure_ns": [
+      2,
+      4
+    ],
+    "maxstep_ps": 0.25,
+    "probes": 936
+  },
+  "scope": "Actual Interactive.180 stimulus and current native schematic top connections. Same PRE_DRV3/calibre and SST_DRV_POSTSIM_V2/calibre; slicer_en schematic. Ideal inter-module wiring, no top inter-module RC. FFE baseline saved layout_LVS3 versus current layout_LVS4, fresh typical 25C RCC. No public TB/config edits.",
+  "old_rc_count": {
+    "c": 22860,
+    "r": 47107
+  },
+  "physical_mos_count": 1844
+}

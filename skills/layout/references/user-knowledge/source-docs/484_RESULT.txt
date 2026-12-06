@@ -1,0 +1,34 @@
+SST_DRV_POSTSIM_V2_DMY — 减30Ω与dummy精简版本（2026-12-06）
+
+交付：USB_TX_HW/SST_DRV_POSTSIM_V2_DMY/schematic、symbol、layout_LVS、calibre；配套physConfig。
+独立子单元：SST_DRV_POSTSIM_V2_DMY_SLICE、SST_DRV_POSTSIM_V2_DMY_GRP_M、SST_DRV_POSTSIM_V2_DMY_GRP_P。
+本轮只交付独立DRV，未替换进FFE/PRE_DRV/SST TOP。原V2的35份OA/视图文件哈希与本轮开始前一致；V3未操作。
+
+每个slicer有效poly：359.088Ω → 329.027Ω，实际减少30.061Ω。每支物理电阻W=L=780nm、两支并联。
+MOS dummy Wfg统一N=300nm、P=325nm；实例数272→264，去除端部8个冗余单元，保留必要边缘环境。
+电阻dummy仍占原来的4个端部位置，但每处从两支并联缩为一支物理电阻，实际8支→4支，W/L跟随功能电阻。
+功能MOS类型、总W、L和分指保持。N—P—R整体排布与slicer编号保持，正负两半镜像，N/P各一圈真实ROD MPP。
+本轮收紧guard端部并修正注入层边界；M9输出引出缩短2µm。
+包含输出引出的外框24.21×62.50→22.21×62.50µm，1513.125→1388.125µm²，减少8.26%。电阻本体因减阻而增宽，不宣称本体面积下降。
+已逐项核查：6类MOS拼接断面中间实际两条dummy；12类金属via master均至少两颗独立cut；相关物理层正负镜像面积差为数值零。
+
+本轮验证：LVS CORRECT；2724项DRC，0项几何违规，2项工艺提示（IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING）。规则未修改、未增加豁免。
+Calibre xRC RCC提取完成。原生calibre：104566实例、140端口，导入0 warning/0 error；原生Spectre网表重新生成0 error/0 warning。
+132个物理poly器件在calibre中均核对W=L=780nm，m=prl=segments=1，避免并联重复计数。
+绑定回读：slicer两视图各5/5、group各32/32、DRV 270/270；两条ROD MPP完整。最终版图重新导出的几何与DRC/LVS/PEX输入完全一致。
+
+寄生对比：同一typical提取口径，以下C为互连C+CC，不包含MOS模型本征电容。
+SD_OUT<0>：C 7.32104→7.22424fF（-1.32%）；布线R诊断值100.682Ω，基本不变。
+SD_OUT<1>：C 41.54950→40.49754fF（-2.53%）；布线R诊断值20.475Ω，基本不变。
+SD_OUT<2>：C 10.59926→10.40950fF（-1.79%）；布线R诊断值58.507Ω，基本不变。
+SD_OUT<3>：C 11.34108→11.16651fF（-1.54%）；布线R诊断值58.814Ω，基本不变。
+SDB_OUT<1>：C 41.57593→40.52390fF（-2.53%）；布线R诊断值20.475Ω，基本不变。
+P+输出布线C+CC：17.99961→20.83490fF（增加2.83529fF）。
+P-输出布线C+CC：18.03669→20.84362fF（增加2.80693fF）。
+输出通路布线等效寄生R下降4.47%–5.10%。这是32路或主路22路开启、同一固定MOS Ron=300Ω/slicer的电阻网络对比，不是MOS真实偏置Ron，也不是瞬态结果。
+以主路22路为例：P-上拉通路布线等效寄生R 11.873→11.305Ω，下拉12.689→12.121Ω；连同poly和假设MOS Ron的总R分别41.831→39.897Ω、42.647→40.713Ω。
+
+结论：输入布线C和输出通路R有所降低，但减小功能poly带来输出布线C约2.8fF/侧的增加。不能宣称所有寄生都降低。
+本轮未重跑瞬态/PVT，未判断眼图或边沿是否改善；整体TOP保持原状态。
+
+详细数据：result.json、parasitic_comparison.json、geometry_audit.json、publication_audit.json。图：NPR_overview.png、NPR_junction.png。

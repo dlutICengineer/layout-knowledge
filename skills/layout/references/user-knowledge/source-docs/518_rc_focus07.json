@@ -1,0 +1,4554 @@
+{
+  "clock": {
+    "CK1_BUFF<0>": {
+      "driver_instances": [
+        "I288<0>"
+      ],
+      "wire_C_fF": 6.7719114,
+      "signal_CC_fF": 5.082110499999998,
+      "driver_to_FIR_gate_R_worst_ohm": 964.8507273622154,
+      "driver_to_FIR_gate_R_min_ohm": 601.8754566690335,
+      "receiver_gates": 10
+    },
+    "CK1_BUFF<1>": {
+      "driver_instances": [
+        "I288<1>"
+      ],
+      "wire_C_fF": 8.649791159999998,
+      "signal_CC_fF": 6.124323959999993,
+      "driver_to_FIR_gate_R_worst_ohm": 1056.7826801906328,
+      "driver_to_FIR_gate_R_min_ohm": 675.8787407974513,
+      "receiver_gates": 10
+    },
+    "CK1_BUFF<2>": {
+      "driver_instances": [
+        "I288<2>"
+      ],
+      "wire_C_fF": 9.286813199999994,
+      "signal_CC_fF": 6.041707899999997,
+      "driver_to_FIR_gate_R_worst_ohm": 1077.5764997891442,
+      "driver_to_FIR_gate_R_min_ohm": 680.7403725959621,
+      "receiver_gates": 10
+    },
+    "CK1_BUFF<3>": {
+      "driver_instances": [
+        "I288<3>"
+      ],
+      "wire_C_fF": 9.25102146,
+      "signal_CC_fF": 6.548638559999999,
+      "driver_to_FIR_gate_R_worst_ohm": 1056.5858663252561,
+      "driver_to_FIR_gate_R_min_ohm": 667.9130437657012,
+      "receiver_gates": 10
+    },
+    "CK2_BUFF<0>": {
+      "driver_instances": [
+        "I294<0>"
+      ],
+      "wire_C_fF": 6.8214846699999985,
+      "signal_CC_fF": 4.353096169999995,
+      "driver_to_FIR_gate_R_worst_ohm": 986.1683837973311,
+      "driver_to_FIR_gate_R_min_ohm": 581.5483262558901,
+      "receiver_gates": 10
+    },
+    "CK2_BUFF<1>": {
+      "driver_instances": [
+        "I294<1>"
+      ],
+      "wire_C_fF": 7.7128959299999975,
+      "signal_CC_fF": 5.5201104299999955,
+      "driver_to_FIR_gate_R_worst_ohm": 923.1162621713165,
+      "driver_to_FIR_gate_R_min_ohm": 581.0668517715468,
+      "receiver_gates": 10
+    },
+    "CK2_BUFF<2>": {
+      "driver_instances": [
+        "I294<2>"
+      ],
+      "wire_C_fF": 8.909977219999995,
+      "signal_CC_fF": 6.084577019999996,
+      "driver_to_FIR_gate_R_worst_ohm": 1077.0667621721996,
+      "driver_to_FIR_gate_R_min_ohm": 690.5361713790174,
+      "receiver_gates": 10
+    },
+    "CK2_BUFF<3>": {
+      "driver_instances": [
+        "I294<3>"
+      ],
+      "wire_C_fF": 8.2374551,
+      "signal_CC_fF": 5.402185900000002,
+      "driver_to_FIR_gate_R_worst_ohm": 1055.4184167548353,
+      "driver_to_FIR_gate_R_min_ohm": 677.5577044233611,
+      "receiver_gates": 10
+    },
+    "CK3_BUFF<0>": {
+      "driver_instances": [
+        "I295<0>"
+      ],
+      "wire_C_fF": 3.6069468800000015,
+      "signal_CC_fF": 2.40355098,
+      "driver_to_FIR_gate_R_worst_ohm": 965.8295545540432,
+      "driver_to_FIR_gate_R_min_ohm": 598.280668060861,
+      "receiver_gates": 10
+    },
+    "CK3_BUFF<1>": {
+      "driver_instances": [
+        "I295<1>"
+      ],
+      "wire_C_fF": 4.194082709999999,
+      "signal_CC_fF": 2.6249754100000025,
+      "driver_to_FIR_gate_R_worst_ohm": 983.083997865434,
+      "driver_to_FIR_gate_R_min_ohm": 598.1003883090723,
+      "receiver_gates": 10
+    },
+    "CK3_BUFF<2>": {
+      "driver_instances": [
+        "I295<2>"
+      ],
+      "wire_C_fF": 3.2024175300000004,
+      "signal_CC_fF": 2.16541983,
+      "driver_to_FIR_gate_R_worst_ohm": 941.7520966654342,
+      "driver_to_FIR_gate_R_min_ohm": 582.3155123613903,
+      "receiver_gates": 10
+    },
+    "CK3_BUFF<3>": {
+      "driver_instances": [
+        "I295<3>"
+      ],
+      "wire_C_fF": 3.987849209999997,
+      "signal_CC_fF": 2.4849523100000006,
+      "driver_to_FIR_gate_R_worst_ohm": 985.7087402540434,
+      "driver_to_FIR_gate_R_min_ohm": 597.7924297608612,
+      "receiver_gates": 10
+    },
+    "CKB1_BUFF<0>": {
+      "driver_instances": [
+        "I304<0>"
+      ],
+      "wire_C_fF": 5.664980910000004,
+      "signal_CC_fF": 4.101090009999999,
+      "driver_to_FIR_gate_R_worst_ohm": 961.5520386703888,
+      "driver_to_FIR_gate_R_min_ohm": 664.8391532043953,
+      "receiver_gates": 10
+    },
+    "CKB1_BUFF<1>": {
+      "driver_instances": [
+        "I304<1>"
+      ],
+      "wire_C_fF": 8.532956299999992,
+      "signal_CC_fF": 6.534113499999995,
+      "driver_to_FIR_gate_R_worst_ohm": 1040.8822352442266,
+      "driver_to_FIR_gate_R_min_ohm": 721.8073294192684,
+      "receiver_gates": 10
+    },
+    "CKB1_BUFF<2>": {
+      "driver_instances": [
+        "I304<2>"
+      ],
+      "wire_C_fF": 5.036453949999999,
+      "signal_CC_fF": 3.471019250000002,
+      "driver_to_FIR_gate_R_worst_ohm": 927.760029891023,
+      "driver_to_FIR_gate_R_min_ohm": 614.1710852435941,
+      "receiver_gates": 10
+    },
+    "CKB1_BUFF<3>": {
+      "driver_instances": [
+        "I304<3>"
+      ],
+      "wire_C_fF": 8.381548410000004,
+      "signal_CC_fF": 5.722016109999999,
+      "driver_to_FIR_gate_R_worst_ohm": 1006.6958299322716,
+      "driver_to_FIR_gate_R_min_ohm": 698.7833299263456,
+      "receiver_gates": 10
+    },
+    "CKB2_BUFF<0>": {
+      "driver_instances": [
+        "I302<0>"
+      ],
+      "wire_C_fF": 9.495516419999994,
+      "signal_CC_fF": 6.094439819999996,
+      "driver_to_FIR_gate_R_worst_ohm": 1020.8293576255843,
+      "driver_to_FIR_gate_R_min_ohm": 724.1737284167663,
+      "receiver_gates": 10
+    },
+    "CKB2_BUFF<1>": {
+      "driver_instances": [
+        "I302<1>"
+      ],
+      "wire_C_fF": 5.1370301299999985,
+      "signal_CC_fF": 3.8689155299999998,
+      "driver_to_FIR_gate_R_worst_ohm": 953.732275391592,
+      "driver_to_FIR_gate_R_min_ohm": 656.8813206184286,
+      "receiver_gates": 10
+    },
+    "CKB2_BUFF<2>": {
+      "driver_instances": [
+        "I302<2>"
+      ],
+      "wire_C_fF": 6.70196512,
+      "signal_CC_fF": 4.984267119999999,
+      "driver_to_FIR_gate_R_worst_ohm": 1000.5615121611069,
+      "driver_to_FIR_gate_R_min_ohm": 699.8390960387244,
+      "receiver_gates": 10
+    },
+    "CKB2_BUFF<3>": {
+      "driver_instances": [
+        "I302<3>"
+      ],
+      "wire_C_fF": 5.390847040000003,
+      "signal_CC_fF": 3.572791239999999,
+      "driver_to_FIR_gate_R_worst_ohm": 963.8599825222605,
+      "driver_to_FIR_gate_R_min_ohm": 667.2104713449734,
+      "receiver_gates": 10
+    },
+    "CKB3_BUFF<0>": {
+      "driver_instances": [
+        "I301<0>"
+      ],
+      "wire_C_fF": 4.896478859999998,
+      "signal_CC_fF": 3.3721592599999997,
+      "driver_to_FIR_gate_R_worst_ohm": 983.3874670646054,
+      "driver_to_FIR_gate_R_min_ohm": 686.5506884546733,
+      "receiver_gates": 10
+    },
+    "CKB3_BUFF<1>": {
+      "driver_instances": [
+        "I301<1>"
+      ],
+      "wire_C_fF": 7.545337740000006,
+      "signal_CC_fF": 4.06227104,
+      "driver_to_FIR_gate_R_worst_ohm": 1040.3050108678074,
+      "driver_to_FIR_gate_R_min_ohm": 720.7562623921475,
+      "receiver_gates": 10
+    },
+    "CKB3_BUFF<2>": {
+      "driver_instances": [
+        "I301<2>"
+      ],
+      "wire_C_fF": 4.056544400000001,
+      "signal_CC_fF": 2.8769483000000013,
+      "driver_to_FIR_gate_R_worst_ohm": 966.5692981351106,
+      "driver_to_FIR_gate_R_min_ohm": 669.8600298261256,
+      "receiver_gates": 10
+    },
+    "CKB3_BUFF<3>": {
+      "driver_instances": [
+        "I301<3>"
+      ],
+      "wire_C_fF": 7.25702212,
+      "signal_CC_fF": 4.4500824199999975,
+      "driver_to_FIR_gate_R_worst_ohm": 1053.9390491916315,
+      "driver_to_FIR_gate_R_min_ohm": 752.9127851857054,
+      "receiver_gates": 10
+    },
+    "CKB_BUFF<0>": {
+      "driver_instances": [
+        "I844<0>"
+      ],
+      "wire_C_fF": 8.433341269999998,
+      "signal_CC_fF": 6.231276970000001,
+      "driver_to_FIR_gate_R_worst_ohm": 1017.2663618095229,
+      "driver_to_FIR_gate_R_min_ohm": 720.6079645441023,
+      "receiver_gates": 10
+    },
+    "CKB_BUFF<1>": {
+      "driver_instances": [
+        "I844<1>"
+      ],
+      "wire_C_fF": 7.494284659999994,
+      "signal_CC_fF": 5.289078560000001,
+      "driver_to_FIR_gate_R_worst_ohm": 957.1395348959978,
+      "driver_to_FIR_gate_R_min_ohm": 660.6008111793136,
+      "receiver_gates": 10
+    },
+    "CKB_BUFF<2>": {
+      "driver_instances": [
+        "I844<2>"
+      ],
+      "wire_C_fF": 8.561108210000006,
+      "signal_CC_fF": 6.6242588100000015,
+      "driver_to_FIR_gate_R_worst_ohm": 963.3780059037289,
+      "driver_to_FIR_gate_R_min_ohm": 655.5219088978031,
+      "receiver_gates": 10
+    },
+    "CKB_BUFF<3>": {
+      "driver_instances": [
+        "I844<3>"
+      ],
+      "wire_C_fF": 8.030242979999993,
+      "signal_CC_fF": 5.693180479999996,
+      "driver_to_FIR_gate_R_worst_ohm": 965.3971171112805,
+      "driver_to_FIR_gate_R_min_ohm": 668.7968503419698,
+      "receiver_gates": 10
+    },
+    "CK_BUFF<0>": {
+      "driver_instances": [
+        "I844<0>"
+      ],
+      "wire_C_fF": 8.960250249999985,
+      "signal_CC_fF": 6.7116415499999915,
+      "driver_to_FIR_gate_R_worst_ohm": 977.5563568169159,
+      "driver_to_FIR_gate_R_min_ohm": 642.359595906699,
+      "receiver_gates": 10
+    },
+    "CK_BUFF<1>": {
+      "driver_instances": [
+        "I844<1>"
+      ],
+      "wire_C_fF": 7.617417419999994,
+      "signal_CC_fF": 5.3130844199999965,
+      "driver_to_FIR_gate_R_worst_ohm": 973.0084727262342,
+      "driver_to_FIR_gate_R_min_ohm": 597.4704575330521,
+      "receiver_gates": 10
+    },
+    "CK_BUFF<2>": {
+      "driver_instances": [
+        "I844<2>"
+      ],
+      "wire_C_fF": 9.101010659999998,
+      "signal_CC_fF": 6.036072559999995,
+      "driver_to_FIR_gate_R_worst_ohm": 954.9978216808272,
+      "driver_to_FIR_gate_R_min_ohm": 587.2294042876453,
+      "receiver_gates": 10
+    },
+    "CK_BUFF<3>": {
+      "driver_instances": [
+        "I844<3>"
+      ],
+      "wire_C_fF": 6.6526762900000005,
+      "signal_CC_fF": 4.53756959,
+      "driver_to_FIR_gate_R_worst_ohm": 957.2734947912196,
+      "driver_to_FIR_gate_R_min_ohm": 578.3070320980372,
+      "receiver_gates": 10
+    }
+  },
+  "all_nets": {
+    "X4/X16/noxref_9": {
+      "wire_C_fF": 0.10851096000000002,
+      "signal_CC_fF": 0.05697016
+    },
+    "X4/X16/noxref_10": {
+      "wire_C_fF": 0.08198739000000001,
+      "signal_CC_fF": 0.048943070000000005
+    },
+    "X4/X27/X1/noxref_9": {
+      "wire_C_fF": 0.11836362,
+      "signal_CC_fF": 0.08695875999999998
+    },
+    "X4/X27/X1/noxref_10": {
+      "wire_C_fF": 0.07484284,
+      "signal_CC_fF": 0.04575812
+    },
+    "X4/X28/X1/noxref_9": {
+      "wire_C_fF": 0.11375251000000002,
+      "signal_CC_fF": 0.08315992000000001
+    },
+    "X4/X28/X1/noxref_10": {
+      "wire_C_fF": 0.06600526000000001,
+      "signal_CC_fF": 0.027094760000000006
+    },
+    "X4/X29/X1/noxref_9": {
+      "wire_C_fF": 0.11557766,
+      "signal_CC_fF": 0.08460242000000001
+    },
+    "X4/X29/X1/noxref_10": {
+      "wire_C_fF": 0.07578264000000001,
+      "signal_CC_fF": 0.047371640000000007
+    },
+    "X4/X30/X1/noxref_9": {
+      "wire_C_fF": 0.10521410000000002,
+      "signal_CC_fF": 0.07871593
+    },
+    "X4/X30/X1/noxref_10": {
+      "wire_C_fF": 0.0690779,
+      "signal_CC_fF": 0.029957220000000007
+    },
+    "X4/X31/X1/noxref_9": {
+      "wire_C_fF": 0.11471036,
+      "signal_CC_fF": 0.08890616
+    },
+    "X4/X31/X1/noxref_10": {
+      "wire_C_fF": 0.07616927000000003,
+      "signal_CC_fF": 0.04721816
+    },
+    "X4/X32/X1/noxref_9": {
+      "wire_C_fF": 0.11128456000000002,
+      "signal_CC_fF": 0.08545516
+    },
+    "X4/X32/X1/noxref_10": {
+      "wire_C_fF": 0.07217193000000001,
+      "signal_CC_fF": 0.041143780000000005
+    },
+    "X4/X33/X1/noxref_9": {
+      "wire_C_fF": 0.11348511000000001,
+      "signal_CC_fF": 0.08810641000000001
+    },
+    "X4/X33/X1/noxref_10": {
+      "wire_C_fF": 0.07880744,
+      "signal_CC_fF": 0.051218230000000003
+    },
+    "X4/X34/X1/noxref_9": {
+      "wire_C_fF": 0.10739508000000002,
+      "signal_CC_fF": 0.08158608000000002
+    },
+    "X4/X34/X1/noxref_10": {
+      "wire_C_fF": 0.0841834,
+      "signal_CC_fF": 0.06466529000000001
+    },
+    "X4/X17/X1/noxref_9": {
+      "wire_C_fF": 0.09323747000000002,
+      "signal_CC_fF": 0.07456607
+    },
+    "X4/X17/X1/noxref_10": {
+      "wire_C_fF": 0.07246577,
+      "signal_CC_fF": 0.042726360000000005
+    },
+    "X4/X18/X1/noxref_9": {
+      "wire_C_fF": 0.10435594000000001,
+      "signal_CC_fF": 0.07899317000000002
+    },
+    "X4/X18/X1/noxref_10": {
+      "wire_C_fF": 0.06822838,
+      "signal_CC_fF": 0.025779090000000005
+    },
+    "X4/X19/X1/noxref_9": {
+      "wire_C_fF": 0.10208663,
+      "signal_CC_fF": 0.0763558
+    },
+    "X4/X19/X1/noxref_10": {
+      "wire_C_fF": 0.07476450000000001,
+      "signal_CC_fF": 0.043411410000000004
+    },
+    "X4/X20/X1/noxref_9": {
+      "wire_C_fF": 0.10337896000000003,
+      "signal_CC_fF": 0.07623164
+    },
+    "X4/X20/X1/noxref_10": {
+      "wire_C_fF": 0.07127915000000001,
+      "signal_CC_fF": 0.028085520000000003
+    },
+    "X4/X21/X1/noxref_9": {
+      "wire_C_fF": 0.10255262000000002,
+      "signal_CC_fF": 0.07463821000000002
+    },
+    "X4/X21/X1/noxref_10": {
+      "wire_C_fF": 0.07216396000000001,
+      "signal_CC_fF": 0.03557393
+    },
+    "X4/X22/X1/noxref_9": {
+      "wire_C_fF": 0.10563233000000001,
+      "signal_CC_fF": 0.07922796000000001
+    },
+    "X4/X22/X1/noxref_10": {
+      "wire_C_fF": 0.07990636000000001,
+      "signal_CC_fF": 0.03693515000000001
+    },
+    "X4/X23/X1/noxref_9": {
+      "wire_C_fF": 0.10975166,
+      "signal_CC_fF": 0.0810285
+    },
+    "X4/X23/X1/noxref_10": {
+      "wire_C_fF": 0.07606099000000002,
+      "signal_CC_fF": 0.04535398
+    },
+    "X4/X24/X1/noxref_9": {
+      "wire_C_fF": 0.08526229,
+      "signal_CC_fF": 0.06443389000000001
+    },
+    "X4/X24/X1/noxref_10": {
+      "wire_C_fF": 0.09434805,
+      "signal_CC_fF": 0.06993245000000001
+    },
+    "X4/X8/X0/X0/noxref_12": {
+      "wire_C_fF": 0.07799039,
+      "signal_CC_fF": 0.04124693000000001
+    },
+    "X4/X8/X0/X0/noxref_13": {
+      "wire_C_fF": 0.11569714,
+      "signal_CC_fF": 0.07410434000000002
+    },
+    "X4/X8/X0/X0/noxref_14": {
+      "wire_C_fF": 0.10169927000000001,
+      "signal_CC_fF": 0.07424454000000001
+    },
+    "X4/X8/X0/X0/noxref_15": {
+      "wire_C_fF": 0.09104312000000003,
+      "signal_CC_fF": 0.07294692000000001
+    },
+    "X4/X8/X0/X0/noxref_16": {
+      "wire_C_fF": 0.11787998000000001,
+      "signal_CC_fF": 0.09699508000000003
+    },
+    "X4/X8/X0/X0/noxref_17": {
+      "wire_C_fF": 0.10835681000000001,
+      "signal_CC_fF": 0.08388583000000001
+    },
+    "X4/X8/X0/X0/noxref_18": {
+      "wire_C_fF": 0.10943263000000003,
+      "signal_CC_fF": 0.07726803
+    },
+    "X4/X8/X0/X0/noxref_19": {
+      "wire_C_fF": 0.11166956,
+      "signal_CC_fF": 0.07823306000000001
+    },
+    "X4/X8/X0/X0/noxref_20": {
+      "wire_C_fF": 0.10707986999999998,
+      "signal_CC_fF": 0.07406286000000001
+    },
+    "X4/X8/X0/X0/noxref_21": {
+      "wire_C_fF": 0.09325481000000002,
+      "signal_CC_fF": 0.07540091000000002
+    },
+    "X4/X8/X0/X0/noxref_22": {
+      "wire_C_fF": 0.08082650000000001,
+      "signal_CC_fF": 0.0601893
+    },
+    "X4/X8/X0/X0/noxref_23": {
+      "wire_C_fF": 0.07978996999999997,
+      "signal_CC_fF": 0.05908232999999999
+    },
+    "X4/X8/X0/X1/noxref_12": {
+      "wire_C_fF": 0.07960824000000001,
+      "signal_CC_fF": 0.044806530000000004
+    },
+    "X4/X8/X0/X1/noxref_13": {
+      "wire_C_fF": 0.11647615,
+      "signal_CC_fF": 0.07270325
+    },
+    "X4/X8/X0/X1/noxref_14": {
+      "wire_C_fF": 0.10809495000000001,
+      "signal_CC_fF": 0.07814477
+    },
+    "X4/X8/X0/X1/noxref_15": {
+      "wire_C_fF": 0.09847845000000002,
+      "signal_CC_fF": 0.07917245
+    },
+    "X4/X8/X0/X1/noxref_16": {
+      "wire_C_fF": 0.11922906000000001,
+      "signal_CC_fF": 0.09799496
+    },
+    "X4/X8/X0/X1/noxref_17": {
+      "wire_C_fF": 0.10792112999999999,
+      "signal_CC_fF": 0.08342825
+    },
+    "X4/X8/X0/X1/noxref_18": {
+      "wire_C_fF": 0.11150942000000001,
+      "signal_CC_fF": 0.07941394000000002
+    },
+    "X4/X8/X0/X1/noxref_19": {
+      "wire_C_fF": 0.12328358,
+      "signal_CC_fF": 0.08414769000000002
+    },
+    "X4/X8/X0/X1/noxref_20": {
+      "wire_C_fF": 0.11715314000000002,
+      "signal_CC_fF": 0.08301955999999999
+    },
+    "X4/X8/X0/X1/noxref_21": {
+      "wire_C_fF": 0.09911848000000001,
+      "signal_CC_fF": 0.08154878000000002
+    },
+    "X4/X8/X0/X1/noxref_22": {
+      "wire_C_fF": 0.08458615000000001,
+      "signal_CC_fF": 0.06579965
+    },
+    "X4/X8/X0/X1/noxref_23": {
+      "wire_C_fF": 0.08240157000000001,
+      "signal_CC_fF": 0.06015517000000001
+    },
+    "X4/X8/X1/X0/noxref_12": {
+      "wire_C_fF": 0.08371542000000001,
+      "signal_CC_fF": 0.04853073
+    },
+    "X4/X8/X1/X0/noxref_13": {
+      "wire_C_fF": 0.11632110000000001,
+      "signal_CC_fF": 0.0718931
+    },
+    "X4/X8/X1/X0/noxref_14": {
+      "wire_C_fF": 0.10986766000000002,
+      "signal_CC_fF": 0.07901094
+    },
+    "X4/X8/X1/X0/noxref_15": {
+      "wire_C_fF": 0.106134,
+      "signal_CC_fF": 0.08624640000000001
+    },
+    "X4/X8/X1/X0/noxref_16": {
+      "wire_C_fF": 0.11935435999999999,
+      "signal_CC_fF": 0.09804136000000001
+    },
+    "X4/X8/X1/X0/noxref_17": {
+      "wire_C_fF": 0.10989488,
+      "signal_CC_fF": 0.08534294
+    },
+    "X4/X8/X1/X0/noxref_18": {
+      "wire_C_fF": 0.11498227000000001,
+      "signal_CC_fF": 0.08043491000000001
+    },
+    "X4/X8/X1/X0/noxref_19": {
+      "wire_C_fF": 0.12671646,
+      "signal_CC_fF": 0.08573346000000003
+    },
+    "X4/X8/X1/X0/noxref_20": {
+      "wire_C_fF": 0.11357940000000002,
+      "signal_CC_fF": 0.07874297000000002
+    },
+    "X4/X8/X1/X0/noxref_21": {
+      "wire_C_fF": 0.09481927,
+      "signal_CC_fF": 0.07682797000000001
+    },
+    "X4/X8/X1/X0/noxref_22": {
+      "wire_C_fF": 0.08529958000000001,
+      "signal_CC_fF": 0.06394798
+    },
+    "X4/X8/X1/X0/noxref_23": {
+      "wire_C_fF": 0.07915494000000001,
+      "signal_CC_fF": 0.06038614000000001
+    },
+    "X4/X8/X1/X1/noxref_12": {
+      "wire_C_fF": 0.08273862,
+      "signal_CC_fF": 0.0491886
+    },
+    "X4/X8/X1/X1/noxref_13": {
+      "wire_C_fF": 0.11415262000000001,
+      "signal_CC_fF": 0.07199783000000001
+    },
+    "X4/X8/X1/X1/noxref_14": {
+      "wire_C_fF": 0.11191342,
+      "signal_CC_fF": 0.07798852
+    },
+    "X4/X8/X1/X1/noxref_15": {
+      "wire_C_fF": 0.10539118000000001,
+      "signal_CC_fF": 0.0826723
+    },
+    "X4/X8/X1/X1/noxref_16": {
+      "wire_C_fF": 0.11897874,
+      "signal_CC_fF": 0.09778554
+    },
+    "X4/X8/X1/X1/noxref_17": {
+      "wire_C_fF": 0.10995339,
+      "signal_CC_fF": 0.08561431
+    },
+    "X4/X8/X1/X1/noxref_18": {
+      "wire_C_fF": 0.11342039000000001,
+      "signal_CC_fF": 0.07838489
+    },
+    "X4/X8/X1/X1/noxref_19": {
+      "wire_C_fF": 0.12421544000000004,
+      "signal_CC_fF": 0.08388719
+    },
+    "X4/X8/X1/X1/noxref_20": {
+      "wire_C_fF": 0.10676736000000002,
+      "signal_CC_fF": 0.07363370000000001
+    },
+    "X4/X8/X1/X1/noxref_21": {
+      "wire_C_fF": 0.09396710000000001,
+      "signal_CC_fF": 0.0760151
+    },
+    "X4/X8/X1/X1/noxref_22": {
+      "wire_C_fF": 0.08154881,
+      "signal_CC_fF": 0.062067109999999995
+    },
+    "X4/X8/X1/X1/noxref_23": {
+      "wire_C_fF": 0.07812820999999999,
+      "signal_CC_fF": 0.05933151
+    },
+    "X4/X9/X0/X0/noxref_12": {
+      "wire_C_fF": 0.07894505,
+      "signal_CC_fF": 0.0432007
+    },
+    "X4/X9/X0/X0/noxref_13": {
+      "wire_C_fF": 0.11917609000000001,
+      "signal_CC_fF": 0.07536329
+    },
+    "X4/X9/X0/X0/noxref_14": {
+      "wire_C_fF": 0.10913725,
+      "signal_CC_fF": 0.07575543000000001
+    },
+    "X4/X9/X0/X0/noxref_15": {
+      "wire_C_fF": 0.09751016,
+      "signal_CC_fF": 0.07954496
+    },
+    "X4/X9/X0/X0/noxref_16": {
+      "wire_C_fF": 0.11834383999999999,
+      "signal_CC_fF": 0.09711994000000002
+    },
+    "X4/X9/X0/X0/noxref_17": {
+      "wire_C_fF": 0.10784850000000001,
+      "signal_CC_fF": 0.08348642
+    },
+    "X4/X9/X0/X0/noxref_18": {
+      "wire_C_fF": 0.11305952999999999,
+      "signal_CC_fF": 0.07923639
+    },
+    "X4/X9/X0/X0/noxref_19": {
+      "wire_C_fF": 0.12524605,
+      "signal_CC_fF": 0.08445818000000001
+    },
+    "X4/X9/X0/X0/noxref_20": {
+      "wire_C_fF": 0.10982539000000002,
+      "signal_CC_fF": 0.07697437000000001
+    },
+    "X4/X9/X0/X0/noxref_21": {
+      "wire_C_fF": 0.10596793000000002,
+      "signal_CC_fF": 0.08393185
+    },
+    "X4/X9/X0/X0/noxref_22": {
+      "wire_C_fF": 0.08432577999999999,
+      "signal_CC_fF": 0.06431008
+    },
+    "X4/X9/X0/X0/noxref_23": {
+      "wire_C_fF": 0.07743269,
+      "signal_CC_fF": 0.058498690000000006
+    },
+    "X4/X9/X0/X1/noxref_12": {
+      "wire_C_fF": 0.08035453000000001,
+      "signal_CC_fF": 0.045259870000000015
+    },
+    "X4/X9/X0/X1/noxref_13": {
+      "wire_C_fF": 0.11239233999999998,
+      "signal_CC_fF": 0.0693546
+    },
+    "X4/X9/X0/X1/noxref_14": {
+      "wire_C_fF": 0.10837314,
+      "signal_CC_fF": 0.07389282000000001
+    },
+    "X4/X9/X0/X1/noxref_15": {
+      "wire_C_fF": 0.09458951000000002,
+      "signal_CC_fF": 0.07724281000000001
+    },
+    "X4/X9/X0/X1/noxref_16": {
+      "wire_C_fF": 0.09926482,
+      "signal_CC_fF": 0.08330652000000001
+    },
+    "X4/X9/X0/X1/noxref_17": {
+      "wire_C_fF": 0.10433344000000001,
+      "signal_CC_fF": 0.07991568000000002
+    },
+    "X4/X9/X0/X1/noxref_18": {
+      "wire_C_fF": 0.10763181000000001,
+      "signal_CC_fF": 0.07481285
+    },
+    "X4/X9/X0/X1/noxref_19": {
+      "wire_C_fF": 0.12203404000000002,
+      "signal_CC_fF": 0.08538304000000001
+    },
+    "X4/X9/X0/X1/noxref_20": {
+      "wire_C_fF": 0.11120602000000002,
+      "signal_CC_fF": 0.07758433000000002
+    },
+    "X4/X9/X0/X1/noxref_21": {
+      "wire_C_fF": 0.08240676,
+      "signal_CC_fF": 0.06699886000000001
+    },
+    "X4/X9/X0/X1/noxref_22": {
+      "wire_C_fF": 0.08084365,
+      "signal_CC_fF": 0.06103915000000001
+    },
+    "X4/X9/X0/X1/noxref_23": {
+      "wire_C_fF": 0.08020579,
+      "signal_CC_fF": 0.059282770000000005
+    },
+    "X4/X9/X1/X0/noxref_12": {
+      "wire_C_fF": 0.07974501000000002,
+      "signal_CC_fF": 0.046548070000000004
+    },
+    "X4/X9/X1/X0/noxref_13": {
+      "wire_C_fF": 0.11530359999999999,
+      "signal_CC_fF": 0.0708977
+    },
+    "X4/X9/X1/X0/noxref_14": {
+      "wire_C_fF": 0.10154294,
+      "signal_CC_fF": 0.0705848
+    },
+    "X4/X9/X1/X0/noxref_15": {
+      "wire_C_fF": 0.09111618,
+      "signal_CC_fF": 0.07482398
+    },
+    "X4/X9/X1/X0/noxref_16": {
+      "wire_C_fF": 0.09968901999999999,
+      "signal_CC_fF": 0.08317242
+    },
+    "X4/X9/X1/X0/noxref_17": {
+      "wire_C_fF": 0.10425287999999999,
+      "signal_CC_fF": 0.07977325
+    },
+    "X4/X9/X1/X0/noxref_18": {
+      "wire_C_fF": 0.11062452,
+      "signal_CC_fF": 0.08017113000000001
+    },
+    "X4/X9/X1/X0/noxref_19": {
+      "wire_C_fF": 0.12553065,
+      "signal_CC_fF": 0.08486155000000001
+    },
+    "X4/X9/X1/X0/noxref_20": {
+      "wire_C_fF": 0.11942301000000002,
+      "signal_CC_fF": 0.08539401
+    },
+    "X4/X9/X1/X0/noxref_21": {
+      "wire_C_fF": 0.10233018,
+      "signal_CC_fF": 0.08068138
+    },
+    "X4/X9/X1/X0/noxref_22": {
+      "wire_C_fF": 0.09497518,
+      "signal_CC_fF": 0.07252908
+    },
+    "X4/X9/X1/X0/noxref_23": {
+      "wire_C_fF": 0.08657237000000001,
+      "signal_CC_fF": 0.06392427
+    },
+    "X4/X9/X1/X1/noxref_12": {
+      "wire_C_fF": 0.07549825000000002,
+      "signal_CC_fF": 0.04177021
+    },
+    "X4/X9/X1/X1/noxref_13": {
+      "wire_C_fF": 0.11245141000000003,
+      "signal_CC_fF": 0.07147120000000001
+    },
+    "X4/X9/X1/X1/noxref_14": {
+      "wire_C_fF": 0.11384009,
+      "signal_CC_fF": 0.08020125000000002
+    },
+    "X4/X9/X1/X1/noxref_15": {
+      "wire_C_fF": 0.10216119,
+      "signal_CC_fF": 0.08086339000000001
+    },
+    "X4/X9/X1/X1/noxref_16": {
+      "wire_C_fF": 0.10450733000000001,
+      "signal_CC_fF": 0.08683733
+    },
+    "X4/X9/X1/X1/noxref_17": {
+      "wire_C_fF": 0.10651310999999998,
+      "signal_CC_fF": 0.08204128000000001
+    },
+    "X4/X9/X1/X1/noxref_18": {
+      "wire_C_fF": 0.11546113000000002,
+      "signal_CC_fF": 0.08137121000000001
+    },
+    "X4/X9/X1/X1/noxref_19": {
+      "wire_C_fF": 0.11711916,
+      "signal_CC_fF": 0.07974010000000001
+    },
+    "X4/X9/X1/X1/noxref_20": {
+      "wire_C_fF": 0.12570604,
+      "signal_CC_fF": 0.08896117
+    },
+    "X4/X9/X1/X1/noxref_21": {
+      "wire_C_fF": 0.10984863000000002,
+      "signal_CC_fF": 0.08812063000000002
+    },
+    "X4/X9/X1/X1/noxref_22": {
+      "wire_C_fF": 0.0791195,
+      "signal_CC_fF": 0.059553
+    },
+    "X4/X9/X1/X1/noxref_23": {
+      "wire_C_fF": 0.07758244000000002,
+      "signal_CC_fF": 0.05823952000000001
+    },
+    "X4/X10/X0/X0/noxref_12": {
+      "wire_C_fF": 0.08216837,
+      "signal_CC_fF": 0.044469270000000005
+    },
+    "X4/X10/X0/X0/noxref_13": {
+      "wire_C_fF": 0.09997667,
+      "signal_CC_fF": 0.0638679
+    },
+    "X4/X10/X0/X0/noxref_14": {
+      "wire_C_fF": 0.09560927,
+      "signal_CC_fF": 0.06734669
+    },
+    "X4/X10/X0/X0/noxref_15": {
+      "wire_C_fF": 0.08702684999999999,
+      "signal_CC_fF": 0.07045345000000001
+    },
+    "X4/X10/X0/X0/noxref_16": {
+      "wire_C_fF": 0.0970959,
+      "signal_CC_fF": 0.0817087
+    },
+    "X4/X10/X0/X0/noxref_17": {
+      "wire_C_fF": 0.10283103,
+      "signal_CC_fF": 0.07833645
+    },
+    "X4/X10/X0/X0/noxref_18": {
+      "wire_C_fF": 0.10891261,
+      "signal_CC_fF": 0.07613301
+    },
+    "X4/X10/X0/X0/noxref_19": {
+      "wire_C_fF": 0.12694254000000002,
+      "signal_CC_fF": 0.08793725000000002
+    },
+    "X4/X10/X0/X0/noxref_20": {
+      "wire_C_fF": 0.10485520999999999,
+      "signal_CC_fF": 0.07307055
+    },
+    "X4/X10/X0/X0/noxref_21": {
+      "wire_C_fF": 0.09345969,
+      "signal_CC_fF": 0.07458489
+    },
+    "X4/X10/X0/X0/noxref_22": {
+      "wire_C_fF": 0.08064814000000002,
+      "signal_CC_fF": 0.061700040000000005
+    },
+    "X4/X10/X0/X0/noxref_23": {
+      "wire_C_fF": 0.0829208,
+      "signal_CC_fF": 0.060996200000000014
+    },
+    "X4/X10/X0/X1/noxref_12": {
+      "wire_C_fF": 0.07308397000000001,
+      "signal_CC_fF": 0.036090069999999995
+    },
+    "X4/X10/X0/X1/noxref_13": {
+      "wire_C_fF": 0.10740815999999999,
+      "signal_CC_fF": 0.06861132
+    },
+    "X4/X10/X0/X1/noxref_14": {
+      "wire_C_fF": 0.12818809,
+      "signal_CC_fF": 0.08646068
+    },
+    "X4/X10/X0/X1/noxref_15": {
+      "wire_C_fF": 0.11021142,
+      "signal_CC_fF": 0.08394530000000001
+    },
+    "X4/X10/X0/X1/noxref_16": {
+      "wire_C_fF": 0.09655565,
+      "signal_CC_fF": 0.08120825000000001
+    },
+    "X4/X10/X0/X1/noxref_17": {
+      "wire_C_fF": 0.10240115,
+      "signal_CC_fF": 0.07797717
+    },
+    "X4/X10/X0/X1/noxref_18": {
+      "wire_C_fF": 0.10432011,
+      "signal_CC_fF": 0.07293397
+    },
+    "X4/X10/X0/X1/noxref_19": {
+      "wire_C_fF": 0.12497538000000002,
+      "signal_CC_fF": 0.08302318000000002
+    },
+    "X4/X10/X0/X1/noxref_20": {
+      "wire_C_fF": 0.10960368,
+      "signal_CC_fF": 0.07802767
+    },
+    "X4/X10/X0/X1/noxref_21": {
+      "wire_C_fF": 0.10242929000000002,
+      "signal_CC_fF": 0.08151909
+    },
+    "X4/X10/X0/X1/noxref_22": {
+      "wire_C_fF": 0.07797076,
+      "signal_CC_fF": 0.06052256
+    },
+    "X4/X10/X0/X1/noxref_23": {
+      "wire_C_fF": 0.08231200000000001,
+      "signal_CC_fF": 0.06038740000000001
+    },
+    "X4/X10/X1/X0/noxref_12": {
+      "wire_C_fF": 0.07307877000000002,
+      "signal_CC_fF": 0.03608487
+    },
+    "X4/X10/X1/X0/noxref_13": {
+      "wire_C_fF": 0.10740816000000002,
+      "signal_CC_fF": 0.06861131999999999
+    },
+    "X4/X10/X1/X0/noxref_14": {
+      "wire_C_fF": 0.12979529,
+      "signal_CC_fF": 0.08654308000000001
+    },
+    "X4/X10/X1/X0/noxref_15": {
+      "wire_C_fF": 0.11039138999999999,
+      "signal_CC_fF": 0.08407888000000001
+    },
+    "X4/X10/X1/X0/noxref_16": {
+      "wire_C_fF": 0.09229678000000002,
+      "signal_CC_fF": 0.07742798000000001
+    },
+    "X4/X10/X1/X0/noxref_17": {
+      "wire_C_fF": 0.10389322999999999,
+      "signal_CC_fF": 0.07942555
+    },
+    "X4/X10/X1/X0/noxref_18": {
+      "wire_C_fF": 0.10738634000000001,
+      "signal_CC_fF": 0.07565481
+    },
+    "X4/X10/X1/X0/noxref_19": {
+      "wire_C_fF": 0.12341564,
+      "signal_CC_fF": 0.08390251
+    },
+    "X4/X10/X1/X0/noxref_20": {
+      "wire_C_fF": 0.09917149000000001,
+      "signal_CC_fF": 0.06797711
+    },
+    "X4/X10/X1/X0/noxref_21": {
+      "wire_C_fF": 0.08332619000000001,
+      "signal_CC_fF": 0.06779849000000002
+    },
+    "X4/X10/X1/X0/noxref_22": {
+      "wire_C_fF": 0.08079188000000002,
+      "signal_CC_fF": 0.06197098000000001
+    },
+    "X4/X10/X1/X0/noxref_23": {
+      "wire_C_fF": 0.08272299000000001,
+      "signal_CC_fF": 0.06079839
+    },
+    "X4/X10/X1/X1/noxref_12": {
+      "wire_C_fF": 0.07260599000000001,
+      "signal_CC_fF": 0.035545190000000004
+    },
+    "X4/X10/X1/X1/noxref_13": {
+      "wire_C_fF": 0.10734447000000003,
+      "signal_CC_fF": 0.06844803
+    },
+    "X4/X10/X1/X1/noxref_14": {
+      "wire_C_fF": 0.13056985999999998,
+      "signal_CC_fF": 0.08590146
+    },
+    "X4/X10/X1/X1/noxref_15": {
+      "wire_C_fF": 0.11592029,
+      "signal_CC_fF": 0.08967207
+    },
+    "X4/X10/X1/X1/noxref_16": {
+      "wire_C_fF": 0.09576694000000001,
+      "signal_CC_fF": 0.08091394
+    },
+    "X4/X10/X1/X1/noxref_17": {
+      "wire_C_fF": 0.10176813,
+      "signal_CC_fF": 0.07727825
+    },
+    "X4/X10/X1/X1/noxref_18": {
+      "wire_C_fF": 0.10826596000000002,
+      "signal_CC_fF": 0.07814836000000001
+    },
+    "X4/X10/X1/X1/noxref_19": {
+      "wire_C_fF": 0.12547613999999999,
+      "signal_CC_fF": 0.08500187000000001
+    },
+    "X4/X10/X1/X1/noxref_20": {
+      "wire_C_fF": 0.10089697,
+      "signal_CC_fF": 0.07376204
+    },
+    "X4/X10/X1/X1/noxref_21": {
+      "wire_C_fF": 0.08605544000000001,
+      "signal_CC_fF": 0.07040684000000001
+    },
+    "X4/X10/X1/X1/noxref_22": {
+      "wire_C_fF": 0.07993406,
+      "signal_CC_fF": 0.06108486000000001
+    },
+    "X4/X10/X1/X1/noxref_23": {
+      "wire_C_fF": 0.08197705000000001,
+      "signal_CC_fF": 0.06210385000000001
+    },
+    "X4/X11/X0/X0/noxref_12": {
+      "wire_C_fF": 0.0732268,
+      "signal_CC_fF": 0.036090500000000005
+    },
+    "X4/X11/X0/X0/noxref_13": {
+      "wire_C_fF": 0.10783394,
+      "signal_CC_fF": 0.0685588
+    },
+    "X4/X11/X0/X0/noxref_14": {
+      "wire_C_fF": 0.13001431,
+      "signal_CC_fF": 0.08590751
+    },
+    "X4/X11/X0/X0/noxref_15": {
+      "wire_C_fF": 0.11642906,
+      "signal_CC_fF": 0.08967373000000002
+    },
+    "X4/X11/X0/X0/noxref_16": {
+      "wire_C_fF": 0.09584390000000001,
+      "signal_CC_fF": 0.08111690000000002
+    },
+    "X4/X11/X0/X0/noxref_17": {
+      "wire_C_fF": 0.10371943,
+      "signal_CC_fF": 0.07922465
+    },
+    "X4/X11/X0/X0/noxref_18": {
+      "wire_C_fF": 0.12167834000000004,
+      "signal_CC_fF": 0.08468195
+    },
+    "X4/X11/X0/X0/noxref_19": {
+      "wire_C_fF": 0.1276947,
+      "signal_CC_fF": 0.08836532
+    },
+    "X4/X11/X0/X0/noxref_20": {
+      "wire_C_fF": 0.09654288999999998,
+      "signal_CC_fF": 0.07215988
+    },
+    "X4/X11/X0/X0/noxref_21": {
+      "wire_C_fF": 0.08686302000000001,
+      "signal_CC_fF": 0.07045351999999999
+    },
+    "X4/X11/X0/X0/noxref_22": {
+      "wire_C_fF": 0.08567748000000001,
+      "signal_CC_fF": 0.06433778000000001
+    },
+    "X4/X11/X0/X0/noxref_23": {
+      "wire_C_fF": 0.08249361,
+      "signal_CC_fF": 0.06024271
+    },
+    "X4/X11/X0/X1/noxref_12": {
+      "wire_C_fF": 0.07719688,
+      "signal_CC_fF": 0.04020298000000001
+    },
+    "X4/X11/X0/X1/noxref_13": {
+      "wire_C_fF": 0.1124614,
+      "signal_CC_fF": 0.06930431
+    },
+    "X4/X11/X0/X1/noxref_14": {
+      "wire_C_fF": 0.13000612,
+      "signal_CC_fF": 0.08642732
+    },
+    "X4/X11/X0/X1/noxref_15": {
+      "wire_C_fF": 0.11068285000000003,
+      "signal_CC_fF": 0.08487829000000001
+    },
+    "X4/X11/X0/X1/noxref_16": {
+      "wire_C_fF": 0.10027264000000001,
+      "signal_CC_fF": 0.08383284
+    },
+    "X4/X11/X0/X1/noxref_17": {
+      "wire_C_fF": 0.10550083000000002,
+      "signal_CC_fF": 0.08100655
+    },
+    "X4/X11/X0/X1/noxref_18": {
+      "wire_C_fF": 0.10842898000000002,
+      "signal_CC_fF": 0.07746783000000002
+    },
+    "X4/X11/X0/X1/noxref_19": {
+      "wire_C_fF": 0.12411767000000001,
+      "signal_CC_fF": 0.08504439000000001
+    },
+    "X4/X11/X0/X1/noxref_20": {
+      "wire_C_fF": 0.09826967000000002,
+      "signal_CC_fF": 0.07094404
+    },
+    "X4/X11/X0/X1/noxref_21": {
+      "wire_C_fF": 0.08779160999999999,
+      "signal_CC_fF": 0.07191911000000001
+    },
+    "X4/X11/X0/X1/noxref_22": {
+      "wire_C_fF": 0.08729874,
+      "signal_CC_fF": 0.06333934000000001
+    },
+    "X4/X11/X0/X1/noxref_23": {
+      "wire_C_fF": 0.08255559000000001,
+      "signal_CC_fF": 0.06030759
+    },
+    "X4/X11/X1/X0/noxref_12": {
+      "wire_C_fF": 0.07720467000000002,
+      "signal_CC_fF": 0.03971887
+    },
+    "X4/X11/X1/X0/noxref_13": {
+      "wire_C_fF": 0.10936888,
+      "signal_CC_fF": 0.06642882
+    },
+    "X4/X11/X1/X0/noxref_14": {
+      "wire_C_fF": 0.12794465,
+      "signal_CC_fF": 0.08565601
+    },
+    "X4/X11/X1/X0/noxref_15": {
+      "wire_C_fF": 0.11030997000000002,
+      "signal_CC_fF": 0.08504036000000001
+    },
+    "X4/X11/X1/X0/noxref_16": {
+      "wire_C_fF": 0.09921940000000001,
+      "signal_CC_fF": 0.08431940000000002
+    },
+    "X4/X11/X1/X0/noxref_17": {
+      "wire_C_fF": 0.10173263,
+      "signal_CC_fF": 0.07724255000000001
+    },
+    "X4/X11/X1/X0/noxref_18": {
+      "wire_C_fF": 0.10308927,
+      "signal_CC_fF": 0.07416725
+    },
+    "X4/X11/X1/X0/noxref_19": {
+      "wire_C_fF": 0.1253361,
+      "signal_CC_fF": 0.08383656
+    },
+    "X4/X11/X1/X0/noxref_20": {
+      "wire_C_fF": 0.11807885,
+      "signal_CC_fF": 0.08274041
+    },
+    "X4/X11/X1/X0/noxref_21": {
+      "wire_C_fF": 0.10116306000000001,
+      "signal_CC_fF": 0.08177136000000002
+    },
+    "X4/X11/X1/X0/noxref_22": {
+      "wire_C_fF": 0.08554063000000002,
+      "signal_CC_fF": 0.06495843000000001
+    },
+    "X4/X11/X1/X0/noxref_23": {
+      "wire_C_fF": 0.08160791,
+      "signal_CC_fF": 0.05941101
+    },
+    "X4/X11/X1/X1/noxref_12": {
+      "wire_C_fF": 0.07719171,
+      "signal_CC_fF": 0.03970591
+    },
+    "X4/X11/X1/X1/noxref_13": {
+      "wire_C_fF": 0.10957754,
+      "signal_CC_fF": 0.06674094
+    },
+    "X4/X11/X1/X1/noxref_14": {
+      "wire_C_fF": 0.09255946,
+      "signal_CC_fF": 0.06278706999999999
+    },
+    "X4/X11/X1/X1/noxref_15": {
+      "wire_C_fF": 0.08176931000000001,
+      "signal_CC_fF": 0.06529940000000001
+    },
+    "X4/X11/X1/X1/noxref_16": {
+      "wire_C_fF": 0.10638436000000001,
+      "signal_CC_fF": 0.08894266
+    },
+    "X4/X11/X1/X1/noxref_17": {
+      "wire_C_fF": 0.10514253000000001,
+      "signal_CC_fF": 0.08065415000000001
+    },
+    "X4/X11/X1/X1/noxref_18": {
+      "wire_C_fF": 0.11522507,
+      "signal_CC_fF": 0.07942471000000001
+    },
+    "X4/X11/X1/X1/noxref_19": {
+      "wire_C_fF": 0.12551453,
+      "signal_CC_fF": 0.08742635000000001
+    },
+    "X4/X11/X1/X1/noxref_20": {
+      "wire_C_fF": 0.11342674999999999,
+      "signal_CC_fF": 0.08000572000000002
+    },
+    "X4/X11/X1/X1/noxref_21": {
+      "wire_C_fF": 0.10519438000000002,
+      "signal_CC_fF": 0.08426768000000001
+    },
+    "X4/X11/X1/X1/noxref_22": {
+      "wire_C_fF": 0.08572124,
+      "signal_CC_fF": 0.06755654000000001
+    },
+    "X4/X11/X1/X1/noxref_23": {
+      "wire_C_fF": 0.08648948000000001,
+      "signal_CC_fF": 0.06384428
+    },
+    "X23/noxref_11": {
+      "wire_C_fF": 0.11810999000000001,
+      "signal_CC_fF": 0.08418545
+    },
+    "X23/noxref_12": {
+      "wire_C_fF": 0.12118957000000001,
+      "signal_CC_fF": 0.08456686
+    },
+    "X24/X0/noxref_11": {
+      "wire_C_fF": 0.11716365,
+      "signal_CC_fF": 0.0827224
+    },
+    "X24/X0/noxref_12": {
+      "wire_C_fF": 0.12796465,
+      "signal_CC_fF": 0.08732450000000001
+    },
+    "X24/X1/noxref_11": {
+      "wire_C_fF": 0.12439627000000002,
+      "signal_CC_fF": 0.08594510000000001
+    },
+    "X24/X1/noxref_12": {
+      "wire_C_fF": 0.12896451,
+      "signal_CC_fF": 0.08784708
+    },
+    "X25/X0/noxref_11": {
+      "wire_C_fF": 0.1055768,
+      "signal_CC_fF": 0.07275533000000001
+    },
+    "X25/X0/noxref_12": {
+      "wire_C_fF": 0.09993524,
+      "signal_CC_fF": 0.06990272
+    },
+    "X25/X1/noxref_11": {
+      "wire_C_fF": 0.10300122000000002,
+      "signal_CC_fF": 0.07160956
+    },
+    "X25/X1/noxref_12": {
+      "wire_C_fF": 0.11083020000000002,
+      "signal_CC_fF": 0.07700044000000002
+    },
+    "X26/X0/noxref_11": {
+      "wire_C_fF": 0.09312324000000001,
+      "signal_CC_fF": 0.06426102000000002
+    },
+    "X26/X0/noxref_12": {
+      "wire_C_fF": 0.09728495000000002,
+      "signal_CC_fF": 0.06641070000000002
+    },
+    "X26/X1/noxref_11": {
+      "wire_C_fF": 0.12152909000000002,
+      "signal_CC_fF": 0.08808232
+    },
+    "X26/X1/noxref_12": {
+      "wire_C_fF": 0.1250109,
+      "signal_CC_fF": 0.08581461000000001
+    },
+    "X27/X0/noxref_11": {
+      "wire_C_fF": 0.12379535000000001,
+      "signal_CC_fF": 0.08785884000000001
+    },
+    "X27/X0/noxref_12": {
+      "wire_C_fF": 0.11892950000000001,
+      "signal_CC_fF": 0.08324185
+    },
+    "X27/X1/noxref_11": {
+      "wire_C_fF": 0.11925073000000003,
+      "signal_CC_fF": 0.08354410999999999
+    },
+    "X27/X1/noxref_12": {
+      "wire_C_fF": 0.11644,
+      "signal_CC_fF": 0.08085940000000001
+    },
+    "X28/X0/noxref_11": {
+      "wire_C_fF": 0.09748771000000002,
+      "signal_CC_fF": 0.06719740000000002
+    },
+    "X28/X0/noxref_12": {
+      "wire_C_fF": 0.09967104000000002,
+      "signal_CC_fF": 0.06817150000000001
+    },
+    "X28/X1/noxref_11": {
+      "wire_C_fF": 0.10246635000000003,
+      "signal_CC_fF": 0.07233953000000001
+    },
+    "X28/X1/noxref_12": {
+      "wire_C_fF": 0.10365226000000002,
+      "signal_CC_fF": 0.07213454000000001
+    },
+    "X8/noxref_7": {
+      "wire_C_fF": 0.07240387999999999,
+      "signal_CC_fF": 0.03876528
+    },
+    "X8/noxref_8": {
+      "wire_C_fF": 0.11308686,
+      "signal_CC_fF": 0.06839296000000002
+    },
+    "X8/noxref_9": {
+      "wire_C_fF": 0.10747295000000001,
+      "signal_CC_fF": 0.07655364999999999
+    },
+    "X8/noxref_10": {
+      "wire_C_fF": 0.10142841999999999,
+      "signal_CC_fF": 0.07790134
+    },
+    "X8/noxref_11": {
+      "wire_C_fF": 0.09999006000000002,
+      "signal_CC_fF": 0.06877435
+    },
+    "X8/noxref_12": {
+      "wire_C_fF": 0.07686857,
+      "signal_CC_fF": 0.055417970000000004
+    },
+    "X9/noxref_7": {
+      "wire_C_fF": 0.07610378000000001,
+      "signal_CC_fF": 0.05392768
+    },
+    "X9/noxref_8": {
+      "wire_C_fF": 0.11038481000000003,
+      "signal_CC_fF": 0.0693565
+    },
+    "X9/noxref_9": {
+      "wire_C_fF": 0.10613686000000001,
+      "signal_CC_fF": 0.07485027999999999
+    },
+    "X9/noxref_10": {
+      "wire_C_fF": 0.10983196000000002,
+      "signal_CC_fF": 0.08309381000000002
+    },
+    "X9/noxref_11": {
+      "wire_C_fF": 0.10425515999999999,
+      "signal_CC_fF": 0.07453223999999999
+    },
+    "X9/noxref_12": {
+      "wire_C_fF": 0.08050935999999999,
+      "signal_CC_fF": 0.05674186000000001
+    },
+    "X10/noxref_7": {
+      "wire_C_fF": 0.08375581,
+      "signal_CC_fF": 0.06114721
+    },
+    "X10/noxref_8": {
+      "wire_C_fF": 0.10443503999999999,
+      "signal_CC_fF": 0.06599605000000001
+    },
+    "X10/noxref_9": {
+      "wire_C_fF": 0.10616172,
+      "signal_CC_fF": 0.07611283
+    },
+    "X10/noxref_10": {
+      "wire_C_fF": 0.11015338999999999,
+      "signal_CC_fF": 0.08329008000000002
+    },
+    "X10/noxref_11": {
+      "wire_C_fF": 0.08319688000000001,
+      "signal_CC_fF": 0.05917386
+    },
+    "X10/noxref_12": {
+      "wire_C_fF": 0.06827505,
+      "signal_CC_fF": 0.04579415
+    },
+    "X11/noxref_7": {
+      "wire_C_fF": 0.07370852,
+      "signal_CC_fF": 0.05130502000000001
+    },
+    "X11/noxref_8": {
+      "wire_C_fF": 0.09561274000000002,
+      "signal_CC_fF": 0.062778
+    },
+    "X11/noxref_9": {
+      "wire_C_fF": 0.09431413000000002,
+      "signal_CC_fF": 0.06561978
+    },
+    "X11/noxref_10": {
+      "wire_C_fF": 0.09093801,
+      "signal_CC_fF": 0.06998302
+    },
+    "X11/noxref_11": {
+      "wire_C_fF": 0.09819952000000001,
+      "signal_CC_fF": 0.06500222
+    },
+    "X11/noxref_12": {
+      "wire_C_fF": 0.08602201000000001,
+      "signal_CC_fF": 0.04425463000000001
+    },
+    "X19/noxref_9": {
+      "wire_C_fF": 0.07341747000000003,
+      "signal_CC_fF": 0.050357070000000004
+    },
+    "X19/noxref_10": {
+      "wire_C_fF": 0.06696949,
+      "signal_CC_fF": 0.02752429
+    },
+    "X19/noxref_11": {
+      "wire_C_fF": 0.10024148,
+      "signal_CC_fF": 0.0627197
+    },
+    "X19/noxref_12": {
+      "wire_C_fF": 0.0961081,
+      "signal_CC_fF": 0.06477006
+    },
+    "X19/noxref_13": {
+      "wire_C_fF": 0.10411596000000002,
+      "signal_CC_fF": 0.07154150000000001
+    },
+    "X19/noxref_14": {
+      "wire_C_fF": 0.09931260000000001,
+      "signal_CC_fF": 0.06728201000000002
+    },
+    "X19/noxref_15": {
+      "wire_C_fF": 0.10393548000000001,
+      "signal_CC_fF": 0.07195772
+    },
+    "X19/noxref_16": {
+      "wire_C_fF": 0.10198183000000001,
+      "signal_CC_fF": 0.07008514
+    },
+    "X19/noxref_17": {
+      "wire_C_fF": 0.10353437,
+      "signal_CC_fF": 0.07158361
+    },
+    "X19/noxref_18": {
+      "wire_C_fF": 0.09021774,
+      "signal_CC_fF": 0.06610133
+    },
+    "X19/noxref_19": {
+      "wire_C_fF": 0.09409708,
+      "signal_CC_fF": 0.07025847000000002
+    },
+    "X19/noxref_20": {
+      "wire_C_fF": 0.09622922,
+      "signal_CC_fF": 0.06944613000000001
+    },
+    "X19/noxref_21": {
+      "wire_C_fF": 0.10428628000000001,
+      "signal_CC_fF": 0.07490598
+    },
+    "X19/noxref_22": {
+      "wire_C_fF": 0.09127912,
+      "signal_CC_fF": 0.05347929
+    },
+    "X20/noxref_9": {
+      "wire_C_fF": 0.06923706,
+      "signal_CC_fF": 0.04630776
+    },
+    "X20/noxref_10": {
+      "wire_C_fF": 0.07159491999999999,
+      "signal_CC_fF": 0.03517479
+    },
+    "X20/noxref_11": {
+      "wire_C_fF": 0.09752713,
+      "signal_CC_fF": 0.06194376
+    },
+    "X20/noxref_12": {
+      "wire_C_fF": 0.09853866000000001,
+      "signal_CC_fF": 0.06725508000000001
+    },
+    "X20/noxref_13": {
+      "wire_C_fF": 0.10813784000000001,
+      "signal_CC_fF": 0.07494250000000001
+    },
+    "X20/noxref_14": {
+      "wire_C_fF": 0.10329786,
+      "signal_CC_fF": 0.07091074
+    },
+    "X20/noxref_15": {
+      "wire_C_fF": 0.10792531999999999,
+      "signal_CC_fF": 0.07560343000000001
+    },
+    "X20/noxref_16": {
+      "wire_C_fF": 0.10596012000000002,
+      "signal_CC_fF": 0.0736294
+    },
+    "X20/noxref_17": {
+      "wire_C_fF": 0.10738642999999999,
+      "signal_CC_fF": 0.07500124
+    },
+    "X20/noxref_18": {
+      "wire_C_fF": 0.09667072,
+      "signal_CC_fF": 0.07094913
+    },
+    "X20/noxref_19": {
+      "wire_C_fF": 0.09937090999999999,
+      "signal_CC_fF": 0.07457636
+    },
+    "X20/noxref_20": {
+      "wire_C_fF": 0.09417123000000001,
+      "signal_CC_fF": 0.0686705
+    },
+    "X20/noxref_21": {
+      "wire_C_fF": 0.10220252,
+      "signal_CC_fF": 0.0742036
+    },
+    "X20/noxref_22": {
+      "wire_C_fF": 0.09580237000000001,
+      "signal_CC_fF": 0.05800956000000001
+    },
+    "X21/noxref_9": {
+      "wire_C_fF": 0.06824430000000002,
+      "signal_CC_fF": 0.045683900000000006
+    },
+    "X21/noxref_10": {
+      "wire_C_fF": 0.07638105999999999,
+      "signal_CC_fF": 0.038341190000000004
+    },
+    "X21/noxref_11": {
+      "wire_C_fF": 0.09630198000000001,
+      "signal_CC_fF": 0.061397059999999996
+    },
+    "X21/noxref_12": {
+      "wire_C_fF": 0.09338194000000001,
+      "signal_CC_fF": 0.0638751
+    },
+    "X21/noxref_13": {
+      "wire_C_fF": 0.10027714000000001,
+      "signal_CC_fF": 0.0698153
+    },
+    "X21/noxref_14": {
+      "wire_C_fF": 0.09175522000000001,
+      "signal_CC_fF": 0.06220611
+    },
+    "X21/noxref_15": {
+      "wire_C_fF": 0.09622183,
+      "signal_CC_fF": 0.06705254
+    },
+    "X21/noxref_16": {
+      "wire_C_fF": 0.09466191000000002,
+      "signal_CC_fF": 0.06521267
+    },
+    "X21/noxref_17": {
+      "wire_C_fF": 0.09761424,
+      "signal_CC_fF": 0.06822132000000002
+    },
+    "X21/noxref_18": {
+      "wire_C_fF": 0.08992309000000001,
+      "signal_CC_fF": 0.0611334
+    },
+    "X21/noxref_19": {
+      "wire_C_fF": 0.09520943,
+      "signal_CC_fF": 0.06617840000000001
+    },
+    "X21/noxref_20": {
+      "wire_C_fF": 0.09645068000000001,
+      "signal_CC_fF": 0.0652231
+    },
+    "X21/noxref_21": {
+      "wire_C_fF": 0.10437273999999999,
+      "signal_CC_fF": 0.07192902000000001
+    },
+    "X21/noxref_22": {
+      "wire_C_fF": 0.09897294000000001,
+      "signal_CC_fF": 0.06007702
+    },
+    "X22/noxref_9": {
+      "wire_C_fF": 0.07241266000000002,
+      "signal_CC_fF": 0.04923946
+    },
+    "X22/noxref_10": {
+      "wire_C_fF": 0.06562294,
+      "signal_CC_fF": 0.034275940000000005
+    },
+    "X22/noxref_11": {
+      "wire_C_fF": 0.09844027000000001,
+      "signal_CC_fF": 0.06293047
+    },
+    "X22/noxref_12": {
+      "wire_C_fF": 0.12850573,
+      "signal_CC_fF": 0.08958098000000002
+    },
+    "X22/noxref_13": {
+      "wire_C_fF": 0.11840963000000003,
+      "signal_CC_fF": 0.08366380000000001
+    },
+    "X22/noxref_14": {
+      "wire_C_fF": 0.10268089000000001,
+      "signal_CC_fF": 0.06987285
+    },
+    "X22/noxref_15": {
+      "wire_C_fF": 0.11190859000000002,
+      "signal_CC_fF": 0.07705618000000002
+    },
+    "X22/noxref_16": {
+      "wire_C_fF": 0.10770088,
+      "signal_CC_fF": 0.0742296
+    },
+    "X22/noxref_17": {
+      "wire_C_fF": 0.10941053000000002,
+      "signal_CC_fF": 0.07595203000000002
+    },
+    "X22/noxref_18": {
+      "wire_C_fF": 0.09617264,
+      "signal_CC_fF": 0.06611104000000001
+    },
+    "X22/noxref_19": {
+      "wire_C_fF": 0.10250313999999999,
+      "signal_CC_fF": 0.07230829
+    },
+    "X22/noxref_20": {
+      "wire_C_fF": 0.09824686,
+      "signal_CC_fF": 0.06660137
+    },
+    "X22/noxref_21": {
+      "wire_C_fF": 0.10504304000000002,
+      "signal_CC_fF": 0.07208020000000002
+    },
+    "X22/noxref_22": {
+      "wire_C_fF": 0.09053238000000001,
+      "signal_CC_fF": 0.05369128000000001
+    },
+    "X5/noxref_11": {
+      "wire_C_fF": 0.12229553,
+      "signal_CC_fF": 0.08527833000000001
+    },
+    "X5/noxref_12": {
+      "wire_C_fF": 0.12355620000000002,
+      "signal_CC_fF": 0.08537316
+    },
+    "X6/noxref_11": {
+      "wire_C_fF": 0.09724076000000001,
+      "signal_CC_fF": 0.07435652
+    },
+    "X6/noxref_12": {
+      "wire_C_fF": 0.09520148,
+      "signal_CC_fF": 0.07174180000000001
+    },
+    "X7/noxref_11": {
+      "wire_C_fF": 0.12534601,
+      "signal_CC_fF": 0.09516963000000002
+    },
+    "X7/noxref_12": {
+      "wire_C_fF": 0.12605369000000002,
+      "signal_CC_fF": 0.08876138
+    },
+    "X12/X0/noxref_11": {
+      "wire_C_fF": 0.10590788000000001,
+      "signal_CC_fF": 0.07554042000000001
+    },
+    "X12/X0/noxref_12": {
+      "wire_C_fF": 0.10796198000000001,
+      "signal_CC_fF": 0.07665641000000001
+    },
+    "X12/X1/noxref_11": {
+      "wire_C_fF": 0.12979104000000002,
+      "signal_CC_fF": 0.09112175
+    },
+    "X12/X1/noxref_12": {
+      "wire_C_fF": 0.13027637999999997,
+      "signal_CC_fF": 0.09132536
+    },
+    "X13/X0/noxref_11": {
+      "wire_C_fF": 0.10642532,
+      "signal_CC_fF": 0.0741754
+    },
+    "X13/X0/noxref_12": {
+      "wire_C_fF": 0.11009354,
+      "signal_CC_fF": 0.0747362
+    },
+    "X13/X1/noxref_11": {
+      "wire_C_fF": 0.12900395,
+      "signal_CC_fF": 0.09074478
+    },
+    "X13/X1/noxref_12": {
+      "wire_C_fF": 0.12982174000000005,
+      "signal_CC_fF": 0.08934316
+    },
+    "X14/X0/noxref_11": {
+      "wire_C_fF": 0.12504263000000002,
+      "signal_CC_fF": 0.08956992
+    },
+    "X14/X0/noxref_12": {
+      "wire_C_fF": 0.12460007000000001,
+      "signal_CC_fF": 0.08730483
+    },
+    "X14/X1/noxref_11": {
+      "wire_C_fF": 0.11849830000000001,
+      "signal_CC_fF": 0.08401150000000002
+    },
+    "X14/X1/noxref_12": {
+      "wire_C_fF": 0.11988594,
+      "signal_CC_fF": 0.08513432000000001
+    },
+    "X15/X0/noxref_11": {
+      "wire_C_fF": 0.11592297000000003,
+      "signal_CC_fF": 0.08247468000000001
+    },
+    "X15/X0/noxref_12": {
+      "wire_C_fF": 0.11752278000000001,
+      "signal_CC_fF": 0.08346935000000001
+    },
+    "X15/X1/noxref_11": {
+      "wire_C_fF": 0.11659180999999998,
+      "signal_CC_fF": 0.0839281
+    },
+    "X15/X1/noxref_12": {
+      "wire_C_fF": 0.11397731,
+      "signal_CC_fF": 0.08003370000000001
+    },
+    "X16/X0/noxref_11": {
+      "wire_C_fF": 0.11719441000000001,
+      "signal_CC_fF": 0.08242287000000002
+    },
+    "X16/X0/noxref_12": {
+      "wire_C_fF": 0.11511711000000001,
+      "signal_CC_fF": 0.08084197
+    },
+    "X16/X1/noxref_11": {
+      "wire_C_fF": 0.12036512,
+      "signal_CC_fF": 0.08437424
+    },
+    "X16/X1/noxref_12": {
+      "wire_C_fF": 0.12444722000000004,
+      "signal_CC_fF": 0.08724217000000001
+    },
+    "X17/X0/noxref_11": {
+      "wire_C_fF": 0.10570128,
+      "signal_CC_fF": 0.07626246
+    },
+    "X17/X0/noxref_12": {
+      "wire_C_fF": 0.12155149999999999,
+      "signal_CC_fF": 0.08450171000000001
+    },
+    "X17/X1/noxref_11": {
+      "wire_C_fF": 0.11275972000000001,
+      "signal_CC_fF": 0.07968359000000001
+    },
+    "X17/X1/noxref_12": {
+      "wire_C_fF": 0.12189422999999999,
+      "signal_CC_fF": 0.08384449000000001
+    },
+    "X18/X0/noxref_11": {
+      "wire_C_fF": 0.10585576000000001,
+      "signal_CC_fF": 0.07529896
+    },
+    "X18/X0/noxref_12": {
+      "wire_C_fF": 0.11277527999999999,
+      "signal_CC_fF": 0.07880362
+    },
+    "X18/X1/noxref_11": {
+      "wire_C_fF": 0.11704273000000003,
+      "signal_CC_fF": 0.08323581
+    },
+    "X18/X1/noxref_12": {
+      "wire_C_fF": 0.11261745000000001,
+      "signal_CC_fF": 0.07925719999999999
+    },
+    "X4/X27/noxref_8": {
+      "wire_C_fF": 0.08567514,
+      "signal_CC_fF": 0.06708414
+    },
+    "X4/X27/noxref_9": {
+      "wire_C_fF": 0.09572029000000001,
+      "signal_CC_fF": 0.06055512000000001
+    },
+    "X4/X27/noxref_10": {
+      "wire_C_fF": 0.12525954,
+      "signal_CC_fF": 0.08338123000000001
+    },
+    "X4/X27/noxref_11": {
+      "wire_C_fF": 0.12594158000000003,
+      "signal_CC_fF": 0.10217359
+    },
+    "X4/X28/noxref_8": {
+      "wire_C_fF": 0.09129941000000001,
+      "signal_CC_fF": 0.07344621000000001
+    },
+    "X4/X28/noxref_9": {
+      "wire_C_fF": 0.09538276000000001,
+      "signal_CC_fF": 0.059704499999999994
+    },
+    "X4/X28/noxref_10": {
+      "wire_C_fF": 0.12310611000000003,
+      "signal_CC_fF": 0.08009450000000001
+    },
+    "X4/X28/noxref_11": {
+      "wire_C_fF": 0.12733111000000003,
+      "signal_CC_fF": 0.10300934
+    },
+    "X4/X29/noxref_8": {
+      "wire_C_fF": 0.08585922000000001,
+      "signal_CC_fF": 0.06684402
+    },
+    "X4/X29/noxref_9": {
+      "wire_C_fF": 0.09963758000000002,
+      "signal_CC_fF": 0.06382591
+    },
+    "X4/X29/noxref_10": {
+      "wire_C_fF": 0.12342507000000001,
+      "signal_CC_fF": 0.08084622
+    },
+    "X4/X29/noxref_11": {
+      "wire_C_fF": 0.12384794999999998,
+      "signal_CC_fF": 0.10160024999999999
+    },
+    "X4/X30/noxref_8": {
+      "wire_C_fF": 0.08587201,
+      "signal_CC_fF": 0.06722331
+    },
+    "X4/X30/noxref_9": {
+      "wire_C_fF": 0.09646414,
+      "signal_CC_fF": 0.05989896
+    },
+    "X4/X30/noxref_10": {
+      "wire_C_fF": 0.12307739000000002,
+      "signal_CC_fF": 0.08134887000000002
+    },
+    "X4/X30/noxref_11": {
+      "wire_C_fF": 0.12519508999999998,
+      "signal_CC_fF": 0.10246982
+    },
+    "X4/X31/noxref_8": {
+      "wire_C_fF": 0.08692194000000002,
+      "signal_CC_fF": 0.06763384
+    },
+    "X4/X31/noxref_9": {
+      "wire_C_fF": 0.09789362,
+      "signal_CC_fF": 0.06262730000000001
+    },
+    "X4/X31/noxref_10": {
+      "wire_C_fF": 0.12346311000000001,
+      "signal_CC_fF": 0.08091160000000001
+    },
+    "X4/X31/noxref_11": {
+      "wire_C_fF": 0.12593774000000002,
+      "signal_CC_fF": 0.10157366000000002
+    },
+    "X4/X32/noxref_8": {
+      "wire_C_fF": 0.08555984000000003,
+      "signal_CC_fF": 0.06743204000000003
+    },
+    "X4/X32/noxref_9": {
+      "wire_C_fF": 0.09702531,
+      "signal_CC_fF": 0.060964260000000006
+    },
+    "X4/X32/noxref_10": {
+      "wire_C_fF": 0.12325344000000003,
+      "signal_CC_fF": 0.08046689000000001
+    },
+    "X4/X32/noxref_11": {
+      "wire_C_fF": 0.12595158,
+      "signal_CC_fF": 0.10195376
+    },
+    "X4/X33/noxref_8": {
+      "wire_C_fF": 0.09892930000000001,
+      "signal_CC_fF": 0.07852450000000002
+    },
+    "X4/X33/noxref_9": {
+      "wire_C_fF": 0.10615468000000002,
+      "signal_CC_fF": 0.06705913000000001
+    },
+    "X4/X33/noxref_10": {
+      "wire_C_fF": 0.12377772000000002,
+      "signal_CC_fF": 0.08217916
+    },
+    "X4/X33/noxref_11": {
+      "wire_C_fF": 0.12754996000000002,
+      "signal_CC_fF": 0.10313962
+    },
+    "X4/X34/noxref_8": {
+      "wire_C_fF": 0.08457464000000002,
+      "signal_CC_fF": 0.06706614000000001
+    },
+    "X4/X34/noxref_9": {
+      "wire_C_fF": 0.09518690000000002,
+      "signal_CC_fF": 0.06021887
+    },
+    "X4/X34/noxref_10": {
+      "wire_C_fF": 0.12561854,
+      "signal_CC_fF": 0.08336145
+    },
+    "X4/X34/noxref_11": {
+      "wire_C_fF": 0.12699677,
+      "signal_CC_fF": 0.10288392
+    },
+    "X4/X17/noxref_8": {
+      "wire_C_fF": 0.08840078,
+      "signal_CC_fF": 0.07137428
+    },
+    "X4/X17/noxref_9": {
+      "wire_C_fF": 0.09097076999999999,
+      "signal_CC_fF": 0.0575573
+    },
+    "X4/X17/noxref_10": {
+      "wire_C_fF": 0.09510950000000001,
+      "signal_CC_fF": 0.061536700000000014
+    },
+    "X4/X17/noxref_11": {
+      "wire_C_fF": 0.10345348000000003,
+      "signal_CC_fF": 0.08589288000000002
+    },
+    "X4/X18/noxref_8": {
+      "wire_C_fF": 0.08885336000000002,
+      "signal_CC_fF": 0.07183496000000002
+    },
+    "X4/X18/noxref_9": {
+      "wire_C_fF": 0.09162638000000002,
+      "signal_CC_fF": 0.05722630000000001
+    },
+    "X4/X18/noxref_10": {
+      "wire_C_fF": 0.0963905,
+      "signal_CC_fF": 0.06288002000000001
+    },
+    "X4/X18/noxref_11": {
+      "wire_C_fF": 0.10485167000000002,
+      "signal_CC_fF": 0.08776867000000001
+    },
+    "X4/X19/noxref_8": {
+      "wire_C_fF": 0.08827833,
+      "signal_CC_fF": 0.07134473000000001
+    },
+    "X4/X19/noxref_9": {
+      "wire_C_fF": 0.09247399000000002,
+      "signal_CC_fF": 0.05780180000000001
+    },
+    "X4/X19/noxref_10": {
+      "wire_C_fF": 0.09734733000000001,
+      "signal_CC_fF": 0.063162
+    },
+    "X4/X19/noxref_11": {
+      "wire_C_fF": 0.10457446000000001,
+      "signal_CC_fF": 0.08725546
+    },
+    "X4/X20/noxref_8": {
+      "wire_C_fF": 0.09086031000000001,
+      "signal_CC_fF": 0.07183401
+    },
+    "X4/X20/noxref_9": {
+      "wire_C_fF": 0.09150497000000002,
+      "signal_CC_fF": 0.06074830000000001
+    },
+    "X4/X20/noxref_10": {
+      "wire_C_fF": 0.09238989,
+      "signal_CC_fF": 0.06614729000000001
+    },
+    "X4/X20/noxref_11": {
+      "wire_C_fF": 0.10419430000000002,
+      "signal_CC_fF": 0.08682190000000001
+    },
+    "X4/X21/noxref_8": {
+      "wire_C_fF": 0.08743775000000001,
+      "signal_CC_fF": 0.07029445000000001
+    },
+    "X4/X21/noxref_9": {
+      "wire_C_fF": 0.08652285000000001,
+      "signal_CC_fF": 0.05794630000000001
+    },
+    "X4/X21/noxref_10": {
+      "wire_C_fF": 0.10158537,
+      "signal_CC_fF": 0.06939333
+    },
+    "X4/X21/noxref_11": {
+      "wire_C_fF": 0.10525047,
+      "signal_CC_fF": 0.08782327
+    },
+    "X4/X22/noxref_8": {
+      "wire_C_fF": 0.08905633,
+      "signal_CC_fF": 0.07193703000000001
+    },
+    "X4/X22/noxref_9": {
+      "wire_C_fF": 0.09181360000000001,
+      "signal_CC_fF": 0.05980494
+    },
+    "X4/X22/noxref_10": {
+      "wire_C_fF": 0.10220694,
+      "signal_CC_fF": 0.06945577000000001
+    },
+    "X4/X22/noxref_11": {
+      "wire_C_fF": 0.10188709,
+      "signal_CC_fF": 0.08487099000000001
+    },
+    "X4/X23/noxref_8": {
+      "wire_C_fF": 0.09045024000000002,
+      "signal_CC_fF": 0.07331874000000001
+    },
+    "X4/X23/noxref_9": {
+      "wire_C_fF": 0.09493693,
+      "signal_CC_fF": 0.06044875
+    },
+    "X4/X23/noxref_10": {
+      "wire_C_fF": 0.10301830999999999,
+      "signal_CC_fF": 0.06892477999999999
+    },
+    "X4/X23/noxref_11": {
+      "wire_C_fF": 0.10950664000000002,
+      "signal_CC_fF": 0.09149524
+    },
+    "X4/X24/noxref_8": {
+      "wire_C_fF": 0.09195541,
+      "signal_CC_fF": 0.07299031000000002
+    },
+    "X4/X24/noxref_9": {
+      "wire_C_fF": 0.10669612,
+      "signal_CC_fF": 0.06664201
+    },
+    "X4/X24/noxref_10": {
+      "wire_C_fF": 0.09783336000000002,
+      "signal_CC_fF": 0.06372098000000001
+    },
+    "X4/X24/noxref_11": {
+      "wire_C_fF": 0.10285595000000002,
+      "signal_CC_fF": 0.08539975000000001
+    },
+    "X24/noxref_15": {
+      "wire_C_fF": 0.11071671000000002,
+      "signal_CC_fF": 0.07740139000000001
+    },
+    "X24/noxref_16": {
+      "wire_C_fF": 0.12167422000000001,
+      "signal_CC_fF": 0.08265940000000001
+    },
+    "X25/noxref_15": {
+      "wire_C_fF": 0.09568949,
+      "signal_CC_fF": 0.0662862
+    },
+    "X25/noxref_16": {
+      "wire_C_fF": 0.09777348999999999,
+      "signal_CC_fF": 0.06703160000000001
+    },
+    "X26/noxref_15": {
+      "wire_C_fF": 0.09770635000000001,
+      "signal_CC_fF": 0.06748520000000001
+    },
+    "X26/noxref_16": {
+      "wire_C_fF": 0.09913967000000001,
+      "signal_CC_fF": 0.06812546000000001
+    },
+    "X27/noxref_15": {
+      "wire_C_fF": 0.11678465000000002,
+      "signal_CC_fF": 0.08140865
+    },
+    "X27/noxref_16": {
+      "wire_C_fF": 0.11379093000000003,
+      "signal_CC_fF": 0.0786088
+    },
+    "X28/noxref_15": {
+      "wire_C_fF": 0.10369516999999999,
+      "signal_CC_fF": 0.0724327
+    },
+    "X28/noxref_16": {
+      "wire_C_fF": 0.10626963,
+      "signal_CC_fF": 0.0735899
+    },
+    "X29/noxref_37": {
+      "wire_C_fF": 0.02905293,
+      "signal_CC_fF": 0.01427083
+    },
+    "X29/noxref_38": {
+      "wire_C_fF": 0.026268480000000004,
+      "signal_CC_fF": 0.016939950000000002
+    },
+    "X29/noxref_39": {
+      "wire_C_fF": 0.03921202,
+      "signal_CC_fF": 0.022104600000000002
+    },
+    "X29/noxref_40": {
+      "wire_C_fF": 0.05116592000000001,
+      "signal_CC_fF": 0.03956155000000001
+    },
+    "X29/noxref_41": {
+      "wire_C_fF": 0.032165070000000004,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X29/noxref_42": {
+      "wire_C_fF": 0.03343454,
+      "signal_CC_fF": 0.027070390000000003
+    },
+    "X29/noxref_43": {
+      "wire_C_fF": 0.03221083,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X29/noxref_44": {
+      "wire_C_fF": 0.03343454,
+      "signal_CC_fF": 0.027070390000000003
+    },
+    "X29/noxref_45": {
+      "wire_C_fF": 0.03221083,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X29/noxref_46": {
+      "wire_C_fF": 0.03343454,
+      "signal_CC_fF": 0.027070390000000003
+    },
+    "X29/noxref_47": {
+      "wire_C_fF": 0.03221083,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X29/noxref_48": {
+      "wire_C_fF": 0.03343454,
+      "signal_CC_fF": 0.027070390000000003
+    },
+    "X29/noxref_49": {
+      "wire_C_fF": 0.03221083,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X29/noxref_50": {
+      "wire_C_fF": 0.03343454,
+      "signal_CC_fF": 0.027070390000000003
+    },
+    "X29/noxref_51": {
+      "wire_C_fF": 0.032328819999999994,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X29/noxref_52": {
+      "wire_C_fF": 0.033533980000000005,
+      "signal_CC_fF": 0.027052320000000005
+    },
+    "X29/noxref_53": {
+      "wire_C_fF": 0.03221083,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X29/noxref_54": {
+      "wire_C_fF": 0.03343454,
+      "signal_CC_fF": 0.027070390000000003
+    },
+    "X29/noxref_55": {
+      "wire_C_fF": 0.03854575,
+      "signal_CC_fF": 0.031173910000000003
+    },
+    "X29/noxref_56": {
+      "wire_C_fF": 0.03429977,
+      "signal_CC_fF": 0.024300770000000003
+    },
+    "X29/noxref_57": {
+      "wire_C_fF": 0.032892050000000006,
+      "signal_CC_fF": 0.027806900000000006
+    },
+    "X29/noxref_58": {
+      "wire_C_fF": 0.032215400000000005,
+      "signal_CC_fF": 0.02711525
+    },
+    "X29/noxref_59": {
+      "wire_C_fF": 0.03289185,
+      "signal_CC_fF": 0.027806700000000004
+    },
+    "X29/noxref_60": {
+      "wire_C_fF": 0.032215200000000006,
+      "signal_CC_fF": 0.02711505
+    },
+    "X29/noxref_61": {
+      "wire_C_fF": 0.032596780000000006,
+      "signal_CC_fF": 0.027394700000000004
+    },
+    "X29/noxref_62": {
+      "wire_C_fF": 0.032079540000000004,
+      "signal_CC_fF": 0.02682549
+    },
+    "X29/noxref_63": {
+      "wire_C_fF": 0.032596780000000006,
+      "signal_CC_fF": 0.027394700000000004
+    },
+    "X29/noxref_64": {
+      "wire_C_fF": 0.032079540000000004,
+      "signal_CC_fF": 0.02682549
+    },
+    "X29/noxref_65": {
+      "wire_C_fF": 0.032596780000000006,
+      "signal_CC_fF": 0.027394700000000004
+    },
+    "X29/noxref_66": {
+      "wire_C_fF": 0.032079540000000004,
+      "signal_CC_fF": 0.02682549
+    },
+    "X29/noxref_67": {
+      "wire_C_fF": 0.04920686,
+      "signal_CC_fF": 0.04023024000000001
+    },
+    "X29/noxref_68": {
+      "wire_C_fF": 0.042515050000000006,
+      "signal_CC_fF": 0.0355069
+    },
+    "X29/noxref_69": {
+      "wire_C_fF": 0.032596780000000006,
+      "signal_CC_fF": 0.027394700000000004
+    },
+    "X29/noxref_70": {
+      "wire_C_fF": 0.032079540000000004,
+      "signal_CC_fF": 0.02682549
+    },
+    "X29/noxref_71": {
+      "wire_C_fF": 0.03998809999999999,
+      "signal_CC_fF": 0.030074980000000005
+    },
+    "X29/noxref_72": {
+      "wire_C_fF": 0.03055016,
+      "signal_CC_fF": 0.023445920000000002
+    },
+    "X30/noxref_37": {
+      "wire_C_fF": 0.030863500000000002,
+      "signal_CC_fF": 0.017465900000000003
+    },
+    "X30/noxref_38": {
+      "wire_C_fF": 0.028151780000000005,
+      "signal_CC_fF": 0.01845502
+    },
+    "X30/noxref_39": {
+      "wire_C_fF": 0.03989191,
+      "signal_CC_fF": 0.022561950000000004
+    },
+    "X30/noxref_40": {
+      "wire_C_fF": 0.05143645000000001,
+      "signal_CC_fF": 0.03956155000000001
+    },
+    "X30/noxref_41": {
+      "wire_C_fF": 0.03200776,
+      "signal_CC_fF": 0.025870920000000002
+    },
+    "X30/noxref_42": {
+      "wire_C_fF": 0.032862300000000004,
+      "signal_CC_fF": 0.0264173
+    },
+    "X30/noxref_43": {
+      "wire_C_fF": 0.03221083,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X30/noxref_44": {
+      "wire_C_fF": 0.03322192,
+      "signal_CC_fF": 0.026903520000000004
+    },
+    "X30/noxref_45": {
+      "wire_C_fF": 0.03221083,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X30/noxref_46": {
+      "wire_C_fF": 0.033387309999999996,
+      "signal_CC_fF": 0.027070390000000003
+    },
+    "X30/noxref_47": {
+      "wire_C_fF": 0.0323019,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X30/noxref_48": {
+      "wire_C_fF": 0.033267460000000006,
+      "signal_CC_fF": 0.026903310000000007
+    },
+    "X30/noxref_49": {
+      "wire_C_fF": 0.03205352,
+      "signal_CC_fF": 0.025870920000000002
+    },
+    "X30/noxref_50": {
+      "wire_C_fF": 0.03273745,
+      "signal_CC_fF": 0.026413680000000002
+    },
+    "X30/noxref_51": {
+      "wire_C_fF": 0.04713531000000001,
+      "signal_CC_fF": 0.03848528000000001
+    },
+    "X30/noxref_52": {
+      "wire_C_fF": 0.04014027000000001,
+      "signal_CC_fF": 0.032642580000000004
+    },
+    "X30/noxref_53": {
+      "wire_C_fF": 0.03200639,
+      "signal_CC_fF": 0.02587102
+    },
+    "X30/noxref_54": {
+      "wire_C_fF": 0.03322934,
+      "signal_CC_fF": 0.026910940000000005
+    },
+    "X30/noxref_55": {
+      "wire_C_fF": 0.04721094000000001,
+      "signal_CC_fF": 0.03658794
+    },
+    "X30/noxref_56": {
+      "wire_C_fF": 0.038912220000000004,
+      "signal_CC_fF": 0.02787183
+    },
+    "X30/noxref_57": {
+      "wire_C_fF": 0.03744088,
+      "signal_CC_fF": 0.030731280000000007
+    },
+    "X30/noxref_58": {
+      "wire_C_fF": 0.036687519999999994,
+      "signal_CC_fF": 0.02994887
+    },
+    "X30/noxref_59": {
+      "wire_C_fF": 0.04336940000000001,
+      "signal_CC_fF": 0.035669620000000006
+    },
+    "X30/noxref_60": {
+      "wire_C_fF": 0.04247511,
+      "signal_CC_fF": 0.03504637000000001
+    },
+    "X30/noxref_61": {
+      "wire_C_fF": 0.03777764000000001,
+      "signal_CC_fF": 0.031009680000000005
+    },
+    "X30/noxref_62": {
+      "wire_C_fF": 0.03796722,
+      "signal_CC_fF": 0.031147300000000003
+    },
+    "X30/noxref_63": {
+      "wire_C_fF": 0.032078180000000005,
+      "signal_CC_fF": 0.026864400000000004
+    },
+    "X30/noxref_64": {
+      "wire_C_fF": 0.0314764,
+      "signal_CC_fF": 0.02621065
+    },
+    "X30/noxref_65": {
+      "wire_C_fF": 0.032251730000000006,
+      "signal_CC_fF": 0.026864400000000004
+    },
+    "X30/noxref_66": {
+      "wire_C_fF": 0.031505660000000005,
+      "signal_CC_fF": 0.02606564
+    },
+    "X30/noxref_67": {
+      "wire_C_fF": 0.04808911000000001,
+      "signal_CC_fF": 0.039292370000000014
+    },
+    "X30/noxref_68": {
+      "wire_C_fF": 0.04007297,
+      "signal_CC_fF": 0.033451829999999995
+    },
+    "X30/noxref_69": {
+      "wire_C_fF": 0.03249495000000001,
+      "signal_CC_fF": 0.026954900000000004
+    },
+    "X30/noxref_70": {
+      "wire_C_fF": 0.03199454,
+      "signal_CC_fF": 0.026126120000000003
+    },
+    "X30/noxref_71": {
+      "wire_C_fF": 0.04216963000000001,
+      "signal_CC_fF": 0.03182693
+    },
+    "X30/noxref_72": {
+      "wire_C_fF": 0.03788253,
+      "signal_CC_fF": 0.026757930000000003
+    },
+    "X31/noxref_37": {
+      "wire_C_fF": 0.03112459,
+      "signal_CC_fF": 0.015800210000000002
+    },
+    "X31/noxref_38": {
+      "wire_C_fF": 0.026275600000000003,
+      "signal_CC_fF": 0.016891240000000002
+    },
+    "X31/noxref_39": {
+      "wire_C_fF": 0.03890798,
+      "signal_CC_fF": 0.02220892
+    },
+    "X31/noxref_40": {
+      "wire_C_fF": 0.05194303000000001,
+      "signal_CC_fF": 0.040312480000000005
+    },
+    "X31/noxref_41": {
+      "wire_C_fF": 0.03200776,
+      "signal_CC_fF": 0.025870920000000002
+    },
+    "X31/noxref_42": {
+      "wire_C_fF": 0.03284488,
+      "signal_CC_fF": 0.0264173
+    },
+    "X31/noxref_43": {
+      "wire_C_fF": 0.03221083,
+      "signal_CC_fF": 0.026028230000000003
+    },
+    "X31/noxref_44": {
+      "wire_C_fF": 0.03322192,
+      "signal_CC_fF": 0.026903520000000004
+    },
+    "X31/noxref_45": {
+      "wire_C_fF": 0.03205352,
+      "signal_CC_fF": 0.025870920000000002
+    },
+    "X31/noxref_46": {
+      "wire_C_fF": 0.03394847,
+      "signal_CC_fF": 0.027612380000000002
+    },
+    "X31/noxref_47": {
+      "wire_C_fF": 0.03197539,
+      "signal_CC_fF": 0.025870920000000002
+    },
+    "X31/noxref_48": {
+      "wire_C_fF": 0.03344261,
+      "signal_CC_fF": 0.026953170000000005
+    },
+    "X31/noxref_49": {
+      "wire_C_fF": 0.03200776,
+      "signal_CC_fF": 0.025870920000000002
+    },
+    "X31/noxref_50": {
+      "wire_C_fF": 0.03282334,
+      "signal_CC_fF": 0.02638986
+    },
+    "X31/noxref_51": {
+      "wire_C_fF": 0.04713947,
+      "signal_CC_fF": 0.03848944000000001
+    },
+    "X31/noxref_52": {
+      "wire_C_fF": 0.03995991,
+      "signal_CC_fF": 0.032642580000000004
+    },
+    "X31/noxref_53": {
+      "wire_C_fF": 0.03200639,
+      "signal_CC_fF": 0.02587102
+    },
+    "X31/noxref_54": {
+      "wire_C_fF": 0.03322934,
+      "signal_CC_fF": 0.026910940000000005
+    },
+    "X31/noxref_55": {
+      "wire_C_fF": 0.04721094000000001,
+      "signal_CC_fF": 0.03658794
+    },
+    "X31/noxref_56": {
+      "wire_C_fF": 0.03799793,
+      "signal_CC_fF": 0.02799828
+    },
+    "X31/noxref_57": {
+      "wire_C_fF": 0.031485980000000004,
+      "signal_CC_fF": 0.02589672
+    },
+    "X31/noxref_58": {
+      "wire_C_fF": 0.03170517000000001,
+      "signal_CC_fF": 0.02608687
+    },
+    "X31/noxref_59": {
+      "wire_C_fF": 0.031594960000000005,
+      "signal_CC_fF": 0.02590812
+    },
+    "X31/noxref_60": {
+      "wire_C_fF": 0.031875530000000006,
+      "signal_CC_fF": 0.02623431
+    },
+    "X31/noxref_61": {
+      "wire_C_fF": 0.03134239000000001,
+      "signal_CC_fF": 0.025896520000000003
+    },
+    "X31/noxref_62": {
+      "wire_C_fF": 0.03209813000000001,
+      "signal_CC_fF": 0.0263473
+    },
+    "X31/noxref_63": {
+      "wire_C_fF": 0.044838760000000005,
+      "signal_CC_fF": 0.03633666
+    },
+    "X31/noxref_64": {
+      "wire_C_fF": 0.04042047000000001,
+      "signal_CC_fF": 0.03355414
+    },
+    "X31/noxref_65": {
+      "wire_C_fF": 0.031485980000000004,
+      "signal_CC_fF": 0.02589672
+    },
+    "X31/noxref_66": {
+      "wire_C_fF": 0.03162655000000001,
+      "signal_CC_fF": 0.02600825
+    },
+    "X31/noxref_67": {
+      "wire_C_fF": 0.04721393,
+      "signal_CC_fF": 0.038417190000000004
+    },
+    "X31/noxref_68": {
+      "wire_C_fF": 0.04000184,
+      "signal_CC_fF": 0.033073979999999996
+    },
+    "X31/noxref_69": {
+      "wire_C_fF": 0.03477737000000001,
+      "signal_CC_fF": 0.029331500000000007
+    },
+    "X31/noxref_70": {
+      "wire_C_fF": 0.04430924000000001,
+      "signal_CC_fF": 0.03574179000000001
+    },
+    "X31/noxref_71": {
+      "wire_C_fF": 0.04146508000000001,
+      "signal_CC_fF": 0.030406650000000004
+    },
+    "X31/noxref_72": {
+      "wire_C_fF": 0.030574210000000004,
+      "signal_CC_fF": 0.02306539
+    },
+    "X32/noxref_37": {
+      "wire_C_fF": 0.03135575,
+      "signal_CC_fF": 0.015847270000000004
+    },
+    "X32/noxref_38": {
+      "wire_C_fF": 0.027640989999999997,
+      "signal_CC_fF": 0.018095280000000002
+    },
+    "X32/noxref_39": {
+      "wire_C_fF": 0.04043099000000001,
+      "signal_CC_fF": 0.027378790000000004
+    },
+    "X32/noxref_40": {
+      "wire_C_fF": 0.054299059999999996,
+      "signal_CC_fF": 0.04388111000000001
+    },
+    "X32/noxref_41": {
+      "wire_C_fF": 0.03260276,
+      "signal_CC_fF": 0.02650742
+    },
+    "X32/noxref_42": {
+      "wire_C_fF": 0.033356359999999995,
+      "signal_CC_fF": 0.027029740000000003
+    },
+    "X32/noxref_43": {
+      "wire_C_fF": 0.032336000000000004,
+      "signal_CC_fF": 0.026219020000000003
+    },
+    "X32/noxref_44": {
+      "wire_C_fF": 0.036231370000000006,
+      "signal_CC_fF": 0.029267090000000006
+    },
+    "X32/noxref_45": {
+      "wire_C_fF": 0.045454440000000006,
+      "signal_CC_fF": 0.03637097
+    },
+    "X32/noxref_46": {
+      "wire_C_fF": 0.039054330000000005,
+      "signal_CC_fF": 0.032463910000000006
+    },
+    "X32/noxref_47": {
+      "wire_C_fF": 0.03667120000000001,
+      "signal_CC_fF": 0.030352590000000006
+    },
+    "X32/noxref_48": {
+      "wire_C_fF": 0.03854644000000001,
+      "signal_CC_fF": 0.031024830000000003
+    },
+    "X32/noxref_49": {
+      "wire_C_fF": 0.040949120000000006,
+      "signal_CC_fF": 0.033568690000000005
+    },
+    "X32/noxref_50": {
+      "wire_C_fF": 0.047362619999999994,
+      "signal_CC_fF": 0.03864768
+    },
+    "X32/noxref_51": {
+      "wire_C_fF": 0.04815371,
+      "signal_CC_fF": 0.03945482
+    },
+    "X32/noxref_52": {
+      "wire_C_fF": 0.044093490000000006,
+      "signal_CC_fF": 0.036018470000000004
+    },
+    "X32/noxref_53": {
+      "wire_C_fF": 0.04103495,
+      "signal_CC_fF": 0.033557359999999994
+    },
+    "X32/noxref_54": {
+      "wire_C_fF": 0.048082690000000004,
+      "signal_CC_fF": 0.03907961000000001
+    },
+    "X32/noxref_55": {
+      "wire_C_fF": 0.04842768000000001,
+      "signal_CC_fF": 0.03879881000000001
+    },
+    "X32/noxref_56": {
+      "wire_C_fF": 0.040071840000000004,
+      "signal_CC_fF": 0.029496840000000007
+    },
+    "X32/noxref_57": {
+      "wire_C_fF": 0.031485980000000004,
+      "signal_CC_fF": 0.02589672
+    },
+    "X32/noxref_58": {
+      "wire_C_fF": 0.03170517000000001,
+      "signal_CC_fF": 0.02608687
+    },
+    "X32/noxref_59": {
+      "wire_C_fF": 0.03148618,
+      "signal_CC_fF": 0.025896920000000004
+    },
+    "X32/noxref_60": {
+      "wire_C_fF": 0.031530390000000005,
+      "signal_CC_fF": 0.026009650000000002
+    },
+    "X32/noxref_61": {
+      "wire_C_fF": 0.044701410000000004,
+      "signal_CC_fF": 0.03553031
+    },
+    "X32/noxref_62": {
+      "wire_C_fF": 0.03664175,
+      "signal_CC_fF": 0.031473270000000005
+    },
+    "X32/noxref_63": {
+      "wire_C_fF": 0.035103690000000014,
+      "signal_CC_fF": 0.030142580000000006
+    },
+    "X32/noxref_64": {
+      "wire_C_fF": 0.035585500000000006,
+      "signal_CC_fF": 0.028814290000000003
+    },
+    "X32/noxref_65": {
+      "wire_C_fF": 0.0403362,
+      "signal_CC_fF": 0.03308171000000001
+    },
+    "X32/noxref_66": {
+      "wire_C_fF": 0.047088399999999996,
+      "signal_CC_fF": 0.03836262
+    },
+    "X32/noxref_67": {
+      "wire_C_fF": 0.047403970000000004,
+      "signal_CC_fF": 0.03833468
+    },
+    "X32/noxref_68": {
+      "wire_C_fF": 0.039007,
+      "signal_CC_fF": 0.03183866
+    },
+    "X32/noxref_69": {
+      "wire_C_fF": 0.036196450000000005,
+      "signal_CC_fF": 0.030811480000000006
+    },
+    "X32/noxref_70": {
+      "wire_C_fF": 0.04329707,
+      "signal_CC_fF": 0.03419909
+    },
+    "X32/noxref_71": {
+      "wire_C_fF": 0.0419946,
+      "signal_CC_fF": 0.030392030000000004
+    },
+    "X32/noxref_72": {
+      "wire_C_fF": 0.03888293,
+      "signal_CC_fF": 0.02742903
+    },
+    "X12/noxref_15": {
+      "wire_C_fF": 0.109614,
+      "signal_CC_fF": 0.07878658000000001
+    },
+    "X12/noxref_16": {
+      "wire_C_fF": 0.12788914,
+      "signal_CC_fF": 0.08671746000000002
+    },
+    "X13/noxref_15": {
+      "wire_C_fF": 0.11797257000000003,
+      "signal_CC_fF": 0.08303567000000002
+    },
+    "X13/noxref_16": {
+      "wire_C_fF": 0.12114076000000001,
+      "signal_CC_fF": 0.08319704
+    },
+    "X14/noxref_15": {
+      "wire_C_fF": 0.11689448999999999,
+      "signal_CC_fF": 0.08255794000000001
+    },
+    "X14/noxref_16": {
+      "wire_C_fF": 0.11810909,
+      "signal_CC_fF": 0.0817226
+    },
+    "X15/noxref_15": {
+      "wire_C_fF": 0.11744452999999999,
+      "signal_CC_fF": 0.08398333000000001
+    },
+    "X15/noxref_16": {
+      "wire_C_fF": 0.11476079000000002,
+      "signal_CC_fF": 0.08079420000000001
+    },
+    "X16/noxref_15": {
+      "wire_C_fF": 0.12703883,
+      "signal_CC_fF": 0.08895684
+    },
+    "X16/noxref_16": {
+      "wire_C_fF": 0.11954974000000002,
+      "signal_CC_fF": 0.08440528000000003
+    },
+    "X17/noxref_15": {
+      "wire_C_fF": 0.12933423,
+      "signal_CC_fF": 0.09193083
+    },
+    "X17/noxref_16": {
+      "wire_C_fF": 0.12030120000000001,
+      "signal_CC_fF": 0.08480618
+    },
+    "X18/noxref_15": {
+      "wire_C_fF": 0.11319059000000001,
+      "signal_CC_fF": 0.07943473000000001
+    },
+    "X18/noxref_16": {
+      "wire_C_fF": 0.11261586,
+      "signal_CC_fF": 0.07859912
+    },
+    "X4/noxref_115": {
+      "wire_C_fF": 0.08862895000000001,
+      "signal_CC_fF": 0.07026955000000001
+    },
+    "X4/noxref_116": {
+      "wire_C_fF": 0.08054082,
+      "signal_CC_fF": 0.059227419999999996
+    },
+    "X4/noxref_117": {
+      "wire_C_fF": 0.07942244,
+      "signal_CC_fF": 0.05175193000000001
+    },
+    "X4/noxref_118": {
+      "wire_C_fF": 0.08504959000000001,
+      "signal_CC_fF": 0.05844979000000001
+    },
+    "X4/noxref_119": {
+      "wire_C_fF": 0.08385583000000002,
+      "signal_CC_fF": 0.057226530000000005
+    },
+    "X4/noxref_120": {
+      "wire_C_fF": 0.10317820000000001,
+      "signal_CC_fF": 0.06814425
+    },
+    "X4/noxref_121": {
+      "wire_C_fF": 0.10286107000000001,
+      "signal_CC_fF": 0.05642807000000001
+    },
+    "X4/noxref_122": {
+      "wire_C_fF": 0.07138686,
+      "signal_CC_fF": 0.04360216
+    },
+    "X4/noxref_123": {
+      "wire_C_fF": 0.07167740000000002,
+      "signal_CC_fF": 0.0439233
+    },
+    "X4/noxref_124": {
+      "wire_C_fF": 0.07575124999999999,
+      "signal_CC_fF": 0.0450597
+    },
+    "X4/noxref_125": {
+      "wire_C_fF": 0.10350261000000001,
+      "signal_CC_fF": 0.04646891
+    },
+    "X4/noxref_126": {
+      "wire_C_fF": 0.0908262,
+      "signal_CC_fF": 0.0690163
+    },
+    "X4/noxref_127": {
+      "wire_C_fF": 0.10365652000000002,
+      "signal_CC_fF": 0.06726751000000002
+    },
+    "X4/noxref_128": {
+      "wire_C_fF": 0.10076995000000001,
+      "signal_CC_fF": 0.0641804
+    },
+    "X4/noxref_129": {
+      "wire_C_fF": 0.11201834999999999,
+      "signal_CC_fF": 0.06905694
+    },
+    "X4/noxref_130": {
+      "wire_C_fF": 0.10049898000000002,
+      "signal_CC_fF": 0.06408069999999999
+    },
+    "X4/noxref_131": {
+      "wire_C_fF": 0.09338623000000001,
+      "signal_CC_fF": 0.055600199999999995
+    },
+    "X4/noxref_132": {
+      "wire_C_fF": 0.09948432000000001,
+      "signal_CC_fF": 0.06928600000000001
+    },
+    "X4/noxref_133": {
+      "wire_C_fF": 0.10155929000000001,
+      "signal_CC_fF": 0.07132765
+    },
+    "X4/noxref_134": {
+      "wire_C_fF": 0.10290184000000001,
+      "signal_CC_fF": 0.05980175
+    },
+    "X4/noxref_135": {
+      "wire_C_fF": 0.10015398000000002,
+      "signal_CC_fF": 0.06546612000000002
+    },
+    "X4/noxref_136": {
+      "wire_C_fF": 0.10216178000000001,
+      "signal_CC_fF": 0.05759608000000001
+    },
+    "X4/noxref_137": {
+      "wire_C_fF": 0.09289081000000002,
+      "signal_CC_fF": 0.060932200000000006
+    },
+    "X4/noxref_138": {
+      "wire_C_fF": 0.10257702,
+      "signal_CC_fF": 0.06435120000000001
+    },
+    "noxref_131": {
+      "wire_C_fF": 0.07911284000000002,
+      "signal_CC_fF": 0.041619350000000006
+    },
+    "noxref_132": {
+      "wire_C_fF": 0.07754337000000001,
+      "signal_CC_fF": 0.041081969999999995
+    },
+    "noxref_133": {
+      "wire_C_fF": 0.07726672,
+      "signal_CC_fF": 0.041156660000000005
+    },
+    "noxref_134": {
+      "wire_C_fF": 0.08209271,
+      "signal_CC_fF": 0.047477210000000006
+    },
+    "noxref_135": {
+      "wire_C_fF": 0.08040012,
+      "signal_CC_fF": 0.04513402
+    },
+    "noxref_136": {
+      "wire_C_fF": 0.07961584000000001,
+      "signal_CC_fF": 0.04190721
+    },
+    "noxref_137": {
+      "wire_C_fF": 0.07511962999999999,
+      "signal_CC_fF": 0.037583790000000006
+    },
+    "noxref_138": {
+      "wire_C_fF": 0.07939199000000001,
+      "signal_CC_fF": 0.043452189999999995
+    },
+    "noxref_139": {
+      "wire_C_fF": 0.13171098000000003,
+      "signal_CC_fF": 0.09137710000000002
+    },
+    "noxref_140": {
+      "wire_C_fF": 0.11767493000000002,
+      "signal_CC_fF": 0.08401574
+    },
+    "noxref_141": {
+      "wire_C_fF": 0.10531528,
+      "signal_CC_fF": 0.05948918
+    },
+    "noxref_142": {
+      "wire_C_fF": 0.10543661000000001,
+      "signal_CC_fF": 0.0765956
+    },
+    "noxref_143": {
+      "wire_C_fF": 0.10754748,
+      "signal_CC_fF": 0.07720467
+    },
+    "noxref_144": {
+      "wire_C_fF": 0.10412375000000001,
+      "signal_CC_fF": 0.06377739000000002
+    },
+    "noxref_145": {
+      "wire_C_fF": 0.11993216000000001,
+      "signal_CC_fF": 0.08537815
+    },
+    "noxref_146": {
+      "wire_C_fF": 0.11763447,
+      "signal_CC_fF": 0.08449078
+    },
+    "noxref_147": {
+      "wire_C_fF": 0.11090761,
+      "signal_CC_fF": 0.06727801000000001
+    },
+    "noxref_148": {
+      "wire_C_fF": 0.10675698000000003,
+      "signal_CC_fF": 0.07655089000000001
+    },
+    "noxref_149": {
+      "wire_C_fF": 0.11960820000000001,
+      "signal_CC_fF": 0.08362301000000001
+    },
+    "noxref_150": {
+      "wire_C_fF": 0.10044468000000001,
+      "signal_CC_fF": 0.0711663
+    },
+    "noxref_151": {
+      "wire_C_fF": 0.10323093000000001,
+      "signal_CC_fF": 0.07221540000000001
+    },
+    "noxref_152": {
+      "wire_C_fF": 0.12089457000000005,
+      "signal_CC_fF": 0.08478446
+    },
+    "noxref_153": {
+      "wire_C_fF": 0.1270702,
+      "signal_CC_fF": 0.08620404000000001
+    },
+    "noxref_154": {
+      "wire_C_fF": 0.11934285000000001,
+      "signal_CC_fF": 0.08496326000000001
+    },
+    "noxref_155": {
+      "wire_C_fF": 0.10740096000000002,
+      "signal_CC_fF": 0.07704285000000001
+    },
+    "noxref_156": {
+      "wire_C_fF": 0.11710592000000002,
+      "signal_CC_fF": 0.08411729000000001
+    },
+    "noxref_157": {
+      "wire_C_fF": 0.1116612,
+      "signal_CC_fF": 0.08129108
+    },
+    "noxref_158": {
+      "wire_C_fF": 0.10613463000000002,
+      "signal_CC_fF": 0.06741809
+    },
+    "noxref_159": {
+      "wire_C_fF": 0.11534670000000002,
+      "signal_CC_fF": 0.0700042
+    },
+    "noxref_160": {
+      "wire_C_fF": 0.12408833000000001,
+      "signal_CC_fF": 0.08905213
+    },
+    "noxref_161": {
+      "wire_C_fF": 0.12413015000000001,
+      "signal_CC_fF": 0.08809085000000001
+    },
+    "noxref_162": {
+      "wire_C_fF": 0.11432540000000002,
+      "signal_CC_fF": 0.06805230000000001
+    },
+    "noxref_163": {
+      "wire_C_fF": 0.13473086,
+      "signal_CC_fF": 0.09443267
+    },
+    "noxref_164": {
+      "wire_C_fF": 0.11704747000000001,
+      "signal_CC_fF": 0.0833056
+    },
+    "noxref_165": {
+      "wire_C_fF": 0.11673025000000001,
+      "signal_CC_fF": 0.0826418
+    },
+    "noxref_166": {
+      "wire_C_fF": 0.12803944,
+      "signal_CC_fF": 0.08732361999999999
+    },
+    "noxref_167": {
+      "wire_C_fF": 0.11220471,
+      "signal_CC_fF": 0.07924063
+    },
+    "noxref_168": {
+      "wire_C_fF": 0.10984408000000001,
+      "signal_CC_fF": 0.07587630000000001
+    },
+    "noxref_169": {
+      "wire_C_fF": 0.11797655,
+      "signal_CC_fF": 0.08403532000000001
+    },
+    "noxref_170": {
+      "wire_C_fF": 0.11804815,
+      "signal_CC_fF": 0.08203650000000001
+    },
+    "noxref_171": {
+      "wire_C_fF": 0.11218940000000001,
+      "signal_CC_fF": 0.06913966
+    },
+    "noxref_172": {
+      "wire_C_fF": 0.10821584000000001,
+      "signal_CC_fF": 0.0747749
+    },
+    "noxref_173": {
+      "wire_C_fF": 0.10956127000000002,
+      "signal_CC_fF": 0.074362
+    },
+    "noxref_174": {
+      "wire_C_fF": 0.11275512000000003,
+      "signal_CC_fF": 0.07100373000000001
+    },
+    "noxref_175": {
+      "wire_C_fF": 0.10717865000000001,
+      "signal_CC_fF": 0.07491930000000001
+    },
+    "noxref_176": {
+      "wire_C_fF": 0.10734202000000001,
+      "signal_CC_fF": 0.0742986
+    },
+    "noxref_177": {
+      "wire_C_fF": 0.09255875,
+      "signal_CC_fF": 0.06442552000000001
+    },
+    "noxref_178": {
+      "wire_C_fF": 0.10049265,
+      "signal_CC_fF": 0.0696829
+    },
+    "CKB_BUFF1<0>": {
+      "wire_C_fF": 0.02521477,
+      "signal_CC_fF": 0.010781
+    },
+    "CKB_BUFF1<1>": {
+      "wire_C_fF": 0.034398870000000005,
+      "signal_CC_fF": 0.021343800000000007
+    },
+    "CKB_BUFF1<2>": {
+      "wire_C_fF": 0.03194435,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "CKB_BUFF1<3>": {
+      "wire_C_fF": 0.032464990000000006,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "CK_BUFF1<0>": {
+      "wire_C_fF": 0.03253629,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "CK_BUFF1<1>": {
+      "wire_C_fF": 0.03186858,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "CK_BUFF1<2>": {
+      "wire_C_fF": 0.032455490000000004,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "CK_BUFF1<3>": {
+      "wire_C_fF": 0.032540690000000004,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC1<0>": {
+      "wire_C_fF": 0.0328996,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC1<1>": {
+      "wire_C_fF": 0.032455490000000004,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC1<2>": {
+      "wire_C_fF": 0.032455490000000004,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC1<3>": {
+      "wire_C_fF": 0.03299206,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC1<4>": {
+      "wire_C_fF": 0.031922240000000005,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC1<5>": {
+      "wire_C_fF": 0.03274233,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC1<6>": {
+      "wire_C_fF": 0.03186858,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC1<7>": {
+      "wire_C_fF": 0.032472060000000004,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC<0>": {
+      "wire_C_fF": 0.032561650000000004,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC<1>": {
+      "wire_C_fF": 0.03186858,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC<2>": {
+      "wire_C_fF": 0.03288991,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC<3>": {
+      "wire_C_fF": 0.03186858,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC<4>": {
+      "wire_C_fF": 0.03274233,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC<5>": {
+      "wire_C_fF": 0.03186858,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC<6>": {
+      "wire_C_fF": 0.032261820000000004,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QEC<7>": {
+      "wire_C_fF": 0.03217865,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB1<0>": {
+      "wire_C_fF": 0.03295593,
+      "signal_CC_fF": 0.022623110000000005
+    },
+    "QECB1<1>": {
+      "wire_C_fF": 0.03278855,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB1<2>": {
+      "wire_C_fF": 0.033150160000000005,
+      "signal_CC_fF": 0.022213590000000002
+    },
+    "QECB1<3>": {
+      "wire_C_fF": 0.03206217,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB1<4>": {
+      "wire_C_fF": 0.0327946,
+      "signal_CC_fF": 0.022362800000000002
+    },
+    "QECB1<5>": {
+      "wire_C_fF": 0.032289330000000005,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB1<6>": {
+      "wire_C_fF": 0.032326650000000005,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB1<7>": {
+      "wire_C_fF": 0.03285976000000001,
+      "signal_CC_fF": 0.022526940000000002
+    },
+    "QECB<0>": {
+      "wire_C_fF": 0.03267977,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB<1>": {
+      "wire_C_fF": 0.03279801,
+      "signal_CC_fF": 0.022361060000000006
+    },
+    "QECB<2>": {
+      "wire_C_fF": 0.03283205,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB<3>": {
+      "wire_C_fF": 0.032155090000000004,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB<4>": {
+      "wire_C_fF": 0.03339927000000001,
+      "signal_CC_fF": 0.022249010000000003
+    },
+    "QECB<5>": {
+      "wire_C_fF": 0.03273849,
+      "signal_CC_fF": 0.021125600000000005
+    },
+    "QECB<6>": {
+      "wire_C_fF": 0.03317479,
+      "signal_CC_fF": 0.022841970000000003
+    },
+    "QECB<7>": {
+      "wire_C_fF": 0.026019470000000003,
+      "signal_CC_fF": 0.010781
+    },
+    "XI311/net046": {
+      "wire_C_fF": 1.0915622499999997,
+      "signal_CC_fF": 0.6339994499999999
+    },
+    "XI311/net0123": {
+      "wire_C_fF": 3.0910994300000016,
+      "signal_CC_fF": 1.7796881300000003
+    },
+    "XI311/net0128": {
+      "wire_C_fF": 2.32133617,
+      "signal_CC_fF": 1.5687673700000002
+    },
+    "XI311/net0127": {
+      "wire_C_fF": 3.0577694700000033,
+      "signal_CC_fF": 2.0548643700000007
+    },
+    "XI311/net0119": {
+      "wire_C_fF": 2.3215008299999993,
+      "signal_CC_fF": 1.5257135299999998
+    },
+    "XI311/net0115": {
+      "wire_C_fF": 2.7471532900000017,
+      "signal_CC_fF": 1.8967041900000006
+    },
+    "XI311/net0126": {
+      "wire_C_fF": 2.6814282600000006,
+      "signal_CC_fF": 1.8806638600000005
+    },
+    "XI311/XI254/A": {
+      "wire_C_fF": 1.6278620499999985,
+      "signal_CC_fF": 1.3414458499999988
+    },
+    "XI311/XI250/A": {
+      "wire_C_fF": 1.6180950699999992,
+      "signal_CC_fF": 1.3394049699999993
+    },
+    "XI311/XI800/A": {
+      "wire_C_fF": 1.6444984199999992,
+      "signal_CC_fF": 1.3589269199999996
+    },
+    "XI311/XI810/A": {
+      "wire_C_fF": 1.6984568999999994,
+      "signal_CC_fF": 1.3575400999999996
+    },
+    "XI311/XI811/A": {
+      "wire_C_fF": 1.6964079799999994,
+      "signal_CC_fF": 1.3580414799999996
+    },
+    "XI311/XI801/A": {
+      "wire_C_fF": 1.6900935499999992,
+      "signal_CC_fF": 1.3481855499999993
+    },
+    "XI311/XI779/A": {
+      "wire_C_fF": 1.635078429999999,
+      "signal_CC_fF": 1.3613868299999992
+    },
+    "XI311/XI777/A": {
+      "wire_C_fF": 1.670707359999999,
+      "signal_CC_fF": 1.3808961599999996
+    },
+    "XI311/XI254/net3": {
+      "wire_C_fF": 0.5855198000000001,
+      "signal_CC_fF": 0.4557203000000001
+    },
+    "XI311/XI250/net3": {
+      "wire_C_fF": 0.6002987299999999,
+      "signal_CC_fF": 0.46943713000000004
+    },
+    "XI311/XI800/net3": {
+      "wire_C_fF": 0.5575509500000001,
+      "signal_CC_fF": 0.42862995000000015
+    },
+    "XI311/XI810/net3": {
+      "wire_C_fF": 0.59620748,
+      "signal_CC_fF": 0.46004338000000006
+    },
+    "XI311/XI811/net3": {
+      "wire_C_fF": 0.5672820700000001,
+      "signal_CC_fF": 0.43472907000000005
+    },
+    "XI311/XI801/net3": {
+      "wire_C_fF": 0.57484329,
+      "signal_CC_fF": 0.43877789000000006
+    },
+    "XI311/XI779/net3": {
+      "wire_C_fF": 0.5967101100000003,
+      "signal_CC_fF": 0.4662935100000002
+    },
+    "XI311/XI777/net3": {
+      "wire_C_fF": 0.58934139,
+      "signal_CC_fF": 0.46192369000000005
+    },
+    "XI311/net0133": {
+      "wire_C_fF": 1.8378366999999993,
+      "signal_CC_fF": 1.1149279
+    },
+    "XI311/net0142": {
+      "wire_C_fF": 1.8762865899999999,
+      "signal_CC_fF": 1.1861231900000007
+    },
+    "XI311/net0145": {
+      "wire_C_fF": 1.9538701399999996,
+      "signal_CC_fF": 1.2264577400000003
+    },
+    "XI311/net0135": {
+      "wire_C_fF": 1.8564115199999995,
+      "signal_CC_fF": 1.1453453200000003
+    },
+    "XI311/net0137": {
+      "wire_C_fF": 1.9680079000000001,
+      "signal_CC_fF": 1.2080824000000006
+    },
+    "XI311/net0147": {
+      "wire_C_fF": 1.881692949999999,
+      "signal_CC_fF": 1.16502265
+    },
+    "XI311/net0139": {
+      "wire_C_fF": 2.0056401399999992,
+      "signal_CC_fF": 1.2942685400000005
+    },
+    "XI311/net0151": {
+      "wire_C_fF": 1.9982055199999982,
+      "signal_CC_fF": 1.3557359199999997
+    },
+    "XI311/net0130": {
+      "wire_C_fF": 0.9349351799999999,
+      "signal_CC_fF": 0.6557955799999999
+    },
+    "XI311/net0140": {
+      "wire_C_fF": 0.9280095599999998,
+      "signal_CC_fF": 0.65965696
+    },
+    "XI311/net0149": {
+      "wire_C_fF": 1.3171091600000002,
+      "signal_CC_fF": 0.7757106600000001
+    },
+    "XI311/net0121": {
+      "wire_C_fF": 2.7262238200000017,
+      "signal_CC_fF": 2.0102320200000006
+    },
+    "XI311/net0113": {
+      "wire_C_fF": 2.94170371,
+      "signal_CC_fF": 2.0192594099999988
+    },
+    "XI311/net0125": {
+      "wire_C_fF": 2.927454530000001,
+      "signal_CC_fF": 2.0826940300000016
+    },
+    "XI311/net0117": {
+      "wire_C_fF": 3.0410931000000025,
+      "signal_CC_fF": 1.9569228000000005
+    },
+    "XI311/net020": {
+      "wire_C_fF": 0.7723711899999999,
+      "signal_CC_fF": 0.4592863900000001
+    },
+    "XI311/net0148": {
+      "wire_C_fF": 0.6888161500000002,
+      "signal_CC_fF": 0.4215794500000002
+    },
+    "XI311/net0129": {
+      "wire_C_fF": 0.8611950899999998,
+      "signal_CC_fF": 0.5828666900000002
+    },
+    "XI311/net0131": {
+      "wire_C_fF": 0.8817481500000001,
+      "signal_CC_fF": 0.6060875500000003
+    },
+    "XI311/net0122": {
+      "wire_C_fF": 2.5003424,
+      "signal_CC_fF": 1.5013987000000002
+    },
+    "XI311/net0124": {
+      "wire_C_fF": 2.5293485699999994,
+      "signal_CC_fF": 1.58772827
+    },
+    "XI311/net0120": {
+      "wire_C_fF": 2.0852256999999996,
+      "signal_CC_fF": 1.3129767
+    },
+    "XI311/net0118": {
+      "wire_C_fF": 2.8133307299999997,
+      "signal_CC_fF": 1.7447478299999997
+    },
+    "XI311/net0116": {
+      "wire_C_fF": 2.6881030900000016,
+      "signal_CC_fF": 1.8456456900000002
+    },
+    "XI311/net0114": {
+      "wire_C_fF": 2.6448078600000007,
+      "signal_CC_fF": 1.82940056
+    },
+    "XI311/net0141": {
+      "wire_C_fF": 1.8411108699999987,
+      "signal_CC_fF": 1.1312507699999996
+    },
+    "XI311/net0132": {
+      "wire_C_fF": 1.780040119999999,
+      "signal_CC_fF": 1.0541680200000003
+    },
+    "XI311/net0144": {
+      "wire_C_fF": 1.8206688499999995,
+      "signal_CC_fF": 1.0813630500000002
+    },
+    "XI311/net0134": {
+      "wire_C_fF": 1.9079400399999993,
+      "signal_CC_fF": 1.1862942400000003
+    },
+    "XI311/net0136": {
+      "wire_C_fF": 2.1231524199999985,
+      "signal_CC_fF": 1.2751915200000001
+    },
+    "XI311/net0146": {
+      "wire_C_fF": 1.8402050699999997,
+      "signal_CC_fF": 1.14792207
+    },
+    "XI311/net0138": {
+      "wire_C_fF": 1.8389382799999994,
+      "signal_CC_fF": 1.0906428799999996
+    },
+    "XI311/net0150": {
+      "wire_C_fF": 1.8621302599999998,
+      "signal_CC_fF": 1.2039883599999999
+    },
+    "XI311/XI252/net3": {
+      "wire_C_fF": 0.5728382300000002,
+      "signal_CC_fF": 0.4427449700000002
+    },
+    "XI311/XI256/net3": {
+      "wire_C_fF": 0.56810517,
+      "signal_CC_fF": 0.43428617
+    },
+    "XI311/XI805/net3": {
+      "wire_C_fF": 0.5611626300000001,
+      "signal_CC_fF": 0.42357193000000015
+    },
+    "XI311/XI815/net3": {
+      "wire_C_fF": 0.5692018600000001,
+      "signal_CC_fF": 0.43433924000000007
+    },
+    "XI311/XI816/net3": {
+      "wire_C_fF": 0.5811297200000001,
+      "signal_CC_fF": 0.4483114700000001
+    },
+    "XI311/XI806/net3": {
+      "wire_C_fF": 0.57958371,
+      "signal_CC_fF": 0.4452253500000001
+    },
+    "XI311/XI780/net3": {
+      "wire_C_fF": 0.5788881100000001,
+      "signal_CC_fF": 0.4458418200000001
+    },
+    "XI311/XI778/net3": {
+      "wire_C_fF": 0.61452186,
+      "signal_CC_fF": 0.48199094
+    },
+    "XI311/XI252/A": {
+      "wire_C_fF": 1.6052178599999984,
+      "signal_CC_fF": 1.3330023599999996
+    },
+    "XI311/XI256/A": {
+      "wire_C_fF": 1.615437859999999,
+      "signal_CC_fF": 1.3371913599999996
+    },
+    "XI311/XI805/A": {
+      "wire_C_fF": 1.6200171499999991,
+      "signal_CC_fF": 1.3287974499999993
+    },
+    "XI311/XI815/A": {
+      "wire_C_fF": 1.583647999999999,
+      "signal_CC_fF": 1.3208174999999989
+    },
+    "XI311/XI816/A": {
+      "wire_C_fF": 1.619686129999999,
+      "signal_CC_fF": 1.353612729999999
+    },
+    "XI311/XI806/A": {
+      "wire_C_fF": 1.6510904399999986,
+      "signal_CC_fF": 1.369231539999999
+    },
+    "XI311/XI780/A": {
+      "wire_C_fF": 1.5910160199999992,
+      "signal_CC_fF": 1.3081991199999994
+    },
+    "XI311/XI778/A": {
+      "wire_C_fF": 1.6328831799999988,
+      "signal_CC_fF": 1.349823679999999
+    },
+    "XI311/XI254/net4": {
+      "wire_C_fF": 0.5544267400000003,
+      "signal_CC_fF": 0.43146646
+    },
+    "XI311/XI250/net4": {
+      "wire_C_fF": 0.5602866700000001,
+      "signal_CC_fF": 0.43098493000000004
+    },
+    "XI311/XI800/net4": {
+      "wire_C_fF": 0.5576277599999999,
+      "signal_CC_fF": 0.42920701
+    },
+    "XI311/XI810/net4": {
+      "wire_C_fF": 0.5547998999999998,
+      "signal_CC_fF": 0.4409762999999998
+    },
+    "XI311/XI254/net1": {
+      "wire_C_fF": 0.52305995,
+      "signal_CC_fF": 0.39080193
+    },
+    "XI311/XI250/net1": {
+      "wire_C_fF": 0.5780745900000003,
+      "signal_CC_fF": 0.44966480000000003
+    },
+    "XI311/XI800/net1": {
+      "wire_C_fF": 0.5722866899999997,
+      "signal_CC_fF": 0.4396780699999999
+    },
+    "XI311/XI810/net1": {
+      "wire_C_fF": 0.5514067199999999,
+      "signal_CC_fF": 0.40721851000000003
+    },
+    "XI311/XI811/net4": {
+      "wire_C_fF": 0.5605590100000002,
+      "signal_CC_fF": 0.44455464000000006
+    },
+    "XI311/XI801/net4": {
+      "wire_C_fF": 0.5454433299999999,
+      "signal_CC_fF": 0.43284841
+    },
+    "XI311/XI779/net4": {
+      "wire_C_fF": 0.5700018400000002,
+      "signal_CC_fF": 0.4420026599999998
+    },
+    "XI311/XI777/net4": {
+      "wire_C_fF": 0.56628116,
+      "signal_CC_fF": 0.4384938599999999
+    },
+    "XI311/XI811/net1": {
+      "wire_C_fF": 0.5558309899999999,
+      "signal_CC_fF": 0.41358266000000005
+    },
+    "XI311/XI801/net1": {
+      "wire_C_fF": 0.53511162,
+      "signal_CC_fF": 0.40138673
+    },
+    "XI311/XI779/net1": {
+      "wire_C_fF": 0.5618117399999999,
+      "signal_CC_fF": 0.4292352299999999
+    },
+    "XI311/XI777/net1": {
+      "wire_C_fF": 0.54422411,
+      "signal_CC_fF": 0.41245373
+    },
+    "XI311/XI252/net4": {
+      "wire_C_fF": 0.5366336400000002,
+      "signal_CC_fF": 0.4249106799999999
+    },
+    "XI311/XI256/net4": {
+      "wire_C_fF": 0.5362161200000001,
+      "signal_CC_fF": 0.42749993999999997
+    },
+    "XI311/XI805/net4": {
+      "wire_C_fF": 0.5331242799999998,
+      "signal_CC_fF": 0.4237229599999999
+    },
+    "XI311/XI815/net4": {
+      "wire_C_fF": 0.5462183699999997,
+      "signal_CC_fF": 0.4307806899999999
+    },
+    "XI311/XI252/net1": {
+      "wire_C_fF": 0.54209505,
+      "signal_CC_fF": 0.4094644699999999
+    },
+    "XI311/XI256/net1": {
+      "wire_C_fF": 0.5518772200000001,
+      "signal_CC_fF": 0.41734885000000005
+    },
+    "XI311/XI805/net1": {
+      "wire_C_fF": 0.5370030899999999,
+      "signal_CC_fF": 0.40509928000000006
+    },
+    "XI311/XI815/net1": {
+      "wire_C_fF": 0.5479805499999998,
+      "signal_CC_fF": 0.41686463
+    },
+    "XI311/XI816/net4": {
+      "wire_C_fF": 0.5547167899999998,
+      "signal_CC_fF": 0.44230966
+    },
+    "XI311/XI806/net4": {
+      "wire_C_fF": 0.5389074599999998,
+      "signal_CC_fF": 0.42915163
+    },
+    "XI311/XI780/net4": {
+      "wire_C_fF": 0.53518673,
+      "signal_CC_fF": 0.41677405999999995
+    },
+    "XI311/XI778/net4": {
+      "wire_C_fF": 0.5234053599999999,
+      "signal_CC_fF": 0.41085982000000004
+    },
+    "XI311/XI816/net1": {
+      "wire_C_fF": 0.5526053999999999,
+      "signal_CC_fF": 0.41767458
+    },
+    "XI311/XI806/net1": {
+      "wire_C_fF": 0.5627585199999998,
+      "signal_CC_fF": 0.43063969999999996
+    },
+    "XI311/XI780/net1": {
+      "wire_C_fF": 0.5680807699999999,
+      "signal_CC_fF": 0.43666552000000003
+    },
+    "XI311/XI778/net1": {
+      "wire_C_fF": 0.5789392599999996,
+      "signal_CC_fF": 0.44798860999999995
+    },
+    "XI311/XI254/net2": {
+      "wire_C_fF": 0.5546367700000001,
+      "signal_CC_fF": 0.39339766000000015
+    },
+    "XI311/XI250/net2": {
+      "wire_C_fF": 0.57072567,
+      "signal_CC_fF": 0.4006904200000001
+    },
+    "XI311/XI800/net2": {
+      "wire_C_fF": 0.5871214000000001,
+      "signal_CC_fF": 0.4251547400000001
+    },
+    "XI311/XI810/net2": {
+      "wire_C_fF": 0.5626526,
+      "signal_CC_fF": 0.4078479800000001
+    },
+    "XI311/XI811/net2": {
+      "wire_C_fF": 0.5574129800000001,
+      "signal_CC_fF": 0.3883895300000001
+    },
+    "XI311/XI801/net2": {
+      "wire_C_fF": 0.5943502500000001,
+      "signal_CC_fF": 0.43731586000000006
+    },
+    "XI311/XI779/net2": {
+      "wire_C_fF": 0.5999195000000003,
+      "signal_CC_fF": 0.4465381500000002
+    },
+    "XI311/XI777/net2": {
+      "wire_C_fF": 0.5884909500000001,
+      "signal_CC_fF": 0.43941569
+    },
+    "XI311/XI252/net2": {
+      "wire_C_fF": 0.5447673300000001,
+      "signal_CC_fF": 0.38930843000000015
+    },
+    "XI311/XI256/net2": {
+      "wire_C_fF": 0.5379429499999999,
+      "signal_CC_fF": 0.3589546500000001
+    },
+    "XI311/XI805/net2": {
+      "wire_C_fF": 0.54262081,
+      "signal_CC_fF": 0.36426701000000017
+    },
+    "XI311/XI815/net2": {
+      "wire_C_fF": 0.5426470300000001,
+      "signal_CC_fF": 0.3646571300000001
+    },
+    "XI311/XI816/net2": {
+      "wire_C_fF": 0.5527663800000001,
+      "signal_CC_fF": 0.3747190800000001
+    },
+    "XI311/XI806/net2": {
+      "wire_C_fF": 0.5357405399999999,
+      "signal_CC_fF": 0.37401544000000003
+    },
+    "XI311/XI780/net2": {
+      "wire_C_fF": 0.5695996000000001,
+      "signal_CC_fF": 0.4024968400000001
+    },
+    "XI311/XI778/net2": {
+      "wire_C_fF": 0.5330520300000001,
+      "signal_CC_fF": 0.3662819800000001
+    },
+    "VDD_CLK": {
+      "wire_C_fF": 39.726419080000255,
+      "signal_CC_fF": 35.31666099000023
+    },
+    "net073": {
+      "wire_C_fF": 7.1836215499999865,
+      "signal_CC_fF": 4.466584349999999
+    },
+    "net070": {
+      "wire_C_fF": 5.6887670799999945,
+      "signal_CC_fF": 3.852022779999997
+    },
+    "net076": {
+      "wire_C_fF": 4.496734369999998,
+      "signal_CC_fF": 2.8841731699999986
+    },
+    "net078": {
+      "wire_C_fF": 5.937025249999996,
+      "signal_CC_fF": 4.347775849999998
+    },
+    "CK<2>": {
+      "wire_C_fF": 3.5814378400000004,
+      "signal_CC_fF": 2.5791102400000008
+    },
+    "net090<2>": {
+      "wire_C_fF": 2.834177860000001,
+      "signal_CC_fF": 1.7623909599999992
+    },
+    "net093<1>": {
+      "wire_C_fF": 2.8337040899999995,
+      "signal_CC_fF": 1.5571892900000002
+    },
+    "CK_BUFF<3>": {
+      "wire_C_fF": 6.6526762900000005,
+      "signal_CC_fF": 4.53756959
+    },
+    "CK2_BUFF<0>": {
+      "wire_C_fF": 6.8214846699999985,
+      "signal_CC_fF": 4.353096169999995
+    },
+    "CKB2_BUFF<0>": {
+      "wire_C_fF": 9.495516419999994,
+      "signal_CC_fF": 6.094439819999996
+    },
+    "CK2_BUFF<1>": {
+      "wire_C_fF": 7.7128959299999975,
+      "signal_CC_fF": 5.5201104299999955
+    },
+    "net090<1>": {
+      "wire_C_fF": 2.8755214800000015,
+      "signal_CC_fF": 2.0300812799999997
+    },
+    "net093<0>": {
+      "wire_C_fF": 2.1435477699999987,
+      "signal_CC_fF": 1.5334954700000003
+    },
+    "CKB2_BUFF<1>": {
+      "wire_C_fF": 5.1370301299999985,
+      "signal_CC_fF": 3.8689155299999998
+    },
+    "CK2_BUFF<2>": {
+      "wire_C_fF": 8.909977219999995,
+      "signal_CC_fF": 6.084577019999996
+    },
+    "CK<1>": {
+      "wire_C_fF": 2.3305484100000005,
+      "signal_CC_fF": 1.7461474100000005
+    },
+    "net090<0>": {
+      "wire_C_fF": 1.970286179999999,
+      "signal_CC_fF": 1.1817375800000003
+    },
+    "CKBBUFF<1>": {
+      "wire_C_fF": 6.458623149999997,
+      "signal_CC_fF": 4.544998749999998
+    },
+    "CKB2_BUFF<2>": {
+      "wire_C_fF": 6.70196512,
+      "signal_CC_fF": 4.984267119999999
+    },
+    "CK2_BUFF<3>": {
+      "wire_C_fF": 8.2374551,
+      "signal_CC_fF": 5.402185900000002
+    },
+    "CKB2_BUFF<3>": {
+      "wire_C_fF": 5.390847040000003,
+      "signal_CC_fF": 3.572791239999999
+    },
+    "CKB_BUFF<0>": {
+      "wire_C_fF": 8.433341269999998,
+      "signal_CC_fF": 6.231276970000001
+    },
+    "net016": {
+      "wire_C_fF": 4.550524539999996,
+      "signal_CC_fF": 4.049366039999999
+    },
+    "CKBBUFF<2>": {
+      "wire_C_fF": 6.712812679999992,
+      "signal_CC_fF": 4.834300479999996
+    },
+    "CKB1_BUFF<0>": {
+      "wire_C_fF": 5.664980910000004,
+      "signal_CC_fF": 4.101090009999999
+    },
+    "CKB_BUFF<1>": {
+      "wire_C_fF": 7.494284659999994,
+      "signal_CC_fF": 5.289078560000001
+    },
+    "CK<0>": {
+      "wire_C_fF": 2.2439932700000007,
+      "signal_CC_fF": 1.3905684700000005
+    },
+    "net022": {
+      "wire_C_fF": 4.600678969999994,
+      "signal_CC_fF": 4.090594769999997
+    },
+    "CKBBUFF<3>": {
+      "wire_C_fF": 4.013794860000001,
+      "signal_CC_fF": 2.8714012600000016
+    },
+    "CKB1_BUFF<1>": {
+      "wire_C_fF": 8.532956299999992,
+      "signal_CC_fF": 6.534113499999995
+    },
+    "CKB_BUFF<2>": {
+      "wire_C_fF": 8.561108210000006,
+      "signal_CC_fF": 6.6242588100000015
+    },
+    "CKB1_BUFF<2>": {
+      "wire_C_fF": 5.036453949999999,
+      "signal_CC_fF": 3.471019250000002
+    },
+    "CKB_BUFF<3>": {
+      "wire_C_fF": 8.030242979999993,
+      "signal_CC_fF": 5.693180479999996
+    },
+    "net068": {
+      "wire_C_fF": 4.935381279999992,
+      "signal_CC_fF": 4.335973679999996
+    },
+    "CKBBUFF<0>": {
+      "wire_C_fF": 4.952716299999999,
+      "signal_CC_fF": 3.399469700000002
+    },
+    "CKB1_BUFF<3>": {
+      "wire_C_fF": 8.381548410000004,
+      "signal_CC_fF": 5.722016109999999
+    },
+    "CK_BUFF<0>": {
+      "wire_C_fF": 8.960250249999985,
+      "signal_CC_fF": 6.7116415499999915
+    },
+    "net063": {
+      "wire_C_fF": 4.947174079999991,
+      "signal_CC_fF": 4.310893879999997
+    },
+    "CK1_BUFF<0>": {
+      "wire_C_fF": 6.7719114,
+      "signal_CC_fF": 5.082110499999998
+    },
+    "CK_BUFF<1>": {
+      "wire_C_fF": 7.617417419999994,
+      "signal_CC_fF": 5.3130844199999965
+    },
+    "CK1_BUFF<1>": {
+      "wire_C_fF": 8.649791159999998,
+      "signal_CC_fF": 6.124323959999993
+    },
+    "CK_BUFF<2>": {
+      "wire_C_fF": 9.101010659999998,
+      "signal_CC_fF": 6.036072559999995
+    },
+    "net0111<3>": {
+      "wire_C_fF": 2.7067905800000007,
+      "signal_CC_fF": 1.7830278800000001
+    },
+    "CK1_BUFF<2>": {
+      "wire_C_fF": 9.286813199999994,
+      "signal_CC_fF": 6.041707899999997
+    },
+    "net0111<2>": {
+      "wire_C_fF": 2.408529280000002,
+      "signal_CC_fF": 1.5925486800000002
+    },
+    "CK1_BUFF<3>": {
+      "wire_C_fF": 9.25102146,
+      "signal_CC_fF": 6.548638559999999
+    },
+    "net099<3>": {
+      "wire_C_fF": 2.2254495700000008,
+      "signal_CC_fF": 1.3698693699999995
+    },
+    "net0111<1>": {
+      "wire_C_fF": 2.23544607,
+      "signal_CC_fF": 1.6535004699999996
+    },
+    "CK<3>": {
+      "wire_C_fF": 2.37732949,
+      "signal_CC_fF": 1.7542209900000008
+    },
+    "net099<2>": {
+      "wire_C_fF": 2.1287874099999997,
+      "signal_CC_fF": 1.47632501
+    },
+    "DVSS": {
+      "wire_C_fF": 77.42145357000005,
+      "signal_CC_fF": 63.91056876999876
+    },
+    "net0111<0>": {
+      "wire_C_fF": 2.3671042200000008,
+      "signal_CC_fF": 1.7465462200000004
+    },
+    "net094<3>": {
+      "wire_C_fF": 1.9508032400000002,
+      "signal_CC_fF": 1.2009257399999995
+    },
+    "net099<1>": {
+      "wire_C_fF": 2.1501002900000006,
+      "signal_CC_fF": 1.6760944899999994
+    },
+    "net0103<3>": {
+      "wire_C_fF": 3.5057631800000015,
+      "signal_CC_fF": 2.504060680000001
+    },
+    "net094<2>": {
+      "wire_C_fF": 1.9226166999999998,
+      "signal_CC_fF": 1.3157632999999997
+    },
+    "net099<0>": {
+      "wire_C_fF": 2.2610674000000017,
+      "signal_CC_fF": 1.6933736999999998
+    },
+    "net0103<2>": {
+      "wire_C_fF": 2.8329564,
+      "signal_CC_fF": 2.1493246999999993
+    },
+    "net094<1>": {
+      "wire_C_fF": 2.0689712200000008,
+      "signal_CC_fF": 1.5518028200000002
+    },
+    "net093<3>": {
+      "wire_C_fF": 1.5349179699999993,
+      "signal_CC_fF": 1.10928727
+    },
+    "net0103<1>": {
+      "wire_C_fF": 2.967327059999999,
+      "signal_CC_fF": 2.17224046
+    },
+    "net094<0>": {
+      "wire_C_fF": 2.3344304900000017,
+      "signal_CC_fF": 1.65935579
+    },
+    "net093<2>": {
+      "wire_C_fF": 2.15572127,
+      "signal_CC_fF": 1.6675709700000005
+    },
+    "net0103<0>": {
+      "wire_C_fF": 3.17023183,
+      "signal_CC_fF": 2.3964599300000007
+    },
+    "net090<3>": {
+      "wire_C_fF": 2.6845035699999986,
+      "signal_CC_fF": 2.01742317
+    },
+    "EN2<0>": {
+      "wire_C_fF": 0.11741100000000002,
+      "signal_CC_fF": 0.08028010000000001
+    },
+    "ENB2<0>": {
+      "wire_C_fF": 0.14499722,
+      "signal_CC_fF": 0.11185952000000002
+    },
+    "EN2<1>": {
+      "wire_C_fF": 0.10840034000000001,
+      "signal_CC_fF": 0.07465593999999999
+    },
+    "ENB2<1>": {
+      "wire_C_fF": 0.14181859000000002,
+      "signal_CC_fF": 0.10935398999999998
+    },
+    "EN2<2>": {
+      "wire_C_fF": 0.10686484000000002,
+      "signal_CC_fF": 0.07380434
+    },
+    "ENB2<2>": {
+      "wire_C_fF": 0.14047592000000003,
+      "signal_CC_fF": 0.10865612000000002
+    },
+    "EN2<3>": {
+      "wire_C_fF": 0.10840034000000001,
+      "signal_CC_fF": 0.07465593999999999
+    },
+    "ENB2<3>": {
+      "wire_C_fF": 0.13719794000000002,
+      "signal_CC_fF": 0.10690873999999999
+    },
+    "EN2<4>": {
+      "wire_C_fF": 0.10607053999999999,
+      "signal_CC_fF": 0.07341434
+    },
+    "ENB2<4>": {
+      "wire_C_fF": 0.13624552,
+      "signal_CC_fF": 0.10637472
+    },
+    "EN2<5>": {
+      "wire_C_fF": 0.10841690999999999,
+      "signal_CC_fF": 0.07429071
+    },
+    "ENB2<5>": {
+      "wire_C_fF": 0.13649534,
+      "signal_CC_fF": 0.10617593999999998
+    },
+    "EN2<6>": {
+      "wire_C_fF": 0.10607897000000001,
+      "signal_CC_fF": 0.07304227
+    },
+    "ENB2<6>": {
+      "wire_C_fF": 0.13670467,
+      "signal_CC_fF": 0.10662817000000001
+    },
+    "EN2<7>": {
+      "wire_C_fF": 0.11021967,
+      "signal_CC_fF": 0.07495867
+    },
+    "ENB2<7>": {
+      "wire_C_fF": 0.13871434,
+      "signal_CC_fF": 0.10753594000000001
+    },
+    "EN1<0>": {
+      "wire_C_fF": 0.11815180000000003,
+      "signal_CC_fF": 0.07988580000000002
+    },
+    "ENB1<0>": {
+      "wire_C_fF": 0.14609294,
+      "signal_CC_fF": 0.1111905
+    },
+    "EN1<1>": {
+      "wire_C_fF": 0.11712642000000002,
+      "signal_CC_fF": 0.08283002
+    },
+    "ENB1<1>": {
+      "wire_C_fF": 0.14356381,
+      "signal_CC_fF": 0.11146480999999998
+    },
+    "EN1<2>": {
+      "wire_C_fF": 0.10859978,
+      "signal_CC_fF": 0.07355218
+    },
+    "ENB1<2>": {
+      "wire_C_fF": 0.1417177,
+      "signal_CC_fF": 0.10946460000000001
+    },
+    "EN1<3>": {
+      "wire_C_fF": 0.11039185,
+      "signal_CC_fF": 0.07547754999999999
+    },
+    "ENB1<3>": {
+      "wire_C_fF": 0.14072751,
+      "signal_CC_fF": 0.10921361000000002
+    },
+    "EN1<4>": {
+      "wire_C_fF": 0.10846308,
+      "signal_CC_fF": 0.07380368
+    },
+    "ENB1<4>": {
+      "wire_C_fF": 0.13743590000000003,
+      "signal_CC_fF": 0.10491919999999999
+    },
+    "EN1<5>": {
+      "wire_C_fF": 0.11490170000000002,
+      "signal_CC_fF": 0.0810136
+    },
+    "ENB1<5>": {
+      "wire_C_fF": 0.13584981000000002,
+      "signal_CC_fF": 0.10346760999999999
+    },
+    "EN1<6>": {
+      "wire_C_fF": 0.11467066000000001,
+      "signal_CC_fF": 0.08074916
+    },
+    "ENB1<6>": {
+      "wire_C_fF": 0.13757306000000002,
+      "signal_CC_fF": 0.10606126000000002
+    },
+    "EN1<7>": {
+      "wire_C_fF": 0.11531034000000001,
+      "signal_CC_fF": 0.07984974
+    },
+    "ENB1<7>": {
+      "wire_C_fF": 0.14257951,
+      "signal_CC_fF": 0.11033691
+    },
+    "EN0<0>": {
+      "wire_C_fF": 0.11820890000000003,
+      "signal_CC_fF": 0.08002540000000001
+    },
+    "ENB0<0>": {
+      "wire_C_fF": 0.14173739,
+      "signal_CC_fF": 0.10638560000000001
+    },
+    "EN0<1>": {
+      "wire_C_fF": 0.11627669000000002,
+      "signal_CC_fF": 0.08198919
+    },
+    "ENB0<1>": {
+      "wire_C_fF": 0.13925646000000003,
+      "signal_CC_fF": 0.10632285999999999
+    },
+    "EN0<2>": {
+      "wire_C_fF": 0.10676837000000002,
+      "signal_CC_fF": 0.07184587
+    },
+    "ENB0<2>": {
+      "wire_C_fF": 0.13225305,
+      "signal_CC_fF": 0.09980205
+    },
+    "EN0<3>": {
+      "wire_C_fF": 0.11529544,
+      "signal_CC_fF": 0.08211584
+    },
+    "ENB0<3>": {
+      "wire_C_fF": 0.13702751000000002,
+      "signal_CC_fF": 0.10510201000000001
+    },
+    "EN0<4>": {
+      "wire_C_fF": 0.11546914000000001,
+      "signal_CC_fF": 0.08355054
+    },
+    "ENB0<4>": {
+      "wire_C_fF": 0.14039473000000002,
+      "signal_CC_fF": 0.10926493000000002
+    },
+    "EN0<5>": {
+      "wire_C_fF": 0.1139666,
+      "signal_CC_fF": 0.08048839999999999
+    },
+    "ENB0<5>": {
+      "wire_C_fF": 0.13928555000000004,
+      "signal_CC_fF": 0.10652355000000001
+    },
+    "EN0<6>": {
+      "wire_C_fF": 0.11539165000000001,
+      "signal_CC_fF": 0.08252965
+    },
+    "ENB0<6>": {
+      "wire_C_fF": 0.13898475,
+      "signal_CC_fF": 0.10653185000000001
+    },
+    "EN0<7>": {
+      "wire_C_fF": 0.11619753,
+      "signal_CC_fF": 0.08183733000000001
+    },
+    "ENB0<7>": {
+      "wire_C_fF": 0.14701495,
+      "signal_CC_fF": 0.11385975000000001
+    },
+    "EN3<0>": {
+      "wire_C_fF": 0.12338409000000003,
+      "signal_CC_fF": 0.08922509000000002
+    },
+    "ENB3<0>": {
+      "wire_C_fF": 0.14175592,
+      "signal_CC_fF": 0.10629363000000001
+    },
+    "EN3<1>": {
+      "wire_C_fF": 0.11791423000000002,
+      "signal_CC_fF": 0.08538343000000002
+    },
+    "ENB3<1>": {
+      "wire_C_fF": 0.13930147,
+      "signal_CC_fF": 0.10622337
+    },
+    "EN3<2>": {
+      "wire_C_fF": 0.11932126000000003,
+      "signal_CC_fF": 0.08660406000000001
+    },
+    "ENB3<2>": {
+      "wire_C_fF": 0.13597802,
+      "signal_CC_fF": 0.10324352
+    },
+    "EN3<3>": {
+      "wire_C_fF": 0.11797662000000002,
+      "signal_CC_fF": 0.08471492000000001
+    },
+    "ENB3<3>": {
+      "wire_C_fF": 0.13841106,
+      "signal_CC_fF": 0.10804556
+    },
+    "EN3<4>": {
+      "wire_C_fF": 0.11685963,
+      "signal_CC_fF": 0.08483883
+    },
+    "ENB3<4>": {
+      "wire_C_fF": 0.13724575,
+      "signal_CC_fF": 0.10754415
+    },
+    "EN3<5>": {
+      "wire_C_fF": 0.11522935999999999,
+      "signal_CC_fF": 0.08206736
+    },
+    "ENB3<5>": {
+      "wire_C_fF": 0.14162581000000002,
+      "signal_CC_fF": 0.11118131
+    },
+    "EN3<6>": {
+      "wire_C_fF": 0.11874186000000002,
+      "signal_CC_fF": 0.08698406
+    },
+    "ENB3<6>": {
+      "wire_C_fF": 0.1393181,
+      "signal_CC_fF": 0.1088576
+    },
+    "EN3<7>": {
+      "wire_C_fF": 0.12320304,
+      "signal_CC_fF": 0.09070344000000001
+    },
+    "ENB3<7>": {
+      "wire_C_fF": 0.14671758000000004,
+      "signal_CC_fF": 0.11580528000000001
+    },
+    "XI341/net1": {
+      "wire_C_fF": 1.1281922500000003,
+      "signal_CC_fF": 0.8722951799999997
+    },
+    "XI340/net1": {
+      "wire_C_fF": 1.1631924300000007,
+      "signal_CC_fF": 0.9131935300000001
+    },
+    "XI338/net1": {
+      "wire_C_fF": 1.1467919999999996,
+      "signal_CC_fF": 0.8985691499999993
+    },
+    "XI339/net1": {
+      "wire_C_fF": 1.10800254,
+      "signal_CC_fF": 0.8537773799999996
+    },
+    "CKBUFF<1>": {
+      "wire_C_fF": 3.3898290300000027,
+      "signal_CC_fF": 2.4324860300000015
+    },
+    "CKBUFF<2>": {
+      "wire_C_fF": 4.975460749999999,
+      "signal_CC_fF": 3.32453191
+    },
+    "CKB3_BUFF<0>": {
+      "wire_C_fF": 4.896478859999998,
+      "signal_CC_fF": 3.3721592599999997
+    },
+    "CKBUFF<3>": {
+      "wire_C_fF": 2.4702432599999993,
+      "signal_CC_fF": 1.8358556599999998
+    },
+    "CKBUFF<0>": {
+      "wire_C_fF": 4.148960060000002,
+      "signal_CC_fF": 3.0646141599999988
+    },
+    "net0252<3>": {
+      "wire_C_fF": 0.5727752099999999,
+      "signal_CC_fF": 0.37316675999999993
+    },
+    "net0252<2>": {
+      "wire_C_fF": 0.5645830300000003,
+      "signal_CC_fF": 0.36188223
+    },
+    "CKB3_BUFF<1>": {
+      "wire_C_fF": 7.545337740000006,
+      "signal_CC_fF": 4.06227104
+    },
+    "CKB3_BUFF<2>": {
+      "wire_C_fF": 4.056544400000001,
+      "signal_CC_fF": 2.8769483000000013
+    },
+    "CKB3_BUFF<3>": {
+      "wire_C_fF": 7.25702212,
+      "signal_CC_fF": 4.4500824199999975
+    },
+    "net0252<1>": {
+      "wire_C_fF": 0.5159199500000002,
+      "signal_CC_fF": 0.31570855000000003
+    },
+    "net0252<0>": {
+      "wire_C_fF": 0.5526836,
+      "signal_CC_fF": 0.35312390000000005
+    },
+    "CK3_BUFF<0>": {
+      "wire_C_fF": 3.6069468800000015,
+      "signal_CC_fF": 2.40355098
+    },
+    "CK3_BUFF<1>": {
+      "wire_C_fF": 4.194082709999999,
+      "signal_CC_fF": 2.6249754100000025
+    },
+    "CK3_BUFF<2>": {
+      "wire_C_fF": 3.2024175300000004,
+      "signal_CC_fF": 2.16541983
+    },
+    "CK3_BUFF<3>": {
+      "wire_C_fF": 3.987849209999997,
+      "signal_CC_fF": 2.4849523100000006
+    },
+    "XI844<2>/net2": {
+      "wire_C_fF": 2.3633556999999974,
+      "signal_CC_fF": 1.4459757000000002
+    },
+    "XI844<1>/net2": {
+      "wire_C_fF": 2.402689099999999,
+      "signal_CC_fF": 1.4811757000000003
+    },
+    "XI844<0>/net2": {
+      "wire_C_fF": 2.3471213599999983,
+      "signal_CC_fF": 1.37103396
+    },
+    "XI844<3>/net2": {
+      "wire_C_fF": 2.4698416199999986,
+      "signal_CC_fF": 1.57021222
+    },
+    "XI282/net6": {
+      "wire_C_fF": 0.31981757000000005,
+      "signal_CC_fF": 0.25016357
+    },
+    "XI282/net049": {
+      "wire_C_fF": 0.2984392,
+      "signal_CC_fF": 0.23783210000000002
+    },
+    "XI281/net6": {
+      "wire_C_fF": 0.32054745999999995,
+      "signal_CC_fF": 0.24965295999999992
+    },
+    "XI281/net049": {
+      "wire_C_fF": 0.32453213999999997,
+      "signal_CC_fF": 0.26291304
+    },
+    "XI272/net6": {
+      "wire_C_fF": 0.32277269,
+      "signal_CC_fF": 0.25217629
+    },
+    "XI272/net049": {
+      "wire_C_fF": 0.32100267000000005,
+      "signal_CC_fF": 0.26566917
+    },
+    "XI267/net6": {
+      "wire_C_fF": 0.3497669399999999,
+      "signal_CC_fF": 0.2919986399999999
+    },
+    "XI267/net049": {
+      "wire_C_fF": 0.35116518,
+      "signal_CC_fF": 0.29758187999999997
+    },
+    "XI282/net4": {
+      "wire_C_fF": 0.36426386,
+      "signal_CC_fF": 0.29261337000000004
+    },
+    "XI282/net051": {
+      "wire_C_fF": 0.33413010000000004,
+      "signal_CC_fF": 0.26124529999999996
+    },
+    "XI281/net4": {
+      "wire_C_fF": 0.36733185000000007,
+      "signal_CC_fF": 0.28647885
+    },
+    "XI281/net051": {
+      "wire_C_fF": 0.3452158,
+      "signal_CC_fF": 0.2756324
+    },
+    "XI272/net4": {
+      "wire_C_fF": 0.33796452000000005,
+      "signal_CC_fF": 0.25282362
+    },
+    "XI272/net051": {
+      "wire_C_fF": 0.3568701900000001,
+      "signal_CC_fF": 0.2808861900000001
+    },
+    "XI267/net4": {
+      "wire_C_fF": 0.33825958,
+      "signal_CC_fF": 0.2532536600000001
+    },
+    "XI267/net051": {
+      "wire_C_fF": 0.34938317,
+      "signal_CC_fF": 0.28006247000000006
+    },
+    "INPUT<1>": {
+      "wire_C_fF": 0.63323928,
+      "signal_CC_fF": 0.37448128000000014
+    },
+    "INPUT<3>": {
+      "wire_C_fF": 0.6284069400000002,
+      "signal_CC_fF": 0.37757504000000003
+    },
+    "INPUT<0>": {
+      "wire_C_fF": 0.55999778,
+      "signal_CC_fF": 0.32079038
+    },
+    "INPUT<2>": {
+      "wire_C_fF": 0.5278571600000002,
+      "signal_CC_fF": 0.3131689599999999
+    },
+    "SD<3>": {
+      "wire_C_fF": 0.4755948700000001,
+      "signal_CC_fF": 0.26068977000000004
+    },
+    "SD<1>": {
+      "wire_C_fF": 0.45409396,
+      "signal_CC_fF": 0.24047715999999994
+    },
+    "SD<0>": {
+      "wire_C_fF": 0.6340097,
+      "signal_CC_fF": 0.42577370000000003
+    },
+    "SD<2>": {
+      "wire_C_fF": 0.45983849000000004,
+      "signal_CC_fF": 0.25191229000000004
+    },
+    "DVDD": {
+      "wire_C_fF": 37.85065352000028,
+      "signal_CC_fF": 30.20017873000016
+    },
+    "XI844<2>/net1": {
+      "wire_C_fF": 2.4078205299999986,
+      "signal_CC_fF": 1.4828228299999995
+    },
+    "XI844<1>/net1": {
+      "wire_C_fF": 2.405123949999999,
+      "signal_CC_fF": 1.4721439500000002
+    },
+    "XI844<0>/net1": {
+      "wire_C_fF": 2.3199874699999983,
+      "signal_CC_fF": 1.3935645700000001
+    },
+    "XI844<3>/net1": {
+      "wire_C_fF": 2.4183574199999973,
+      "signal_CC_fF": 1.5340703199999997
+    },
+    "XI282/net061": {
+      "wire_C_fF": 0.32614216000000007,
+      "signal_CC_fF": 0.26816046000000004
+    },
+    "XI282/net062": {
+      "wire_C_fF": 0.36821514000000005,
+      "signal_CC_fF": 0.30151485
+    },
+    "XI282/net059": {
+      "wire_C_fF": 0.32704256000000004,
+      "signal_CC_fF": 0.26779096
+    },
+    "XI282/net060": {
+      "wire_C_fF": 0.36730272999999997,
+      "signal_CC_fF": 0.29897785000000004
+    },
+    "XI282/net057": {
+      "wire_C_fF": 0.3268078600000001,
+      "signal_CC_fF": 0.26800376000000004
+    },
+    "XI282/net058": {
+      "wire_C_fF": 0.36348593,
+      "signal_CC_fF": 0.29388955
+    },
+    "XI282/net054": {
+      "wire_C_fF": 0.32727076,
+      "signal_CC_fF": 0.26805126000000007
+    },
+    "XI282/net056": {
+      "wire_C_fF": 0.36212945,
+      "signal_CC_fF": 0.29256475
+    },
+    "XI282/net053": {
+      "wire_C_fF": 0.32948926000000006,
+      "signal_CC_fF": 0.27065596
+    },
+    "XI282/net055": {
+      "wire_C_fF": 0.36920675000000003,
+      "signal_CC_fF": 0.29957777
+    },
+    "XI282/net050": {
+      "wire_C_fF": 0.32751786000000005,
+      "signal_CC_fF": 0.26832536000000007
+    },
+    "XI282/net052": {
+      "wire_C_fF": 0.36852635,
+      "signal_CC_fF": 0.3000023500000001
+    },
+    "XI281/net061": {
+      "wire_C_fF": 0.34290905999999993,
+      "signal_CC_fF": 0.28332695999999996
+    },
+    "XI281/net062": {
+      "wire_C_fF": 0.38160685,
+      "signal_CC_fF": 0.31051815
+    },
+    "XI281/net059": {
+      "wire_C_fF": 0.3296328399999999,
+      "signal_CC_fF": 0.26798495
+    },
+    "XI281/net060": {
+      "wire_C_fF": 0.37236814,
+      "signal_CC_fF": 0.30217714
+    },
+    "XI281/net057": {
+      "wire_C_fF": 0.34605623,
+      "signal_CC_fF": 0.28679883
+    },
+    "XI281/net058": {
+      "wire_C_fF": 0.37245865000000006,
+      "signal_CC_fF": 0.3020763500000001
+    },
+    "XI281/net054": {
+      "wire_C_fF": 0.33152868,
+      "signal_CC_fF": 0.26965088000000004
+    },
+    "XI281/net056": {
+      "wire_C_fF": 0.36152481000000003,
+      "signal_CC_fF": 0.29161755000000006
+    },
+    "XI281/net053": {
+      "wire_C_fF": 0.35093173,
+      "signal_CC_fF": 0.29036003000000005
+    },
+    "XI281/net055": {
+      "wire_C_fF": 0.36568372999999993,
+      "signal_CC_fF": 0.29557870999999997
+    },
+    "XI281/net050": {
+      "wire_C_fF": 0.3517462600000001,
+      "signal_CC_fF": 0.29355146000000004
+    },
+    "XI281/net052": {
+      "wire_C_fF": 0.36349901,
+      "signal_CC_fF": 0.2949401099999999
+    },
+    "XI272/net061": {
+      "wire_C_fF": 0.34249986000000004,
+      "signal_CC_fF": 0.28286015999999997
+    },
+    "XI272/net062": {
+      "wire_C_fF": 0.36057794,
+      "signal_CC_fF": 0.28246304000000005
+    },
+    "XI272/net059": {
+      "wire_C_fF": 0.32792864000000016,
+      "signal_CC_fF": 0.26623314000000003
+    },
+    "XI272/net060": {
+      "wire_C_fF": 0.3477299600000001,
+      "signal_CC_fF": 0.27032946
+    },
+    "XI272/net057": {
+      "wire_C_fF": 0.34385498999999997,
+      "signal_CC_fF": 0.29302428999999997
+    },
+    "XI272/net058": {
+      "wire_C_fF": 0.36991337000000013,
+      "signal_CC_fF": 0.29219967000000013
+    },
+    "XI272/net054": {
+      "wire_C_fF": 0.34250986,
+      "signal_CC_fF": 0.28994536
+    },
+    "XI272/net056": {
+      "wire_C_fF": 0.37098425000000007,
+      "signal_CC_fF": 0.29421245000000007
+    },
+    "XI272/net053": {
+      "wire_C_fF": 0.34625865,
+      "signal_CC_fF": 0.2941490500000001
+    },
+    "XI272/net055": {
+      "wire_C_fF": 0.3659588999999999,
+      "signal_CC_fF": 0.2879779
+    },
+    "XI272/net050": {
+      "wire_C_fF": 0.34688526000000014,
+      "signal_CC_fF": 0.29572916000000005
+    },
+    "XI272/net052": {
+      "wire_C_fF": 0.36992326000000003,
+      "signal_CC_fF": 0.29427196000000005
+    },
+    "XI267/net061": {
+      "wire_C_fF": 0.3591607499999999,
+      "signal_CC_fF": 0.30873154999999997
+    },
+    "XI267/net062": {
+      "wire_C_fF": 0.3601049400000001,
+      "signal_CC_fF": 0.28231864000000007
+    },
+    "XI267/net059": {
+      "wire_C_fF": 0.37692469000000006,
+      "signal_CC_fF": 0.32840238000000005
+    },
+    "XI267/net060": {
+      "wire_C_fF": 0.36361707000000004,
+      "signal_CC_fF": 0.29197637000000004
+    },
+    "XI267/net057": {
+      "wire_C_fF": 0.37088501,
+      "signal_CC_fF": 0.32171587
+    },
+    "XI267/net058": {
+      "wire_C_fF": 0.3720561900000001,
+      "signal_CC_fF": 0.30323829000000013
+    },
+    "XI267/net054": {
+      "wire_C_fF": 0.37259068,
+      "signal_CC_fF": 0.32292725000000005
+    },
+    "XI267/net056": {
+      "wire_C_fF": 0.37205371000000004,
+      "signal_CC_fF": 0.3029633100000001
+    },
+    "XI267/net053": {
+      "wire_C_fF": 0.35983652000000005,
+      "signal_CC_fF": 0.30858542
+    },
+    "XI267/net055": {
+      "wire_C_fF": 0.3664796400000001,
+      "signal_CC_fF": 0.29817504
+    },
+    "XI267/net050": {
+      "wire_C_fF": 0.37026485000000003,
+      "signal_CC_fF": 0.32092380000000004
+    },
+    "XI267/net052": {
+      "wire_C_fF": 0.37475171999999995,
+      "signal_CC_fF": 0.30769731
+    }
+  }
+}

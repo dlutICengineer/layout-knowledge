@@ -1,0 +1,50 @@
+{
+  "tt": {
+    "completion": "spectre completes with 0 errors, 40 warnings, and 23 notices.",
+    "input_sha256": "b26d1dd7725a9193c9e2e4122961776237ad07c40ae955bd3e6d3caff19ee4b3",
+    "voltage": 0.9,
+    "temperature": 40,
+    "stop_ns": 4,
+    "measurement_ns": [
+      2,
+      4
+    ],
+    "maximum_step_ps": 0.25,
+    "probes": 1152,
+    "clock_nets": 32,
+    "upstream_nets": 32,
+    "device_limit_warning_lines": [
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@2: Vgd(=990.836 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@3: Vgd(=990.956 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@4: Vgd(=990.492 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@5: Vgd(=990.348 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@7: Vgd(=990.427 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@2: Vgs(=997.839 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@3: Vgs(=994.481 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@4: Vgs(=995.691 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@5: Vgs(=996.06 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@6: Vgs(=996.053 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@2: Vds(=994.553 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@3: Vds(=994.402 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@4: Vds(=994.359 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@5: Vds(=994.36 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@6: Vds(=994.369 mV) has exceeded vds_max(=990 mV)."
+    ]
+  },
+  "ss": {
+    "completion": "spectre completes with 0 errors, 25 warnings, and 22 notices.",
+    "input_sha256": "eb728d30fef95057be31aae51d887bf849899f32815da4569f656bbef1f6cd2e",
+    "voltage": 0.855,
+    "temperature": -20,
+    "stop_ns": 4,
+    "measurement_ns": [
+      2,
+      4
+    ],
+    "maximum_step_ps": 0.25,
+    "probes": 1152,
+    "clock_nets": 32,
+    "upstream_nets": 32,
+    "device_limit_warning_lines": []
+  }
+}

@@ -682,6 +682,34 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 - 指定TB schematic3的CVSS加3并联bonding_2nH（2nH+0.2Ω/支），防直连旁路、连接/网表通过；随后只验用户删dummy后的Bootstrap，84→54，LVS/ERC/几何DRC0、两原提示，未改其删减、无PEX/全芯片密度签核。报告443。
 - 10条可见消息（2用户/8助手）。
 
+### P84 — 01a24a6f-db2d-7a61-8584-c318874e18b6
+
+[完整对话](archive/pad-ota-digital.md#p84--01a24a6f-db2d-7a61-8584-c318874e18b6) · 状态：completed
+
+- FVF_BUFFER2继承FVF邻接布局/guard，合法边界2dummy、bias收紧及M6/M7供电，直接layout_LVS/calibre覆盖；18.90×14.25µm，158器件/8499R2161C，4真实MPP，PV/提参核对通过，两个不同输出body阱隔离。尺寸收益含电路与电容删减。
+- 15条可见消息（2用户/13助手）。
+
+### P85 — 01a24af6-d9fd-70f3-a39d-0b3518d584ae
+
+[完整对话](archive/pad-ota-digital.md#p85--01a24af6-d9fd-70f3-a39d-0b3518d584ae) · 状态：completed
+
+- 用户明确原图补左右dummy、电阻对称；22MOS+2Rdummy，重读最新M7/M8 L150nm，182器件正式schematic/layout_LVS/calibre已更新；LVS/几何DRC/提取核对通过，2工艺提示，无性能结果。
+- 15条可见消息（2用户/13助手）。
+
+### P86 — 01a24b20-444d-76a3-ab10-af777bb417fb
+
+[完整对话](archive/pad-ota-digital.md#p86--01a24b20-444d-76a3-ab10-af777bb417fb) · 状态：completed
+
+- FVF_BUFFER2压guard已完成正式layout_LVS/calibre覆盖，高度−0.45µm，上区下移0.20µm、异电位NW0.81µm；LVS/几何DRC通过两提示，182器件及全RC核对，无动态体可靠性仿真。
+- 7条可见消息（1用户/6助手）。
+
+### P87 — 01a24bba-19f7-7260-9c22-ce0f5480e202
+
+[完整对话](archive/pad-ota-digital.md#p87--01a24bba-19f7-7260-9c22-ce0f5480e202) · 状态：completed
+
+- 只读阱/体连接/ERC解释：当前NW.S.2异电位NW边距≥0.80µm，M16/M20 S=B=VOUTP、M17/M21 S=B=VOUTN；35ERC0结果不证明动态体偏置可靠性，未做启动/大摆幅结电压电流验证。
+- 4条可见消息（1用户/3助手）。
+
 ## 版图SST_DRV PRE_DRV FFE,部分数字模块
 
 ### S01 — 01a2077e-6076-7ee0-a847-aea6fe47254d
@@ -1511,8 +1539,71 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 
 ### S95 — 01a249fe-736b-71a1-89ae-33b054a05515
 
-[完整对话](archive/sst-predrv-ffe.md#s95--01a249fe-736b-71a1-89ae-33b054a05515) · 状态：inProgress
+[完整对话](archive/sst-predrv-ffe.md#s95--01a249fe-736b-71a1-89ae-33b054a05515) · 状态：completed
 
-- 用户要新layout_LVS3长条FFE评估，并强调FFE内部时钟与PRE拼接。核心/完整FFE已报LVS几何DRC通过，拼接级仍收尾、新提取及边沿未完成。基线304时钟点2–4ns栅端最坏TT26.7/27.9、SS29.1/29.2ps，CKB2_BUFF2 C11fF含CC10.35/R259Ω；均非新候选收益。旧layout-LVS2保留。
-- 21条可见消息（4用户/17助手）。
+- 初始长条FFE layout_LVS3/calibre_LVS3已交付，24直接可比时钟网（早期32已纠正），完整拼接PV/PEX/公开几何网表一致；4ns运行/2–4ns窗口TTSS多边沿改善但未全15ps，宽+10.3%、供电R代价；report461及CSV467–470/JSON471–473。
+- 41条可见消息（4用户/37助手）。
+
+### S96 — 01a24a91-0291-7ef0-8243-c686490e53ff
+
+[完整对话](archive/sst-predrv-ffe.md#s96--01a24a91-0291-7ef0-8243-c686490e53ff) · 状态：completed
+
+- LVS3供电加密、横向减4.01µm，PRE104/FFE144 guard→M6；FFE DVDD R−13.4%。SD_OUT0/2/3 TTSS双沿达15ps，1及部分SDB/时钟仍未达。用户明确允许和CheckSave后已正式写回，几何/网表核对；电路建议未执行。report465、CSV474–476，比较基线为S95top05。
+- 58条可见消息（3用户/55助手）。
+
+### S97 — 01a24b36-708b-74c1-ae7b-e24d5ef92f05
+
+[完整对话](archive/sst-predrv-ffe.md#s97--01a24b36-708b-74c1-ae7b-e24d5ef92f05) · 状态：completed
+
+- 眼图截图问答，初判断下降更快只是目测；后S98真实波形明确撤回，不能按负交叉点直接改DRV N/P。
+- 3条可见消息（1用户/2助手）。
+
+### S98 — 01a24b3c-0d98-7a60-b920-6101f2ab20a3
+
+[完整对话](archive/sst-predrv-ffe.md#s98--01a24b3c-0d98-7a60-b920-6101f2ab20a3) · 状态：completed
+
+- Interactive.185三角2–7ns真实波形debug，确认276712定义与当前calibre_LVS3一致；TT rise/fall中位12.36/12.94ps但rise过零晚2.61ps，负交叉含FFE/S2D偏斜与电平偏置；CSV482/波形480–481，未改电路。
+- 11条可见消息（1用户/10助手）。
+
+### S99 — 01a24b59-a9ed-7fb0-b821-b09b2433fd8e
+
+[完整对话](archive/sst-predrv-ffe.md#s99--01a24b59-a9ed-7fb0-b821-b09b2433fd8e) · 状态：completed
+
+- 明确恢复减30Ω/300-325nm dummy精简，独立SST_DRV_POSTSIM_V2_DMY交付329.027Ω、dummy272→264/Rdummy8→4，面积−8.26%，PV/提取/绑定通过；TOP/V2/V3保留，输出C增约2.8fF/侧，无瞬态。报告484。
+- 16条可见消息（3用户/13助手）。
+
+### S100 — 01a24b79-38f8-7851-a5b5-6a5887c4bda0
+
+[完整对话](archive/sst-predrv-ffe.md#s100--01a24b79-38f8-7851-a5b5-6a5887c4bda0) · 状态：completed
+
+- 只改4_tap_FFE_FIR，独立layout_LVS4/calibre_LVS4/绑定交付，56实例42口、面积−10.18%，TG汇合C/R降，clockC+5.18%。guard0.290/0.315未达紧目标，两段弯折细接入仍在，后S101/S102纠正；报告489。
+- 12条可见消息（1用户/11助手）。
+
+### S101 — 01a24ba6-7325-76c2-ae89-fdb16b22cadb
+
+[完整对话](archive/sst-predrv-ffe.md#s101--01a24ba6-7325-76c2-ae89-fdb16b22cadb) · 状态：completed
+
+- 用户直接要求写skill：≥4µm禁0.05、≥0.10且越长越宽；按完整连接不拆段。已手动保存4文件，本轮保留并补齐归档。
+- 4条可见消息（1用户/3助手）。
+
+### S102 — 01a24bac-9420-7ac3-964e-7f026f96c263
+
+[完整对话](archive/sst-predrv-ffe.md#s102--01a24bac-9420-7ac3-964e-7f026f96c263) · 状态：completed
+
+- 紧凑dummy/guard≤0.25准则写skill，已保存版集成bk0923竖排重布、分级加宽，共合法guard；核心/父LVS4及calibre先供查看，bk面积−33.1%，32时钟C+24%、23R降。该轮结束重开仍后台，S103后来确认完成。
+- 44条可见消息（4用户/40助手）。
+
+### S103 — 01a24c3b-b094-71a2-8eb5-aed0824c6c58
+
+[完整对话](archive/sst-predrv-ffe.md#s103--01a24c3b-b094-71a2-8eb5-aed0824c6c58) · 状态：completed
+
+- 按用户要求跑新旧FFE×TTSS四组4ns/2–4ns、936探针，相同PRE/DRV负载且模块间理想连接。SD多数好、时钟明显差，SS CKB2_BUFF0 rise22.78→48.60ps，主路未15；0error但有告警/过压。S102重开/绑定及全RC核验完成。报告499。
+- 11条可见消息（1用户/10助手）。
+
+### S104 — 01a24c54-7ac2-70f3-94e6-9651858ce601
+
+[完整对话](archive/sst-predrv-ffe.md#s104--01a24c54-7ac2-70f3-94e6-9651858ce601) · 状态：completed
+
+- 只bk0923四时钟重走、真实PV/PEX/TTSS后写回LVS4三view，73实例127口/1844MOS/50175R26359C核对。SS CKB2_BUFF0 rise48.60→32.82，但32网最坏TT36.43/SS42.58，部分回退；ERC5floating、旧M6M7信号段未清，理想RC8ps仅诊断。报告502。
+- 22条可见消息（1用户/21助手）。
 

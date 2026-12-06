@@ -1,0 +1,12 @@
+{
+  "native_geometry_exact_match": true,
+  "polygon_count": 60010,
+  "physical_MOS": 1844,
+  "RC": {
+    "r": 50175,
+    "c": 26359
+  },
+  "native_netlist_matches_simulated_pex": true,
+  "bound_instances": 73,
+  "bound_ports": 127
+}

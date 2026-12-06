@@ -1,0 +1,31 @@
+{
+  "equal": true,
+  "validated": {
+    "signature": "1bf4c553e202d06aa7e346cf735e0ea673040d2f277166409fe16eb982e4689f",
+    "cells": 88,
+    "bbox": [
+      [
+        -27.28,
+        0.045
+      ],
+      [
+        92.535,
+        66.955
+      ]
+    ]
+  },
+  "published": {
+    "signature": "1bf4c553e202d06aa7e346cf735e0ea673040d2f277166409fe16eb982e4689f",
+    "cells": 89,
+    "bbox": [
+      [
+        -27.28,
+        0.045
+      ],
+      [
+        92.535,
+        66.955
+      ]
+    ]
+  }
+}

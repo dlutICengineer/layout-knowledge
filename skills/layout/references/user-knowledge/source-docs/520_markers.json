@@ -1,0 +1,64 @@
+{
+  "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1": {
+    "desc": "IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1 { @ USE_IO_VOLTAGE_ON_CORE_TO_IO_NET option is off in this DRC run.\n@ 1. It will use low voltage space rules to do DRC, as you do not assign the voltage marker & the net connects to IO MOS and core MOS simultaneousely\n@ 2. If the designer knows some nets use high volatage,\n@    please turn on USE_IO_VOLTAGE_ON_CORE_TO_IO_NET option to check high voltage space rules conservatively. \n@ 3. If you turn on USE_IO_VOLTAGE_ON_CORE_TO_IO_NET option, you might find some high voltage space violations are actually false errors\n@    because these nets actually use low voltage. You can turn off the option.\n@ 4. It is strongly recommended to assign volatage marker layer on the nets connect to IO MOS and core MOS simultaneousely. \n@ 5. This warning is just a reminder, not a gated item for tape-out.\n    COPY CHIPx \n}",
+    "markers": [
+      [
+        [
+          30,
+          20100
+        ],
+        [
+          27440,
+          20100
+        ],
+        [
+          27440,
+          41970
+        ],
+        [
+          30,
+          41970
+        ]
+      ]
+    ]
+  },
+  "DIODMY_L:WARNING": {
+    "desc": "DIODMY_L:WARNING { @ Each low leakage concern diode must be covered by DIODMY_L.\n\t       @ If there's no low leakage diode concern cell in the chip, the violation can be ignored.\n  MERGE (CHIP NOT INTERACT (DIODMY_L INTERACT DIODMY))\n}",
+    "markers": [
+      [
+        [
+          30,
+          20100
+        ],
+        [
+          27440,
+          20100
+        ],
+        [
+          27440,
+          41970
+        ],
+        [
+          30,
+          41970
+        ]
+      ]
+    ]
+  },
+  "DENSITY_RDBS": {
+    "desc": "OD.DN.4.RDB.density 0\nOD.DN.5.RDB.density 0\nPO.A.3.RDB.density 0\nPO.A.4.RDB.density 0\nPO.A.5.RDB.density 0\nPO.A.6.RDB.density 0\nPO.DN.4.RDB.density 0\nPO.DN.4.1.RDB.density 0\nPO.DN.16.RDB.density 0\nPO.R.28:X.RDB.density 0\nPO.R.28:Y.RDB.density 0\nM1.DN.2.RDB.density 0\nM2.DN.2.RDB.density 0\nM3.DN.2.RDB.density 0\nMx.DN.4:M1_M2_M3.density 0\nM4.DN.2.RDB.density 0\nMx.DN.4:M2_M3_M4.density 0\nM5.DN.2.RDB.density 0\nMx.DN.4:M3_M4_M5.density 0\nM6.DN.2.RDB.density 0\nMx.DN.4:M4_M5_M6.density 0\nM7.DN.2.RDB.density 0\nMx.DN.4:M5_M6_M7.density 0\nM8.DN.2.RDB.density 0\nM9.DN.4.RDB.density 0\nM1x_high_zone.RDB.density 0\nM1x_low_zone.RDB.density 0\nM2x_high_zone.RDB.density 0\nM2x_low_zone.RDB.density 0\nM3x_high_zone.RDB.density 0\nM3x_low_zone.RDB.density 0\nM4x_high_zone.RDB.density 0\nM4x_low_zone.RDB.density 0\nM5x_high_zone.RDB.density 0\nM5x_low_zone.RDB.density 0\nM6x_high_zone.RDB.density 0\nM6x_low_zone.RDB.density 0\nM7x_high_zone.RDB.density 0\nM7x_low_zone.RDB.density 0\nAP.S.6_DN.RDB.density 0\nAP.S.7_DN.RDB.density 0\nAP.S.15_DN.RDB.density 0\nAP.DN.5.RDB.density 0\nSRAM.WARN.1.rep 0\nSRAM.WARN.2.rep 0",
+    "markers": []
+  },
+  "NET_AREA_RATIO_RDBS": {
+    "desc": "ESD.1g.hv_n.rep 0\nESD.1g.hv_p.rep 0\nESD.18g.NMOS.rep 0\nESD.19g.PMOS.rep 0\nESD.40g.rep 0\nESD.40.1g.rep 0\nESD.49g.rep 0\nHIA_3G_N.rep 0\nHIA_3G_P.rep 0",
+    "markers": []
+  },
+  "DENSITY_PRINT_FILES": {
+    "desc": "OD.DN.4.density\nOD.DN.5.density\nPO.A.3.density\nPO.A.4.density\nPO.A.5.density\nPO.A.6.density\nPO.DN.4.density\nPO.DN.4.1.density\nPO.DN.16.density\nPO.R.28:X.density\nPO.R.28:Y.density\nM1.DN.2.density\nM1.DN.3.density\nM2.DN.2.density\nM2.DN.3.density\nM3.DN.2.density\nM3.DN.3.density\nM4.DN.2.density\nM4.DN.3.density\nM5.DN.2.density\nM5.DN.3.density\nM6.DN.2.density\nM6.DN.3.density\nM7.DN.2.density\nM7.DN.3.density\nM8.DN.2.density\nM8.DN.3.density\nM9.DN.4.density\nM1x_high_zone.density\nM1x_low_zone.density\nM2x_high_zone.density\nM2x_low_zone.density\nM3x_high_zone.density\nM3x_low_zone.density\nM4x_high_zone.density\nM4x_low_zone.density\nM5x_high_zone.density\nM5x_low_zone.density\nM6x_high_zone.density\nM6x_low_zone.density\nM7x_high_zone.density\nM7x_low_zone.density\nIND.DN.2.M1.density\nIND.DN.2.M2.density\nIND.DN.2.M3.density\nIND.DN.2.M4.density\nIND.DN.2.M5.density\nIND.DN.2.M6.density\nIND.DN.2.M7.density\nIND.DN.7.density\nAP.W.5.rep\nAP.S.6_DN.density\nAP.S.7_DN.density\nAP.S.15_DN.density\nAP.DN.5.density",
+    "markers": []
+  },
+  "DFM_RDBS": {
+    "desc": "PO_R_36.rep\nMOM.A.1.rep\nAN.R.79.2m.rep\nAN.R.80.2m.rep\nWERR.rep\nL_SRDPO.rep\nL_ANAPO.rep\nARRAY_VT.R.1.rep",
+    "markers": []
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "old_tt": {
+    "completion": "spectre completes with 0 errors, 36 warnings, and 23 notices.",
+    "overvoltage_lines": [
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@2: Vgs(=992.648 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@4: Vgs(=990.093 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@7: Vgs(=990.298 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@8: Vgs(=990.749 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4: Vgs(=992.971 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@2: Vds(=996.579 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@3: Vds(=996.305 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@4: Vds(=996.269 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@5: Vds(=996.263 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@6: Vds(=996.212 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI340_MM5@3: Vgd(=990.174 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI340_MM5@4: Vgd(=990.343 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI340_MM5@5: Vgd(=990.383 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI340_MM5@8: Vgd(=990.199 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI340_MM5: Vgd(=990.129 mV) has exceeded vgd_max(=990 mV)."
+    ]
+  },
+  "new_tt": {
+    "completion": "spectre completes with 0 errors, 38 warnings, and 23 notices.",
+    "overvoltage_lines": [
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@7: Vgd(=990.18 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@6: Vgd(=990.021 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@5: Vgd(=990.416 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI339_MM5@3: Vgd(=990.208 mV) has exceeded vgd_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4: Vgs(=997.78 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@8: Vgs(=996.465 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@7: Vgs(=995.832 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@6: Vgs(=995.952 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2752): I83.I7.XI341_MM4@5: Vgs(=995.14 mV) has exceeded vgs_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4: Vds(=991.891 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@8: Vds(=991.695 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@7: Vds(=991.685 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@6: Vds(=991.662 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@5: Vds(=991.668 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2754): I83.I7.XI340_MM5@8: Vgd(=990.019 mV) has exceeded vgd_max(=990 mV)."
+    ]
+  },
+  "old_ss": {
+    "completion": "spectre completes with 0 errors, 26 warnings, and 23 notices.",
+    "overvoltage_lines": [
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@2: Vds(=990.817 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@3: Vds(=990.761 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@4: Vds(=990.739 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@5: Vds(=990.738 mV) has exceeded vds_max(=990 mV).",
+      "WARNING (CMI-2751): I83.I7.XI339_MM4@6: Vds(=990.727 mV) has exceeded vds_max(=990 mV)."
+    ]
+  },
+  "new_ss": {
+    "completion": "spectre completes with 0 errors, 23 warnings, and 22 notices.",
+    "overvoltage_lines": []
+  }
+}
