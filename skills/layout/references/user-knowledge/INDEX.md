@@ -2,7 +2,13 @@
 
 导入基准：2026-11-27，Asia/Shanghai。本库是可检索的持久文件，不是模型权重训练。
 
-**2026-12-06 最新工作范围与交付**：[S91](archive/sst-predrv-ffe.md#s91--01a24716-36f5-7a02-a29e-9db26934b31c)用户明确**先优化原排布供电，再做PRE接口对齐排布，两版分别保留，不覆盖**；PRE_DRV3也必须保留两个版本，V3继续不动。来源已在USB_TX_HW/PRE_DRV3及TX_FFE_PRE_DRV_SST_V2分别交付`layout_PWR2`和`layout-LVS2`（后者为连字符），父级提取为`calibre_PWR2`/`calibre_LVS2`，配套physConfig及绑定完成；原layout_LVS/calibre、原理图/器件尺寸和66保护文件保持。两版LVS/ERC/几何DRC/PEX通过，仍保两工艺提示；接口对齐版TT/SS受检12网络上升沿均更快，但含完整摆幅计数仅TT4/12、SS5/12满足**TT上升≤13 ps/SS≤16 ps**。main互连R下降伴部分SD网络R、PRE内部C增大；稳定低电平由约6–7增至10–11 mV，TT启动另有FFE Vgd超限，不能称可靠性或边沿全部达标。[完整对照434](source-docs/434_两版对比结果.txt)、[两种排布432](attachments/432_layout_comparison.png)。
+**2026-12-06约15:46 最新范围，S95仍在执行**：[S95](archive/sst-predrv-ffe.md#s95--01a249fe-736b-71a1-89ae-33b054a05515)用户要求新建**`layout_LVS3`长条FFE评估版**，并特别强调**FFE内部时钟边沿及FFE→PRE_DRV拼接点**。保留现有`layout-LVS2`；这是新评估view，不是把独立SST_DRV_POSTSIM_V3恢复修改。源报告数据核心及完整FFE已LVS/几何DRC通过，四条数据连接约2–3µm；拼接级仍在验证，新提取/边沿改善及正式交付尚未完成。旧时钟基线2–4ns的接收栅端最坏rise/fall约TT26.7/27.9、SS29.1/29.2ps；CKB2_BUFF2约11.0fF含10.35fF耦合、诊断R约259Ω，**不是新长条版收益**。
+
+**S94接口对齐版已获准写回，仍未全达15 ps**：[S94](archive/sst-predrv-ffe.md#s94--01a2495d-7ec0-7a10-86a9-74af07f13124)正式PRE_DRV3/父级`layout-LVS2`、`calibre_LVS2`及绑定已更新，专用INVX128_lvt/layout_TX_LVS2另存；原图/器件尺寸、原排布版及V3保持，写回几何和RC核验通过。DRV栅端rise/fall较慢者，main正相TT19.62→17.37/SS20.24→18.00ps，反相TT23.22→19.98/SS23.88→20.76ps，仍有SS不完整短脉冲。[完整边沿/RC446](source-docs/446_edge_and_rc_comparison.csv)。S2D I565/TGX32翻倍仅独立仿真，main反相最坏TT19.33/SS20.02ps，另一支略慢；保旧线RC、未改正式尺寸，不能视为新尺寸版图结果。[试验447](source-docs/447_s2d_double_comparison.csv)。
+
+**P82补dummy与P83用户删减复验均完成，当前以54个为准**：[P82](archive/pad-ota-digital.md#p82--01a249ca-cc8f-7223-8ddf-287ce7d03a94)用户把“倍增”明确纠正为**横向数量翻倍，非节距翻倍**，同意下方向右扩出；曾交付18×2＋24×2=84个OD/PO dummy。[P83](archive/pad-ota-digital.md#p83--01a24a15-8983-79a3-9a74-a61540824b56)随后用户自行删除30个，当前54个经本模块LVS/ERC/几何DRC通过、两原工艺提示，未恢复删除、未PEX/全芯片密度签核。[当前检查443](source-docs/443_RESULT_20261206.txt)。同轮指定TB `TEST_TX_RX_ALL_TOP_lvt_BW_CAP_POSTSIM/schematic3`的CVSS已加入三条并联`PAD_IO/bonding_2nH`（每支2nH+0.2Ω），连接/网表检查通过，未报告新性能仿真。
+
+**S91历史双版本交付，后续15 ps目标见上**：[S91](archive/sst-predrv-ffe.md#s91--01a24716-36f5-7a02-a29e-9db26934b31c)用户明确**先优化原排布供电，再做PRE接口对齐排布，两版分别保留，不覆盖**；PRE_DRV3也必须保留两个版本，V3继续不动。来源已在USB_TX_HW/PRE_DRV3及TX_FFE_PRE_DRV_SST_V2分别交付`layout_PWR2`和`layout-LVS2`（后者为连字符），父级提取为`calibre_PWR2`/`calibre_LVS2`，配套physConfig及绑定完成；原layout_LVS/calibre、原理图/器件尺寸和66保护文件保持。两版LVS/ERC/几何DRC/PEX通过，仍保两工艺提示；接口对齐版TT/SS受检12网络上升沿均更快，但含完整摆幅计数仅TT4/12、SS5/12满足**TT上升≤13 ps/SS≤16 ps**。main互连R下降伴部分SD网络R、PRE内部C增大；稳定低电平由约6–7增至10–11 mV，TT启动另有FFE Vgd超限，不能称可靠性或边沿全部达标。[完整对照434](source-docs/434_两版对比结果.txt)、[两种排布432](attachments/432_layout_comparison.png)。
 
 **S90供电修复已完成，注意与S91的增量区分**：[S90](archive/sst-predrv-ffe.md#s90--01a246c9-9611-7c72-899b-2f756ba55d20)正式`layout_LVS/calibre`已更新核验，TT/SS稳定低电平51.0/46.2→6.93/6.05 mV，PRE地回路5.47→1.04 Ω；仍有信号负载/栅极分配慢沿和新增耦合，未全达13/16 ps。[报告431](source-docs/431_V2_power_ground_results.txt)。S91电源版进一步加密的收益很小，不能把早先约50 mV的修复重复算给这次。S88较新供电准则仍是guard上密铺、供电自身CC不限制且减R优先，高速信号新增负载仍须检查；暂停的V2 dummy300/325 nm和另减30 Ω未被本轮恢复。S89独立V3的功能W保持/特许dummy单指试验仍单独保留，未瞬态、未替代V2。
 
@@ -12,10 +18,10 @@
 
 | 代号 | 来源聊天原名 | ID | 已导入 |
 |---|---|---|---|
-| P | 版图PAD OTA 数字模块 | 01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a | 80 轮，1218 条可见消息 |
-| S | 版图SST_DRV PRE_DRV FFE,部分数字模块 | 01a2077e-5ce5-7f50-8899-b627c4a8c4bf | 91 轮，1411 条可见消息 |
+| P | 版图PAD OTA 数字模块 | 01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a | 83 轮，1242 条可见消息 |
+| S | 版图SST_DRV PRE_DRV FFE,部分数字模块 | 01a2077e-5ce5-7f50-8899-b627c4a8c4bf | 95 轮，1477 条可见消息 |
 
-共 171 轮、311 条用户消息、2318 条助手消息。已走完所有轮次与轮内分页，未发现可见正文截断。包括用户纠正、异步回答、过程更新和最终答复。原始工具执行日志留在来源聊天，内部推理不归档。P32 的一次性设备授权码已脱敏，正文保留移除标记并附审计记录。本次自动同步覆盖 **2026-12-06约03:43（Asia/Shanghai）**冻结快照，完整复读S90尾轮并新增S91，共49条新增消息（2用户/47助手）、48条产物引用，新增4张图与2份审阅报告；7轮内补页，无正文修订、截断或缺失附件。S90、S91均completed，来源idle；这是交付与比较完成，不等于所有性能/可靠性通过。PAD内容时间未变、P80此前已完整覆盖，仅运行状态变notLoaded，跳过历史读取并保留原检查点和归档哈希。历史、外部贡献、接收状态、每日审计、专题、手动同步和频率记录均保留；仍每4小时检查、仅失败通知，未操作工程/服务器/GitHub/来源聊天。**P27 历史交付（当前物理视图位置见S58）**：44 个 TOP 实例均层级引用已有模块，比较器 6.33×4.40 µm、面积少 7.37%，48 端口 calibre 已更新、获准临时 calibre_portfix222 已删并留备份；独立提取网表加载 0 error，仍有模型/无效保存项提示，未性能后仿。报告说明 TB config 默认仍选 schematic DUT，用户做后仿前须绑定正式 calibre 并 Recreate，不能把独立验证当作 ADE 默认绑定已修好。
+共 178 轮、324 条用户消息、2395 条助手消息。已走完所有轮次与轮内分页，未发现可见正文截断。包括用户纠正、异步回答、过程更新和最终答复。原始工具执行日志留在来源聊天，内部推理不归档。P32 的一次性设备授权码已脱敏，正文保留移除标记并附审计记录。本次自动同步覆盖 **2026-12-06约15:46（Asia/Shanghai）**冻结快照，复读P81/S94边界及新增P82/P83/S95，共78条新增可见消息（11用户/67助手）、97条产物引用、11张图与3份审阅报告/CSV；11轮内补页，无正文修订、截断或缺失附件。PAD idle/P83completed；S94交付完成但15ps仍未全达，S95inProgress/来源active，新长条FFE拼接及新提取性能待完成。保留所有历史、外部贡献、接收状态、每日审计、专题、手动同步和频率记录；仍每4小时检查、仅失败通知，本同步不执行源工程、服务器、GitHub或聊天操作。**P27 历史交付（当前物理视图位置见S58）**：44 个 TOP 实例均层级引用已有模块，比较器 6.33×4.40 µm、面积少 7.37%，48 端口 calibre 已更新、获准临时 calibre_portfix222 已删并留备份；独立提取网表加载 0 error，仍有模型/无效保存项提示，未性能后仿。报告说明 TB config 默认仍选 schematic DUT，用户做后仿前须绑定正式 calibre 并 Recreate，不能把独立验证当作 ADE 默认绑定已修好。
 
 **P69四模块TX历史交付与清理；较新压缩正式版见P70**：PRE_DRV2密电源/16个M2信号口、FFE分别归回layout_LVS，父TX正式schematic/symbol/layout_LVS/physConfig为65.11×64=4167.04 µm²、4实例/200标量口绑定；CDF/旧接口已同步，完整TOP LVS/ERC通过、几何DRC0、两工艺提示。批准的25中间view已删，236保留文件哈希保持；**P69当轮未PEX/calibre；S77随后已补当前正式版200口calibre和三角1 ps启动验证，仍无完整性能/峰值IR/EM**。[报告](source-docs/361_TX_ASSEMBLY_RESULT_20261203.txt)、[图](attachments/359_TOP_overview.png)。
 

@@ -1502,3 +1502,54 @@ P62继续量级问答；P63用户又改一版后要求局部新版版图/提取�
 - A→B全块供电诊断DVDD/PRE1.320→1.118Ω、CVSS/PRE1.036→0.978Ω，但同窗口本地NMOS源TT5.802→9.974mV、SS5.273→9.100mV，输出TT6.914→11.422、SS6.048→10.312mV，最重分支回流反而更差。供电入口随B移到对应guard且坐标不同，DVDD/EN19.233→29.452Ω亦恶化，不能只凭全块平均R下降宣布局部IR改善。
 - 两角10ns均0errors；A各31warnings，B TT36/SS31。B TT约0.201ns时FFE `I83.XI7_XI340_MM5`及分指有CMI-2754，Vgd越过990mV模型上限，已打印到995.807mV，后续同类warning抑制；该打印值不是全程峰值。未关模型检查、未完成该过冲/可靠性排查，不能将可比较版本当全部合格替代版。源最终保留两版、原版不替换。
 - 本次仅知识同步，新增49可见消息/48产物引用、4图2报告完整快照，S90/S91均已完结；PAD内容未变，notLoaded仅运行状态，检查点与归档原样。无来源任务续跑、无工程或服务器写入、无代答授权问题。
+
+## P81与S92：日常版图约束维护确认，不新增人类教学或工程任务
+
+- 两轮都由`codex_app.send_message_to_thread`工具输出触发，未出现新的可见用户教学消息。P81仅1条助手终答，承诺下次重读最新准则、按当前明确指令，本次不启动额外修改/验证；S92仅1条助手终答，补充两种供电/排布及对应PRE_DRV3分开保留、V3不动。仅归档维护确认，不把转发提醒当新的人类授权，不复制外部知识到用户规则，不向来源再发通知形成循环。[P81](archive/pad-ota-digital.md#p81--01a248dd-c6b0-7aa0-94bb-3a467a0c5896)、[S92](archive/sst-predrv-ffe.md#s92--01a248dd-81af-78b2-8353-3f900454c9d6)。
+- 两轮completed表示提醒答复结束，不更新Amp_buffer、TX、V3等工程验证状态。本同步没有代做维护提醒中的任何工程操作。
+
+## S93：用户认可接口对齐版边沿收益，未批准替换原版
+
+- 用户`01a24939-f6e6-75c0-b2fb-a33d743e7a85`明确“接口对齐版本的边沿快”。源引用S91既有SD_OUT1 TT19.28→17.60ps、SS19.84→18.23ps，建议以其继续优化本地VSS，低电平约10–11mV仍在。[S93](archive/sst-predrv-ffe.md#s93--01a24939-f5f2-7593-976e-75ed296adc60)、[既有比较434](source-docs/434_两版对比结果.txt)。
+- 这是用户对特定边沿收益的认可，未新增仿真/提取，不代表放弃双版本分开保留或接受所有寄生、低电平和可靠性代价；源的后续优化建议本身不是用户新教学。S94后来另有明确再优化指令。
+
+## S94早期快照：接口对齐版15 ps目标启动；后续交付与TG诊断见下
+
+- 用户`01a2495d-7f75-7b93-8c3d-7d8557a9c79f`要求“来再优化一下，边沿降到15ps以内，寄生要小”。按S93上下文继续接口对齐版，更新本轮目标；TT/SS具体统计方法是源的实施口径，并非此次用户另给的完整规范。原排布电源版和V3保持，基线已备份，源先保持器件尺寸/原图连接/模块位置；并非获准自动增驱动或恢复暂停的V2 dummy/另减30Ω。[S94](archive/sst-predrv-ffe.md#s94--01a2495d-7ec0-7a10-86a9-74af07f13124)。
+- 源诊断既有主路PRE末级漏端约12.6–14.7ps，DRV栅端约17.6–19.6ps；反相main在PRE末级已较慢，FFE→PRE部分节点超过25ps，PRE内部分叉C增加。分别处理源端驱动负载、跨模块互连与栅分配，不能把全部慢沿归给单一外部长线或把不同测点最坏值直接相减为传播延时。
+- 在临时网表仅去掉互连寄生、保尺寸/激励后，源报告TT/SS所测接收边沿都低于12ps。该理想化诊断帮助辨认互连负担，不包含实际金属/孔/分叉的可实现限制，不保证真实版图15ps，也不能替代新耦合提取及同TB全寄生验证。[内部路径图435](attachments/435_internal_paths.png)。
+- FFE SD0最后一级为常开TGX8_lvt，再到PRE NAND输入；其他三路由INVX8驱动。已有S88“INVX8后再串TGX8”连接记录不冲突，本轮只描述末级；不要误解为删除前级INV或新加TG。该节点负载敏感，源分开核R/C后再定缩短与加宽，避免长线一律增宽而加C。[关键路径图436](attachments/436_critical.png)。
+- 最后可见消息`msg_00e14e73e070ffb1016b14d9ad307087d0a8d3f73eef96c5d8`定位PRE INVX128输出M2汇流线长距离叠在输入栅极M1之上，可能增输入输出耦合；拟移到漏端侧并加上层并联。此时仍是诊断/准备修改，脚本文件引用不证明真实候选保存或验证通过。未见本轮新DRC/LVS/PEX/真实TTSS或写回完成回执，不能沿用S91的物理验证证明新汇流方案已合法或边沿达标。
+- 冻结时S94inProgress、SST来源active，下轮复读完整活跃尾部；P81idle/completed。本轮新增12可见消息（2用户/10助手）、11产物引用、2诊断图，无报告新增；完整复读P80/S91边界且旧消息哈希保持。只更新知识，未操作源工程、服务器、GitHub或来源聊天。
+
+## P82：Bootstrap按横向数量翻倍补OD/PO，正式84个版本已交付
+
+- 用户指出正式Bootstrap未补dummy；源查到之前候选曾因视图打开未写回，说明候选存在不等于正式具备。最初“距离倍增”被助手理解为横纵节距翻倍，用户明确纠正为横向调用数量翻倍；又明确允许下方越过当前右框。只以纠正后的要求执行，不把被否定选项写成规则。[P82](archive/pad-ota-digital.md#p82--01a249ca-cc8f-7223-8ddf-287ce7d03a94)、[用户图437](attachments/437_codex-clipboard-6d6bd5c6-ec37-42e1-92dc-92d676345219.png)、[图438](attachments/438_codex-clipboard-cf55ef0f-2367-4156-a6d2-959ca05a9389.png)、[图439](attachments/439_codex-clipboard-dae63d2f-ff73-440b-8d67-ee3cfd05fc0f.png)。
+- SAR_4bit_2G_1p9m_hyj/Bootstrap_SS_CI2_hyj/layout_LVS补dummy_OD_PO：电容区9→18列×2行=36，下方右侧12→24列×2行=48，总84。沿旧尺寸/节距，下方允许右扩，功能器件/走线/guard保持。先LVS通过后仍有dummy PO与既有图形间距问题，仅调dummy位置后完成；实际OD/PO出流已核。
+- 来源最终已备份并写回指定layout_LVS，LVS正确、ERC0、几何DRC0，两原工艺提示保留；未重PEX。[交付图440](attachments/440_dummy_fill_preview.png)。此84是当轮基线，随后用户自行删30个，当前状态见P83，不自动重补。
+
+## P83：指定TB CVSS三并联bondwire完成，用户删至54 dummy的现版复验通过
+
+- 第一项用户指定当前TB CVSS加三条，源核USB_TX_HW/TEST_TX_RX_ALL_TOP_lvt_BW_CAP_POSTSIM/schematic3已有PAD_IO/bonding_2nH，每条2nH+0.2Ω。副本中新建三并联支路于芯片侧CVSS和原接地点间，原V1芯片侧直连改经模型，确认没有原地线旁路；其他原器件参数/连接逐项保持。原理图检查0错误、Spectre网表0错误0警告，已写回schematic3，其余view未改；没有新瞬态/性能结果。[P83](archive/pad-ota-digital.md#p83--01a24a15-8983-79a3-9a74-a61540824b56)、[TB截图441](attachments/441_codex-clipboard-fe3544ae-c66e-487e-b54d-e78024296312.png)。
+- 用户随后要求完成后查自行删dummy的Bootstrap，源按顺序执行，只导出当前已保存layout_LVS/当前schematic并跑foundry deck，未恢复删减或修改版图。当前dummy_OD_PO由84→54：电容区18×2=36保留，下方18×1=18；删除下方第二整行24和第一行右端6。其他顶层实例master/坐标/方向、形状、via和端口与上一版一致。[用户删减图442](attachments/442_codex-clipboard-0fbaf3fc-97ec-44dc-9cfd-f20b83bc4566.png)、[检查报告443](source-docs/443_RESULT_20261206.txt)。
+- 当前模块LVS CORRECT/ERC0，2724项DRC几何0，仅原有IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1和DIODMY_L:WARNING。未加waiver、未关规则，cell及booster/dummy依赖前后SHA保持。只限本模块IP-level deck，未全芯片density/PEX/性能仿真；不能把用户此处删30个扩为通用dummy删除准则。
+
+## S94后续：接口对齐版走线优化已写回，15 ps仍未全达，S2D翻倍仅独立试验
+
+- 第一汇流调整通过几何DRC/LVS，但移动INVX128输出M2后输入C收益很小，源未将约3fF耦合诊断直接当改后收益。继续缩SD1/SD2父级向上折返为更直接M3–M5；SDB_OUT3约8µm/50nm M2单段26.6Ω迁移可用M4并少转层，main加直连绕过原M2引出；后又就近接DRV同网汇流、去掉约10µm上绕。新增金属落点双独立cut及包围已检查。[S94](archive/sst-predrv-ffe.md#s94--01a2495d-7ec0-7a10-86a9-74af07f13124)、[边界诊断444](attachments/444_border.png)。
+- PRE内部四长分支选择性加宽，源报互连R约降17–28%、C增4–9%，须用后仿判断。SDB_OUT3中间候选R约101→77Ω/C15.0→14.0fF是候选间对照，不能混同最终对S91基线的124.968→76.823Ω/14.76985→14.04119fF。
+- 源后续LVS正确、几何DRC0，两原全局warning；两角真实后仿仍不全15ps。原正式写回最初被来源自动审批拒绝，用户随后明确允许具体清单，来源已完成PRE_DRV3/layout-LVS2、TX_FFE_PRE_DRV_SST_V2/layout-LVS2、calibre_LVS2和绑定，并新建专用INVX128_lvt/layout_TX_LVS2，保原排布版/V3/原图/功能尺寸。写回后几何与仿真候选、器件和RC网表一致。拒绝及后续允许是当次过程，不是本同步失败或待代答的权限问题。
+- DRV实际栅端10–90%取rise/fall较慢者：main SD_OUT1 TT19.6209→17.3725ps/SS20.2390→17.9999，SDB_OUT1 TT23.2161→19.9830/SS23.8828→20.7601，SDB_OUT3 TT17.2599→15.3065/SS18.7442→16.5267。最终main正/反互连R45.155→31.802Ω和42.929→27.165Ω，Cwire50.371→50.813fF和49.807→50.409fF（小增）。不是所有网络同时R/C/边沿变好。[逐路CSV446](source-docs/446_edge_and_rc_comparison.csv)、[栅端图445](attachments/445_receiving_edges.png)。
+- 真实全寄生FFE→PRE仍有25–32ps慢沿，SS SD1/SD3各16节点count_mismatch；CSV的missing_transitions=0不代表没有不完整翻转。按该CSV complete_15ps_pass，TT5/12、SS4/12通过双沿及完整性，不能借旧S91的TT4/SS5上升沿阈值计数宣称同口径收益。未报告S91低电平/Vgd提示已解决，不自动注销此前可靠性限制。
+- 源定位main反相末级I420/INVX128的SS输入边沿28–32ps，前级为常导通I565/TGX32；不能只加宽末级→DRV。用户问S2D TG翻倍后，源独立以同尺寸MOS再并联一份、保持L/N:P，将N总W3.36→6.72µm、P4.32→8.64µm，含新增MOS本征C但沿用现有提取线RC。正式原图/版图尺寸没有翻倍。
+- 同2–10ns完整窗口的TT/SS对照，反相main rise/fall TT18.437/19.983→17.517/19.328ps，SS19.786/20.760→18.621/20.023ps；TG后的末级INV输入约好3–4.6ps，但最终DRV栅端仅约0.7–1.2ps收益。共享前驱的正相main最坏TT17.373→17.420、SS18.000→18.075ps略差。不能由“翻倍”推边沿减半，单独这处也未达15ps；若真改物理尺寸需重新布局提参才有最终证据。[S2D CSV447](source-docs/447_s2d_double_comparison.csv)。
+
+## S95：新layout_LVS3长条FFE与内部时钟评估仍在执行
+
+- 用户先问SD0:3到PRE输入慢、提出FFE长条，随后明确生成layout_LVS3评估，再强调内部时钟也慢、重点FFE内部及与PRE拼接。保现layout-LVS2；新view的3不等于独立SST_DRV_POSTSIM_V3，未恢复该DRV分指实验或正式改TG尺寸。[S95](archive/sst-predrv-ffe.md#s95--01a249fe-736b-71a1-89ae-33b054a05515)、[用户波形448](attachments/448_codex-clipboard-b2cd91c1-2d6c-4e16-a6e1-8e811fd9a9c2.png)。
+- 旧TT SD0在FFE输出端最坏约27.4ps、到PRE约28.4ps，慢沿已在源端。四路末级INVX8，SD0再串TGX8；展开末级及其前选通支路靠PRE，同时减少内部负载，不能只拉输出pin。当前FFE出口集中一排而PRE输入已分散，按真实网络分组使四个短链靠各接入口。
+- 第一数据核心自动布线有TG引脚短接，修后物理连通通过仍需Calibre；后核心LVS通过但锁存器电源、引脚线端/电源via有重复DRC。来源随后报核心几何DRC0、两工艺提示，完整FFE LVS/几何DRC亦通过；新时钟pin接入冲突已改。图449/450只是较早违规定位，不能以名称或图片当最终通过证据。[核心诊断449](attachments/449_core_drc.png)、[阶段图450](attachments/450_core06_drc.png)。
+- 用户新增时钟重点后，源选304观测点，包括缓冲漏端、锁存器实际时钟栅及分支端，在当前提取基线补TT/SS。2–4ns最坏时钟栅rise/fall TT26.7/27.9ps、SS29.1/29.2ps，部分缓冲输出已24–27ps，因此源端负载和后级分配都需查。此为旧基线有限窗口，非新长条版10ns全码型表现。
+- CKB2_BUFF<2>当前提取Cwire约11.0fF，其中CC约10.35fF，互连诊断R约259Ω，不含MOS Ron。源拟查长平行、折返和接收分叉；不能仅靠减R或外部四线短了声称内部时钟变快。
+- 最后可见消息`msg_00e14e73e070ffb1016b1513246c8087d0abf38ede93f1e6df`仍说检查FFE与PRE拼接，后续同条件新提参复测。虽四条数据连线报约2–3µm、完整FFE物理已过，拼接级仍收尾；没有新完整链路PEX/TTSS收益、正式layout_LVS3/calibre交付完成证据。S95保持inProgress，下次复读，不沿用子块通过为父级签核。
+- 本同步冻结2026-12-06约15:46，新增78可见消息/97产物引用、11图3报告CSV，11轮内补页，旧正文无修改、无缺失附件；仅归档与规则维护，无源工程执行或跨聊天通知。

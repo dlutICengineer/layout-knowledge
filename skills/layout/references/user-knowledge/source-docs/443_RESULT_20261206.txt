@@ -1,0 +1,20 @@
+检查对象：SAR_4bit_2G_1p9m_hyj/Bootstrap_SS_CI2_hyj/layout_LVS
+检查时间：2026-12-06（当前已保存版本）
+
+结论：删除这 30 个 dummy 后，当前模块 LVS CORRECT、ERC 0，几何 DRC 0。
+DRC 共运行 2724 项，保留 2 个结果，均为与上一版相同的工艺 WARNING：
+  IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1（1 项）
+  DIODMY_L:WARNING（1 项）
+未增加 waiver，未关闭规则；不能表述为全部告警清零。
+
+删减情况：dummy_OD_PO 实例由 84 降为 54。
+电容区保留 18 列 × 2 行 = 36 个；下方保留 18 列 × 1 行 = 18 个。
+删掉的是下方第二整行 24 个，和第一行右端 6 个。
+其余顶层实例的 master/坐标/方向、顶层图形、过孔、端口与上一版一致。
+
+本轮重新从当前 schematic 导出 CDL、从当前 layout_LVS 导出 GDS，再运行正式 foundry deck。
+目标 cell 及 booster/dummy 依赖文件前后 SHA-256 相同；没有修改、恢复或删除任何版图/原理图。
+结论限定当前模块及当前 IP-level deck；未进行全芯片密度签核或 PEX/性能仿真。
+
+报告：pv/lvs.report、pv/drc.summary、pv/erc.summary、pv/deck_audit.json。
+服务器：/home/hyjiang/bootstrap_deleted_check_20261206。

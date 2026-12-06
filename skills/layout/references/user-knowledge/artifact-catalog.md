@@ -438,5 +438,21 @@
 | 432 | S91 | [layout_comparison.png](attachments/432_layout_comparison.png) | copied |
 | 433 | S91 | [edge_comparison.png](attachments/433_edge_comparison.png) | copied |
 | 434 | S91 | [两版对比结果.txt](source-docs/434_两版对比结果.txt) | copied |
+| 435 | S94 | [internal_paths.png](attachments/435_internal_paths.png) | copied |
+| 436 | S94 | [critical.png](attachments/436_critical.png) | copied |
+| 437 | P82 | [codex-clipboard-6d6bd5c6-ec37-42e1-92dc-92d676345219.png](attachments/437_codex-clipboard-6d6bd5c6-ec37-42e1-92dc-92d676345219.png) | copied |
+| 438 | P82 | [codex-clipboard-cf55ef0f-2367-4156-a6d2-959ca05a9389.png](attachments/438_codex-clipboard-cf55ef0f-2367-4156-a6d2-959ca05a9389.png) | copied |
+| 439 | P82 | [codex-clipboard-dae63d2f-ff73-440b-8d67-ee3cfd05fc0f.png](attachments/439_codex-clipboard-dae63d2f-ff73-440b-8d67-ee3cfd05fc0f.png) | copied |
+| 440 | P82 | [dummy_fill_preview.png](attachments/440_dummy_fill_preview.png) | copied |
+| 441 | P83 | [codex-clipboard-fe3544ae-c66e-487e-b54d-e78024296312.png](attachments/441_codex-clipboard-fe3544ae-c66e-487e-b54d-e78024296312.png) | copied |
+| 442 | P83 | [codex-clipboard-0fbaf3fc-97ec-44dc-9cfd-f20b83bc4566.png](attachments/442_codex-clipboard-0fbaf3fc-97ec-44dc-9cfd-f20b83bc4566.png) | copied |
+| 443 | P83 | [RESULT_20261206.txt](source-docs/443_RESULT_20261206.txt) | copied |
+| 444 | S94 | [border.png](attachments/444_border.png) | copied |
+| 445 | S94 | [receiving_edges.png](attachments/445_receiving_edges.png) | copied |
+| 446 | S94 | [edge_and_rc_comparison.csv](source-docs/446_edge_and_rc_comparison.csv) | copied |
+| 447 | S94 | [s2d_double_comparison.csv](source-docs/447_s2d_double_comparison.csv) | copied |
+| 448 | S95 | [codex-clipboard-b2cd91c1-2d6c-4e16-a6e1-8e811fd9a9c2.png](attachments/448_codex-clipboard-b2cd91c1-2d6c-4e16-a6e1-8e811fd9a9c2.png) | copied |
+| 449 | S95 | [core_drc.png](attachments/449_core_drc.png) | copied |
+| 450 | S95 | [core06_drc.png](attachments/450_core06_drc.png) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。
