@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-07 18:58:54",
+  "export_date": "2026-12-08 07:00:56",
   "timezone": "Asia/Shanghai",
   "visibility": "public",
   "source_success_run": "layout_knowledge_sync_20261207T035749Z",
@@ -24,8 +24,8 @@
     },
     {
       "path": "skills/layout/SKILL.md",
-      "sha256": "bb504332b3c435284778db9ed0eeaef7aff995fe15643a7717ffc94f81fc6df7",
-      "git_blob_sha": "521c9e0d4ed789bc3b36b96b55c9b5db18053f1d"
+      "sha256": "4cf3da682b6edc3e5dd268e3d328298cf2a13d03d74c15885d64277faa1a73ad",
+      "git_blob_sha": "691b3a860cd7452d5e2a38fe36de1a430aaf92c7"
     },
     {
       "path": "skills/layout/agents/openai.yaml",
@@ -44,8 +44,8 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/INDEX.md",
-      "sha256": "d6f17b861ec3e562f0110bc3a4c27c6824fd82453cfc3b6efdf55032a1c2408f",
-      "git_blob_sha": "dcb5771f84a3bcc72fcf650714b410f5c85c2c1a"
+      "sha256": "5a192cbecbce107f02785452e49e6f6eed1a855c329087267b6def5fcd734dd3",
+      "git_blob_sha": "ae6b8dcd11750dec67124785526f5b0611939539"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/manifest.json",
@@ -1084,13 +1084,13 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/sync-log.jsonl",
-      "sha256": "8cbe12b6cac9e34f2353c29d4c7580161737fece7f87aca5ef087d39b965f2c5",
-      "git_blob_sha": "01f85662a9e38edb77084744f12fc8372d338db0"
+      "sha256": "578d20b2360b8cdb5df845b10b155554d8813c567b3d43c7b9a80b1ed682998f",
+      "git_blob_sha": "c85fd9f58d6368d07a8417ba72b5f48992b0d2a1"
     },
     {
       "path": "skills/layout/references/user-knowledge/sync-state.json",
-      "sha256": "a48dc663bdd93e218bdde16c8207ca83f7f2e05d9169b80e4684d2570c3f2b9c",
-      "git_blob_sha": "67f9179b328f579eb25664bab62e2162207ecf7a"
+      "sha256": "0a5dc4a0da6e5be43a18494f3d779b7d31ded96f89ca9b45220783d674bc3cea",
+      "git_blob_sha": "48711dca656fee3e56f80a2b77492d927ec9b769"
     },
     {
       "path": "skills/layout/references/user-knowledge/turn-index.md",
@@ -1099,8 +1099,8 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/user-rules.md",
-      "sha256": "3267550d3c394b295d114bb28a12ca5a823f81dec9c0ac601181b2065d86ec2d",
-      "git_blob_sha": "e3890fd32eed79a3e413ea5c23610cc2ed4900f9"
+      "sha256": "286d5ef63c6599aaf348565760f878e8e69ef1234dd14c88e977affac0ea74db",
+      "git_blob_sha": "64916bf39ed654c01abc9adaf33447da985b85a1"
     }
   ],
   "excluded_attachments": [

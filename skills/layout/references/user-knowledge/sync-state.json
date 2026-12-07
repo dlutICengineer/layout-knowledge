@@ -4,7 +4,7 @@
   "automationName": "版图知识库自动同步",
   "enabledDate": "2026-11-27",
   "timezone": "Asia/Shanghai",
-  "schedule": "Every eight hours, incremental local thread heartbeat",
+  "schedule": "Every sixteen hours, incremental local thread heartbeat",
   "notificationPolicy": "failed_runs_only",
   "initialImportDate": "2026-11-27",
   "lastAutomaticRun": {
@@ -159,15 +159,15 @@
     }
   },
   "lastScheduleChange": {
-    "changedAt": "2026-12-06T11:52:57.508000+00:00",
-    "dateAsiaShanghai": "2026-12-06",
-    "reason": "用户在本次同步期间要求更新频率减半，应用计划已更新并回读确认",
-    "previousIntervalHours": 4,
-    "intervalHours": 8,
+    "changedAt": "2026-12-07T12:00:04.573000+00:00",
+    "dateAsiaShanghai": "2026-12-07",
+    "reason": "用户再次要求更新频率减半；应用已由8小时更新为16小时并回读确认",
+    "previousIntervalHours": 8,
+    "intervalHours": 16,
     "automationId": "automation",
     "notificationPolicy": "failed_runs_only",
     "sourceWatermarksUnchangedByScheduleChange": true,
-    "recordReconciledInRun": "layout_knowledge_sync_20261206T114632Z"
+    "recordReconciledInRun": "layout_sync_schedule_20261207T120135Z"
   },
   "scheduleChangeHistory": [
     {
@@ -190,6 +190,17 @@
       "notificationPolicy": "failed_runs_only",
       "sourceWatermarksUnchangedByScheduleChange": true,
       "recordReconciledInRun": "layout_knowledge_sync_20261204T112609Z"
+    },
+    {
+      "changedAt": "2026-12-06T11:52:57.508000+00:00",
+      "dateAsiaShanghai": "2026-12-06",
+      "reason": "用户在本次同步期间要求更新频率减半，应用计划已更新并回读确认",
+      "previousIntervalHours": 4,
+      "intervalHours": 8,
+      "automationId": "automation",
+      "notificationPolicy": "failed_runs_only",
+      "sourceWatermarksUnchangedByScheduleChange": true,
+      "recordReconciledInRun": "layout_knowledge_sync_20261206T114632Z"
     }
   ]
 }
