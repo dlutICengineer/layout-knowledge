@@ -8,48 +8,41 @@
   "notificationPolicy": "failed_runs_only",
   "initialImportDate": "2026-11-27",
   "lastAutomaticRun": {
-    "runId": "layout_knowledge_sync_20261206T195540Z",
-    "triggeredAt": "2026-12-06T19:55:40.512Z",
-    "capturedAt": "2026-12-06T19:59:50.815461+00:00",
+    "runId": "layout_knowledge_sync_20261207T035749Z",
+    "triggeredAt": "2026-12-07T03:57:49.111Z",
+    "capturedAt": "2026-12-07T04:02:02.118350+00:00",
     "status": "success",
     "sources": [
       {
         "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
-        "addedMessages": 5,
+        "addedMessages": 1,
         "updatedMessages": 0,
         "addedArtifactReferences": 0,
-        "importedTurns": 87,
-        "importedMessages": 1283,
-        "sourceUpdatedAt": 1796579731,
+        "importedTurns": 88,
+        "importedMessages": 1284,
+        "sourceUpdatedAt": 1796605779,
         "capturedTurnStatuses": {
-          "01a24b20-444d-76a3-ab10-af777bb417fb": "completed",
-          "01a24bba-19f7-7260-9c22-ce0f5480e202": "completed"
+          "01a24bba-19f7-7260-9c22-ce0f5480e202": "completed",
+          "01a24e0a-b2e8-7543-91cb-94310f2e4855": "completed"
         }
       },
       {
         "threadId": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
-        "addedMessages": 123,
+        "addedMessages": 1,
         "updatedMessages": 0,
-        "addedArtifactReferences": 168,
-        "importedTurns": 104,
-        "importedMessages": 1678,
-        "sourceUpdatedAt": 1796581520,
+        "addedArtifactReferences": 0,
+        "importedTurns": 105,
+        "importedMessages": 1679,
+        "sourceUpdatedAt": 1796605651,
         "capturedTurnStatuses": {
-          "01a24a91-0291-7ef0-8243-c686490e53ff": "completed",
-          "01a24b36-708b-74c1-ae7b-e24d5ef92f05": "completed",
-          "01a24b3c-0d98-7a60-b920-6101f2ab20a3": "completed",
-          "01a24b59-a9ed-7fb0-b821-b09b2433fd8e": "completed",
-          "01a24b79-38f8-7851-a5b5-6a5887c4bda0": "completed",
-          "01a24ba6-7325-76c2-ae89-fdb16b22cadb": "completed",
-          "01a24bac-9420-7ac3-964e-7f026f96c263": "completed",
-          "01a24c3b-b094-71a2-8eb5-aed0824c6c58": "completed",
-          "01a24c54-7ac2-70f3-94e6-9651858ce601": "completed"
+          "01a24c54-7ac2-70f3-94e6-9651858ce601": "completed",
+          "01a24e0a-70b2-71b3-bdc2-bcab0c59b09b": "completed"
         }
       }
     ],
-    "backupDirectory": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\layout_knowledge_sync_20261206T195540Z\\before",
+    "backupDirectory": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\layout_knowledge_sync_20261207T035749Z\\before",
     "skippedSources": [],
-    "preparedForPublicationAt": "2026-12-06T20:04:41.209527+00:00",
+    "preparedForPublicationAt": "2026-12-07T04:02:43.007970+00:00",
     "validation": {
       "skillFormat": "Skill is valid!",
       "archiveCounts": "PASS",
@@ -60,36 +53,33 @@
       "attachmentHashes": "PASS",
       "credentialRedactionAudit": "PASS",
       "redactedMessages": 1,
-      "totalTurns": 191,
-      "totalMessages": 2961,
+      "totalTurns": 193,
+      "totalMessages": 2963,
       "userMessages": 346,
       "copiedArtifacts": 523,
-      "sourceTasks": "P86 guardcompact formalcomplete,P87 existingNW/ERCreview no reliabilitysimulation. S99 independentDRV_DMY delivered noTOP/no transient. S102core/wrapperLVS4postcheckcompletedS103; S103 clocksdegraded, S1044clockroutesimprovedbutTT36.43/SS42.58ps stillnot15, ERC5floating andoldM6M7signals preservedaslimitations. Allcapturedturnscompleted; syncdidnotexecuteEDA."
+      "sourceTasks": "Only P88/S105 completed maintenance acknowledgements; no new human instruction, circuit action, validation, performance or authorization. Previous P87/S104 engineering limitations unchanged."
     }
   },
-  "note": "Incremental sync completed with backups, full captured-tail pagination, unchanged historical messages, deduplication, attachment hashes and local-link checks. PAD1796579731notLoaded andSST1796581520idle frozenpages; P86/P87 andS96-S104 fullvisiblecapture21olderitempages. Preserve manualdirectwirewidth/guardchanges in4files andexternalcontributions/receiver/dailyaudit/history/redaction/schedule8hfailedonly. Noengineering/server/chatoperations. Allcapturedturnscompleted; no performanceorERC overclaim.",
+  "note": "Incremental sync completed with backups, full captured-tail pagination, unchanged historical messages, deduplication, attachment hashes and local-link checks. Only2assistantmaintenance acknowledgements archived, no newuserteaching orrule/lesson/topicchange, noattachments. FrozenPAD1796605779idle/SST1796605651idle, P87/S104boundaryreread3itempages; allcapturedturnscompleted. Preservehistorical/manualmetadata/externalcontributions/dailyaudit/receiverstates/schedule8hoursfailedonly. NoEDA/server/sourcechat actions.",
   "sources": [
     {
       "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "hostId": "local",
       "title": "版图PAD OTA 数字模块",
       "archiveKey": "pad-ota-digital",
-      "importedThreadUpdatedAt": 1796579731,
-      "importedTurns": 87,
-      "importedMessages": 1283,
-      "lastImportedTurnId": "01a24bba-19f7-7260-9c22-ce0f5480e202",
-      "lastImportedMessageId": "msg_0accd721467924a2016b1570300f9c87d0a0080067f1004ccd",
+      "importedThreadUpdatedAt": 1796605779,
+      "importedTurns": 88,
+      "importedMessages": 1284,
+      "lastImportedTurnId": "01a24e0a-b2e8-7543-91cb-94310f2e4855",
+      "lastImportedMessageId": "msg_0accd721467924a2016b160752befc87d08c6cdc44b7ee0ea4",
       "sourceStatusAtImport": {
-        "type": "notLoaded"
+        "type": "idle"
       },
-      "archiveSha256": "98be44daaac0abfad2cb1e0df9581d6211828f65cc3e4bd6ef79d3cea4bdf123",
+      "archiveSha256": "000e71c46d359ec34a0d3dd0ac1b80732715acc40be758594fb1522edf994fc7",
       "tailMessageHashes": {
-        "01a24bba-1aa6-7e12-8b42-254512aca10c": "b490483b751439ffffbd075077f26bcd974a69394030b38864a88d8ad0cb4a81",
-        "msg_0accd721467924a2016b156f287d4087d09a78e0476ecc8b47": "8da64d3fd5fadbaa5737401bb936958c5962fe687665b9a3025b7d2bb2c4194e",
-        "msg_0accd721467924a2016b156f794a4c87d0a97498dbff47d0c8": "3697cf92eb8a7a59daacdb528794b30fc0e2448bba1ee4a1eea2248ca89791d2",
-        "msg_0accd721467924a2016b1570300f9c87d0a0080067f1004ccd": "9be54ba028cacbab6b35bd6d3ead3c358a725eced27c8f46c8ccc60469c0f714"
+        "msg_0accd721467924a2016b160752befc87d08c6cdc44b7ee0ea4": "71a5e4e9a9eac7aea3160cafa8cf98e4f016ffeec629a622c395770b18a996e5"
       },
-      "lastSyncedAt": "2026-12-06T19:59:50.815461+00:00",
+      "lastSyncedAt": "2026-12-07T04:02:02.118350+00:00",
       "lastImportedTurnStatus": "completed"
     },
     {
@@ -97,40 +87,19 @@
       "hostId": "local",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
       "archiveKey": "sst-predrv-ffe",
-      "importedThreadUpdatedAt": 1796581520,
-      "importedTurns": 104,
-      "importedMessages": 1678,
-      "lastImportedTurnId": "01a24c54-7ac2-70f3-94e6-9651858ce601",
-      "lastImportedMessageId": "msg_00e14e73e070ffb1016b15a88c1c3087d0b6794e3d138d337e",
+      "importedThreadUpdatedAt": 1796605651,
+      "importedTurns": 105,
+      "importedMessages": 1679,
+      "lastImportedTurnId": "01a24e0a-70b2-71b3-bdc2-bcab0c59b09b",
+      "lastImportedMessageId": "msg_00e14e73e070ffb1016b1606d2fe4087d0ac340bfa5d2e2015",
       "sourceStatusAtImport": {
         "type": "idle"
       },
-      "archiveSha256": "73483c585dd9dbb5fb22633d2df4649a4d4ac13485f36a164f5a31585ac2bd27",
+      "archiveSha256": "156a9b0d10a57426ff2799b2c684bd405e005815d3f95eee1eba1d1d241cc1c7",
       "tailMessageHashes": {
-        "01a24c54-7ba1-7fe0-8a97-3b4f38222b6e": "1a0eaab31aa13a28b96656935d11cee7eb2172107ff8e3bc9e19630b01b46872",
-        "msg_00e14e73e070ffb1016b1596adad0487d0b2b9cac46d06bdf7": "f31983eb0aef14670219273f0d84b441947302c12379e38119082a98867aafb8",
-        "msg_00e14e73e070ffb1016b15972b151087d08ddcef8bbcf0ccb9": "2d05d664d36fc26f23f26c11ef44ba1c9d8a67bf7be360478367cd15af9a570d",
-        "msg_00e14e73e070ffb1016b15986b18b887d081cfb1b2af3d52dc": "e9bb9a9b58c9b697e131c98ded0d2668fd2c45a205bab03dce73c21f5df6adde",
-        "msg_00e14e73e070ffb1016b159a75fe2487d0af2282ace43c41f9": "738efac941c2105c5ba4e2fb5e9575e45ce96ff47bf2820893ad0a3443ad4f0d",
-        "msg_00e14e73e070ffb1016b159b3b323887d09a2c5b0672833e85": "21361722be9c9978061abe3c08bdebbb677d6dd942e2a48dac925fb70435e088",
-        "msg_00e14e73e070ffb1016b159bbbaca487d0901bcbeef97b437b": "e0f25a6b0d09bac9823f02def87d58b1b400e352e919e6fe90e396b7f392be53",
-        "msg_00e14e73e070ffb1016b159d09471887d08ece1415a0ac7c27": "3b4ffd9ebd7828a3aa65f7f57f958959899726b4cb335e8bdb911bf03f0990ed",
-        "msg_00e14e73e070ffb1016b159e7a988487d0b5577d0f9610da6d": "f7feadba0b40895eeed03035e1e9bbc543fb287677f4fa3fc5b7bc603de8c56a",
-        "msg_00e14e73e070ffb1016b159ef46bc487d08650014f2873711e": "959f97a895de0f63beb7b8d467d420cbd7da3000492742baa641b0169b485a9c",
-        "msg_00e14e73e070ffb1016b159fadc2e487d0889b92b1bdb6c605": "6a304148c3d9a5139478bc896dc1def39f79180122f7757f49849a3d626b1d57",
-        "msg_00e14e73e070ffb1016b15a0e31ff887d0b859d42a4ebba74a": "5617d5136b94cf7349d9cc3773ce61ff8f5fed1cc3274632c590ff460f407ca0",
-        "msg_00e14e73e070ffb1016b15a1c9404887d087929980f2d6c19e": "b6089b01a53497c75b6e95ea005cf262effa849f14dc0e3d2147cb0dea036e90",
-        "msg_00e14e73e070ffb1016b15a2bb854c87d0a951b8eef0df7dc4": "db82067b5278e14153a26ffe2213d6f6c138733d018c52aa0e750c8d80137483",
-        "msg_00e14e73e070ffb1016b15a39be68487d085c9b512cdc0511d": "132f48fbeb8ff431900da3d63f76689be8916a2faa506d7672e5b4e57579b263",
-        "msg_00e14e73e070ffb1016b15a4512e4487d0b1d83a1338651d7a": "b148b2678226a2dad75bb2b0c8ceb20e4a16149283a658588180c22356be10f0",
-        "msg_00e14e73e070ffb1016b15a511f4c887d097df72da99eb4759": "5d04a87d4043bc0ea3a19d729f4938e21ba48e9a0e8edd59a797913792fee8f5",
-        "msg_00e14e73e070ffb1016b15a55e542087d092d39c366cfe080a": "e41ff7713e74612578ff78c11fe2e2fc998aaf85e4a0a45ee2186e45d0b4de3a",
-        "msg_00e14e73e070ffb1016b15a629cff087d0ab5c47c755dfac35": "803a469207c13bca4bda6ede1da3219968b7c7c50b008ba9a12899e75c33db99",
-        "msg_00e14e73e070ffb1016b15a727b8a087d0ac38c695e02cb2d4": "e1719d30c9adb2aca7aa043679d6ec492216484500df5e30c1a003767d37a71a",
-        "msg_00e14e73e070ffb1016b15a810f7b087d08935f54dbdceb78e": "3bc71a6b114a9857101ac56184743632820ba103d4d34ba1684edcce4a3db36f",
-        "msg_00e14e73e070ffb1016b15a88c1c3087d0b6794e3d138d337e": "d6bcf7b45b2951753ecf104ef4dd84cf9a43f5801c852aad868ac392370bfe6a"
+        "msg_00e14e73e070ffb1016b1606d2fe4087d0ac340bfa5d2e2015": "324edd70b2a82fa45e8b8c97f94e5e3b3ad3edf784cbf7ccd531174bc5266594"
       },
-      "lastSyncedAt": "2026-12-06T19:59:50.815461+00:00",
+      "lastSyncedAt": "2026-12-07T04:02:02.118350+00:00",
       "lastImportedTurnStatus": "completed"
     }
   ],

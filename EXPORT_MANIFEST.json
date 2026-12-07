@@ -1,19 +1,19 @@
 {
-  "export_date": "2026-12-07 07:03:08",
+  "export_date": "2026-12-07 18:58:54",
   "timezone": "Asia/Shanghai",
   "visibility": "public",
-  "source_success_run": "layout_knowledge_sync_20261206T195540Z",
-  "source_success_at": "2026-12-06T20:04:41.209527+00:00",
+  "source_success_run": "layout_knowledge_sync_20261207T035749Z",
+  "source_success_at": "2026-12-07T04:02:43.007970+00:00",
   "sources": [
     {
       "name": "pad-ota-digital",
-      "messages": 1283,
-      "turns": 87
+      "messages": 1284,
+      "turns": 88
     },
     {
       "name": "sst-predrv-ffe",
-      "messages": 1678,
-      "turns": 104
+      "messages": 1679,
+      "turns": 105
     }
   ],
   "files": [
@@ -44,13 +44,13 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/INDEX.md",
-      "sha256": "541e314c00665c2de4e259cf4cec44954dfda5ee8750d2b63612552d5dbbf34a",
-      "git_blob_sha": "09e329bde37cbe86a85a1f27d3f1d010b533d268"
+      "sha256": "d6f17b861ec3e562f0110bc3a4c27c6824fd82453cfc3b6efdf55032a1c2408f",
+      "git_blob_sha": "dcb5771f84a3bcc72fcf650714b410f5c85c2c1a"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/manifest.json",
-      "sha256": "858127b6f98ee0794e06050d89db00ac77477d4c60a3a6ec100f42b69c5152ec",
-      "git_blob_sha": "3c8e0598f1d1f5ab3ea3c2bf661c112fe5bb4a0e"
+      "sha256": "a0805b90a3d616c386a308011b1461ccd4a429a4a16c12f4b85d2d8c56bbd8ae",
+      "git_blob_sha": "277e13ba3439a536209f02feb18c3d2c244dc991"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital-artifacts.json",
@@ -59,13 +59,13 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.jsonl",
-      "sha256": "7f811ffe332ac5f58dcd0370c2dc03fb501bdf099a2f5802d9b2512ad26bf07d",
-      "git_blob_sha": "47e57f220a2bc9b6e0f6f30956f79c63a365ccd4"
+      "sha256": "e6eccfbcdfe0801bf53b04e9ab7c550f4b6452cd562950dfe0afa743911286b1",
+      "git_blob_sha": "84928ac7eca965216a39ef06597f444f1c8a62f8"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.md",
-      "sha256": "babe98c173be11e94cad824a00021bee21b1ec2bf6d0412a449220e3e5dced8d",
-      "git_blob_sha": "2f4e9bf627f9f9fd75daaadf817aa98cabb43afc"
+      "sha256": "9528d2fca82b2de1050e6a24853e886df116fe74b1f06a18388711852ac5aafa",
+      "git_blob_sha": "87e0cf346d8e9797b1ce4ec51b21bca52eeb5468"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/redactions.jsonl",
@@ -79,13 +79,13 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.jsonl",
-      "sha256": "16ed48c7cb3d8c9d45fe1dd51cc509d0804845f6fd313997696354f378d18faa",
-      "git_blob_sha": "6e3823e67b487b872c8eed7f4d41b29ea5d8915a"
+      "sha256": "53ffc798da6db1d669736a0d2cc0733bf3e4030c1f4109fd80146e5b6a4aed5d",
+      "git_blob_sha": "d412499c21e5f5c843e217895a6405e3edbc2af9"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.md",
-      "sha256": "f47d7a1a9ee7e6561d399aa1e100aac2ddee5fd6f1351a8065601f6bb2d9847d",
-      "git_blob_sha": "19d45deb493d11f59e400486485e99d1c0e13a69"
+      "sha256": "dbd889d38da213cb02ee85cf8428f78c3fe473c33128688f54080677d6715fc9",
+      "git_blob_sha": "1483f60374a4f66ac86d3a4194a84d3bf62dac71"
     },
     {
       "path": "skills/layout/references/user-knowledge/artifact-catalog.md",
@@ -1084,18 +1084,18 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/sync-log.jsonl",
-      "sha256": "6ff085dd425c529e6a5c3dbb7787de923267742e4b8480b0b36d0f640db7dc73",
-      "git_blob_sha": "87bfd3bf98d875a5637f8d171a24ea9d1aed2253"
+      "sha256": "8cbe12b6cac9e34f2353c29d4c7580161737fece7f87aca5ef087d39b965f2c5",
+      "git_blob_sha": "01f85662a9e38edb77084744f12fc8372d338db0"
     },
     {
       "path": "skills/layout/references/user-knowledge/sync-state.json",
-      "sha256": "fbec92027a04f594f9cb34100f6b0502423f8f065a53274207b371712eb5cdd0",
-      "git_blob_sha": "d9b804d8c697a717c6d9db68ce386f03c5acf772"
+      "sha256": "a48dc663bdd93e218bdde16c8207ca83f7f2e05d9169b80e4684d2570c3f2b9c",
+      "git_blob_sha": "67f9179b328f579eb25664bab62e2162207ecf7a"
     },
     {
       "path": "skills/layout/references/user-knowledge/turn-index.md",
-      "sha256": "5620133b38245f9b152e5bd678b85d44244a7b2ff2df3c7d6eaa51307a4259d5",
-      "git_blob_sha": "305cea5c6a3f05dd7fd0d2a2acff1abd8b97ed46"
+      "sha256": "67de57251363e108aca129b8c20b74343c83e5c7be504325574cfd142b1ec478",
+      "git_blob_sha": "36fc195abe15bd13a8b55cb9e88422bd28bd8967"
     },
     {
       "path": "skills/layout/references/user-knowledge/user-rules.md",
@@ -2444,7 +2444,7 @@
   "validation": {
     "json_jsonl": "PASS",
     "secret_scan": "PASS",
-    "relative_links_checked": 1648,
+    "relative_links_checked": 1652,
     "documented_unavailable_links": [
       {
         "from": "skills/layout/references/user-knowledge/artifact-catalog.md",

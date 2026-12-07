@@ -6,61 +6,54 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 87,
-      "messages": 1283,
+      "turns": 88,
+      "messages": 1284,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796579731,
-      "status": {
-        "type": "notLoaded"
-      },
-      "sourceTool": "read_thread",
-      "maxOutputCharsPerItem": 20000,
-      "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-06T19:59:50.815461+00:00",
-      "activeTailTurnId": "01a24bba-19f7-7260-9c22-ce0f5480e202",
-      "activeTailStatus": "completed",
-      "capturedTurnStatuses": {
-        "01a24b20-444d-76a3-ab10-af777bb417fb": "completed",
-        "01a24bba-19f7-7260-9c22-ce0f5480e202": "completed"
-      }
-    },
-    {
-      "key": "sst-predrv-ffe",
-      "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
-      "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 104,
-      "messages": 1678,
-      "turnsComplete": true,
-      "itemsComplete": true,
-      "captureUpdatedAt": 1796581520,
+      "captureUpdatedAt": 1796605779,
       "status": {
         "type": "idle"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-06T19:59:50.815461+00:00",
-      "activeTailTurnId": "01a24c54-7ac2-70f3-94e6-9651858ce601",
+      "lastSyncedAt": "2026-12-07T04:02:02.118350+00:00",
+      "activeTailTurnId": "01a24e0a-b2e8-7543-91cb-94310f2e4855",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a24a91-0291-7ef0-8243-c686490e53ff": "completed",
-        "01a24b36-708b-74c1-ae7b-e24d5ef92f05": "completed",
-        "01a24b3c-0d98-7a60-b920-6101f2ab20a3": "completed",
-        "01a24b59-a9ed-7fb0-b821-b09b2433fd8e": "completed",
-        "01a24b79-38f8-7851-a5b5-6a5887c4bda0": "completed",
-        "01a24ba6-7325-76c2-ae89-fdb16b22cadb": "completed",
-        "01a24bac-9420-7ac3-964e-7f026f96c263": "completed",
-        "01a24c3b-b094-71a2-8eb5-aed0824c6c58": "completed",
-        "01a24c54-7ac2-70f3-94e6-9651858ce601": "completed"
+        "01a24bba-19f7-7260-9c22-ce0f5480e202": "completed",
+        "01a24e0a-b2e8-7543-91cb-94310f2e4855": "completed"
+      }
+    },
+    {
+      "key": "sst-predrv-ffe",
+      "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
+      "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
+      "turns": 105,
+      "messages": 1679,
+      "turnsComplete": true,
+      "itemsComplete": true,
+      "captureUpdatedAt": 1796605651,
+      "status": {
+        "type": "idle"
+      },
+      "sourceTool": "read_thread",
+      "maxOutputCharsPerItem": 20000,
+      "textTruncationDetected": false,
+      "lastSyncedAt": "2026-12-07T04:02:02.118350+00:00",
+      "activeTailTurnId": "01a24e0a-70b2-71b3-bdc2-bcab0c59b09b",
+      "activeTailStatus": "completed",
+      "capturedTurnStatuses": {
+        "01a24c54-7ac2-70f3-94e6-9651858ce601": "completed",
+        "01a24e0a-70b2-71b3-bdc2-bcab0c59b09b": "completed"
       }
     }
   ],
-  "itemPagesFetched": 844,
+  "itemPagesFetched": 847,
   "remainingItemCursors": 0,
-  "scope": "FrozenPAD1796579731notLoaded P86completedtail/P87wellERCdiscussion; SST1796581520idle S96boundary/S97-S104 completed. Full21itempages. S97eye screenshot inference correctedbyS98 actualInteractive185 waveforms. S99 independentV2_DMY329.027ohm/dummy update delivered noTOP/transient. S100 coreLVS4 delivered residualguardgap/thinbentaccess; S101explicitglobalwirewidthruleandS102guardlimit alreadymanualsaved preservedandlinked. S102 currentcompactcore/wrapper copied,postcheckscompletedS103; S103 independenthierarchicalidealconnections comparison clockdegradation. S104fourclockreroutesformalbk0923LVS4delivered,SSworst42.58ps stillfails,ERC5floating andoldM6M7remain; idealRCdiagnosisnotphysicalresult. ExistingmanualSKILL/highspeed/rules/INDEXchanges merged, schedule8hours unchanged.",
-  "lastSyncAt": "2026-12-06T19:59:50.815461+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261206T195540Z",
+  "scope": "FrozenPAD1796605779idle P87boundary/P88 andSST1796605651idle S104boundary/S105. Threeolderitempages rereadS104; two new assistant maintenance acknowledgements only, no newhumaninstructions/rules/EDAresults, no fileChange/image refs. Do not infer summaryprompts as humanrules or triggerengineering. Preserve currentknowledge/manualtimestamps/audits/externalentries,8hours failedonly.",
+  "lastSyncAt": "2026-12-07T04:02:02.118350+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261207T035749Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 1
 }
