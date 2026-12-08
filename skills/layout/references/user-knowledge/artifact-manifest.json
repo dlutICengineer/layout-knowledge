@@ -9032,5 +9032,141 @@
     "line": 1222,
     "syncRunId": "layout_knowledge_sync_20261206T195540Z",
     "note": "Raw EDA tool report retained at source; not copied"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-6f8201bc-e23d-4430-a0ad-a27fe2dbcd7d.png",
+    "sources": [
+      "P90"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 107426,
+    "source_sha256": "fa6e63bd64aa89ca348a69cb8bdcc271cc1f608988c317ac3e17fc89a1fe7711",
+    "snapshot": "attachments/528_codex-clipboard-6f8201bc-e23d-4430-a0ad-a27fe2dbcd7d.png",
+    "snapshot_sha256": "fa6e63bd64aa89ca348a69cb8bdcc271cc1f608988c317ac3e17fc89a1fe7711",
+    "redactions": 0,
+    "capturedAt": "2026-12-08T20:13:28.376894+00:00",
+    "syncRunId": "layout_knowledge_sync_20261208T200929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-179b18bc-b65c-4a7a-822e-9379daaf2342.png",
+    "sources": [
+      "P90"
+    ],
+    "kinds": [
+      "user-attachment"
+    ],
+    "status": "copied",
+    "bytes": 66737,
+    "source_sha256": "2402a8e1d11add99a5cde49b4f2a9ef23777f13d271a38ebbcb0b1af13c1d3f6",
+    "snapshot": "attachments/529_codex-clipboard-179b18bc-b65c-4a7a-822e-9379daaf2342.png",
+    "snapshot_sha256": "2402a8e1d11add99a5cde49b4f2a9ef23777f13d271a38ebbcb0b1af13c1d3f6",
+    "redactions": 0,
+    "capturedAt": "2026-12-08T20:13:28.376894+00:00",
+    "syncRunId": "layout_knowledge_sync_20261208T200929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\版图 2\\tx_dmy_compact_20261208\\placement_review.png",
+    "sources": [
+      "P90"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 107707,
+    "source_sha256": "64bcd43c2a8a1e1a370b67cf8b5f3462e9d90df581aa028e308f34e53bdf5066",
+    "snapshot": "attachments/530_placement_review.png",
+    "snapshot_sha256": "64bcd43c2a8a1e1a370b67cf8b5f3462e9d90df581aa028e308f34e53bdf5066",
+    "redactions": 0,
+    "capturedAt": "2026-12-08T20:13:28.376894+00:00",
+    "syncRunId": "layout_knowledge_sync_20261208T200929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\版图 2\\ffe_route_fixed_20261208\\fixed_lane.png",
+    "sources": [
+      "P91"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 71951,
+    "source_sha256": "2526d035550c7a12432dada28afa030e36090d44835b2c7f8a6d9d63453b98d4",
+    "snapshot": "attachments/531_fixed_lane.png",
+    "snapshot_sha256": "2526d035550c7a12432dada28afa030e36090d44835b2c7f8a6d9d63453b98d4",
+    "redactions": 0,
+    "capturedAt": "2026-12-08T20:13:28.376894+00:00",
+    "syncRunId": "layout_knowledge_sync_20261208T200929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\版图 2\\ffe_route_fixed_20261208\\via_context.png",
+    "sources": [
+      "P91"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 28107,
+    "source_sha256": "4264b15f7d7b44bb32472d8baef5f4820710f3f2bec26c14ed4ceaa813905cc6",
+    "snapshot": "attachments/532_via_context.png",
+    "snapshot_sha256": "4264b15f7d7b44bb32472d8baef5f4820710f3f2bec26c14ed4ceaa813905cc6",
+    "redactions": 0,
+    "capturedAt": "2026-12-08T20:13:28.376894+00:00",
+    "syncRunId": "layout_knowledge_sync_20261208T200929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\版图 2\\ffe_route_fixed_20261208\\jog_context.png",
+    "sources": [
+      "P91"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 25756,
+    "source_sha256": "f377f418313fd80ed0c4ef9b5e71f66fbff208a57bfcb90644606b78662dd9e4",
+    "snapshot": "attachments/533_jog_context.png",
+    "snapshot_sha256": "f377f418313fd80ed0c4ef9b5e71f66fbff208a57bfcb90644606b78662dd9e4",
+    "redactions": 0,
+    "capturedAt": "2026-12-08T20:13:28.376894+00:00",
+    "syncRunId": "layout_knowledge_sync_20261208T200929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\版图 2\\ffe_route_fixed_20261208\\native_FINAL34\\routing_overview.png",
+    "sources": [
+      "P91"
+    ],
+    "kinds": [
+      "image-view"
+    ],
+    "status": "copied",
+    "bytes": 62970,
+    "source_sha256": "b0dbd21fafc8bad8cc8830cfe737316e4d910b29f93a6790097986113341cbd1",
+    "snapshot": "attachments/534_routing_overview.png",
+    "snapshot_sha256": "b0dbd21fafc8bad8cc8830cfe737316e4d910b29f93a6790097986113341cbd1",
+    "redactions": 0,
+    "capturedAt": "2026-12-08T20:13:28.376894+00:00",
+    "syncRunId": "layout_knowledge_sync_20261208T200929Z"
+  },
+  {
+    "original": "C:\\Users\\admin\\Documents\\ChatGPT\\版图 2\\ffe_route_fixed_20261208\\RESULT_20261208.txt",
+    "sources": [
+      "P91"
+    ],
+    "kinds": [
+      "visible-message-link"
+    ],
+    "status": "copied",
+    "bytes": 1708,
+    "source_sha256": "74af5367b1d58f10604eea012292603235addde1a12b9c8f6ede2cfbb75f37fa",
+    "snapshot": "source-docs/535_RESULT_20261208.txt",
+    "snapshot_sha256": "74af5367b1d58f10604eea012292603235addde1a12b9c8f6ede2cfbb75f37fa",
+    "redactions": 0,
+    "capturedAt": "2026-12-08T20:13:28.376894+00:00",
+    "syncRunId": "layout_knowledge_sync_20261208T200929Z"
   }
 ]

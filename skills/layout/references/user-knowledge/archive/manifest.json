@@ -6,23 +6,24 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 89,
-      "messages": 1285,
+      "turns": 91,
+      "messages": 1331,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796692253,
+      "captureUpdatedAt": 1796737669,
       "status": {
-        "type": "idle"
+        "type": "notLoaded"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-08T04:08:02.573035+00:00",
-      "activeTailTurnId": "01a25332-2c3a-7473-b41c-e7b5fccf1b05",
+      "lastSyncedAt": "2026-12-08T20:13:28.376894+00:00",
+      "activeTailTurnId": "01a25475-92f1-7b52-80f0-25ff3a341c47",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a24e0a-b2e8-7543-91cb-94310f2e4855": "completed",
-        "01a25332-2c3a-7473-b41c-e7b5fccf1b05": "completed"
+        "01a25332-2c3a-7473-b41c-e7b5fccf1b05": "completed",
+        "01a25458-5a62-7062-89f9-d8beee913d35": "completed",
+        "01a25475-92f1-7b52-80f0-25ff3a341c47": "completed"
       }
     },
     {
@@ -49,11 +50,11 @@
       }
     }
   ],
-  "itemPagesFetched": 847,
+  "itemPagesFetched": 854,
   "remainingItemCursors": 0,
-  "scope": "Frozen PAD 1796692253 idle and SST 1796692242 idle. Reread P88/S105 complete tails and captured P89/S106; no pending item cursors. Two new assistant maintenance acknowledgements only, no user messages, new rule, engineering action or attachments. S106 mentions withdrawn AGENTS in an assistant reply without visible new human instruction; archive verbatim, do not amend user rules or current project instructions. Sources now report cwd as 版图 2; identity remains the same two thread IDs. Preserve external contributions, receiver states, daily audits and 16-hour failed-only schedule.",
-  "lastSyncAt": "2026-12-08T04:08:02.573035+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261208T040411Z",
+  "scope": "Frozen PAD 1796737669 notLoaded: P89 boundary reread and full P90/P91, 7 older item pages. SST 1796705742 notLoaded metadata changed but S106 completed tail identical; verified unchanged and source import watermark preserved. P90 placement-only DMY integration; P91 FFE fixed-placement routing with scoped dummy/well edges and 4 NAND correction delivered, no PEX/transient. One login password redacted before saving. Preserve preexisting manual routing/topology rules and attachments from other chats without extending source scope, and preserve 16-hour failed-only schedule.",
+  "lastSyncAt": "2026-12-08T20:13:28.376894+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261208T200929Z",
   "redactionAudit": "redactions.jsonl",
-  "redactedMessages": 1
+  "redactedMessages": 2
 }

@@ -531,6 +531,14 @@
 | 525 | S99 | [NPR_junction.png](attachments/525_NPR_junction.png) | copied |
 | 526 | P87 | pv01_drc.results | source-only |
 | 527 | P87 | pv02_erc.summary | source-only |
+| 528 | P90 | [codex-clipboard-6f8201bc-e23d-4430-a0ad-a27fe2dbcd7d.png](attachments/528_codex-clipboard-6f8201bc-e23d-4430-a0ad-a27fe2dbcd7d.png) | copied |
+| 529 | P90 | [codex-clipboard-179b18bc-b65c-4a7a-822e-9379daaf2342.png](attachments/529_codex-clipboard-179b18bc-b65c-4a7a-822e-9379daaf2342.png) | copied |
+| 530 | P90 | [placement_review.png](attachments/530_placement_review.png) | copied |
+| 531 | P91 | [fixed_lane.png](attachments/531_fixed_lane.png) | copied |
+| 532 | P91 | [via_context.png](attachments/532_via_context.png) | copied |
+| 533 | P91 | [jog_context.png](attachments/533_jog_context.png) | copied |
+| 534 | P91 | [routing_overview.png](attachments/534_routing_overview.png) | copied |
+| 535 | P91 | [RESULT_20261208.txt](source-docs/535_RESULT_20261208.txt) | copied |
 
 完整来源路径、哈希、大小及可用性见 [artifact-manifest.json](artifact-manifest.json)。missing 表示本地原文件已不可用；相关聊天正文仍完整保存。ZIP 设计交付包仅保留原路径，以免把完整 OA/GDS 数据库混入技能知识文件。
 

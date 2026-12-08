@@ -1628,3 +1628,16 @@ LVS正确、几何DRC0/两工艺提示；**5项原有floating.nxwell_float ERC�
 CK2_BUFF0 C10.03→6.82fF、信号CC6.93→4.35；总32网C228.82→223.58fF含两端重复耦合统计，非独立总电容。CKB2_BUFF0 C9.28→9.50、R1018.00→1020.83Ω却边沿好，不能用单个总RC替代耦合对象/相位/分布及前驱波形，未分解贡献。[RC518](source-docs/518_rc_focus07.json)。
 部分约1kΩ路径中872Ω集中于接收端三段局部连接，含局部栅接入，不能全归长金属；R是驱动均匀总1A到单接收栅的诊断，不含MOS Ron。[分解519](source-docs/519_focus07_resistor_trace.json)。另将32缓冲时钟连线RC理想化而MOS不变：TT最差rise/fall7.95/7.71、SS8.22/7.76ps，仅诊断改善空间，非真实可实现版图成绩，也不证明无需改驱动；上游CKBBUFF SS仍23.8ps。
 46条代表波形独立复算与OCEAN一致，2.1–3.9ns的50%交点序列匹配、代表最大相位变化3.82ps；不替代全功能相位/占空比/全PVT/RC角/最终TOP签核。[波形复算517](source-docs/517_waveform_verification.json)。本同步只保存来源证据，不执行EDA。
+
+## P90：DUMMY DRV换入排布版，逐连接距离约束
+
+[P90](archive/pad-ota-digital.md#p90--01a25458-5a62-7062-89f9-d8beee913d35)完成`USB_TX_HW/TX_FFE_PRE_DRV_SST_V2/layout_PLACE_FAN_V2`及`PRE_DRV3`同名view的保存与回读，换入`SST_DRV_POSTSIM_V2_DMY/layout_LVS`；按用户最新保存版只剩FFE/PRE/DRV三块。DRV左移3.66µm，物理图形包围面积约−9.5%，FFE本体保持。36条FFE→PRE/内部/输出连接和24个并联管分排接入口预计距离均未增长，PRE内部预计总长约−6.7%。这是引脚距离估算和排布检查，不是完成TOP布线、跨层耦合提取或速度提升；该次没有新的DRC/LVS/PEX签核声明。[两张用户截图](attachments/528_codex-clipboard-6f8201bc-e23d-4430-a0ad-a27fe2dbcd7d.png)、[第二图](attachments/529_codex-clipboard-179b18bc-b65c-4a7a-822e-9379daaf2342.png)、[排布审查](attachments/530_placement_review.png)。该轮一次登录密码已在持久归档前移除，不保存登录凭据、不继承连接授权。
+
+## P91：固定排布FFE布线及4个NAND匹配修正完成
+
+[P91](archive/pad-ota-digital.md#p91--01a25475-92f1-7b52-80f0-25ff3a341c47)目标为父级I7实际调用的`USB_TX_HW/4_tap_FIR_quater_rate_lvt_w_cp_bk0923/layout_PLACE4_R2L`。基线存在dummy poly、阱/注入层等非布线DRC，用户明确允许局部修边界；后发现I338/I339/I340/I341所用`NANDX16_lvt_USB/layout`只有4指而原图8指，单靠连线无法LVS相符。经限定允许，换正确8指实现并利用各相位左侧空白安排，保留其他124叶单元位置/方向、15条可编辑共享ROD MPP guard和层次。原图未改。早期自动布线/候选阶段的通过不能替代后续原生正式版检查。
+
+最终覆盖上述原view后重新导出核验：2724项DRC几何0，保留`IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1`和`DIODMY_L:WARNING`两项工艺提示；LVS CORRECT，86/86端口、350/350网络、1844/1844原始MOS及552/552合并器件；35项ERC0。按上下金属独立连接岛核查金属层间单cut落点0，poly→M1例外保留；信号≤M5、电源M6横/M7竖。正式OA对象/制造层几何与候选一致，13受保护OA文件哈希不变，仅FFE范围写回，PRE/DRV及父级物理文件保持。本次未PEX或瞬态，不宣称定量C/CC/边沿改善，亦不继承S104另一LVS4版的RC与波形。[正式报告](source-docs/535_RESULT_20261208.txt)、[最终图](attachments/534_routing_overview.png)。
+
+正式层级依赖`layout_FFE_FINAL34`的core和27个局部修正子view；这些并非可按临时名称随意清理的视图。本轮未删除中间文件/view，服务器备份与原始验证路径只按报告留索引，不在知识同步中访问或执行。[NAND/位置检查图](attachments/531_fixed_lane.png)、[落孔上下文](attachments/532_via_context.png)、[局部接入图](attachments/533_jog_context.png)。当前其他聊天已手动新增的同层直连、等宽轮廓、INV拓扑规范保留；本轮不声称这些后续规则均由P91正式版验证通过。
+

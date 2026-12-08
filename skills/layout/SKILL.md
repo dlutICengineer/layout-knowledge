@@ -46,6 +46,7 @@ metadata:
 
 ## 器件放置和匹配
 
+- **即使没有 symbol，也必须先识别熟悉电路拓扑，再按库内基本布局组织。** 反相器先读[USB_TX_HW 实读布局规范](references/user-knowledge/inverter-layout-usb-tx-hw.md)，采用紧凑 P/N 配对、对齐共栅与就近共漏；禁止散摆后靠长线绕接拼回功能。
 - 紧凑拼接执行最新[dummy 占用与 guard 间距上限准则](references/user-knowledge/user-rules.md#compact-dummy-guard-gap)，核对真实边缘而非仅看包围框。
 - 先标出误差敏感组和寄生敏感网络，再选择放置方式。比较紧凑对称、交叉指和共质心的梯度抑制、互连电容、电阻及面积代价；不要对所有高速差分对强制共质心。
 - 核对匹配单元的有效尺寸、数量、方向、源漏端连接、邻居环境、扩散共享、阱边距离和工艺允许的布局相关效应。镜像或旋转是否等效应由 PDK/器件模型确认。
@@ -56,7 +57,7 @@ metadata:
 ## 布线和电源
 
 - **禁止哑铃形、纺锤形、塔形台阶及忽宽忽窄走线**；所有金属层执行[横平竖直、等宽加宽对齐与过孔排齐硬约束](references/user-knowledge/user-rules.md#rectilinear-uniform-routing)，按实际合并轮廓验收。
-- **所有金属层**执行用户的[同层直连、非必要不跳层准则](references/user-knowledge/user-rules.md#same-layer-routing)，不能仅为默认横竖分层增加升降层。
+- **所有金属层**执行用户的[同层直连、非必要不跳层准则](references/user-knowledge/user-rules.md#same-layer-routing)，短而直接为基本：禁止本可同层完成却采用 M3→M4→M3 等往返跳层，也禁止为了避免跳层而绕远；沿完整路径比较线长与 R/C/CC，说明保留换层的必要性。
 - 信号布线必须执行用户的[长线宽度下限与随长度加宽准则](references/user-knowledge/user-rules.md#signal-wire-width)，同时缩短真实连接并控制加宽后的 C/CC。
 - 对差分/匹配网络同时检查层次、线宽、长度、过孔阵列、拐弯、负载、耦合环境和端口引出；以提取后的不平衡及电路性能为判断依据。不要仅为图形等长增加有害绕线。
 - 从高阻、高带宽、反馈、采样、时钟等敏感节点出发安排连接；按电路需求限制走线电阻、对地电容和互耦电容。

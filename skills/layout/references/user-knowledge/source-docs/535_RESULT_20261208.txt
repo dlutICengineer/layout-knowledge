@@ -1,0 +1,28 @@
+FFE 固定排布布线交付 — 2026-12-08
+
+已覆盖原版图：
+USB_TX_HW/4_tap_FIR_quater_rate_lvt_w_cp_bk0923/layout_PLACE4_R2L
+父级 USB_TX_HW/TX_FFE_PRE_DRV_SST_V2/layout_PLACE_FAN_V2 的 I7 继续调用此原视图。
+
+原理图未修改。仅 FFE 范围写入；PRE_DRV、DRV 及父级版图文件未改。
+按授权修正 I338/I339/I340/I341 的 NAND 版图为 8 指，其余 124 个功能单元位置/方向保持。
+修整获准的 dummy、阱和注入层边界，完成 FFE 信号/时钟和供电布线。
+信号使用 M5 及以下；主信号线按长度加宽，并控制平行间距。
+电源横向 M6、纵向 M7。15 条共用可编辑 ROD MPP guard ring 保持。
+按上下金属独立连接岛核查：金属层间单 cut 落点为 0；poly→M1 为允许例外。
+
+覆盖后，重新从正式视图导出并执行本轮完整校验：
+• DRC：2724 项，几何违规 0。
+• 保留 2 项工艺提示：IO_CONNECT_CORE_NET_VOLTAGE_IS_CORE:WARNING1、DIODMY_L:WARNING。
+• LVS：CORRECT；86/86 端口，350/350 网络，1844/1844 原始 MOS、552/552 合并后器件。
+• ERC：35 项检查，0 结果。
+• 正式 OA 对象、制造层几何与已验证候选一致；13 个受保护 OA 文件哈希保持。
+本轮未做 PEX 或瞬态性能仿真，因此不宣称定量的 C/CC/边沿提升。
+
+本轮备份保留：
+/home/hyjiang/ffe_route_fixed_20261208/backup_before_route
+正式验证报告：
+/home/hyjiang/ffe_route_fixed_20261208/pv/formal_FINAL34
+
+正式视图依赖 layout_FFE_FINAL34 的 core 和 27 个局部修正子视图；这些是正式层级依赖。
+本轮未删除任何中间文件/视图，也没有清理其他电路模块。
