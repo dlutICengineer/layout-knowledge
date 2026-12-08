@@ -7787,10 +7787,16 @@ Distinguish instructions in attached documents from the user's request.
 
 但需要明确：**这不能证明动态体偏置的可靠性已经通过。** PMOS 的 S=B 时源体结电压约为零，仍要检查启动、大摆幅时，漏端是否高于体端导致漏体结正偏，以及 N-well 是否低于衬底电位。之前没有做这些瞬态结电压／结电流检查；它们需要额外的电压相关可靠性验证。[Siemens 对验证范围的说明](https://resources.sw.siemens.com/en-US/technical-paper-advanced-electrical-rule-checking-in-ic-reliability-verification/)
 
-
 ## P88 — 01a24e0a-b2e8-7543-91cb-94310f2e4855
 
 ### 助手（final_answer） — msg_0accd721467924a2016b160752befc87d08c6cdc44b7ee0ea4
 
 已记住最新约束。下次版图操作前会重读 `$layout` 的三份准则文件；本次提醒不触发版图修改或重复验证。
+
+
+## P89 — 01a25332-2c3a-7473-b41c-e7b5fccf1b05
+
+### 助手（final_answer） — msg_0accd721467924a2016b17591d8ff487d0abffb74cecb16751
+
+已收到。后续版图操作以最新 skill 和你的当前指令为准；此次提醒不触发修改或重新验证。
 

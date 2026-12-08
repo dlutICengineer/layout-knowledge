@@ -10488,10 +10488,16 @@ SS 下实际接收栅端上升沿：
 
 [完整边沿、寄生及波形报告](C:/Users/admin/Documents/ChatGPT/ADC_based补偿/ffe_clock_opt_20261207/clock_optimization_report.html)
 
-
 ## S105 — 01a24e0a-70b2-71b3-bdc2-bcab0c59b09b
 
 ### 助手（final_answer） — msg_00e14e73e070ffb1016b1606d2fe4087d0ac340bfa5d2e2015
 
 收到。下次版图操作前会重读 `$layout` 三份准则，按最新授权范围执行；这条提醒不触发额外改版或重复验证。
+
+
+## S106 — 01a25331-f28b-7ba0-a583-8c36e7e349bf
+
+### 助手（final_answer） — msg_00e14e73e070ffb1016b175912311487d0a444ac2779a59495
+
+收到。后续版图操作前会重读最新 `$layout`，以当前用户指令为准；此前撤销的 AGENTS.md 约定不再适用。
 

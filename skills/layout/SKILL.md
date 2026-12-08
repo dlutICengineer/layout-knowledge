@@ -55,6 +55,8 @@ metadata:
 
 ## 布线和电源
 
+- **禁止哑铃形、纺锤形、塔形台阶及忽宽忽窄走线**；所有金属层执行[横平竖直、等宽加宽对齐与过孔排齐硬约束](references/user-knowledge/user-rules.md#rectilinear-uniform-routing)，按实际合并轮廓验收。
+- **所有金属层**执行用户的[同层直连、非必要不跳层准则](references/user-knowledge/user-rules.md#same-layer-routing)，不能仅为默认横竖分层增加升降层。
 - 信号布线必须执行用户的[长线宽度下限与随长度加宽准则](references/user-knowledge/user-rules.md#signal-wire-width)，同时缩短真实连接并控制加宽后的 C/CC。
 - 对差分/匹配网络同时检查层次、线宽、长度、过孔阵列、拐弯、负载、耦合环境和端口引出；以提取后的不平衡及电路性能为判断依据。不要仅为图形等长增加有害绕线。
 - 从高阻、高带宽、反馈、采样、时钟等敏感节点出发安排连接；按电路需求限制走线电阻、对地电容和互耦电容。
