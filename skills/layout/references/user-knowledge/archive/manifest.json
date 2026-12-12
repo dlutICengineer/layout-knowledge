@@ -6,55 +6,54 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 91,
-      "messages": 1331,
+      "turns": 92,
+      "messages": 1332,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796737669,
+      "captureUpdatedAt": 1796778462,
       "status": {
         "type": "notLoaded"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-08T20:13:28.376894+00:00",
-      "activeTailTurnId": "01a25475-92f1-7b52-80f0-25ff3a341c47",
+      "lastSyncedAt": "2026-12-09T12:14:08.782693+00:00",
+      "activeTailTurnId": "01a25855-9baa-7441-b5d0-2c37dbbf8ab9",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a25332-2c3a-7473-b41c-e7b5fccf1b05": "completed",
-        "01a25458-5a62-7062-89f9-d8beee913d35": "completed",
-        "01a25475-92f1-7b52-80f0-25ff3a341c47": "completed"
+        "01a25475-92f1-7b52-80f0-25ff3a341c47": "completed",
+        "01a25855-9baa-7441-b5d0-2c37dbbf8ab9": "completed"
       }
     },
     {
       "key": "sst-predrv-ffe",
       "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 106,
-      "messages": 1680,
+      "turns": 107,
+      "messages": 1681,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1796692242,
+      "captureUpdatedAt": 1796778446,
       "status": {
-        "type": "idle"
+        "type": "notLoaded"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-08T04:08:02.573035+00:00",
-      "activeTailTurnId": "01a25331-f28b-7ba0-a583-8c36e7e349bf",
+      "lastSyncedAt": "2026-12-09T12:14:08.782693+00:00",
+      "activeTailTurnId": "01a25855-532a-73f2-8b75-a759f0c3ffa9",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a24e0a-70b2-71b3-bdc2-bcab0c59b09b": "completed",
-        "01a25331-f28b-7ba0-a583-8c36e7e349bf": "completed"
+        "01a25331-f28b-7ba0-a583-8c36e7e349bf": "completed",
+        "01a25855-532a-73f2-8b75-a759f0c3ffa9": "completed"
       }
     }
   ],
-  "itemPagesFetched": 854,
+  "itemPagesFetched": 860,
   "remainingItemCursors": 0,
-  "scope": "Frozen PAD 1796737669 notLoaded: P89 boundary reread and full P90/P91, 7 older item pages. SST 1796705742 notLoaded metadata changed but S106 completed tail identical; verified unchanged and source import watermark preserved. P90 placement-only DMY integration; P91 FFE fixed-placement routing with scoped dummy/well edges and 4 NAND correction delivered, no PEX/transient. One login password redacted before saving. Preserve preexisting manual routing/topology rules and attachments from other chats without extending source scope, and preserve 16-hour failed-only schedule.",
-  "lastSyncAt": "2026-12-08T20:13:28.376894+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261208T200929Z",
+  "scope": "Frozen PAD1796778462 and SST1796778446, both notLoaded. Full P91/S106 boundary reread, P91 required6 older item pages. New P92/S107 are completed assistant maintenance acknowledgements only. No new user teaching, correction, circuit action, verification or attachments. Preserve all manual rules, external contributions, daily audits, archives and16hour failed-only schedule.",
+  "lastSyncAt": "2026-12-09T12:14:08.782693+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261209T121043Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 2
 }

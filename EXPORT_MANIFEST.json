@@ -1,19 +1,19 @@
 {
-  "export_date": "2026-12-09 07:02:24",
+  "export_date": "2026-12-12 19:17:23",
   "timezone": "Asia/Shanghai",
   "visibility": "public",
-  "source_success_run": "layout_knowledge_sync_20261208T200929Z",
-  "source_success_at": "2026-12-08T20:15:22.450239+00:00",
+  "source_success_run": "layout_knowledge_sync_20261209T121043Z",
+  "source_success_at": "2026-12-09T12:14:20.773132+00:00",
   "sources": [
     {
       "name": "pad-ota-digital",
-      "messages": 1331,
-      "turns": 91
+      "messages": 1332,
+      "turns": 92
     },
     {
       "name": "sst-predrv-ffe",
-      "messages": 1680,
-      "turns": 106
+      "messages": 1681,
+      "turns": 107
     }
   ],
   "files": [
@@ -49,8 +49,8 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/manifest.json",
-      "sha256": "e84b0f7ae140221dfe715124aa2e87680954547715b18a4c3fca4302e3b34766",
-      "git_blob_sha": "0270f4f3140001ccfe8a791d2f12f910bc810a78"
+      "sha256": "c468fcd9f6375db4887231c59bce26e9a32acb2bdd5a6c20ac3fce0d65f59f71",
+      "git_blob_sha": "974677e61c43858d0f8de8b314411b2c2bb8e1c2"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital-artifacts.json",
@@ -59,13 +59,13 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.jsonl",
-      "sha256": "7e4839e104106e4f4ab7a8a7da3641c8758f4a51bb13ad9e73c833e1b3f09a09",
-      "git_blob_sha": "ec71990704ff8cc0b712e471121223a81a64940e"
+      "sha256": "cf078bd2590e7ee9a8ad7018482a6bcec51f86a872d7c11ee3ff0301ad972dcb",
+      "git_blob_sha": "624d930a9d5c959fbc09245620ea5abc068e8e99"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.md",
-      "sha256": "4b6661300bea1c2824b3f0a906b3e80f01eebb14d5f19474973fc8a45d23bc8c",
-      "git_blob_sha": "cba5f273b9e64570224d065405e182108c81dcfc"
+      "sha256": "992ae3daeb6987f846f7822ac7d5bad851496cab70563c0146b8e6e5fb70e918",
+      "git_blob_sha": "4ccf0b87c5f651b00f6aac83108a58cb227ba691"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/redactions.jsonl",
@@ -79,13 +79,13 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.jsonl",
-      "sha256": "8cae180f183f9d554ca0d17fd0956427a13f37c8183f989e5cdf4e901439eb3e",
-      "git_blob_sha": "225298742b44846a47fff8fb12985d076efeec5c"
+      "sha256": "34b64775ed89cc15ab7d29d811f09b7f27e3b8a89c44fe166dcbbcb6604eecf0",
+      "git_blob_sha": "e03b7da68fd7cb56901dee84780b5799aedd390f"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.md",
-      "sha256": "14b39bef776f8aa4b91c36862a66f4bde505808eca6e3383e5eba73547cad0d2",
-      "git_blob_sha": "31e832391a5ca76a6cba14e063df78420fa92c21"
+      "sha256": "6d36289083b3a2f57ddd66a7187afab7e20a098155c2f64e8de3fae412afdd8a",
+      "git_blob_sha": "9ad1efb3ac38f58a3392c19e353ff67fa2a3c54e"
     },
     {
       "path": "skills/layout/references/user-knowledge/artifact-catalog.md",
@@ -1099,18 +1099,18 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/sync-log.jsonl",
-      "sha256": "9968b339627cbf19c6b21962fb09a439526fe8206e3723fe83b972771d10442c",
-      "git_blob_sha": "27ca593dc142a3cd26f239ff9de140c582d0a616"
+      "sha256": "222f33006fc68fa699fa847c6b224d3af90b2799e91058fb0e20cdf2b40d79bf",
+      "git_blob_sha": "447ac8573f183bc2d451cb3b6a514a356af47f4f"
     },
     {
       "path": "skills/layout/references/user-knowledge/sync-state.json",
-      "sha256": "8f8596ad492daea89e7f0467aad6c98c45e2697cb7cb5648855c76b71f9e40c6",
-      "git_blob_sha": "ff22433fc362d08bb818ca6509697ab9ea92d945"
+      "sha256": "ca7f7e92b1a745f5590b37892943f649e7994a9b55ef9038a7bef39ed00330fa",
+      "git_blob_sha": "3d001432178db51533a5c60fac44a1173b270f7d"
     },
     {
       "path": "skills/layout/references/user-knowledge/turn-index.md",
-      "sha256": "396ed61b2dc190f8e76a873be06d7d31d54f6ea3b7dc2fed94b336244bfc2f60",
-      "git_blob_sha": "a379ba592a732c495fad88a5890515b893fed137"
+      "sha256": "53c612b9c569e092e672da4dc0aec0b17a2c818ec1c41214800234e6a52a0d6e",
+      "git_blob_sha": "3285917d8ad552e1fa5d7f3469829de66d790c33"
     },
     {
       "path": "skills/layout/references/user-knowledge/user-rules.md",
@@ -1119,6 +1119,62 @@
     }
   ],
   "excluded_attachments": [
+    {
+      "path": "references/deepseek-handoff/INDEX.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/MANIFEST.csv",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/README.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/00-profile.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/01-layout.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/02-analog.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/03-adc.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/04-highspeed.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/05-clock-pll.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/06-tools-env.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/07-deliverables.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/08-open-issues.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/references/09-index.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
+    {
+      "path": "references/deepseek-handoff/SKILL.md",
+      "reason": "Public disclosure awaiting explicit approval"
+    },
     {
       "path": "references/user-knowledge/attachments/023_sym3.png",
       "reason": "Binary/non-text attachment retained locally"
@@ -2527,7 +2583,7 @@
   "validation": {
     "json_jsonl": "PASS",
     "secret_scan": "PASS",
-    "relative_links_checked": 1711,
+    "relative_links_checked": 1713,
     "documented_unavailable_links": [
       {
         "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
@@ -5936,5 +5992,75 @@
       }
     ]
   },
-  "scope": "Successful local text snapshot; public repository; external contributions retained; no deletion or force push"
+  "withheld_pending_approval": [
+    {
+      "path": "references/deepseek-handoff/INDEX.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/MANIFEST.csv",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/README.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/00-profile.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/01-layout.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/02-analog.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/03-adc.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/04-highspeed.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/05-clock-pll.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/06-tools-env.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/07-deliverables.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/08-open-issues.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/references/09-index.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/deepseek-handoff/SKILL.md",
+      "action": "not_exported"
+    },
+    {
+      "path": "references/sources.md",
+      "action": "retained_verified_published_version"
+    },
+    {
+      "path": "references/user-knowledge/INDEX.md",
+      "action": "retained_verified_published_version"
+    },
+    {
+      "path": "SKILL.md",
+      "action": "retained_verified_published_version"
+    }
+  ],
+  "scope": "Previously authorized layout text scope; withheld content is not published; public repository; external contributions retained; no deletion or force push"
 }
