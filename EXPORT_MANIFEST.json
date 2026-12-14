@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-12 19:17:23",
+  "export_date": "2026-12-14 14:44:36",
   "timezone": "Asia/Shanghai",
   "visibility": "public",
   "source_success_run": "layout_knowledge_sync_20261209T121043Z",
@@ -29,13 +29,18 @@
     },
     {
       "path": "skills/layout/agents/openai.yaml",
-      "sha256": "8f8ee8d84e304f2c0a6f8eb9da7de3910e610b344eb5e1f15f52e1fc5bd4604b",
-      "git_blob_sha": "999f3327e0ce9fcebab4c0166b461315ed16ba15"
+      "sha256": "b7b5729225303b3faee29b79d486cfa3cc08be2706e192111480cca50d149eac",
+      "git_blob_sha": "d7a62306f10005676e7eec3a18b39b23ebee37bd"
     },
     {
       "path": "skills/layout/references/high-speed.md",
       "sha256": "c33c9ed760d1f1665d98d39db2d18f46347d42c395cb5f132d5a0d4bc2e83dc0",
       "git_blob_sha": "cba8c8d65a912af7750744fab0be45e8a0d0b5cb"
+    },
+    {
+      "path": "skills/layout/references/layout-decisions.md",
+      "sha256": "d1faa593747f76755965d081791a2627b6ef4fdf17a12dbe00b6a62a38c6fea3",
+      "git_blob_sha": "67a6f0bdec8eb89aefa719572230b5a26fb24ca7"
     },
     {
       "path": "skills/layout/references/sources.md",
@@ -1114,8 +1119,8 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/user-rules.md",
-      "sha256": "e02a160cb463e5d8d6c7e48bac6a29fbe83db1d2da90b3adb7e9074d5ccfd77c",
-      "git_blob_sha": "eb85856d05c941deb041d86e32ba6e1a92dd27be"
+      "sha256": "15ad9ded25aaa52967d180f949caea900c026be109796e64962d632fb98d264a",
+      "git_blob_sha": "2931c78ce57261ef895c9b0caf561cc2c96b6344"
     }
   ],
   "excluded_attachments": [
@@ -1665,6 +1670,26 @@
     },
     {
       "path": "references/user-knowledge/attachments/20261208_usb_tx_hw_inverter_geometry.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/20261213_amp_buffer2.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/20261213_clfia.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/20261213_fvf_end.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/20261213_fvf_frame.png",
+      "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "references/user-knowledge/attachments/20261213_via_stack.png",
       "reason": "Binary/non-text attachment retained locally"
     },
     {
@@ -2574,6 +2599,10 @@
     {
       "path": "references/user-knowledge/source-docs/20261208_usb_tx_hw_inverter_reference.tgz",
       "reason": "Binary/non-text attachment retained locally"
+    },
+    {
+      "path": "scripts/check_strokes.py",
+      "reason": "Binary/non-text attachment retained locally"
     }
   ],
   "redactions": {},
@@ -2583,8 +2612,23 @@
   "validation": {
     "json_jsonl": "PASS",
     "secret_scan": "PASS",
-    "relative_links_checked": 1713,
+    "relative_links_checked": 1729,
     "documented_unavailable_links": [
+      {
+        "from": "skills/layout/references/layout-decisions.md",
+        "target": "user-knowledge/attachments/20261208_rectilinear_05.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/layout-decisions.md",
+        "target": "user-knowledge/attachments/20261208_rectilinear_03.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/layout-decisions.md",
+        "target": "../scripts/check_strokes.py",
+        "reason": "excluded_attachment"
+      },
       {
         "from": "skills/layout/references/user-knowledge/artifact-catalog.md",
         "target": "attachments/023_sym3.png",
@@ -5922,6 +5966,16 @@
       },
       {
         "from": "skills/layout/references/user-knowledge/user-rules.md",
+        "target": "attachments/20261213_amp_buffer2.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/user-rules.md",
+        "target": "attachments/20261213_clfia.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/user-rules.md",
         "target": "attachments/20261208_inverter_forbidden.png",
         "reason": "excluded_attachment"
       },
@@ -5968,6 +6022,21 @@
       {
         "from": "skills/layout/references/user-knowledge/user-rules.md",
         "target": "attachments/20261208_rectilinear_06.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/user-rules.md",
+        "target": "attachments/20261213_fvf_frame.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/user-rules.md",
+        "target": "attachments/20261213_via_stack.png",
+        "reason": "excluded_attachment"
+      },
+      {
+        "from": "skills/layout/references/user-knowledge/user-rules.md",
+        "target": "attachments/20261213_fvf_end.png",
         "reason": "excluded_attachment"
       },
       {
