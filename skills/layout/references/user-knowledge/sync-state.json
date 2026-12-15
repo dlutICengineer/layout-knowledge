@@ -4,45 +4,15 @@
   "automationName": "版图知识库自动同步",
   "enabledDate": "2026-11-27",
   "timezone": "Asia/Shanghai",
-  "schedule": "Every sixteen hours, incremental local thread heartbeat",
+  "schedule": "Every thirty-two hours, incremental local thread heartbeat",
   "notificationPolicy": "failed_runs_only",
   "initialImportDate": "2026-11-27",
   "lastAutomaticRun": {
-    "runId": "layout_knowledge_sync_20261209T121043Z",
-    "triggeredAt": "2026-12-09T12:10:43.720Z",
-    "capturedAt": "2026-12-09T12:14:08.782693+00:00",
+    "runId": "layout_knowledge_sync_20261214T143841Z",
+    "triggeredAt": "2026-12-14T14:38:41.645Z",
     "status": "success",
-    "sources": [
-      {
-        "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
-        "addedMessages": 1,
-        "updatedMessages": 0,
-        "addedArtifactReferences": 0,
-        "importedTurns": 92,
-        "importedMessages": 1332,
-        "sourceUpdatedAt": 1796778462,
-        "capturedTurnStatuses": {
-          "01a25475-92f1-7b52-80f0-25ff3a341c47": "completed",
-          "01a25855-9baa-7441-b5d0-2c37dbbf8ab9": "completed"
-        }
-      },
-      {
-        "threadId": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
-        "addedMessages": 1,
-        "updatedMessages": 0,
-        "addedArtifactReferences": 0,
-        "importedTurns": 107,
-        "importedMessages": 1681,
-        "sourceUpdatedAt": 1796778446,
-        "capturedTurnStatuses": {
-          "01a25331-f28b-7ba0-a583-8c36e7e349bf": "completed",
-          "01a25855-532a-73f2-8b75-a759f0c3ffa9": "completed"
-        }
-      }
-    ],
-    "backupDirectory": "C:\\Users\\admin\\Documents\\ChatGPT\\ADC_based补偿\\layout_knowledge_sync_20261209T121043Z\\before",
-    "skippedSources": [],
-    "preparedForPublicationAt": "2026-12-09T12:14:20.773132+00:00",
+    "backupDirectory": "G:\\relief\\project\\layout_knowledge_sync_20261214T143841Z\\before",
+    "preparedForPublicationAt": "2026-12-14T14:45:53.007436+00:00",
     "validation": {
       "skillFormat": "Skill is valid!",
       "archiveCounts": "PASS",
@@ -50,36 +20,68 @@
       "messageDeduplication": "PASS",
       "messageHashes": "PASS",
       "localLinks": "PASS",
+      "localLinksChecked": 1710,
       "attachmentHashes": "PASS",
       "credentialRedactionAudit": "PASS",
       "redactedMessages": 2,
-      "totalTurns": 199,
-      "totalMessages": 3013,
+      "totalTurns": 201,
+      "totalMessages": 3015,
       "userMessages": 355,
+      "assistantMessages": 2660,
       "copiedArtifacts": 531,
-      "sourceTasks": "Only P92/S107 maintenance acknowledgements; no new human instruction, engineering execution, validation or authorization. Repeated P91 delivery statement in a reminder is not a fresh verification and does not verify later manual rules."
-    }
+      "sourceTasks": "P93 和 S108 只有维护提醒的助手回执。没有新用户教学、工程操作授权或验证结果。"
+    },
+    "capturedAt": "2026-12-14T14:45:52.554985+00:00",
+    "sources": [
+      {
+        "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
+        "addedMessages": 1,
+        "updatedMessages": 0,
+        "addedArtifactReferences": 0,
+        "importedTurns": 93,
+        "importedMessages": 1333,
+        "sourceUpdatedAt": 1797142116,
+        "capturedTurnStatuses": {
+          "01a25855-9baa-7441-b5d0-2c37dbbf8ab9": "completed",
+          "01a26ceb-c9e5-7631-bc3c-2bb8f528d622": "completed"
+        }
+      },
+      {
+        "threadId": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
+        "addedMessages": 1,
+        "updatedMessages": 0,
+        "addedArtifactReferences": 0,
+        "importedTurns": 108,
+        "importedMessages": 1682,
+        "sourceUpdatedAt": 1797142118,
+        "capturedTurnStatuses": {
+          "01a25855-532a-73f2-8b75-a759f0c3ffa9": "completed",
+          "01a26ceb-0c20-7460-998f-906034f526f0": "completed"
+        }
+      }
+    ],
+    "skippedSources": []
   },
-  "note": "Incremental sync completed with backups, full captured-tail pagination, unchanged historical messages, deduplication, attachment hashes and local-link checks. Added2assistant maintenance acknowledgements,0user messages,0rules/lessons/engineering results/attachments. Reread P91/S106 boundaries,6item pages for P91; allcaptured turns completed, no truncation or body revisions. Preserve manual rules/assets, historical2redactions, external entries, receiver state,16hour failed-only schedule. NoEDA/server/sourcechat actions.",
+  "note": "复读 P92 和 S107 并核对正文哈希，新增 P93 和 S108 两条助手维护回执。所有轮次均已读全，无截断或修订。新增用户消息、准则、教训、工程结果和附件均为 0。保留既有手动准则、外部贡献及两条脱敏记录。已按应用实际计划校正技能中的同步间隔。未更改应用计划，未操作工程或来源聊天。",
   "sources": [
     {
       "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "hostId": "local",
       "title": "版图PAD OTA 数字模块",
       "archiveKey": "pad-ota-digital",
-      "importedThreadUpdatedAt": 1796778462,
-      "importedTurns": 92,
-      "importedMessages": 1332,
-      "lastImportedTurnId": "01a25855-9baa-7441-b5d0-2c37dbbf8ab9",
-      "lastImportedMessageId": "msg_0accd721467924a2016b18a9dda72087d0850aca569fd55756",
+      "importedThreadUpdatedAt": 1797142116,
+      "importedTurns": 93,
+      "importedMessages": 1333,
+      "lastImportedTurnId": "01a26ceb-c9e5-7631-bc3c-2bb8f528d622",
+      "lastImportedMessageId": "msg_0accd721467924a2016b1def07bfcc87d0b01deabdc77247c1",
       "sourceStatusAtImport": {
         "type": "notLoaded"
       },
-      "archiveSha256": "1ce4b70c09c64190ed29ea09c5419df63ccac8b014dd01dcf72cf96315af9245",
+      "archiveSha256": "dc8419a6ebb136f1e9c848389e765c4f7cb0b79fdb413649ea0ffd9b621bcbd0",
       "tailMessageHashes": {
-        "msg_0accd721467924a2016b18a9dda72087d0850aca569fd55756": "6dcbef9a461703e6aebdd0a4218b65135d3623afcb139f8f29af5c2185f3a10b"
+        "msg_0accd721467924a2016b1def07bfcc87d0b01deabdc77247c1": "736de60df6c9a556fdf339b4c0bdedc149509c312936697e9d32d168181b7f24"
       },
-      "lastSyncedAt": "2026-12-09T12:14:08.782693+00:00",
+      "lastSyncedAt": "2026-12-14T14:45:52.554985+00:00",
       "lastImportedTurnStatus": "completed"
     },
     {
@@ -87,19 +89,19 @@
       "hostId": "local",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
       "archiveKey": "sst-predrv-ffe",
-      "importedThreadUpdatedAt": 1796778446,
-      "importedTurns": 107,
-      "importedMessages": 1681,
-      "lastImportedTurnId": "01a25855-532a-73f2-8b75-a759f0c3ffa9",
-      "lastImportedMessageId": "msg_00e14e73e070ffb1016b18a9cd182887d092ef044fcd782c33",
+      "importedThreadUpdatedAt": 1797142118,
+      "importedTurns": 108,
+      "importedMessages": 1682,
+      "lastImportedTurnId": "01a26ceb-0c20-7460-998f-906034f526f0",
+      "lastImportedMessageId": "msg_00e14e73e070ffb1016b1deee490fc87d08ae01aea29521571",
       "sourceStatusAtImport": {
         "type": "notLoaded"
       },
-      "archiveSha256": "488ff2a8cdef7ea11aba27f2da8d01e7459b39182c2bd58b9551b121aa4b1690",
+      "archiveSha256": "e83aabce8c5b3f2c53487a7fcf5fab14139527a242f16103f0fef7b9ab1dbb81",
       "tailMessageHashes": {
-        "msg_00e14e73e070ffb1016b18a9cd182887d092ef044fcd782c33": "a9a7b7259ce0159bd706a1e1f6f682133cfda6120b2abeff444780b5210a89ea"
+        "msg_00e14e73e070ffb1016b1deee490fc87d08ae01aea29521571": "f663efb570b92fe25ea3356504a07b01f0339fd9a6f4dcf0da8748a42edaee2b"
       },
-      "lastSyncedAt": "2026-12-09T12:14:08.782693+00:00",
+      "lastSyncedAt": "2026-12-14T14:45:52.554985+00:00",
       "lastImportedTurnStatus": "completed"
     }
   ],
@@ -159,15 +161,15 @@
     }
   },
   "lastScheduleChange": {
-    "changedAt": "2026-12-07T12:00:04.573000+00:00",
-    "dateAsiaShanghai": "2026-12-07",
-    "reason": "用户再次要求更新频率减半；应用已由8小时更新为16小时并回读确认",
-    "previousIntervalHours": 8,
-    "intervalHours": 16,
+    "changedAt": "2026-12-13T06:38:29.100000+00:00",
+    "dateAsiaShanghai": "2026-12-13",
+    "reason": "用户要求将更新频率减半。已核对应用内生效的 32 小时间隔，本轮只校正技能内的记录。",
+    "previousIntervalHours": 16,
+    "intervalHours": 32,
     "automationId": "automation",
     "notificationPolicy": "failed_runs_only",
     "sourceWatermarksUnchangedByScheduleChange": true,
-    "recordReconciledInRun": "layout_sync_schedule_20261207T120135Z"
+    "recordReconciledInRun": "layout_knowledge_sync_20261214T143841Z"
   },
   "scheduleChangeHistory": [
     {
@@ -201,6 +203,17 @@
       "notificationPolicy": "failed_runs_only",
       "sourceWatermarksUnchangedByScheduleChange": true,
       "recordReconciledInRun": "layout_knowledge_sync_20261206T114632Z"
+    },
+    {
+      "changedAt": "2026-12-07T12:00:04.573000+00:00",
+      "dateAsiaShanghai": "2026-12-07",
+      "reason": "用户再次要求更新频率减半；应用已由8小时更新为16小时并回读确认",
+      "previousIntervalHours": 8,
+      "intervalHours": 16,
+      "automationId": "automation",
+      "notificationPolicy": "failed_runs_only",
+      "sourceWatermarksUnchangedByScheduleChange": true,
+      "recordReconciledInRun": "layout_sync_schedule_20261207T120135Z"
     }
   ]
 }
