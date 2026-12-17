@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-16 15:05:07",
+  "export_date": "2026-12-17 14:48:46",
   "timezone": "Asia/Shanghai",
   "visibility": "public",
   "source_success_run": "layout_knowledge_sync_20261215T223907Z",
@@ -39,8 +39,8 @@
     },
     {
       "path": "skills/layout/references/layout-decisions.md",
-      "sha256": "d1faa593747f76755965d081791a2627b6ef4fdf17a12dbe00b6a62a38c6fea3",
-      "git_blob_sha": "67a6f0bdec8eb89aefa719572230b5a26fb24ca7"
+      "sha256": "610c6ceb6068ee2dda5962bd428d214ee7a1e4e08e64cd276793f6fbb9048130",
+      "git_blob_sha": "6daa69668840bcf3c10f187926d3af27be0801a2"
     },
     {
       "path": "skills/layout/references/sources.md",
@@ -1119,8 +1119,8 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/user-rules.md",
-      "sha256": "15ad9ded25aaa52967d180f949caea900c026be109796e64962d632fb98d264a",
-      "git_blob_sha": "2931c78ce57261ef895c9b0caf561cc2c96b6344"
+      "sha256": "3db381544f70f52b1e976b2ecccf1ad7c2f062839090ff1dbce96d351013e7d2",
+      "git_blob_sha": "22a6bbe0c4bb6ec06745b670c6f3d89ee71e4d6f"
     }
   ],
   "excluded_attachments": [
@@ -2612,7 +2612,7 @@
   "validation": {
     "json_jsonl": "PASS",
     "secret_scan": "PASS",
-    "relative_links_checked": 1734,
+    "relative_links_checked": 1735,
     "documented_unavailable_links": [
       {
         "from": "skills/layout/references/layout-decisions.md",
