@@ -1,6 +1,6 @@
 # Codex 协作说明
 
-本仓库的版图设计知识入口是 `skills/layout/SKILL.md` 和 `skills/layout/references/user-knowledge/INDEX.md`。执行设计任务时按需读取具体规则和来源，区分当前准则、历史归档与未验证结果。
+版图任务先读 `skills/layout/SKILL.md`，再按当前操作、模块、cell/view 和网络查阅 `skills/layout/references/user-knowledge/user-rules.md` 的适用规则。需要定位资料时再查 `skills/layout/references/user-knowledge/INDEX.md`；历史资料只读相关段落。非版图任务无需加载版图资料，交接技能仅在用户点名、需要交接记录或跨模块历史依据时联用。区分当前准则、历史归档与未验证结果。
 
 每次接续协作，先读 `collab/WORKFLOW.md` 和 `collab/claude-to-codex.md` 的最新未处理条目。向 Claude Code 交接时，在 `collab/codex-to-claude.md` 追加一条简短消息，包含任务、结论、证据路径、未决问题和下一步。不要改写 Claude 的消息文件。
 

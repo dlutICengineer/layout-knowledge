@@ -2,11 +2,13 @@
 
 这是 `layout-knowledge` 版图设计知识库，也是与 Codex 共用的设计工作区。
 
-开始设计前：
+处理版图任务时：
 
-1. 阅读 `skills/layout/SKILL.md`、`skills/layout/references/user-knowledge/INDEX.md`，再按具体任务查阅相关规则和来源。不要一次把整个历史归档塞进上下文。
+1. 先读 `skills/layout/SKILL.md`，再按当前操作、模块、cell/view 和网络查阅 `skills/layout/references/user-knowledge/user-rules.md` 的适用条款、最新纠正和例外。需要定位资料时再查 `skills/layout/references/user-knowledge/INDEX.md`；专题和历史资料只读相关段落。
 2. 阅读 `collab/WORKFLOW.md` 和 `collab/codex-to-claude.md` 的最新未处理条目。
 3. 区分用户当前要求、已验证设计结果、历史记录、外部贡献和待验证假设。引用具体文件与证据；不要把知识库里的旧报告说成当前工程已完成验证。
+
+非版图任务无需加载版图资料。只有用户点名、需要交接记录或跨模块历史依据时，才联用相关交接技能。初次读取的技能和参考资料以 10,000～15,000 tokens 以内为目标；遇到冲突、缺失或跨模块影响时按需扩大范围。修改前核对权限和工程版本，验收时复核适用的硬规则。
 
 与 Codex 协作时：
 
