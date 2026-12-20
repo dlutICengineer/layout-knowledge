@@ -6,54 +6,54 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 94,
-      "messages": 1334,
+      "turns": 95,
+      "messages": 1335,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1797296535,
+      "captureUpdatedAt": 1797642239,
       "status": {
         "type": "notLoaded"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-15T22:42:32.008320+00:00",
-      "activeTailTurnId": "01a27736-d965-7c62-8ef7-dddfa740315f",
+      "lastSyncedAt": "2026-12-19T22:40:22.894592+00:00",
+      "activeTailTurnId": "01a28bd1-e2dd-77d3-83f1-3738a4c5e6a4",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a26ceb-c9e5-7631-bc3c-2bb8f528d622": "completed",
-        "01a27736-d965-7c62-8ef7-dddfa740315f": "completed"
+        "01a27736-d965-7c62-8ef7-dddfa740315f": "completed",
+        "01a28bd1-e2dd-77d3-83f1-3738a4c5e6a4": "completed"
       }
     },
     {
       "key": "sst-predrv-ffe",
       "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 109,
-      "messages": 1683,
+      "turns": 110,
+      "messages": 1684,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1797296507,
+      "captureUpdatedAt": 1797642213,
       "status": {
         "type": "notLoaded"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-15T22:42:32.008320+00:00",
-      "activeTailTurnId": "01a27736-5e54-7f23-97e2-24f7514b5686",
+      "lastSyncedAt": "2026-12-19T22:40:22.894592+00:00",
+      "activeTailTurnId": "01a28bd1-6482-7d40-b5b6-bd0412fad2c2",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a26ceb-0c20-7460-998f-906034f526f0": "completed",
-        "01a27736-5e54-7f23-97e2-24f7514b5686": "completed"
+        "01a27736-5e54-7f23-97e2-24f7514b5686": "completed",
+        "01a28bd1-6482-7d40-b5b6-bd0412fad2c2": "completed"
       }
     }
   ],
   "itemPagesFetched": 860,
   "remainingItemCursors": 0,
-  "scope": "已复读 P93 和 S108，原文哈希一致。P94 和 S109 各有一条助手维护回执。没有新增用户消息、准则、教训、工程结果或资料。正文无修订或截断，所有轮内分页均已读完。",
-  "lastSyncAt": "2026-12-15T22:42:32.008320+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261215T223907Z",
+  "scope": "已复读 P94 和 S109，原文哈希一致。P95 和 S110 各有一条助手维护回执。没有新增用户消息、准则、教训、工程结果或资料。正文无修订或截断，所有轮内分页均已读完。",
+  "lastSyncAt": "2026-12-19T22:40:22.894592+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261219T223716Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 2
 }

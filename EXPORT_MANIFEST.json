@@ -1,19 +1,19 @@
 {
-  "export_date": "2026-12-17 14:48:46",
+  "export_date": "2026-12-20 14:54:09",
   "timezone": "Asia/Shanghai",
   "visibility": "public",
-  "source_success_run": "layout_knowledge_sync_20261215T223907Z",
-  "source_success_at": "2026-12-15T22:42:32.588871+00:00",
+  "source_success_run": "layout_knowledge_sync_20261219T223716Z",
+  "source_success_at": "2026-12-19T22:40:23.530201+00:00",
   "sources": [
     {
       "name": "pad-ota-digital",
-      "messages": 1334,
-      "turns": 94
+      "messages": 1335,
+      "turns": 95
     },
     {
       "name": "sst-predrv-ffe",
-      "messages": 1683,
-      "turns": 109
+      "messages": 1684,
+      "turns": 110
     }
   ],
   "files": [
@@ -54,8 +54,8 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/manifest.json",
-      "sha256": "fdd19054e0f1c714f4602cdb784de30d961a43a5a16f5dd47237c0cb9974c938",
-      "git_blob_sha": "134ee2e6a1201f89cf9a4b3df733fa8a01ebcd88"
+      "sha256": "10ed2234a5db59d00d86e07c2b60e86a99e496a4ec41af944f9bc47c9e32aa0e",
+      "git_blob_sha": "5e8d0ade4f975a21d2a54accef2831dd85e83850"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital-artifacts.json",
@@ -64,13 +64,13 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.jsonl",
-      "sha256": "b979c4095e439d67bdcea45053a118cc492ee6c39816c99c307ef53af4d34f85",
-      "git_blob_sha": "aba3fe5e9a9f4b77c9f7a797cf6d9acccf9083f5"
+      "sha256": "a5d7ece1f07f00911696113fd5f38cefaff0ec000c17c08a5f6a860dcd5ccedd",
+      "git_blob_sha": "b147b11244dfd6e4258b2e244e180e375b612e6e"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/pad-ota-digital.md",
-      "sha256": "e5a53f1211b95b921b04480bc79e06697480ad92984f3e1870065c5ae3d9439f",
-      "git_blob_sha": "114ec77dbf5b4d27e5499b0ecf5897d696c86bba"
+      "sha256": "c5909964f262c39f5530c3c2627f3719b37dc31e969eb58387d4acbb15563d73",
+      "git_blob_sha": "ef4e0bb3a101d205a998f2d6d3b154202fe31af6"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/redactions.jsonl",
@@ -84,13 +84,13 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.jsonl",
-      "sha256": "ece77bea4eb24612e035efce63f4f99b3ed68e86b77f329664d82a366a2eae99",
-      "git_blob_sha": "076834d3f269d75027fde0cbc699bd40e2e4dc7e"
+      "sha256": "f03dfd6cbc508290c859231a7dc486b819f29dcf03dbd9429c69965a846dc046",
+      "git_blob_sha": "b60abedefd7d4cd41b605eed0583ac0a9b4ff502"
     },
     {
       "path": "skills/layout/references/user-knowledge/archive/sst-predrv-ffe.md",
-      "sha256": "fd9077d42517f3f3ab6caa9b33000f1b777dee437c81a90b5dc230ab84cdb7a0",
-      "git_blob_sha": "fdd71123845d79b175212f5edfe1c800755bae63"
+      "sha256": "9a1b5779b4bec4039eb086fd896a266422ef69f122cc2f13ec5d00e30c874977",
+      "git_blob_sha": "7437e44d8cf7831980e1bceb69b303dac1e1bf24"
     },
     {
       "path": "skills/layout/references/user-knowledge/artifact-catalog.md",
@@ -1104,18 +1104,18 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/sync-log.jsonl",
-      "sha256": "a5fa4ebfd797f971e04eeb22ed0d7841e4d6640dc807519911d0e36cc641e9d4",
-      "git_blob_sha": "fa1766b05cc4978a17b18d3cd03279e96c01c81f"
+      "sha256": "44cd806e55f5e58810a9d96dbae81c876588a273278ea7b13bd2c950b26e4c17",
+      "git_blob_sha": "b1664c7ce89221476e3dc0e55bf0ebbf2a398ecb"
     },
     {
       "path": "skills/layout/references/user-knowledge/sync-state.json",
-      "sha256": "37824ff525ffccbe810e91472b4f6bfb3b7fc6e16f2b144db4f3966748477c5e",
-      "git_blob_sha": "5cc560a9eac6a359e155d2a5a9bc72398160cf5f"
+      "sha256": "47f66c5e534fa21f32d9c65772620bececa6305be1dd82f2aff56b476444f8fa",
+      "git_blob_sha": "5426d2289a1269b496b73390070f34fab86fe400"
     },
     {
       "path": "skills/layout/references/user-knowledge/turn-index.md",
-      "sha256": "d763015af4db58e93e7cb0f1721cc4f0de5970ae08fe86b3d48ce39abeb32666",
-      "git_blob_sha": "8db2500ce2b2f618487b4c06c4ce595183af03a1"
+      "sha256": "2dcbd9541b6b45ff8082a54ee1567f0cfab2b0fc7e2b95a5c0a7261df8cfecaf",
+      "git_blob_sha": "71d9e908f75c9902267ad5633c5ee7cc0ae3c1c9"
     },
     {
       "path": "skills/layout/references/user-knowledge/user-rules.md",
@@ -2612,7 +2612,7 @@
   "validation": {
     "json_jsonl": "PASS",
     "secret_scan": "PASS",
-    "relative_links_checked": 1735,
+    "relative_links_checked": 1737,
     "documented_unavailable_links": [
       {
         "from": "skills/layout/references/layout-decisions.md",
