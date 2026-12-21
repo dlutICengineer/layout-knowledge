@@ -8,11 +8,11 @@
   "notificationPolicy": "failed_runs_only",
   "initialImportDate": "2026-11-27",
   "lastAutomaticRun": {
-    "runId": "layout_knowledge_sync_20261219T223716Z",
-    "triggeredAt": "2026-12-19T22:37:16.400Z",
+    "runId": "layout_knowledge_sync_20261221T063829Z",
+    "triggeredAt": "2026-12-21T06:38:29.726Z",
     "status": "success",
-    "backupDirectory": "G:\\relief\\project\\layout_knowledge_sync_20261219T223716Z\\before",
-    "preparedForPublicationAt": "2026-12-19T22:40:23.530201+00:00",
+    "backupDirectory": "G:\\relief\\project\\layout_knowledge_sync_20261221T063829Z\\before",
+    "preparedForPublicationAt": "2026-12-21T06:41:34.893299+00:00",
     "validation": {
       "skillFormat": "Skill is valid!",
       "archiveCounts": "PASS",
@@ -20,30 +20,30 @@
       "messageDeduplication": "PASS",
       "messageHashes": "PASS",
       "localLinks": "PASS",
-      "localLinksChecked": 1722,
+      "localLinksChecked": 1726,
       "attachmentHashes": "PASS",
       "credentialRedactionAudit": "PASS",
       "redactedMessages": 2,
-      "totalTurns": 205,
-      "totalMessages": 3019,
+      "totalTurns": 207,
+      "totalMessages": 3021,
       "userMessages": 355,
-      "assistantMessages": 2664,
+      "assistantMessages": 2666,
       "copiedArtifacts": 531,
-      "sourceTasks": "P95 和 S110 只有维护提醒的助手回执。没有新用户教学、工程操作授权或验证结果。"
+      "sourceTasks": "P96 和 S111 只有维护提醒的助手回执。没有新用户教学、工程操作授权或验证结果。"
     },
-    "capturedAt": "2026-12-19T22:40:22.894592+00:00",
+    "capturedAt": "2026-12-21T06:41:34.226318+00:00",
     "sources": [
       {
         "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
         "addedMessages": 1,
         "updatedMessages": 0,
         "addedArtifactReferences": 0,
-        "importedTurns": 95,
-        "importedMessages": 1335,
-        "sourceUpdatedAt": 1797642239,
+        "importedTurns": 96,
+        "importedMessages": 1336,
+        "sourceUpdatedAt": 1797815380,
         "capturedTurnStatuses": {
-          "01a27736-d965-7c62-8ef7-dddfa740315f": "completed",
-          "01a28bd1-e2dd-77d3-83f1-3738a4c5e6a4": "completed"
+          "01a28bd1-e2dd-77d3-83f1-3738a4c5e6a4": "completed",
+          "01a29623-ce84-7042-b2a2-15585d359a51": "completed"
         }
       },
       {
@@ -51,37 +51,37 @@
         "addedMessages": 1,
         "updatedMessages": 0,
         "addedArtifactReferences": 0,
-        "importedTurns": 110,
-        "importedMessages": 1684,
-        "sourceUpdatedAt": 1797642213,
+        "importedTurns": 111,
+        "importedMessages": 1685,
+        "sourceUpdatedAt": 1797815396,
         "capturedTurnStatuses": {
-          "01a27736-5e54-7f23-97e2-24f7514b5686": "completed",
-          "01a28bd1-6482-7d40-b5b6-bd0412fad2c2": "completed"
+          "01a28bd1-6482-7d40-b5b6-bd0412fad2c2": "completed",
+          "01a29623-26df-7462-9b88-57d384fcda18": "completed"
         }
       }
     ],
     "skippedSources": []
   },
-  "note": "已复读 P94 和 S109，原文哈希一致。P95 和 S110 各有一条助手维护回执。没有新增用户消息、准则、教训、工程结果或资料。正文无修订或截断，所有轮内分页均已读完。",
+  "note": "已复读 P95 和 S110，原文哈希一致。P96 和 S111 各有一条助手维护回执。没有新增用户消息、准则、教训、工程结果或资料。正文无修订或截断，所有轮内分页均已读完。",
   "sources": [
     {
       "threadId": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "hostId": "local",
       "title": "版图PAD OTA 数字模块",
       "archiveKey": "pad-ota-digital",
-      "importedThreadUpdatedAt": 1797642239,
-      "importedTurns": 95,
-      "importedMessages": 1335,
-      "lastImportedTurnId": "01a28bd1-e2dd-77d3-83f1-3738a4c5e6a4",
-      "lastImportedMessageId": "msg_0accd721467924a2016b25d800098c87d08300dd3c76204c00",
+      "importedThreadUpdatedAt": 1797815380,
+      "importedTurns": 96,
+      "importedMessages": 1336,
+      "lastImportedTurnId": "01a29623-ce84-7042-b2a2-15585d359a51",
+      "lastImportedMessageId": "msg_0accd721467924a2016b287c53b63487d0893f95d33f38c1cd",
       "sourceStatusAtImport": {
         "type": "notLoaded"
       },
-      "archiveSha256": "c70ed0ae57103b3dd3e0817660b1bb37725aa173a6d8f209b36a015f0dd28064",
+      "archiveSha256": "70db90ca5b1a463039dd229239de91f2f56b9cf91788d2f21c9618bca2438335",
       "tailMessageHashes": {
-        "msg_0accd721467924a2016b25d800098c87d08300dd3c76204c00": "fdb6bf1befc5fe85058c2f09cb44e9dc76172116bd418d2ad55e38633e37d528"
+        "msg_0accd721467924a2016b287c53b63487d0893f95d33f38c1cd": "f5762ac3eaf30bff25a3f7fc375aa46aa8e20da754f9ae02d469cf8a1b9e0b56"
       },
-      "lastSyncedAt": "2026-12-19T22:40:22.894592+00:00",
+      "lastSyncedAt": "2026-12-21T06:41:34.226318+00:00",
       "lastImportedTurnStatus": "completed"
     },
     {
@@ -89,19 +89,19 @@
       "hostId": "local",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
       "archiveKey": "sst-predrv-ffe",
-      "importedThreadUpdatedAt": 1797642213,
-      "importedTurns": 110,
-      "importedMessages": 1684,
-      "lastImportedTurnId": "01a28bd1-6482-7d40-b5b6-bd0412fad2c2",
-      "lastImportedMessageId": "msg_00e14e73e070ffb1016b25d7e618f487d09a1b364133b2dd9c",
+      "importedThreadUpdatedAt": 1797815396,
+      "importedTurns": 111,
+      "importedMessages": 1685,
+      "lastImportedTurnId": "01a29623-26df-7462-9b88-57d384fcda18",
+      "lastImportedMessageId": "msg_00e14e73e070ffb1016b287c62d53487d0a575bc5c4485f6b1",
       "sourceStatusAtImport": {
         "type": "notLoaded"
       },
-      "archiveSha256": "44c2363cddec32890132951e8841ae8b57f4ed8e9ef386938c544146204eb334",
+      "archiveSha256": "38a04b69c8ef16f092a166c9b5d24e052bf66cbffcd55c28a13e3f168f1ec3d4",
       "tailMessageHashes": {
-        "msg_00e14e73e070ffb1016b25d7e618f487d09a1b364133b2dd9c": "a3dc44899f0c578d4f3a094d563dccecb9bf31419e7ca3b077230dd044f8ed02"
+        "msg_00e14e73e070ffb1016b287c62d53487d0a575bc5c4485f6b1": "de86530fbbf63e8311ab3f1fc32237b2ae53747d09c486a8ad570eb614a5fc38"
       },
-      "lastSyncedAt": "2026-12-19T22:40:22.894592+00:00",
+      "lastSyncedAt": "2026-12-21T06:41:34.226318+00:00",
       "lastImportedTurnStatus": "completed"
     }
   ],
