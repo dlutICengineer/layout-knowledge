@@ -1,5 +1,5 @@
 {
-  "export_date": "2026-12-21 14:49:59",
+  "export_date": "2026-12-23 14:54:25",
   "timezone": "Asia/Shanghai",
   "visibility": "public",
   "source_success_run": "layout_knowledge_sync_20261221T063829Z",
@@ -1119,8 +1119,8 @@
     },
     {
       "path": "skills/layout/references/user-knowledge/user-rules.md",
-      "sha256": "3db381544f70f52b1e976b2ecccf1ad7c2f062839090ff1dbce96d351013e7d2",
-      "git_blob_sha": "22a6bbe0c4bb6ec06745b670c6f3d89ee71e4d6f"
+      "sha256": "e7e401a52b3129cd35e40095cf20fd1ba8396fd7f16c87a8c742189ddb6d1ef6",
+      "git_blob_sha": "2f464e1ad89c1222b3774c7e8da06c465496a57d"
     }
   ],
   "excluded_attachments": [
