@@ -6,54 +6,54 @@
       "key": "pad-ota-digital",
       "id": "01a20d27-92bc-7420-a5fe-c4ebfa6e2b9a",
       "title": "版图PAD OTA 数字模块",
-      "turns": 96,
-      "messages": 1336,
+      "turns": 97,
+      "messages": 1337,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1797815380,
+      "captureUpdatedAt": 1797988065,
       "status": {
         "type": "notLoaded"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-21T06:41:34.226318+00:00",
-      "activeTailTurnId": "01a29623-ce84-7042-b2a2-15585d359a51",
+      "lastSyncedAt": "2026-12-23T22:44:34.145044+00:00",
+      "activeTailTurnId": "01a2a06e-b2f3-7663-a0a1-d3ecb078d3a5",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a28bd1-e2dd-77d3-83f1-3738a4c5e6a4": "completed",
-        "01a29623-ce84-7042-b2a2-15585d359a51": "completed"
+        "01a29623-ce84-7042-b2a2-15585d359a51": "completed",
+        "01a2a06e-b2f3-7663-a0a1-d3ecb078d3a5": "completed"
       }
     },
     {
       "key": "sst-predrv-ffe",
       "id": "01a2077e-5ce5-7f50-8899-b627c4a8c4bf",
       "title": "版图SST_DRV PRE_DRV FFE,部分数字模块",
-      "turns": 111,
-      "messages": 1685,
+      "turns": 112,
+      "messages": 1686,
       "turnsComplete": true,
       "itemsComplete": true,
-      "captureUpdatedAt": 1797815396,
+      "captureUpdatedAt": 1797988021,
       "status": {
         "type": "notLoaded"
       },
       "sourceTool": "read_thread",
       "maxOutputCharsPerItem": 20000,
       "textTruncationDetected": false,
-      "lastSyncedAt": "2026-12-21T06:41:34.226318+00:00",
-      "activeTailTurnId": "01a29623-26df-7462-9b88-57d384fcda18",
+      "lastSyncedAt": "2026-12-23T22:44:34.145044+00:00",
+      "activeTailTurnId": "01a2a06e-14c3-7270-b68a-cb0f855e53ae",
       "activeTailStatus": "completed",
       "capturedTurnStatuses": {
-        "01a28bd1-6482-7d40-b5b6-bd0412fad2c2": "completed",
-        "01a29623-26df-7462-9b88-57d384fcda18": "completed"
+        "01a29623-26df-7462-9b88-57d384fcda18": "completed",
+        "01a2a06e-14c3-7270-b68a-cb0f855e53ae": "completed"
       }
     }
   ],
   "itemPagesFetched": 860,
   "remainingItemCursors": 0,
-  "scope": "已复读 P95 和 S110，原文哈希一致。P96 和 S111 各有一条助手维护回执。没有新增用户消息、准则、教训、工程结果或资料。正文无修订或截断，所有轮内分页均已读完。",
-  "lastSyncAt": "2026-12-21T06:41:34.226318+00:00",
-  "lastSyncRunId": "layout_knowledge_sync_20261221T063829Z",
+  "scope": "已复读 P96 和 S111，原文哈希一致。P97 和 S112 各有一条助手维护回执，重述已有的 MOS 栅接入要求，S112 还提及 FFE/bk0923 的信号层限制。没有新增用户消息、准则、教训、工程结果或资料。正文无修订或截断，所有轮内分页均已读完。",
+  "lastSyncAt": "2026-12-23T22:44:34.145044+00:00",
+  "lastSyncRunId": "layout_knowledge_sync_20261223T224121Z",
   "redactionAudit": "redactions.jsonl",
   "redactedMessages": 2
 }

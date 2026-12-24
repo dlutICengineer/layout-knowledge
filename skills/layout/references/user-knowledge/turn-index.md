@@ -773,6 +773,13 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 - 助手确认下次版图操作前会按模块核查最新准则。回执未提供新的工程进展或验收结果。
 - 仅有 1 条助手维护回执，用户消息为 0 条。没有新增准则或操作授权。
 
+### P97 — 01a2a06e-b2f3-7663-a0a1-d3ecb078d3a5
+
+[完整对话](archive/pad-ota-digital.md#p97--01a2a06e-b2f3-7663-a0a1-d3ecb078d3a5) · 状态：completed
+
+- 助手重述[已有的 MOS 栅接入准则](user-rules.md#fvf-single-edge-access)。包括 dummy 在内，每指栅只从一侧接 M1，同一阵列方向一致。
+- 仅有 1 条助手维护回执，用户消息为 0 条。没有新增准则或操作授权。
+
 ## 版图SST_DRV PRE_DRV FFE,部分数字模块
 
 ### S01 — 01a2077e-6076-7ee0-a847-aea6fe47254d
@@ -1717,5 +1724,12 @@ P/S 轮次按时间排列；以下是定位索引，所有文字以 archive 完�
 [完整对话](archive/sst-predrv-ffe.md#s111--01a29623-26df-7462-9b88-57d384fcda18) · 状态：completed
 
 - 助手确认下次版图操作前会核对相关准则，本次未改动工程或启动仿真。
+- 仅有 1 条助手维护回执，用户消息为 0 条。没有新增准则或操作授权。
+
+### S112 — 01a2a06e-14c3-7270-b68a-cb0f855e53ae
+
+[完整对话](archive/sst-predrv-ffe.md#s112--01a2a06e-14c3-7270-b68a-cb0f855e53ae) · 状态：completed
+
+- 助手重述[含 dummy 的 MOS 阵列单侧接入要求](user-rules.md#fvf-single-edge-access)和[FFE/bk0923 信号及时钟使用 M5 及以下的要求](user-rules.md#tx-adc-routing-scope)。
 - 仅有 1 条助手维护回执，用户消息为 0 条。没有新增准则或操作授权。
 
